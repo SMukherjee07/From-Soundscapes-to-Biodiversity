@@ -1,6 +1,6 @@
-# Website update brief — draft for author review
+# Website content brief — updated for Part 4
 
-Preserve the forest expedition and field-journal visual identity. This document records the agreed direction, not an assertion that the new design or copy is implemented. Preserve original research questions and existing PCA/clustering information; flag the cohort version used by older analyses.
+Preserve the forest expedition and field-journal visual identity. The supervised content is integrated in the current source; this brief records continuing presentation requirements. Preserve original research questions and existing PCA/clustering information; flag the cohort version used by older analyses.
 
 ## Navigation and accessibility
 Provide direct chapter links: Introduction, Data, PCA, Clustering, Naive Bayes, Decision Trees, Biodiversity, Conclusions, Sources & Code. Provide visible chapter index, previous/next pages and shareable subsection URLs. Prefer discrete journal pages to a single long research scroll. Optional page-turn animation must respect reduced motion; keyboard navigation, visible focus, sufficient contrast and responsive spacing are required. No gradient text, white-on-white text or essential paragraphs baked into images. Generous spacing and selective bold emphasis should support reading.
@@ -8,7 +8,7 @@ Provide direct chapter links: Introduction, Data, PCA, Clustering, Naive Bayes, 
 Offer both an optional immersive expedition and direct research-journal entry. Decorative realistic bird animation must not obstruct content or imply live observation. Audio requires user interaction with persistent mute/volume controls. Keep animations restrained during research reading.
 
 ## Scientific narrative
-Sound -> measurement -> acoustic representation -> statistical decision -> biological interpretation -> limitations. Study A measures regional discrimination, not biodiversity. Study B uses expert annotations for audible species sets and richness; automated detections are predictions, not ground truth. Treat all current model scores as development or pilot results. Clearly state the regional final test is unevaluated. Use docs/research-status.md and saved result tables as factual sources.
+Sound -> measurement -> acoustic representation -> statistical decision -> biological interpretation -> limitations. Study A measures regional discrimination, not biodiversity. Study B uses expert annotations for audible species sets and richness; automated detections are predictions, not ground truth. Distinguish development scores, the November 1 final test, and Part 4 legacy-test comparisons. The original selected MNB scored 27/52 and selected Gini tree 17/52. The test has already been inspected; it is not newly untouched. Use docs/research-status.md and saved result tables as factual sources.
 
 ## Assignment checklist
 Introduction: at least four author-reviewed paragraphs, at least two relevant images, original ten research questions retained. If authorship rules require the student's prose, the student must write/revise it.

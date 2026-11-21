@@ -1,3 +1,4 @@
+import { SigmoidLab, BoostLab } from './Part4Labs';
 import { useMemo, useState, type CSSProperties, type ReactNode } from 'react';
 import { useJson } from '../analysis/useJson';
 import './research-viz.css';
@@ -231,6 +232,7 @@ function FinalInner({ d }: { d: Viz }) {
 export const FinalTable = () => <Shell title="Final held-out test, all models" sub="52 recordings · CA 20 · AZ 13 · TX 19 · one evaluation"><Load>{d => <FinalInner d={d} />}</Load></Shell>;
 
 export const VIZ: Record<string, () => ReactNode> = {
+  part4Sigmoid: () => <SigmoidLab />, part4Boost: () => <BoostLab />,
   scoreboard: () => <Scoreboard />, scoreboardNB: () => <Scoreboard group="nb" />, scoreboardDT: () => <Scoreboard group="dt" />,
   confusionNB: () => <ConfusionLab group="nb" />, confusionDT: () => <ConfusionLab group="dt" />, evidence: () => <EvidenceRace />, smoothing: () => <SmoothingLab />,
   impurity: () => <ImpurityLab />, folds: () => <FoldStrip />, pruning: () => <PruningCurve />, trees: () => <TreeGallery />, partition: () => <PartitionBars />, finalTable: () => <FinalTable />,

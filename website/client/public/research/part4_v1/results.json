@@ -1,0 +1,135 @@
+{
+  "Logistic": {
+    "accuracy": 0.6346153846153846,
+    "correct": 33,
+    "macro_f1": 0.5634114007954043,
+    "balanced_accuracy": 0.5669856459330144,
+    "confusion": [
+      [
+        27,
+        6
+      ],
+      [
+        13,
+        6
+      ]
+    ],
+    "labels": [
+      0,
+      1
+    ],
+    "brier": 0.24111446357906366
+  },
+  "Binary NB": {
+    "accuracy": 0.75,
+    "correct": 39,
+    "macro_f1": 0.7114810072556552,
+    "balanced_accuracy": 0.7025518341307815,
+    "confusion": [
+      [
+        29,
+        4
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "labels": [
+      0,
+      1
+    ],
+    "brier": 0.22518732414872758
+  },
+  "Binary prior": {
+    "accuracy": 0.6346153846153846,
+    "correct": 33,
+    "macro_f1": 0.38823529411764707,
+    "balanced_accuracy": 0.5,
+    "confusion": [
+      [
+        33,
+        0
+      ],
+      [
+        19,
+        0
+      ]
+    ],
+    "labels": [
+      0,
+      1
+    ],
+    "brier": 0.23786034971644612
+  },
+  "AdaBoost": {
+    "accuracy": 0.40384615384615385,
+    "correct": 21,
+    "macro_f1": 0.3994375500727588,
+    "balanced_accuracy": 0.401889338731444,
+    "confusion": [
+      [
+        8,
+        6,
+        6
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        6,
+        5,
+        8
+      ]
+    ],
+    "labels": [
+      "CA",
+      "AZ",
+      "TX"
+    ]
+  },
+  "Linear": {
+    "rmse_hz": 259.12994023576175,
+    "mae_hz": 217.21387985407793,
+    "r2": 0.9339771268931841,
+    "negative_predictions": 0,
+    "intercept_hz": 1278.200290074903
+  },
+  "Training-mean baseline": {
+    "rmse_hz": 1016.9713458673918,
+    "mae_hz": 799.3619945659264,
+    "r2": -0.01689628946453947,
+    "negative_predictions": 0
+  },
+  "Historical selected tree": {
+    "accuracy": 0.3269230769230769,
+    "correct": 17,
+    "note": "Saved historical result; no reselection or refit"
+  },
+  "comparisons": {
+    "ada_minus_tree_percentage_points": 7.6923076923076925,
+    "logistic_minus_nb_percentage_points": -11.538461538461542
+  },
+  "paired_intervals": {
+    "Logistic minus Binary NB": {
+      "percentile_95_pp": [
+        -22.807017543859647,
+        -1.7857142857142856
+      ],
+      "groups": 34,
+      "bootstrap_draws": 2000,
+      "interpretation": "Descriptive paired group bootstrap, conditional on this reused cohort; not prospective confirmation"
+    },
+    "AdaBoost minus Historical selected tree": {
+      "percentile_95_pp": [
+        -7.319331526648599,
+        23.53208556149731
+      ],
+      "groups": 34,
+      "bootstrap_draws": 2000,
+      "interpretation": "Descriptive paired group bootstrap, conditional on this reused cohort; not prospective confirmation"
+    }
+  }
+}

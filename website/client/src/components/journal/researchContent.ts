@@ -1374,5 +1374,599 @@ export const researchChapters: Record<string, ResearchChapter> = {
         ]
       }
     ]
+  },
+  "Regression": {
+    "stage": "PART 4 · STUDY A · ACOUSTIC RECONSTRUCTION + BINARY REGION",
+    "pages": [
+      {
+        "label": "Overview",
+        "title": "What can a straight line tell us about sound?",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Linear regression predicts a continuous quantity. Here the target is spectral_centroid_mean_mean, the average spectral centroid in hertz: a measure of where the spectrum’s energy is centered. Five temporal measurements describe amplitude, temporal entropy and zero-crossing behavior. This asks which acoustic measurements carry overlapping information, one of the project’s original research questions."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The predictors are temporal_entropy_mean, rms_mean_mean, rms_std_mean, zcr_mean_mean and zcr_std_mean. Spectral centroid, bandwidth, rolloff, spectral entropy, MFCCs and spectral indices are excluded from this regression. Zero-crossing rate and spectral centroid are physically related, but neither is a deterministic formula for the other in general audio. Predicting one from the other is acoustic reconstruction, not ecological validation."
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/linear_explained.png",
+            "caption": "Illustration, not study data: linear regression chooses an intercept and coefficients to minimize squared residuals.",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "Logistic regression answers a two-class question: is this recording from Texas (is_texas = 1), or from California/Arizona (0)? This fixed geographic contrast tests regional discrimination. It does not separate species, measure habitat quality or imply that California and Arizona are ecologically identical."
+          },
+          {
+            "kind": "paragraph",
+            "text": "A linear score z = intercept + Σ βⱼxⱼ becomes p = 1/(1+exp(−z)) through the sigmoid. The fixed threshold is 0.5: probabilities above it predict Texas; below it predict California/Arizona. At an exact tie, this scikit-learn classifier selects class 0. The threshold is never optimized on test labels."
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/sigmoid_explained.png",
+            "caption": "Illustration: the sigmoid maps an unrestricted linear score into a probability between zero and one.",
+            "collapsed": false
+          },
+          {
+            "kind": "viz",
+            "name": "part4Sigmoid"
+          }
+        ]
+      },
+      {
+        "label": "Data Prep",
+        "title": "Two targets, one traceable partition",
+        "blocks": [
+          {
+            "kind": "note",
+            "title": "A reused test, disclosed",
+            "text": "The fixed 52-recording test was first evaluated on November 1, 2026. Part 4 is a post-test exploratory extension. New settings were chosen only on the 184 development recordings and frozen before this additional scoring, but that does not undo prior knowledge of the test. These are legacy-test comparisons, not fresh prospective estimates. No settings were changed after these scores were observed."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The corrected cohort remains 236 recordings: 184 development (CA 65, AZ 66, TX 53) and 52 legacy test (CA 20, AZ 13, TX 19). The original five-fold StratifiedGroupKFold split used shuffle=True and seed 42, with its first fold reserved. We reuse its exact manifest; no reshuffling creates a supposedly fresh test."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Recordings and exact-coordinate groups are disjoint across development and test. All windows derived from a recording stay with that recording. Inside development, five StratifiedGroupKFold folds use seed 5612 and the original three-state labels for stratification. Every transformer is fitted anew on the training side of each fold. Group separation prevents exact-location leakage but not shared species, recordists or nearby sites."
+          },
+          {
+            "kind": "paragraph",
+            "text": "For classification, the predictors are the same 50 numeric acoustic measurements as Part 3. IDs, partition, location, state, species and the derived is_texas label are excluded from inputs. Inputs are finite; a training-median imputer is retained in each pipeline for reproducibility. There are no categorical predictors to one-hot encode. State is a supervised target, not an encoded input."
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/labeled_data_sample.png",
+            "caption": "Labeled sample: is_texas is the binary target; spectral_centroid_mean_mean is the numeric target in Hz. The linked full CSV includes all predictors.",
+            "collapsed": false
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/development_sample.png",
+            "caption": "Training/development sample: 184 recordings; transforms learn only from the training side of validation folds.",
+            "collapsed": false
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/legacy_test_sample.png",
+            "caption": "Legacy test sample: 52 recordings, accessed after the Part 4 freeze. Previously evaluated in Part 3.",
+            "collapsed": false
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Complete labeled data",
+                "href": "/research/part4_v1/labeled_data.csv"
+              },
+              {
+                "label": "Training/development CSV",
+                "href": "/research/part4_v1/development.csv"
+              },
+              {
+                "label": "Legacy test CSV",
+                "href": "/research/part4_v1/legacy_test.csv"
+              },
+              {
+                "label": "Development fold manifest",
+                "href": "/research/part4_v1/development_folds.csv"
+              },
+              {
+                "label": "Frozen protocol",
+                "href": "/research/part4_v1/frozen_protocol.json"
+              }
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Linear regression uses only the five prespecified temporal inputs; its numeric target is never also an input. Median imputation and standardization are fitted on development training rows, followed by LinearRegression with an intercept. Standardization changes coefficient units, so reported coefficients are converted back to original units."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Logistic regression uses all 50 acoustic predictors, training-median imputation, StandardScaler and L2 regularization. Candidate C values are 0.01, 0.1, 1 and 10; mean-fold macro-F1 selects C = 0.1. Macro-F1 balances attention to the two classes, rather than rewarding only the larger CA/AZ group. The resulting selected validation score is not an unbiased performance estimate."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The binary Naive Bayes comparator is refitted on precisely the same rows, features and binary labels. It retains the Part 3 method: five training-derived quantile bins per feature, one-hot bin tokens, MultinomialNB with alpha = 1 and empirical class priors. Its fixed historical settings are not newly tuned for the binary outcome. Comparing this binary accuracy to historical three-state accuracy would be misleading."
+          }
+        ]
+      },
+      {
+        "label": "Code",
+        "title": "Reproduce the prediction, inspect the evidence",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Run the notebook from the repository root or research/notebooks. The complete companion module separates development selection from evaluation. The freeze records versions, exact inputs and their SHA-256 hashes; evaluation refuses changed inputs. Existing artifacts are reused. To independently rerun, choose a new output directory; do not delete the historical record."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Command sequence: python research/src/supervised/part4.py select, then python research/src/supervised/part4.py evaluate. The first command fits only development folds; the second verifies the freeze before opening the legacy test. Both notebooks contain executable loading, fitting/reporting, coefficient interpretation and figure inspection cells."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Complete regression notebook",
+                "href": "/research/part4_v1/04_Regression.ipynb"
+              },
+              {
+                "label": "Complete AdaBoost notebook",
+                "href": "/research/part4_v1/05_AdaBoost.ipynb"
+              },
+              {
+                "label": "Reusable Python pipeline",
+                "href": "/research/part4_v1/part4.py"
+              },
+              {
+                "label": "Pinned analysis environment",
+                "href": "/research/part4_v1/requirements-part4.txt"
+              },
+              {
+                "label": "Results JSON",
+                "href": "/research/part4_v1/results.json"
+              }
+            ]
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "LinearRegression documentation",
+                "href": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html"
+              },
+              {
+                "label": "LogisticRegression documentation",
+                "href": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Results",
+        "title": "Strong acoustic reconstruction, modest regional discrimination",
+        "blocks": [
+          {
+            "kind": "note",
+            "title": "A reused test, disclosed",
+            "text": "The fixed 52-recording test was first evaluated on November 1, 2026. Part 4 is a post-test exploratory extension. New settings were chosen only on the 184 development recordings and frozen before this additional scoring, but that does not undo prior knowledge of the test. These are legacy-test comparisons, not fresh prospective estimates. No settings were changed after these scores were observed."
+          },
+          {
+            "kind": "table",
+            "caption": "Numeric target: spectral centroid, legacy test n=52",
+            "head": [
+              "Model",
+              "RMSE (Hz)",
+              "MAE (Hz)",
+              "R²"
+            ],
+            "rows": [
+              [
+                "Linear",
+                "259.1",
+                "217.2",
+                "0.934"
+              ],
+              [
+                "Training-mean baseline",
+                "1017.0",
+                "799.4",
+                "-0.017"
+              ]
+            ]
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/linear_predictions.png",
+            "caption": "Actual versus predicted spectral centroid and residuals. Each point is a legacy-test recording; colors identify recorded state.",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "The training-mean baseline predicts one development-derived centroid for every test recording. Linear regression reduces its RMSE from 1017.0 to 259.1 Hz. Development-fold RMSE ranges from 279.2 to 413.7 Hz. The high R² is consistent with related acoustic measurements carrying shared frequency information. It does not show that sound predicts biodiversity."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Holding the other four predictors fixed, a 0.01 increase in mean zero-crossing rate corresponds to a 92.04 Hz increase in predicted centroid (coefficient 9204.01 Hz per unit fraction). A 0.1 increase in temporal entropy corresponds to a 23.38 Hz decrease (−233.78 Hz per unit entropy). These conditional associations are not causal effects. Correlated inputs and the selected recording sample limit generalization; no negative centroid predictions occurred in this test."
+          },
+          {
+            "kind": "table",
+            "caption": "Binary comparison: Texas versus CA/AZ, identical 52 examples",
+            "head": [
+              "Model",
+              "Correct",
+              "Accuracy",
+              "Balanced accuracy",
+              "Macro-F1"
+            ],
+            "rows": [
+              [
+                "Logistic",
+                "33/52",
+                "63.46%",
+                "56.70%",
+                "0.563"
+              ],
+              [
+                "Binary NB",
+                "39/52",
+                "75.00%",
+                "70.26%",
+                "0.711"
+              ],
+              [
+                "Binary prior",
+                "33/52",
+                "63.46%",
+                "50.00%",
+                "0.388"
+              ]
+            ]
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/logistic_confusion.png",
+            "caption": "Binary logistic regression: rows are actual labels; columns are predictions. Texas recall is 6/19 (31.6%).",
+            "collapsed": false
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/binary_nb_confusion.png",
+            "caption": "Refitted binary Naive Bayes: same features, labels and test rows. Texas recall is 10/19 (52.6%).",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "Logistic regression matches the majority-class baseline at 63.46% accuracy, while distinguishing some Texas recordings. Binary NB is higher by 11.54 percentage points (six recordings). Logistic Brier score is 0.241, compared with 0.238 for the prior and 0.225 for NB; lower is better. The probabilities therefore do not justify strong confidence claims."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The logistic ACI coefficient is −0.269 per training standard deviation, giving an odds ratio exp(−0.269) = 0.764. Holding the other standardized inputs fixed, one training-SD higher ACI multiplies Texas-versus-CA/AZ odds by 0.764, about 23.6% lower odds. This is not a 23.6 percentage-point probability change or evidence that ACI causes a region label."
+          },
+          {
+            "kind": "paragraph",
+            "text": "A paired bootstrap resamples the 34 test coordinate groups 2,000 times. The descriptive 95% interval for logistic-minus-NB accuracy is −22.8 to −1.8 percentage points. It describes variation within this reused sample and does not repair test reuse, sampling bias or unmeasured dependence."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Linear coefficients in original units",
+                "href": "/research/part4_v1/linear_coefficients.csv"
+              },
+              {
+                "label": "All logistic coefficients and odds ratios",
+                "href": "/research/part4_v1/logistic_coefficients.csv"
+              },
+              {
+                "label": "Predictions and residuals",
+                "href": "/research/part4_v1/regression_predictions.csv"
+              },
+              {
+                "label": "Classification predictions",
+                "href": "/research/part4_v1/classification_predictions.csv"
+              },
+              {
+                "label": "Development validation scores",
+                "href": "/research/part4_v1/classification_validation.csv"
+              },
+              {
+                "label": "Errors by recorded state",
+                "href": "/research/part4_v1/errors_by_state.csv"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Conclusions",
+        "title": "Redundancy is evidence about measurements",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "The linear result answers the question about correlated acoustic characteristics: temporal waveform measurements strongly reconstruct spectral centroid in this cohort. A compact description may preserve information that also appears in a larger acoustic feature set. Because both sides come from the same recording, this is an internal measurement relationship, not independent biological evidence."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The binary result answers the question about reliable group discrimination more cautiously. A linear probability boundary misses most Texas examples, and its overall accuracy hides that weakness. Naive Bayes provides the stronger observed binary comparison, although this conclusion remains conditional on the chosen contrast and reused test."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Future validation should reserve new independent recording groups before feature exploration, then test a frozen model once. A biodiversity regression additionally needs independently justified biological targets, adequate session-level support and careful control of recording effort. The Sapsucker Woods annotations remain a separate study; they are not added to these regional labels."
+          }
+        ]
+      }
+    ]
+  },
+  "AdaBoost": {
+    "stage": "PART 4 · STUDY A · THREE-STATE BOOSTING",
+    "pages": [
+      {
+        "label": "Overview",
+        "title": "Can small rules add up to better regional evidence?",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "A decision stump is a tree with a single split. Alone it can only make a coarse distinction, such as whether one acoustic measurement crosses a threshold. AdaBoost builds stumps sequentially, increasing the emphasis on recordings the earlier rule misclassified. Bagging instead fits models on independently drawn bootstrap samples and aggregates their predictions."
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/boosting_explained.png",
+            "caption": "Conceptual diagram: sequential reweighting connects the stumps. Bagging does not use this error-driven sequence.",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "This experiment uses scikit-learn 1.9.1’s discrete multiclass SAMME implementation with K = 3 states. Starting with equal row weights, each stump minimizes a weighted classification criterion. Its error ε is the total normalized weight of the rows it gets wrong. For 0 < ε < 2/3, its vote weight is α = η[ln((1−ε)/ε) + ln(K−1)], where η is the learning rate."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Before fitting the next stump, incorrect rows are multiplied by exp(α), correct rows retain their weight, and all row weights are normalized. Larger positive α gives the stump a stronger vote. Prediction chooses the class with the largest sum of weights from stumps voting for it. A stump at or worse than the three-class random-guessing bound is rejected; perfect training classification stops the sequence. The binary half-log formula is not the implementation used here."
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/samme_weights.png",
+            "caption": "Illustration only: with three classes, error 0.4 and learning rate 1, incorrect rows receive three times their previous weight before normalization.",
+            "collapsed": false
+          },
+          {
+            "kind": "viz",
+            "name": "part4Boost"
+          }
+        ]
+      },
+      {
+        "label": "Data Prep",
+        "title": "Keep the comparison on the same recordings",
+        "blocks": [
+          {
+            "kind": "note",
+            "title": "A reused test, disclosed",
+            "text": "The fixed 52-recording test was first evaluated on November 1, 2026. Part 4 is a post-test exploratory extension. New settings were chosen only on the 184 development recordings and frozen before this additional scoring, but that does not undo prior knowledge of the test. These are legacy-test comparisons, not fresh prospective estimates. No settings were changed after these scores were observed."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The corrected cohort remains 236 recordings: 184 development (CA 65, AZ 66, TX 53) and 52 legacy test (CA 20, AZ 13, TX 19). The original five-fold StratifiedGroupKFold split used shuffle=True and seed 42, with its first fold reserved. We reuse its exact manifest; no reshuffling creates a supposedly fresh test."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Recordings and exact-coordinate groups are disjoint across development and test. All windows derived from a recording stay with that recording. Inside development, five StratifiedGroupKFold folds use seed 5612 and the original three-state labels for stratification. Every transformer is fitted anew on the training side of each fold. Group separation prevents exact-location leakage but not shared species, recordists or nearby sites."
+          },
+          {
+            "kind": "paragraph",
+            "text": "For classification, the predictors are the same 50 numeric acoustic measurements as Part 3. IDs, partition, location, state, species and the derived is_texas label are excluded from inputs. Inputs are finite; a training-median imputer is retained in each pipeline for reproducibility. There are no categorical predictors to one-hot encode. State is a supervised target, not an encoded input."
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/labeled_data_sample.png",
+            "caption": "Labeled sample: is_texas is the binary target; spectral_centroid_mean_mean is the numeric target in Hz. The linked full CSV includes all predictors.",
+            "collapsed": false
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/development_sample.png",
+            "caption": "Training/development sample: 184 recordings; transforms learn only from the training side of validation folds.",
+            "collapsed": false
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/legacy_test_sample.png",
+            "caption": "Legacy test sample: 52 recordings, accessed after the Part 4 freeze. Previously evaluated in Part 3.",
+            "collapsed": false
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Complete labeled data",
+                "href": "/research/part4_v1/labeled_data.csv"
+              },
+              {
+                "label": "Training/development CSV",
+                "href": "/research/part4_v1/development.csv"
+              },
+              {
+                "label": "Legacy test CSV",
+                "href": "/research/part4_v1/legacy_test.csv"
+              },
+              {
+                "label": "Development fold manifest",
+                "href": "/research/part4_v1/development_folds.csv"
+              },
+              {
+                "label": "Frozen protocol",
+                "href": "/research/part4_v1/frozen_protocol.json"
+              }
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "AdaBoost predicts model_state with classes CA, AZ and TX, using the original 50 numeric predictors. It does not use the binary is_texas target from the logistic experiment. Its pipeline fits a median imputer on each training fold and a depth-1 DecisionTreeClassifier ensemble. Trees need no standard scaling. Because every predictor is already numeric, no categorical encoding step is required or fabricated."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The baseline is the original selected Gini tree: max_depth = 3, min_samples_leaf = 5, ccp_alpha = 0, random_state = 42. Its saved 17/52 result is retained. The historical entropy comparator scored better, but selecting it now would change the baseline using test outcomes. No such reselection is made."
+          }
+        ]
+      },
+      {
+        "label": "Code",
+        "title": "Freeze the sequence before evaluating it",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "The complete Python module uses AdaBoostClassifier with depth-1 DecisionTreeClassifier stumps. It evaluates learning rates 0.05, 0.2, 0.5 and 1.0, and candidate round counts 10, 25, 50, 100 and 200. staged_predict generates development validation curves for rounds 1–200; after an early stop the final stage is carried forward. The actual round count is saved with each score."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Mean grouped validation macro-F1 selects the model; ties prefer fewer rounds, then a smaller learning rate. Curves display validation accuracy for interpretability, not the selection objective. The selected configuration is 25 rounds with learning rate 1.0. Test accuracy never determines rounds, learning rate, preprocessing or stopping."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Complete regression notebook",
+                "href": "/research/part4_v1/04_Regression.ipynb"
+              },
+              {
+                "label": "Complete AdaBoost notebook",
+                "href": "/research/part4_v1/05_AdaBoost.ipynb"
+              },
+              {
+                "label": "Reusable Python pipeline",
+                "href": "/research/part4_v1/part4.py"
+              },
+              {
+                "label": "Pinned analysis environment",
+                "href": "/research/part4_v1/requirements-part4.txt"
+              },
+              {
+                "label": "Results JSON",
+                "href": "/research/part4_v1/results.json"
+              }
+            ]
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Official AdaBoostClassifier documentation",
+                "href": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html"
+              },
+              {
+                "label": "Official ensemble guide",
+                "href": "https://scikit-learn.org/stable/modules/ensemble.html#adaboost"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Results",
+        "title": "Four additional correct recordings, with uncertainty",
+        "blocks": [
+          {
+            "kind": "note",
+            "title": "A reused test, disclosed",
+            "text": "The fixed 52-recording test was first evaluated on November 1, 2026. Part 4 is a post-test exploratory extension. New settings were chosen only on the 184 development recordings and frozen before this additional scoring, but that does not undo prior knowledge of the test. These are legacy-test comparisons, not fresh prospective estimates. No settings were changed after these scores were observed."
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/validation_rounds.png",
+            "caption": "Five-fold development validation accuracy versus maximum rounds; shaded bands show fold SD, not confidence intervals. All four learning rates are shown.",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "The selected 25-round, learning-rate-1 ensemble has mean development macro-F1 0.4923 and mean validation accuracy 51.08%. The 200-round, learning-rate-0.2 candidate has slightly higher validation accuracy but lower macro-F1, so it is not selected. These search scores are optimistic because the same folds chose the settings."
+          },
+          {
+            "kind": "table",
+            "caption": "Same three-state labels and legacy test examples",
+            "head": [
+              "Model",
+              "Correct / 52",
+              "Accuracy",
+              "Difference from selected tree"
+            ],
+            "rows": [
+              [
+                "Historical selected Gini tree",
+                "17 / 52",
+                "32.69%",
+                "Reference"
+              ],
+              [
+                "AdaBoost, 25 stumps",
+                "21 / 52",
+                "40.38%",
+                "+7.69 percentage points"
+              ]
+            ]
+          },
+          {
+            "kind": "figure",
+            "file": "part4_v1/adaboost_confusion.png",
+            "caption": "Legacy test: AdaBoost gets CA 8/20, AZ 5/13 and TX 8/19 correct. Errors remain spread across all states.",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "AdaBoost exceeds the selected historical tree by four correct recordings, or 7.69 percentage points. Its balanced accuracy is 40.19% and macro-F1 is 0.399. The paired coordinate-group bootstrap gives a descriptive 95% interval of −7.3 to +23.5 percentage points for the accuracy difference, which includes no improvement. The apparent advantage is not strong evidence of a general improvement."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The historical three-state Multinomial NB result remains 27/52 (51.92%). AdaBoost does not surpass that benchmark. The binary NB score on the Regression page uses a different target and must not appear in this three-class ranking."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "All round-by-round validation scores",
+                "href": "/research/part4_v1/adaboost_validation_rounds.csv"
+              },
+              {
+                "label": "Candidate selection table",
+                "href": "/research/part4_v1/adaboost_selection.csv"
+              },
+              {
+                "label": "Test predictions",
+                "href": "/research/part4_v1/classification_predictions.csv"
+              },
+              {
+                "label": "Per-state errors",
+                "href": "/research/part4_v1/errors_by_state.csv"
+              },
+              {
+                "label": "Metrics and paired intervals",
+                "href": "/research/part4_v1/results.json"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Conclusions",
+        "title": "Boosting cannot remove the sampling problem",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Combining small rules improves the observed score over the selected depth-3 tree, but fewer than half the test recordings are correctly classified. Sequential attention to difficult examples can reveal patterns; it can also amplify noise, unusual recording conditions or sampling artifacts. The validation curve shows why more rounds alone are not a solution."
+          },
+          {
+            "kind": "paragraph",
+            "text": "These results connect to the original questions about consistent group discrimination and geographic sampling. A region label summarizes a heterogeneous collection of birds, microphones, habitats and recording practices. Boosting cannot identify which of those mechanisms produced a useful split without additional evidence."
+          },
+          {
+            "kind": "paragraph",
+            "text": "A defensible next study would collect new independent groups, register the target and evaluation protocol first, and examine errors by species and recordist where metadata support it. Study B’s independent annotations are needed to move from acoustic differences toward biological inference. No number of regional stump votes constitutes a species-richness estimate."
+          }
+        ]
+      }
+    ]
   }
 };

@@ -32,8 +32,12 @@ are versioned here.
 
 ## Status
 
-PCA and clustering are available. The supervised research now includes geographic corrections, grouped development validation, Naive Bayes, decision trees, calibration and sensitivity analyses. An annotated-soundscape pilot has reached initial BirdNET inference. The regional final test remains unevaluated.
+PCA and clustering are available. The supervised research now includes geographic corrections, grouped development validation, Naive Bayes, decision trees, calibration and sensitivity analyses. An annotated-soundscape pilot has reached initial BirdNET inference. The regional final test was evaluated on November 1, 2026: selected Multinomial NB 27/52; selected Gini tree 17/52. Historical results are preserved.
 
-See [the current research checkpoint](docs/research-status.md) for notebook links, exact cohort definitions, performance interpretation, artifact locations and pending work. The website still needs the new research content integrated; its existing forest design is retained.
+See [the current research checkpoint](docs/research-status.md) for notebook links, exact cohort definitions, performance interpretation, artifact locations and pending work. The current website integrates the supervised research within the forest expedition and paginated journal. Part 4 adds Regression and AdaBoost with explicit legacy-test labeling.
 
 See [the website content brief](docs/website-content-brief.md) before editing presentation or making scientific claims.
+
+## Part 4 reproducibility
+
+Run `python research/src/supervised/part4.py select`, then `python research/src/supervised/part4.py evaluate`. See [the Part 4 protocol](docs/part4-protocol.md). Saved results are under `data/processed/supervised/part4_v1`; editable website narrative is in `website/client/src/components/journal/researchContent.ts`. The previous test was already inspected, so these are exploratory legacy comparisons, not new prospective evidence.

@@ -152,12 +152,12 @@ const analysisCopy: Record<string, { eyebrow: string; title: string; text: strin
   Biodiversity: {eyebrow: "BIOLOGICAL REFERENCE · STUDY B", title: "What was audibly present?", text: "Expert annotations connect acoustic measurements to species composition and richness. Biological scoring is underway.", metric: "7-recording pilot"},
   Sources: {eyebrow: "REPRODUCIBLE RESEARCH", title: "An open field record.", text: "Inspect the code, data provenance, source credits and limits behind each result.", metric: "traceable evidence"},
   Regression: {
-    eyebrow: "A5 · PREDICT",
-    title: "Estimating diversity from sound.",
-    text: "Regression will explore how a soundscape's measured texture relates to observed species richness.",
+    eyebrow: "PART 4 · REGRESSION",
+    title: "What do acoustic measurements predict?",
+    text: "Temporal measurements reconstruct spectral centroid; binary classification tests regional discrimination.",
     metric: "analysis chapter",
   },
-  AdaBoost: { eyebrow: "ENSEMBLE · BOOSTING", title: "AdaBoost", text: "", metric: "analysis chapter" },
+  AdaBoost: { eyebrow: "PART 4 · BOOSTING", title: "Small rules, uncertain gains.", text: "Twenty-five sequential stumps test whether a regional signal survives beyond development.", metric: "21 / 52 legacy-test recordings" },
   GradientBoosting: { eyebrow: "ENSEMBLE · BOOSTING", title: "GradientBoosting", text: "", metric: "analysis chapter" },
   XGBoost: { eyebrow: "ENSEMBLE · BOOSTING", title: "XGBoost", text: "", metric: "analysis chapter" },
   Conclusions: {
@@ -425,9 +425,9 @@ export default function Home() {
                 <ClusteringTab />
               ) : activeTab === "PCA" ? (
                 <PCATab />
-              ) : ["NaiveBayes", "DecTrees", "Generalization", "Biodiversity", "Conclusions", "Sources"].includes(activeTab) ? (
+              ) : ["NaiveBayes", "DecTrees", "Generalization", "Biodiversity", "Regression", "AdaBoost", "Conclusions", "Sources"].includes(activeTab) ? (
                 <ResearchChapters chapter={activeTab} />
-              ) : ["Regression", "AdaBoost", "GradientBoosting", "XGBoost"].includes(activeTab) ? (
+              ) : ["GradientBoosting", "XGBoost"].includes(activeTab) ? (
                 <div
                   className="future-visual model-placeholder"
                   style={{
