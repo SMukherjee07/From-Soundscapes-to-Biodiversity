@@ -38,3 +38,11 @@ data/processed/biodiversity/**/*.log
 /README.txt
 /iteclientpublicdatasamples
 /tatus --short
+
+# Expanded bird collection: local audio, raw API caches and per-recording scratch features
+data/raw/external/expanded_birds_v1/metadata/
+data/raw/external/expanded_birds_v1/metadata_*.json
+data/processed/supervised/expanded_birds_v1/feature_cache/
+
+data/raw/external/expanded_species_v1/metadata/
+data/processed/supervised/expanded_species_v1/feature_cache/

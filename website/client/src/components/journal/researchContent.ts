@@ -4002,3 +4002,590 @@ export const researchChapters: Record<string, ResearchChapter> = {
     ]
   }
 };
+
+// Bird-only regional follow-up; original chapter content is preserved.
+const regionalComparisonPage: Page = {
+  "label": "State Comparisons",
+  "title": "Does the choice of bird recording state change the result?",
+  "lead": "Three targets, the same recordings, and the same validation groups.",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "California, Arizona and Texas are each compared with the other two states using all 184 development recordings and the same five outer folds. Three inner folds select model settings and, where specified, a decision threshold. The original 52-recording test set is not reopened. These are exploratory comparisons on previously examined development data, not new independent confirmation."
+    },
+    {
+      "kind": "figure",
+      "file": "regional_comparison_v1/regional_comparison.png",
+      "caption": "Accuracy-selected logistic and AdaBoost models against a training-majority baseline, with identical outer folds for all three targets."
+    },
+    {
+      "kind": "table",
+      "caption": "Locations. Model settings and thresholds are chosen using inner-fold accuracy.",
+      "head": [
+        "Target",
+        "Model",
+        "Correct",
+        "Accuracy",
+        "Precision",
+        "Target recall",
+        "Other recall"
+      ],
+      "rows": [
+        [
+          "CA",
+          "AdaBoost",
+          "126/184",
+          "68.5%",
+          "58.5%",
+          "36.9%",
+          "85.7%"
+        ],
+        [
+          "CA",
+          "Logistic",
+          "120/184",
+          "65.2%",
+          "51.3%",
+          "30.8%",
+          "84.0%"
+        ],
+        [
+          "CA",
+          "Training majority",
+          "119/184",
+          "64.7%",
+          "0.0%",
+          "0.0%",
+          "100.0%"
+        ],
+        [
+          "AZ",
+          "AdaBoost",
+          "115/184",
+          "62.5%",
+          "46.9%",
+          "34.8%",
+          "78.0%"
+        ],
+        [
+          "AZ",
+          "Logistic",
+          "110/184",
+          "59.8%",
+          "43.3%",
+          "39.4%",
+          "71.2%"
+        ],
+        [
+          "AZ",
+          "Training majority",
+          "118/184",
+          "64.1%",
+          "0.0%",
+          "0.0%",
+          "100.0%"
+        ],
+        [
+          "TX",
+          "AdaBoost",
+          "130/184",
+          "70.7%",
+          "44.4%",
+          "7.5%",
+          "96.2%"
+        ],
+        [
+          "TX",
+          "Logistic",
+          "138/184",
+          "75.0%",
+          "64.0%",
+          "30.2%",
+          "93.1%"
+        ],
+        [
+          "TX",
+          "Training majority",
+          "131/184",
+          "71.2%",
+          "0.0%",
+          "0.0%",
+          "100.0%"
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "caption": "Species + locations. Model settings and thresholds are chosen using inner-fold accuracy.",
+      "head": [
+        "Target",
+        "Model",
+        "Correct",
+        "Accuracy",
+        "Precision",
+        "Target recall",
+        "Other recall"
+      ],
+      "rows": [
+        [
+          "CA",
+          "AdaBoost",
+          "123/184",
+          "66.8%",
+          "54.0%",
+          "41.5%",
+          "80.7%"
+        ],
+        [
+          "CA",
+          "Logistic",
+          "116/184",
+          "63.0%",
+          "47.2%",
+          "38.5%",
+          "76.5%"
+        ],
+        [
+          "CA",
+          "Training majority",
+          "119/184",
+          "64.7%",
+          "0.0%",
+          "0.0%",
+          "100.0%"
+        ],
+        [
+          "AZ",
+          "AdaBoost",
+          "116/184",
+          "63.0%",
+          "46.4%",
+          "19.7%",
+          "87.3%"
+        ],
+        [
+          "AZ",
+          "Logistic",
+          "108/184",
+          "58.7%",
+          "41.1%",
+          "34.8%",
+          "72.0%"
+        ],
+        [
+          "AZ",
+          "Training majority",
+          "118/184",
+          "64.1%",
+          "0.0%",
+          "0.0%",
+          "100.0%"
+        ],
+        [
+          "TX",
+          "AdaBoost",
+          "116/184",
+          "63.0%",
+          "24.1%",
+          "13.2%",
+          "83.2%"
+        ],
+        [
+          "TX",
+          "Logistic",
+          "123/184",
+          "66.8%",
+          "27.8%",
+          "9.4%",
+          "90.1%"
+        ],
+        [
+          "TX",
+          "Training majority",
+          "131/184",
+          "71.2%",
+          "0.0%",
+          "0.0%",
+          "100.0%"
+        ]
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "text": "A model can obtain respectable accuracy by calling nearly every recording “other state.” Target recall measures the fraction of that state found; other recall measures the fraction of the remaining states correctly rejected. Precision is the fraction of positive predictions that are correct. For the majority baseline, no positive predictions are made and precision is reported as zero by convention."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The download retains every result: fixed-threshold accuracy, tuned-threshold accuracy, balanced recall and macro-F1 objectives. Eight logistic settings and sixteen AdaBoost settings are compared. All preprocessing is fitted within training folds. Choosing a favorable state after reviewing these scores would not make that result a new confirmatory test."
+    },
+    {
+      "kind": "heading",
+      "text": "Can these recordings identify bird species?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "There are 108 species in the regional development cohort, and 63 occur only once. Eighteen species, accounting for 64 recordings, appear at three or more locations; only one species appears at five locations. A five-fold location-independent closed-set classifier across all species is therefore unsupported. No easy species were selected using model scores. A stronger species study requires more independent recordings per species. HJA bird presence remains a separate task; its accuracy does not measure species identification."
+    },
+    {
+      "kind": "links",
+      "links": [
+        {
+          "label": "All metrics and objectives",
+          "href": "/research/regional_comparison_v1/all_metrics.csv"
+        },
+        {
+          "label": "Species recording support",
+          "href": "/research/regional_comparison_v1/species_support.csv"
+        },
+        {
+          "label": "Reproducible comparison source",
+          "href": "/research/regional_comparison_v1/regional_comparison.py"
+        },
+        {
+          "label": "Full results and interpretation",
+          "href": "/research/regional_comparison_v1/results.md"
+        }
+      ]
+    }
+  ]
+};
+for (const chapter of ["Regression", "AdaBoost", "Conclusions"]) {
+  researchChapters[chapter].pages.push(regionalComparisonPage);
+}
+
+// Expanded-data experiment; earlier chapter content is retained.
+const moreBirdDataPage: Page = {
+  "label": "More Bird Data",
+  "title": "Does a larger bird dataset improve performance?",
+  "lead": "New recordings, matched test sets, and explicit species support.",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "To test whether the small dataset constrained performance, we collected 1,270 usable new recordings from California, Arizona and Texas, then added 858 global recordings for the species question. The combined species collection contains 2,128 recordings. All recordings come from Xeno-canto, with source and license metadata retained. Previously downloaded recording IDs are excluded."
+    },
+    {
+      "kind": "heading",
+      "text": "A direct test of adding regional recordings"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Both training conditions predict the same new recordings. The smaller condition uses the original development data after removing any recordings in the held-out spatial cells. The augmented condition adds the new training recordings. Model settings are fixed, and imputation and scaling are fitted inside each training subset. These accuracies should not be compared directly with earlier scores from a different evaluation population."
+    },
+    {
+      "kind": "table",
+      "caption": "Pooled predictions from five spatially grouped folds; each new regional recording is held out once.",
+      "head": [
+        "State",
+        "Model",
+        "Training data",
+        "Accuracy",
+        "Precision",
+        "Recall"
+      ],
+      "rows": [
+        [
+          "AZ",
+          "AdaBoost",
+          "Original development",
+          "61.3%",
+          "56.8%",
+          "32.8%"
+        ],
+        [
+          "AZ",
+          "Logistic",
+          "Original development",
+          "60.7%",
+          "56.4%",
+          "29.0%"
+        ],
+        [
+          "AZ",
+          "Training majority",
+          "Original development",
+          "58.0%",
+          "0.0%",
+          "0.0%"
+        ],
+        [
+          "CA",
+          "AdaBoost",
+          "Original development",
+          "61.4%",
+          "51.5%",
+          "33.4%"
+        ],
+        [
+          "CA",
+          "Logistic",
+          "Original development",
+          "59.7%",
+          "48.1%",
+          "30.4%"
+        ],
+        [
+          "CA",
+          "Training majority",
+          "Original development",
+          "60.6%",
+          "0.0%",
+          "0.0%"
+        ],
+        [
+          "TX",
+          "AdaBoost",
+          "Original development",
+          "67.8%",
+          "22.5%",
+          "30.1%"
+        ],
+        [
+          "TX",
+          "Logistic",
+          "Original development",
+          "71.0%",
+          "25.0%",
+          "28.0%"
+        ],
+        [
+          "TX",
+          "Training majority",
+          "Original development",
+          "81.4%",
+          "0.0%",
+          "0.0%"
+        ],
+        [
+          "AZ",
+          "AdaBoost",
+          "Original plus new",
+          "63.7%",
+          "60.2%",
+          "40.4%"
+        ],
+        [
+          "AZ",
+          "Logistic",
+          "Original plus new",
+          "63.5%",
+          "59.0%",
+          "42.9%"
+        ],
+        [
+          "AZ",
+          "Training majority",
+          "Original plus new",
+          "58.0%",
+          "0.0%",
+          "0.0%"
+        ],
+        [
+          "CA",
+          "AdaBoost",
+          "Original plus new",
+          "64.5%",
+          "57.2%",
+          "39.0%"
+        ],
+        [
+          "CA",
+          "Logistic",
+          "Original plus new",
+          "64.7%",
+          "57.5%",
+          "39.8%"
+        ],
+        [
+          "CA",
+          "Training majority",
+          "Original plus new",
+          "60.6%",
+          "0.0%",
+          "0.0%"
+        ],
+        [
+          "TX",
+          "AdaBoost",
+          "Original plus new",
+          "81.3%",
+          "48.7%",
+          "8.1%"
+        ],
+        [
+          "TX",
+          "Logistic",
+          "Original plus new",
+          "81.0%",
+          "41.9%",
+          "5.5%"
+        ],
+        [
+          "TX",
+          "Training majority",
+          "Original plus new",
+          "81.4%",
+          "0.0%",
+          "0.0%"
+        ]
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "text": "On these matched new recordings, logistic accuracy rises from 59.7% to 64.7% for California and from 60.7% to 63.5% for Arizona. Texas accuracy reaches 81.0%, but the majority baseline is 81.4% and Texas recall is only 5.5%. Descriptive spatial-bootstrap intervals include zero for the Arizona gains and for California AdaBoost; the California logistic interval is positive. More data help some comparisons, but high accuracy from predicting the majority class is not evidence of useful Texas detection."
+    },
+    {
+      "kind": "heading",
+      "text": "Separating training-set size from test-set difficulty"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The regional learning curves use 184, 500 and all available new training recordings. Every point predicts the same held-out recordings with the same features and model settings. Three seeded nested subsets show sensitivity to which training examples are available. The shaded range is variation across those subsets, not a confidence interval. The regional-only species panel uses its own supported species roster."
+    },
+    {
+      "kind": "figure",
+      "file": "expanded_birds_v1/learning_curves.png",
+      "caption": "Learning curves on the new regional collection. More data are evaluated against the same test recordings, so changes cannot be explained by choosing an easier test subset."
+    },
+    {
+      "kind": "heading",
+      "text": "More recordings per bird species"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For species identification, the global supplemented collection supports 105 of the original 108 species under a rule set before fitting: at least ten usable recordings from at least five spatial cells. All qualifying species are retained. Training uses two, five or all available examples per species, while the roster and held-out recordings stay fixed. Precision and recall are macro averages, giving every species equal weight."
+    },
+    {
+      "kind": "figure",
+      "file": "expanded_species_v1/learning_curves.png",
+      "caption": "Focal-species identification with global supplements. This is closed-set classification of the labelled focal species, not detection of every bird audible in a soundscape."
+    },
+    {
+      "kind": "table",
+      "caption": "Mean pooled out-of-fold metrics across three training-subset seeds; these seeds reuse the same test recordings.",
+      "head": [
+        "Model",
+        "Training per species",
+        "Accuracy",
+        "Macro precision",
+        "Macro recall"
+      ],
+      "rows": [
+        [
+          "AdaBoost",
+          "2",
+          "3.0%",
+          "5.6%",
+          "3.0%"
+        ],
+        [
+          "Logistic",
+          "2",
+          "8.4%",
+          "10.3%",
+          "8.4%"
+        ],
+        [
+          "Training majority",
+          "2",
+          "1.0%",
+          "0.0%",
+          "1.0%"
+        ],
+        [
+          "AdaBoost",
+          "5",
+          "4.7%",
+          "8.0%",
+          "4.6%"
+        ],
+        [
+          "Logistic",
+          "5",
+          "13.4%",
+          "14.9%",
+          "13.4%"
+        ],
+        [
+          "Training majority",
+          "5",
+          "1.0%",
+          "0.0%",
+          "1.0%"
+        ],
+        [
+          "AdaBoost",
+          "All",
+          "8.4%",
+          "10.8%",
+          "8.4%"
+        ],
+        [
+          "Logistic",
+          "All",
+          "20.8%",
+          "21.2%",
+          "20.7%"
+        ],
+        [
+          "Training majority",
+          "All",
+          "0.3%",
+          "0.0%",
+          "0.3%"
+        ]
+      ]
+    },
+    {
+      "kind": "heading",
+      "text": "What this experiment can establish"
+    },
+    {
+      "kind": "paragraph",
+      "text": "On the expanded species roster, Logistic accuracy changes from 8.4% with two training recordings per species to 20.8% with all available training recordings. The final macro precision is 21.2% and macro recall is 20.7%. These comparisons use the same species and test recordings at every training size."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On the expanded species roster, AdaBoost accuracy changes from 3.0% with two training recordings per species to 8.4% with all available training recordings. The final macro precision is 10.8% and macro recall is 8.4%. These comparisons use the same species and test recordings at every training size."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Uniform random guessing among these 105 supported species would have expected accuracy 0.95%. The separately fitted training-majority baseline is shown in the table."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A gain on matched test recordings supports the value of additional training examples for this collection. It does not establish that dataset size is the only limitation. These are curated focal-bird clips, spatial cells can share recordists, and model settings remain fixed to isolate data quantity. The supplied acoustic indices and MFCC summaries may omit useful species information. The original 52-recording test set remains unopened, and the larger species result applies only to the disclosed supported roster."
+    },
+    {
+      "kind": "links",
+      "links": [
+        {
+          "label": "Regional learning-curve metrics",
+          "href": "/research/expanded_birds_v1/learning_summary.csv"
+        },
+        {
+          "label": "Original versus augmented training",
+          "href": "/research/expanded_birds_v1/augmentation_summary.csv"
+        },
+        {
+          "label": "Species learning-curve metrics",
+          "href": "/research/expanded_species_v1/learning_summary.csv"
+        },
+        {
+          "label": "Per-species precision and recall",
+          "href": "/research/expanded_species_v1/species_class_metrics.csv"
+        },
+        {
+          "label": "All original species: recording support",
+          "href": "/research/expanded_species_v1/usable_species_support.csv"
+        },
+        {
+          "label": "Full collection and results report",
+          "href": "/research/expanded_species_v1/Expanded-Bird-Results.txt"
+        }
+      ]
+    }
+  ]
+};
+for (const chapter of ["Regression", "AdaBoost", "Biodiversity", "Conclusions"]) {
+  researchChapters[chapter].pages.push(moreBirdDataPage);
+}

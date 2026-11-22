@@ -1,0 +1,91 @@
+fold,training,target,model,n_train,n_test
+0,Original development,CA,Logistic,138,254
+0,Original development,CA,AdaBoost,138,254
+0,Original development,CA,Training majority,138,254
+0,Original development,AZ,Logistic,138,254
+0,Original development,AZ,AdaBoost,138,254
+0,Original development,AZ,Training majority,138,254
+0,Original development,TX,Logistic,138,254
+0,Original development,TX,AdaBoost,138,254
+0,Original development,TX,Training majority,138,254
+0,Original plus new,CA,Logistic,1154,254
+0,Original plus new,CA,AdaBoost,1154,254
+0,Original plus new,CA,Training majority,1154,254
+0,Original plus new,AZ,Logistic,1154,254
+0,Original plus new,AZ,AdaBoost,1154,254
+0,Original plus new,AZ,Training majority,1154,254
+0,Original plus new,TX,Logistic,1154,254
+0,Original plus new,TX,AdaBoost,1154,254
+0,Original plus new,TX,Training majority,1154,254
+1,Original development,CA,Logistic,156,254
+1,Original development,CA,AdaBoost,156,254
+1,Original development,CA,Training majority,156,254
+1,Original development,AZ,Logistic,156,254
+1,Original development,AZ,AdaBoost,156,254
+1,Original development,AZ,Training majority,156,254
+1,Original development,TX,Logistic,156,254
+1,Original development,TX,AdaBoost,156,254
+1,Original development,TX,Training majority,156,254
+1,Original plus new,CA,Logistic,1172,254
+1,Original plus new,CA,AdaBoost,1172,254
+1,Original plus new,CA,Training majority,1172,254
+1,Original plus new,AZ,Logistic,1172,254
+1,Original plus new,AZ,AdaBoost,1172,254
+1,Original plus new,AZ,Training majority,1172,254
+1,Original plus new,TX,Logistic,1172,254
+1,Original plus new,TX,AdaBoost,1172,254
+1,Original plus new,TX,Training majority,1172,254
+2,Original development,CA,Logistic,168,254
+2,Original development,CA,AdaBoost,168,254
+2,Original development,CA,Training majority,168,254
+2,Original development,AZ,Logistic,168,254
+2,Original development,AZ,AdaBoost,168,254
+2,Original development,AZ,Training majority,168,254
+2,Original development,TX,Logistic,168,254
+2,Original development,TX,AdaBoost,168,254
+2,Original development,TX,Training majority,168,254
+2,Original plus new,CA,Logistic,1184,254
+2,Original plus new,CA,AdaBoost,1184,254
+2,Original plus new,CA,Training majority,1184,254
+2,Original plus new,AZ,Logistic,1184,254
+2,Original plus new,AZ,AdaBoost,1184,254
+2,Original plus new,AZ,Training majority,1184,254
+2,Original plus new,TX,Logistic,1184,254
+2,Original plus new,TX,AdaBoost,1184,254
+2,Original plus new,TX,Training majority,1184,254
+3,Original development,CA,Logistic,158,255
+3,Original development,CA,AdaBoost,158,255
+3,Original development,CA,Training majority,158,255
+3,Original development,AZ,Logistic,158,255
+3,Original development,AZ,AdaBoost,158,255
+3,Original development,AZ,Training majority,158,255
+3,Original development,TX,Logistic,158,255
+3,Original development,TX,AdaBoost,158,255
+3,Original development,TX,Training majority,158,255
+3,Original plus new,CA,Logistic,1173,255
+3,Original plus new,CA,AdaBoost,1173,255
+3,Original plus new,CA,Training majority,1173,255
+3,Original plus new,AZ,Logistic,1173,255
+3,Original plus new,AZ,AdaBoost,1173,255
+3,Original plus new,AZ,Training majority,1173,255
+3,Original plus new,TX,Logistic,1173,255
+3,Original plus new,TX,AdaBoost,1173,255
+3,Original plus new,TX,Training majority,1173,255
+4,Original development,CA,Logistic,152,253
+4,Original development,CA,AdaBoost,152,253
+4,Original development,CA,Training majority,152,253
+4,Original development,AZ,Logistic,152,253
+4,Original development,AZ,AdaBoost,152,253
+4,Original development,AZ,Training majority,152,253
+4,Original development,TX,Logistic,152,253
+4,Original development,TX,AdaBoost,152,253
+4,Original development,TX,Training majority,152,253
+4,Original plus new,CA,Logistic,1169,253
+4,Original plus new,CA,AdaBoost,1169,253
+4,Original plus new,CA,Training majority,1169,253
+4,Original plus new,AZ,Logistic,1169,253
+4,Original plus new,AZ,AdaBoost,1169,253
+4,Original plus new,AZ,Training majority,1169,253
+4,Original plus new,TX,Logistic,1169,253
+4,Original plus new,TX,AdaBoost,1169,253
+4,Original plus new,TX,Training majority,1169,253

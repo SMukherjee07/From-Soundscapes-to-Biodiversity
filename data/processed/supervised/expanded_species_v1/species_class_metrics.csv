@@ -1,0 +1,2836 @@
+seed,size,model,species_id,support,precision,recall
+2026,2,AdaBoost,Accipiter cooperii,20,0.0,0.0
+2026,2,AdaBoost,Aechmophorus clarkii,20,0.42857142857142855,0.15
+2026,2,AdaBoost,Aeronautes saxatalis,20,0.022222222222222223,0.05
+2026,2,AdaBoost,Aix sponsa,20,0.01834862385321101,0.1
+2026,2,AdaBoost,Alectoris chukar,20,0.0,0.0
+2026,2,AdaBoost,Alopochen aegyptiaca,20,0.0,0.0
+2026,2,AdaBoost,Amazilia yucatanensis,20,0.0,0.0
+2026,2,AdaBoost,Anas acuta,20,0.0,0.0
+2026,2,AdaBoost,Anas carolinensis,20,0.0,0.0
+2026,2,AdaBoost,Anas platyrhynchos,20,0.04938271604938271,0.2
+2026,2,AdaBoost,Anser albifrons,20,0.0,0.0
+2026,2,AdaBoost,Anser caerulescens,20,0.0,0.0
+2026,2,AdaBoost,Antigone canadensis,20,0.0,0.0
+2026,2,AdaBoost,Antrostomus arizonae,20,0.6,0.15
+2026,2,AdaBoost,Antrostomus carolinensis,20,0.25,0.15
+2026,2,AdaBoost,Antrostomus ridgwayi,20,0.3333333333333333,0.1
+2026,2,AdaBoost,Antrostomus vociferus,20,1.0,0.1
+2026,2,AdaBoost,Archilochus alexandri,20,0.0,0.0
+2026,2,AdaBoost,Ardea alba,20,0.06451612903225806,0.1
+2026,2,AdaBoost,Ardea herodias,20,0.04,0.05
+2026,2,AdaBoost,Athene cunicularia,20,0.018867924528301886,0.05
+2026,2,AdaBoost,Aythya collaris,20,0.0,0.0
+2026,2,AdaBoost,Basilinna leucotis,20,0.0,0.0
+2026,2,AdaBoost,Branta bernicla,20,0.1,0.1
+2026,2,AdaBoost,Branta canadensis,20,0.0625,0.15
+2026,2,AdaBoost,Branta hutchinsii,20,0.0,0.0
+2026,2,AdaBoost,Bucephala albeola,14,0.0,0.0
+2026,2,AdaBoost,Buteo platypterus,20,0.1111111111111111,0.05
+2026,2,AdaBoost,Buteogallus anthracinus,20,0.0,0.0
+2026,2,AdaBoost,Calidris alpina,20,0.2222222222222222,0.1
+2026,2,AdaBoost,Calidris minutilla,20,0.0,0.0
+2026,2,AdaBoost,Callipepla californica,20,0.030303030303030304,0.05
+2026,2,AdaBoost,Callipepla gambelii,20,0.06451612903225806,0.1
+2026,2,AdaBoost,Callipepla squamata,20,0.043478260869565216,0.05
+2026,2,AdaBoost,Calothorax lucifer,20,0.03508771929824561,0.1
+2026,2,AdaBoost,Calypte anna,20,0.0,0.0
+2026,2,AdaBoost,Calypte costae,20,0.058823529411764705,0.05
+2026,2,AdaBoost,Chaetura pelagica,20,0.08333333333333333,0.1
+2026,2,AdaBoost,Chaetura vauxi,20,0.0,0.0
+2026,2,AdaBoost,Charadrius vociferus,20,0.13333333333333333,0.1
+2026,2,AdaBoost,Chloroceryle americana,20,0.0,0.0
+2026,2,AdaBoost,Chordeiles acutipennis,20,0.0,0.0
+2026,2,AdaBoost,Chordeiles minor,20,0.0,0.0
+2026,2,AdaBoost,Coccyzus americanus,20,0.0,0.0
+2026,2,AdaBoost,Colinus virginianus,20,0.0,0.0
+2026,2,AdaBoost,Columbina inca,20,0.0,0.0
+2026,2,AdaBoost,Columbina passerina,20,0.0,0.0
+2026,2,AdaBoost,Contopus virens,20,0.0,0.0
+2026,2,AdaBoost,Crotophaga sulcirostris,20,0.0,0.0
+2026,2,AdaBoost,Cygnus columbianus,20,0.14285714285714285,0.1
+2026,2,AdaBoost,Cynanthus latirostris,20,0.0,0.0
+2026,2,AdaBoost,Cyrtonyx montezumae,20,0.1111111111111111,0.05
+2026,2,AdaBoost,Dendrocygna bicolor,20,0.14285714285714285,0.05
+2026,2,AdaBoost,Elaenia chilensis,20,0.0,0.0
+2026,2,AdaBoost,Empidonax virescens,19,0.0,0.0
+2026,2,AdaBoost,Falco sparverius,20,0.07692307692307693,0.05
+2026,2,AdaBoost,Fulica americana,20,0.0,0.0
+2026,2,AdaBoost,Gallinula galeata,20,0.0,0.0
+2026,2,AdaBoost,Geococcyx californianus,20,0.0,0.0
+2026,2,AdaBoost,Glaucidium brasilianum,20,0.0,0.0
+2026,2,AdaBoost,Heliomaster constantii,20,0.0,0.0
+2026,2,AdaBoost,Lanius ludovicianus,20,0.0,0.0
+2026,2,AdaBoost,Larus brachyrhynchus,20,0.0,0.0
+2026,2,AdaBoost,Larus smithsonianus,20,0.07692307692307693,0.05
+2026,2,AdaBoost,Laterallus jamaicensis,20,0.07692307692307693,0.05
+2026,2,AdaBoost,Mareca americana,20,0.0,0.0
+2026,2,AdaBoost,Mareca strepera,20,0.03125,0.05
+2026,2,AdaBoost,Megaceryle alcyon,20,0.0,0.0
+2026,2,AdaBoost,Melanerpes formicivorus,20,0.0,0.0
+2026,2,AdaBoost,Melanitta perspicillata,20,0.06666666666666667,0.05
+2026,2,AdaBoost,Meleagris gallopavo,20,0.023255813953488372,0.05
+2026,2,AdaBoost,Myiarchus crinitus,20,0.0,0.0
+2026,2,AdaBoost,Myiarchus tuberculifer,20,0.07692307692307693,0.05
+2026,2,AdaBoost,Myiopsitta monachus,20,0.0,0.0
+2026,2,AdaBoost,Numenius americanus,20,1.0,0.1
+2026,2,AdaBoost,Oreortyx pictus,20,0.13333333333333333,0.1
+2026,2,AdaBoost,Oxyura jamaicensis,20,0.0,0.0
+2026,2,AdaBoost,Parabuteo unicinctus,19,0.0,0.0
+2026,2,AdaBoost,Patagioenas fasciata,20,0.0,0.0
+2026,2,AdaBoost,Phalaenoptilus nuttallii,19,0.0,0.0
+2026,2,AdaBoost,Phasianus colchicus,20,0.0,0.0
+2026,2,AdaBoost,Pitangus sulphuratus,20,0.0,0.0
+2026,2,AdaBoost,Psittacara holochlorus,20,0.0,0.0
+2026,2,AdaBoost,Rallus limicola,20,0.0,0.0
+2026,2,AdaBoost,Saucerottia beryllina,19,0.0,0.0
+2026,2,AdaBoost,Sayornis phoebe,20,0.030303030303030304,0.05
+2026,2,AdaBoost,Selasphorus calliope,20,0.0,0.0
+2026,2,AdaBoost,Selasphorus platycercus,20,0.14285714285714285,0.05
+2026,2,AdaBoost,Selasphorus rufus,20,0.0,0.0
+2026,2,AdaBoost,Selasphorus sasin,20,0.06666666666666667,0.05
+2026,2,AdaBoost,Spatula clypeata,20,0.0,0.0
+2026,2,AdaBoost,Spatula cyanoptera,20,0.029411764705882353,0.05
+2026,2,AdaBoost,Spatula discors,20,0.0,0.0
+2026,2,AdaBoost,Sterna forsteri,20,0.0,0.0
+2026,2,AdaBoost,Sternula antillarum,20,0.0,0.0
+2026,2,AdaBoost,Streptopelia decaocto,20,0.0,0.0
+2026,2,AdaBoost,Strix varia,20,0.0,0.0
+2026,2,AdaBoost,Struthio camelus,15,0.0,0.0
+2026,2,AdaBoost,Tachybaptus dominicus,20,0.1111111111111111,0.05
+2026,2,AdaBoost,Tringa melanoleuca,20,0.0,0.0
+2026,2,AdaBoost,Tyrannus couchii,20,0.0,0.0
+2026,2,AdaBoost,Tyrannus tyrannus,20,0.058823529411764705,0.05
+2026,2,AdaBoost,Tyrannus vociferans,20,0.017543859649122806,0.05
+2026,2,AdaBoost,Tyto furcata,20,0.5,0.05
+2026,2,AdaBoost,Zenaida asiatica,20,0.0,0.0
+2026,2,Logistic,Accipiter cooperii,20,0.0,0.0
+2026,2,Logistic,Aechmophorus clarkii,20,0.375,0.3
+2026,2,Logistic,Aeronautes saxatalis,20,0.12903225806451613,0.2
+2026,2,Logistic,Aix sponsa,20,0.09523809523809523,0.1
+2026,2,Logistic,Alectoris chukar,20,0.047619047619047616,0.05
+2026,2,Logistic,Alopochen aegyptiaca,20,0.5,0.15
+2026,2,Logistic,Amazilia yucatanensis,20,0.0,0.0
+2026,2,Logistic,Anas acuta,20,0.09090909090909091,0.15
+2026,2,Logistic,Anas carolinensis,20,0.11764705882352941,0.1
+2026,2,Logistic,Anas platyrhynchos,20,0.25,0.35
+2026,2,Logistic,Anser albifrons,20,0.0,0.0
+2026,2,Logistic,Anser caerulescens,20,0.08333333333333333,0.1
+2026,2,Logistic,Antigone canadensis,20,0.0967741935483871,0.15
+2026,2,Logistic,Antrostomus arizonae,20,0.5,0.3
+2026,2,Logistic,Antrostomus carolinensis,20,0.6666666666666666,0.1
+2026,2,Logistic,Antrostomus ridgwayi,20,0.6666666666666666,0.1
+2026,2,Logistic,Antrostomus vociferus,20,0.5,0.35
+2026,2,Logistic,Archilochus alexandri,20,0.043478260869565216,0.05
+2026,2,Logistic,Ardea alba,20,0.05555555555555555,0.05
+2026,2,Logistic,Ardea herodias,20,0.16666666666666666,0.15
+2026,2,Logistic,Athene cunicularia,20,0.0,0.0
+2026,2,Logistic,Aythya collaris,20,0.0,0.0
+2026,2,Logistic,Basilinna leucotis,20,0.0,0.0
+2026,2,Logistic,Branta bernicla,20,0.038461538461538464,0.05
+2026,2,Logistic,Branta canadensis,20,0.1,0.1
+2026,2,Logistic,Branta hutchinsii,20,0.07142857142857142,0.05
+2026,2,Logistic,Bucephala albeola,14,0.0,0.0
+2026,2,Logistic,Buteo platypterus,20,0.1,0.05
+2026,2,Logistic,Buteogallus anthracinus,20,0.0,0.0
+2026,2,Logistic,Calidris alpina,20,0.07142857142857142,0.05
+2026,2,Logistic,Calidris minutilla,20,0.18181818181818182,0.1
+2026,2,Logistic,Callipepla californica,20,0.05,0.05
+2026,2,Logistic,Callipepla gambelii,20,0.05263157894736842,0.05
+2026,2,Logistic,Callipepla squamata,20,0.13043478260869565,0.15
+2026,2,Logistic,Calothorax lucifer,20,0.047619047619047616,0.05
+2026,2,Logistic,Calypte anna,20,0.04878048780487805,0.1
+2026,2,Logistic,Calypte costae,20,0.25,0.2
+2026,2,Logistic,Chaetura pelagica,20,0.13636363636363635,0.15
+2026,2,Logistic,Chaetura vauxi,20,0.09090909090909091,0.1
+2026,2,Logistic,Charadrius vociferus,20,0.3,0.3
+2026,2,Logistic,Chloroceryle americana,20,0.23076923076923078,0.15
+2026,2,Logistic,Chordeiles acutipennis,20,0.07142857142857142,0.05
+2026,2,Logistic,Chordeiles minor,20,0.3,0.15
+2026,2,Logistic,Coccyzus americanus,20,0.07692307692307693,0.05
+2026,2,Logistic,Colinus virginianus,20,0.0,0.0
+2026,2,Logistic,Columbina inca,20,0.0,0.0
+2026,2,Logistic,Columbina passerina,20,0.15,0.15
+2026,2,Logistic,Contopus virens,20,0.17647058823529413,0.15
+2026,2,Logistic,Crotophaga sulcirostris,20,0.0,0.0
+2026,2,Logistic,Cygnus columbianus,20,0.10714285714285714,0.15
+2026,2,Logistic,Cynanthus latirostris,20,0.0,0.0
+2026,2,Logistic,Cyrtonyx montezumae,20,0.2,0.25
+2026,2,Logistic,Dendrocygna bicolor,20,0.06976744186046512,0.15
+2026,2,Logistic,Elaenia chilensis,20,0.0,0.0
+2026,2,Logistic,Empidonax virescens,19,0.0,0.0
+2026,2,Logistic,Falco sparverius,20,0.11764705882352941,0.1
+2026,2,Logistic,Fulica americana,20,0.0,0.0
+2026,2,Logistic,Gallinula galeata,20,0.1111111111111111,0.1
+2026,2,Logistic,Geococcyx californianus,20,0.047619047619047616,0.05
+2026,2,Logistic,Glaucidium brasilianum,20,0.25,0.2
+2026,2,Logistic,Heliomaster constantii,20,0.0,0.0
+2026,2,Logistic,Lanius ludovicianus,20,0.034482758620689655,0.05
+2026,2,Logistic,Larus brachyrhynchus,20,0.16666666666666666,0.1
+2026,2,Logistic,Larus smithsonianus,20,0.10526315789473684,0.1
+2026,2,Logistic,Laterallus jamaicensis,20,0.125,0.05
+2026,2,Logistic,Mareca americana,20,0.0,0.0
+2026,2,Logistic,Mareca strepera,20,0.0,0.0
+2026,2,Logistic,Megaceryle alcyon,20,0.25,0.2
+2026,2,Logistic,Melanerpes formicivorus,20,0.07692307692307693,0.15
+2026,2,Logistic,Melanitta perspicillata,20,0.0,0.0
+2026,2,Logistic,Meleagris gallopavo,20,0.07142857142857142,0.1
+2026,2,Logistic,Myiarchus crinitus,20,0.0,0.0
+2026,2,Logistic,Myiarchus tuberculifer,20,0.0625,0.1
+2026,2,Logistic,Myiopsitta monachus,20,0.1,0.15
+2026,2,Logistic,Numenius americanus,20,0.3684210526315789,0.35
+2026,2,Logistic,Oreortyx pictus,20,0.0,0.0
+2026,2,Logistic,Oxyura jamaicensis,20,0.044444444444444446,0.1
+2026,2,Logistic,Parabuteo unicinctus,19,0.0,0.0
+2026,2,Logistic,Patagioenas fasciata,20,0.08,0.1
+2026,2,Logistic,Phalaenoptilus nuttallii,19,0.1,0.05263157894736842
+2026,2,Logistic,Phasianus colchicus,20,0.0,0.0
+2026,2,Logistic,Pitangus sulphuratus,20,0.15789473684210525,0.15
+2026,2,Logistic,Psittacara holochlorus,20,0.21428571428571427,0.15
+2026,2,Logistic,Rallus limicola,20,0.0,0.0
+2026,2,Logistic,Saucerottia beryllina,19,0.05263157894736842,0.05263157894736842
+2026,2,Logistic,Sayornis phoebe,20,0.0,0.0
+2026,2,Logistic,Selasphorus calliope,20,0.02564102564102564,0.05
+2026,2,Logistic,Selasphorus platycercus,20,0.4444444444444444,0.2
+2026,2,Logistic,Selasphorus rufus,20,0.08333333333333333,0.05
+2026,2,Logistic,Selasphorus sasin,20,0.2,0.2
+2026,2,Logistic,Spatula clypeata,20,0.0,0.0
+2026,2,Logistic,Spatula cyanoptera,20,0.058823529411764705,0.1
+2026,2,Logistic,Spatula discors,20,0.08333333333333333,0.05
+2026,2,Logistic,Sterna forsteri,20,0.0,0.0
+2026,2,Logistic,Sternula antillarum,20,0.09523809523809523,0.1
+2026,2,Logistic,Streptopelia decaocto,20,0.0,0.0
+2026,2,Logistic,Strix varia,20,0.07142857142857142,0.05
+2026,2,Logistic,Struthio camelus,15,0.0,0.0
+2026,2,Logistic,Tachybaptus dominicus,20,0.0,0.0
+2026,2,Logistic,Tringa melanoleuca,20,0.07142857142857142,0.05
+2026,2,Logistic,Tyrannus couchii,20,0.0,0.0
+2026,2,Logistic,Tyrannus tyrannus,20,0.1111111111111111,0.1
+2026,2,Logistic,Tyrannus vociferans,20,0.034482758620689655,0.05
+2026,2,Logistic,Tyto furcata,20,0.06666666666666667,0.05
+2026,2,Logistic,Zenaida asiatica,20,0.05,0.05
+2026,2,Training majority,Accipiter cooperii,20,0.009592326139088728,1.0
+2026,2,Training majority,Aechmophorus clarkii,20,0.0,0.0
+2026,2,Training majority,Aeronautes saxatalis,20,0.0,0.0
+2026,2,Training majority,Aix sponsa,20,0.0,0.0
+2026,2,Training majority,Alectoris chukar,20,0.0,0.0
+2026,2,Training majority,Alopochen aegyptiaca,20,0.0,0.0
+2026,2,Training majority,Amazilia yucatanensis,20,0.0,0.0
+2026,2,Training majority,Anas acuta,20,0.0,0.0
+2026,2,Training majority,Anas carolinensis,20,0.0,0.0
+2026,2,Training majority,Anas platyrhynchos,20,0.0,0.0
+2026,2,Training majority,Anser albifrons,20,0.0,0.0
+2026,2,Training majority,Anser caerulescens,20,0.0,0.0
+2026,2,Training majority,Antigone canadensis,20,0.0,0.0
+2026,2,Training majority,Antrostomus arizonae,20,0.0,0.0
+2026,2,Training majority,Antrostomus carolinensis,20,0.0,0.0
+2026,2,Training majority,Antrostomus ridgwayi,20,0.0,0.0
+2026,2,Training majority,Antrostomus vociferus,20,0.0,0.0
+2026,2,Training majority,Archilochus alexandri,20,0.0,0.0
+2026,2,Training majority,Ardea alba,20,0.0,0.0
+2026,2,Training majority,Ardea herodias,20,0.0,0.0
+2026,2,Training majority,Athene cunicularia,20,0.0,0.0
+2026,2,Training majority,Aythya collaris,20,0.0,0.0
+2026,2,Training majority,Basilinna leucotis,20,0.0,0.0
+2026,2,Training majority,Branta bernicla,20,0.0,0.0
+2026,2,Training majority,Branta canadensis,20,0.0,0.0
+2026,2,Training majority,Branta hutchinsii,20,0.0,0.0
+2026,2,Training majority,Bucephala albeola,14,0.0,0.0
+2026,2,Training majority,Buteo platypterus,20,0.0,0.0
+2026,2,Training majority,Buteogallus anthracinus,20,0.0,0.0
+2026,2,Training majority,Calidris alpina,20,0.0,0.0
+2026,2,Training majority,Calidris minutilla,20,0.0,0.0
+2026,2,Training majority,Callipepla californica,20,0.0,0.0
+2026,2,Training majority,Callipepla gambelii,20,0.0,0.0
+2026,2,Training majority,Callipepla squamata,20,0.0,0.0
+2026,2,Training majority,Calothorax lucifer,20,0.0,0.0
+2026,2,Training majority,Calypte anna,20,0.0,0.0
+2026,2,Training majority,Calypte costae,20,0.0,0.0
+2026,2,Training majority,Chaetura pelagica,20,0.0,0.0
+2026,2,Training majority,Chaetura vauxi,20,0.0,0.0
+2026,2,Training majority,Charadrius vociferus,20,0.0,0.0
+2026,2,Training majority,Chloroceryle americana,20,0.0,0.0
+2026,2,Training majority,Chordeiles acutipennis,20,0.0,0.0
+2026,2,Training majority,Chordeiles minor,20,0.0,0.0
+2026,2,Training majority,Coccyzus americanus,20,0.0,0.0
+2026,2,Training majority,Colinus virginianus,20,0.0,0.0
+2026,2,Training majority,Columbina inca,20,0.0,0.0
+2026,2,Training majority,Columbina passerina,20,0.0,0.0
+2026,2,Training majority,Contopus virens,20,0.0,0.0
+2026,2,Training majority,Crotophaga sulcirostris,20,0.0,0.0
+2026,2,Training majority,Cygnus columbianus,20,0.0,0.0
+2026,2,Training majority,Cynanthus latirostris,20,0.0,0.0
+2026,2,Training majority,Cyrtonyx montezumae,20,0.0,0.0
+2026,2,Training majority,Dendrocygna bicolor,20,0.0,0.0
+2026,2,Training majority,Elaenia chilensis,20,0.0,0.0
+2026,2,Training majority,Empidonax virescens,19,0.0,0.0
+2026,2,Training majority,Falco sparverius,20,0.0,0.0
+2026,2,Training majority,Fulica americana,20,0.0,0.0
+2026,2,Training majority,Gallinula galeata,20,0.0,0.0
+2026,2,Training majority,Geococcyx californianus,20,0.0,0.0
+2026,2,Training majority,Glaucidium brasilianum,20,0.0,0.0
+2026,2,Training majority,Heliomaster constantii,20,0.0,0.0
+2026,2,Training majority,Lanius ludovicianus,20,0.0,0.0
+2026,2,Training majority,Larus brachyrhynchus,20,0.0,0.0
+2026,2,Training majority,Larus smithsonianus,20,0.0,0.0
+2026,2,Training majority,Laterallus jamaicensis,20,0.0,0.0
+2026,2,Training majority,Mareca americana,20,0.0,0.0
+2026,2,Training majority,Mareca strepera,20,0.0,0.0
+2026,2,Training majority,Megaceryle alcyon,20,0.0,0.0
+2026,2,Training majority,Melanerpes formicivorus,20,0.0,0.0
+2026,2,Training majority,Melanitta perspicillata,20,0.0,0.0
+2026,2,Training majority,Meleagris gallopavo,20,0.0,0.0
+2026,2,Training majority,Myiarchus crinitus,20,0.0,0.0
+2026,2,Training majority,Myiarchus tuberculifer,20,0.0,0.0
+2026,2,Training majority,Myiopsitta monachus,20,0.0,0.0
+2026,2,Training majority,Numenius americanus,20,0.0,0.0
+2026,2,Training majority,Oreortyx pictus,20,0.0,0.0
+2026,2,Training majority,Oxyura jamaicensis,20,0.0,0.0
+2026,2,Training majority,Parabuteo unicinctus,19,0.0,0.0
+2026,2,Training majority,Patagioenas fasciata,20,0.0,0.0
+2026,2,Training majority,Phalaenoptilus nuttallii,19,0.0,0.0
+2026,2,Training majority,Phasianus colchicus,20,0.0,0.0
+2026,2,Training majority,Pitangus sulphuratus,20,0.0,0.0
+2026,2,Training majority,Psittacara holochlorus,20,0.0,0.0
+2026,2,Training majority,Rallus limicola,20,0.0,0.0
+2026,2,Training majority,Saucerottia beryllina,19,0.0,0.0
+2026,2,Training majority,Sayornis phoebe,20,0.0,0.0
+2026,2,Training majority,Selasphorus calliope,20,0.0,0.0
+2026,2,Training majority,Selasphorus platycercus,20,0.0,0.0
+2026,2,Training majority,Selasphorus rufus,20,0.0,0.0
+2026,2,Training majority,Selasphorus sasin,20,0.0,0.0
+2026,2,Training majority,Spatula clypeata,20,0.0,0.0
+2026,2,Training majority,Spatula cyanoptera,20,0.0,0.0
+2026,2,Training majority,Spatula discors,20,0.0,0.0
+2026,2,Training majority,Sterna forsteri,20,0.0,0.0
+2026,2,Training majority,Sternula antillarum,20,0.0,0.0
+2026,2,Training majority,Streptopelia decaocto,20,0.0,0.0
+2026,2,Training majority,Strix varia,20,0.0,0.0
+2026,2,Training majority,Struthio camelus,15,0.0,0.0
+2026,2,Training majority,Tachybaptus dominicus,20,0.0,0.0
+2026,2,Training majority,Tringa melanoleuca,20,0.0,0.0
+2026,2,Training majority,Tyrannus couchii,20,0.0,0.0
+2026,2,Training majority,Tyrannus tyrannus,20,0.0,0.0
+2026,2,Training majority,Tyrannus vociferans,20,0.0,0.0
+2026,2,Training majority,Tyto furcata,20,0.0,0.0
+2026,2,Training majority,Zenaida asiatica,20,0.0,0.0
+2026,5,AdaBoost,Accipiter cooperii,20,0.13333333333333333,0.1
+2026,5,AdaBoost,Aechmophorus clarkii,20,0.0,0.0
+2026,5,AdaBoost,Aeronautes saxatalis,20,0.0392156862745098,0.1
+2026,5,AdaBoost,Aix sponsa,20,0.0,0.0
+2026,5,AdaBoost,Alectoris chukar,20,0.03614457831325301,0.15
+2026,5,AdaBoost,Alopochen aegyptiaca,20,0.0,0.0
+2026,5,AdaBoost,Amazilia yucatanensis,20,0.0,0.0
+2026,5,AdaBoost,Anas acuta,20,0.0,0.0
+2026,5,AdaBoost,Anas carolinensis,20,0.0,0.0
+2026,5,AdaBoost,Anas platyrhynchos,20,0.044444444444444446,0.1
+2026,5,AdaBoost,Anser albifrons,20,0.10526315789473684,0.1
+2026,5,AdaBoost,Anser caerulescens,20,0.0,0.0
+2026,5,AdaBoost,Antigone canadensis,20,0.0,0.0
+2026,5,AdaBoost,Antrostomus arizonae,20,0.17857142857142858,0.25
+2026,5,AdaBoost,Antrostomus carolinensis,20,0.0,0.0
+2026,5,AdaBoost,Antrostomus ridgwayi,20,0.5,0.15
+2026,5,AdaBoost,Antrostomus vociferus,20,0.5,0.1
+2026,5,AdaBoost,Archilochus alexandri,20,0.0,0.0
+2026,5,AdaBoost,Ardea alba,20,0.06779661016949153,0.2
+2026,5,AdaBoost,Ardea herodias,20,0.25,0.05
+2026,5,AdaBoost,Athene cunicularia,20,0.0,0.0
+2026,5,AdaBoost,Aythya collaris,20,0.02631578947368421,0.05
+2026,5,AdaBoost,Basilinna leucotis,20,0.0,0.0
+2026,5,AdaBoost,Branta bernicla,20,0.13333333333333333,0.1
+2026,5,AdaBoost,Branta canadensis,20,0.18181818181818182,0.1
+2026,5,AdaBoost,Branta hutchinsii,20,0.0,0.0
+2026,5,AdaBoost,Bucephala albeola,14,0.0,0.0
+2026,5,AdaBoost,Buteo platypterus,20,0.0,0.0
+2026,5,AdaBoost,Buteogallus anthracinus,20,0.03333333333333333,0.15
+2026,5,AdaBoost,Calidris alpina,20,0.0,0.0
+2026,5,AdaBoost,Calidris minutilla,20,0.043478260869565216,0.05
+2026,5,AdaBoost,Callipepla californica,20,0.0,0.0
+2026,5,AdaBoost,Callipepla gambelii,20,0.0,0.0
+2026,5,AdaBoost,Callipepla squamata,20,0.047619047619047616,0.05
+2026,5,AdaBoost,Calothorax lucifer,20,0.0,0.0
+2026,5,AdaBoost,Calypte anna,20,0.0,0.0
+2026,5,AdaBoost,Calypte costae,20,0.3333333333333333,0.05
+2026,5,AdaBoost,Chaetura pelagica,20,0.15384615384615385,0.1
+2026,5,AdaBoost,Chaetura vauxi,20,0.0,0.0
+2026,5,AdaBoost,Charadrius vociferus,20,0.7142857142857143,0.25
+2026,5,AdaBoost,Chloroceryle americana,20,0.3333333333333333,0.05
+2026,5,AdaBoost,Chordeiles acutipennis,20,0.0,0.0
+2026,5,AdaBoost,Chordeiles minor,20,0.2,0.1
+2026,5,AdaBoost,Coccyzus americanus,20,0.0,0.0
+2026,5,AdaBoost,Colinus virginianus,20,0.1,0.1
+2026,5,AdaBoost,Columbina inca,20,0.0,0.0
+2026,5,AdaBoost,Columbina passerina,20,0.07692307692307693,0.05
+2026,5,AdaBoost,Contopus virens,20,0.125,0.05
+2026,5,AdaBoost,Crotophaga sulcirostris,20,0.0,0.0
+2026,5,AdaBoost,Cygnus columbianus,20,0.05,0.1
+2026,5,AdaBoost,Cynanthus latirostris,20,0.08333333333333333,0.15
+2026,5,AdaBoost,Cyrtonyx montezumae,20,0.14285714285714285,0.05
+2026,5,AdaBoost,Dendrocygna bicolor,20,0.0,0.0
+2026,5,AdaBoost,Elaenia chilensis,20,0.0,0.0
+2026,5,AdaBoost,Empidonax virescens,19,0.0,0.0
+2026,5,AdaBoost,Falco sparverius,20,0.05555555555555555,0.05
+2026,5,AdaBoost,Fulica americana,20,0.0,0.0
+2026,5,AdaBoost,Gallinula galeata,20,0.023809523809523808,0.05
+2026,5,AdaBoost,Geococcyx californianus,20,0.0,0.0
+2026,5,AdaBoost,Glaucidium brasilianum,20,0.0,0.0
+2026,5,AdaBoost,Heliomaster constantii,20,0.0,0.0
+2026,5,AdaBoost,Lanius ludovicianus,20,0.0,0.0
+2026,5,AdaBoost,Larus brachyrhynchus,20,0.05,0.05
+2026,5,AdaBoost,Larus smithsonianus,20,0.5,0.15
+2026,5,AdaBoost,Laterallus jamaicensis,20,0.0,0.0
+2026,5,AdaBoost,Mareca americana,20,0.0,0.0
+2026,5,AdaBoost,Mareca strepera,20,0.0,0.0
+2026,5,AdaBoost,Megaceryle alcyon,20,0.1875,0.15
+2026,5,AdaBoost,Melanerpes formicivorus,20,0.023809523809523808,0.1
+2026,5,AdaBoost,Melanitta perspicillata,20,0.0,0.0
+2026,5,AdaBoost,Meleagris gallopavo,20,0.04,0.05
+2026,5,AdaBoost,Myiarchus crinitus,20,0.0,0.0
+2026,5,AdaBoost,Myiarchus tuberculifer,20,0.1,0.1
+2026,5,AdaBoost,Myiopsitta monachus,20,0.027777777777777776,0.05
+2026,5,AdaBoost,Numenius americanus,20,0.4,0.1
+2026,5,AdaBoost,Oreortyx pictus,20,0.17647058823529413,0.15
+2026,5,AdaBoost,Oxyura jamaicensis,20,0.05555555555555555,0.15
+2026,5,AdaBoost,Parabuteo unicinctus,19,0.07142857142857142,0.05263157894736842
+2026,5,AdaBoost,Patagioenas fasciata,20,0.0,0.0
+2026,5,AdaBoost,Phalaenoptilus nuttallii,19,0.25,0.05263157894736842
+2026,5,AdaBoost,Phasianus colchicus,20,0.0,0.0
+2026,5,AdaBoost,Pitangus sulphuratus,20,0.12,0.15
+2026,5,AdaBoost,Psittacara holochlorus,20,0.0,0.0
+2026,5,AdaBoost,Rallus limicola,20,0.0,0.0
+2026,5,AdaBoost,Saucerottia beryllina,19,0.0,0.0
+2026,5,AdaBoost,Sayornis phoebe,20,0.0,0.0
+2026,5,AdaBoost,Selasphorus calliope,20,0.045454545454545456,0.05
+2026,5,AdaBoost,Selasphorus platycercus,20,0.0,0.0
+2026,5,AdaBoost,Selasphorus rufus,20,0.0,0.0
+2026,5,AdaBoost,Selasphorus sasin,20,0.0,0.0
+2026,5,AdaBoost,Spatula clypeata,20,0.0,0.0
+2026,5,AdaBoost,Spatula cyanoptera,20,0.027777777777777776,0.05
+2026,5,AdaBoost,Spatula discors,20,0.0,0.0
+2026,5,AdaBoost,Sterna forsteri,20,0.0,0.0
+2026,5,AdaBoost,Sternula antillarum,20,0.0,0.0
+2026,5,AdaBoost,Streptopelia decaocto,20,0.0,0.0
+2026,5,AdaBoost,Strix varia,20,0.0,0.0
+2026,5,AdaBoost,Struthio camelus,15,0.0,0.0
+2026,5,AdaBoost,Tachybaptus dominicus,20,0.0,0.0
+2026,5,AdaBoost,Tringa melanoleuca,20,0.13333333333333333,0.1
+2026,5,AdaBoost,Tyrannus couchii,20,0.0,0.0
+2026,5,AdaBoost,Tyrannus tyrannus,20,0.0,0.0
+2026,5,AdaBoost,Tyrannus vociferans,20,0.014705882352941176,0.05
+2026,5,AdaBoost,Tyto furcata,20,0.0,0.0
+2026,5,AdaBoost,Zenaida asiatica,20,0.08333333333333333,0.1
+2026,5,Logistic,Accipiter cooperii,20,0.058823529411764705,0.05
+2026,5,Logistic,Aechmophorus clarkii,20,0.26666666666666666,0.2
+2026,5,Logistic,Aeronautes saxatalis,20,0.25,0.4
+2026,5,Logistic,Aix sponsa,20,0.0,0.0
+2026,5,Logistic,Alectoris chukar,20,0.13333333333333333,0.1
+2026,5,Logistic,Alopochen aegyptiaca,20,0.1875,0.15
+2026,5,Logistic,Amazilia yucatanensis,20,0.0,0.0
+2026,5,Logistic,Anas acuta,20,0.13043478260869565,0.15
+2026,5,Logistic,Anas carolinensis,20,0.15789473684210525,0.15
+2026,5,Logistic,Anas platyrhynchos,20,0.25,0.25
+2026,5,Logistic,Anser albifrons,20,0.1111111111111111,0.15
+2026,5,Logistic,Anser caerulescens,20,0.18181818181818182,0.2
+2026,5,Logistic,Antigone canadensis,20,0.09090909090909091,0.15
+2026,5,Logistic,Antrostomus arizonae,20,0.4375,0.35
+2026,5,Logistic,Antrostomus carolinensis,20,0.5,0.25
+2026,5,Logistic,Antrostomus ridgwayi,20,0.6666666666666666,0.3
+2026,5,Logistic,Antrostomus vociferus,20,0.75,0.6
+2026,5,Logistic,Archilochus alexandri,20,0.058823529411764705,0.1
+2026,5,Logistic,Ardea alba,20,0.11764705882352941,0.1
+2026,5,Logistic,Ardea herodias,20,0.35714285714285715,0.25
+2026,5,Logistic,Athene cunicularia,20,0.0,0.0
+2026,5,Logistic,Aythya collaris,20,0.06060606060606061,0.1
+2026,5,Logistic,Basilinna leucotis,20,0.058823529411764705,0.05
+2026,5,Logistic,Branta bernicla,20,0.1,0.15
+2026,5,Logistic,Branta canadensis,20,0.3333333333333333,0.25
+2026,5,Logistic,Branta hutchinsii,20,0.3125,0.25
+2026,5,Logistic,Bucephala albeola,14,0.0,0.0
+2026,5,Logistic,Buteo platypterus,20,0.25,0.2
+2026,5,Logistic,Buteogallus anthracinus,20,0.0,0.0
+2026,5,Logistic,Calidris alpina,20,0.08,0.1
+2026,5,Logistic,Calidris minutilla,20,0.21739130434782608,0.25
+2026,5,Logistic,Callipepla californica,20,0.0,0.0
+2026,5,Logistic,Callipepla gambelii,20,0.15384615384615385,0.2
+2026,5,Logistic,Callipepla squamata,20,0.2222222222222222,0.1
+2026,5,Logistic,Calothorax lucifer,20,0.13636363636363635,0.15
+2026,5,Logistic,Calypte anna,20,0.0,0.0
+2026,5,Logistic,Calypte costae,20,0.47368421052631576,0.45
+2026,5,Logistic,Chaetura pelagica,20,0.21052631578947367,0.2
+2026,5,Logistic,Chaetura vauxi,20,0.2,0.25
+2026,5,Logistic,Charadrius vociferus,20,0.3684210526315789,0.35
+2026,5,Logistic,Chloroceryle americana,20,0.25,0.2
+2026,5,Logistic,Chordeiles acutipennis,20,0.1,0.15
+2026,5,Logistic,Chordeiles minor,20,0.25,0.2
+2026,5,Logistic,Coccyzus americanus,20,0.0,0.0
+2026,5,Logistic,Colinus virginianus,20,0.0,0.0
+2026,5,Logistic,Columbina inca,20,0.1,0.1
+2026,5,Logistic,Columbina passerina,20,0.23529411764705882,0.2
+2026,5,Logistic,Contopus virens,20,0.07407407407407407,0.1
+2026,5,Logistic,Crotophaga sulcirostris,20,0.0,0.0
+2026,5,Logistic,Cygnus columbianus,20,0.21052631578947367,0.2
+2026,5,Logistic,Cynanthus latirostris,20,0.13043478260869565,0.15
+2026,5,Logistic,Cyrtonyx montezumae,20,0.2222222222222222,0.2
+2026,5,Logistic,Dendrocygna bicolor,20,0.047619047619047616,0.05
+2026,5,Logistic,Elaenia chilensis,20,0.0,0.0
+2026,5,Logistic,Empidonax virescens,19,0.1111111111111111,0.10526315789473684
+2026,5,Logistic,Falco sparverius,20,0.3157894736842105,0.3
+2026,5,Logistic,Fulica americana,20,0.08695652173913043,0.1
+2026,5,Logistic,Gallinula galeata,20,0.0,0.0
+2026,5,Logistic,Geococcyx californianus,20,0.0,0.0
+2026,5,Logistic,Glaucidium brasilianum,20,0.5384615384615384,0.35
+2026,5,Logistic,Heliomaster constantii,20,0.058823529411764705,0.05
+2026,5,Logistic,Lanius ludovicianus,20,0.15384615384615385,0.1
+2026,5,Logistic,Larus brachyrhynchus,20,0.14285714285714285,0.15
+2026,5,Logistic,Larus smithsonianus,20,0.3333333333333333,0.25
+2026,5,Logistic,Laterallus jamaicensis,20,0.15384615384615385,0.1
+2026,5,Logistic,Mareca americana,20,0.06666666666666667,0.05
+2026,5,Logistic,Mareca strepera,20,0.043478260869565216,0.05
+2026,5,Logistic,Megaceryle alcyon,20,0.35,0.35
+2026,5,Logistic,Melanerpes formicivorus,20,0.17647058823529413,0.15
+2026,5,Logistic,Melanitta perspicillata,20,0.047619047619047616,0.05
+2026,5,Logistic,Meleagris gallopavo,20,0.08333333333333333,0.1
+2026,5,Logistic,Myiarchus crinitus,20,0.0,0.0
+2026,5,Logistic,Myiarchus tuberculifer,20,0.18518518518518517,0.25
+2026,5,Logistic,Myiopsitta monachus,20,0.15789473684210525,0.15
+2026,5,Logistic,Numenius americanus,20,0.42105263157894735,0.4
+2026,5,Logistic,Oreortyx pictus,20,0.16666666666666666,0.2
+2026,5,Logistic,Oxyura jamaicensis,20,0.045454545454545456,0.05
+2026,5,Logistic,Parabuteo unicinctus,19,0.0,0.0
+2026,5,Logistic,Patagioenas fasciata,20,0.125,0.1
+2026,5,Logistic,Phalaenoptilus nuttallii,19,0.36363636363636365,0.21052631578947367
+2026,5,Logistic,Phasianus colchicus,20,0.10526315789473684,0.1
+2026,5,Logistic,Pitangus sulphuratus,20,0.2631578947368421,0.25
+2026,5,Logistic,Psittacara holochlorus,20,0.23809523809523808,0.25
+2026,5,Logistic,Rallus limicola,20,0.058823529411764705,0.05
+2026,5,Logistic,Saucerottia beryllina,19,0.02631578947368421,0.05263157894736842
+2026,5,Logistic,Sayornis phoebe,20,0.0,0.0
+2026,5,Logistic,Selasphorus calliope,20,0.041666666666666664,0.05
+2026,5,Logistic,Selasphorus platycercus,20,0.29411764705882354,0.25
+2026,5,Logistic,Selasphorus rufus,20,0.0,0.0
+2026,5,Logistic,Selasphorus sasin,20,0.125,0.15
+2026,5,Logistic,Spatula clypeata,20,0.07692307692307693,0.1
+2026,5,Logistic,Spatula cyanoptera,20,0.15789473684210525,0.15
+2026,5,Logistic,Spatula discors,20,0.0,0.0
+2026,5,Logistic,Sterna forsteri,20,0.1111111111111111,0.1
+2026,5,Logistic,Sternula antillarum,20,0.09090909090909091,0.1
+2026,5,Logistic,Streptopelia decaocto,20,0.05555555555555555,0.05
+2026,5,Logistic,Strix varia,20,0.0,0.0
+2026,5,Logistic,Struthio camelus,15,0.0,0.0
+2026,5,Logistic,Tachybaptus dominicus,20,0.09523809523809523,0.1
+2026,5,Logistic,Tringa melanoleuca,20,0.2608695652173913,0.3
+2026,5,Logistic,Tyrannus couchii,20,0.0,0.0
+2026,5,Logistic,Tyrannus tyrannus,20,0.16666666666666666,0.2
+2026,5,Logistic,Tyrannus vociferans,20,0.13333333333333333,0.1
+2026,5,Logistic,Tyto furcata,20,0.058823529411764705,0.05
+2026,5,Logistic,Zenaida asiatica,20,0.05555555555555555,0.1
+2026,5,Training majority,Accipiter cooperii,20,0.009592326139088728,1.0
+2026,5,Training majority,Aechmophorus clarkii,20,0.0,0.0
+2026,5,Training majority,Aeronautes saxatalis,20,0.0,0.0
+2026,5,Training majority,Aix sponsa,20,0.0,0.0
+2026,5,Training majority,Alectoris chukar,20,0.0,0.0
+2026,5,Training majority,Alopochen aegyptiaca,20,0.0,0.0
+2026,5,Training majority,Amazilia yucatanensis,20,0.0,0.0
+2026,5,Training majority,Anas acuta,20,0.0,0.0
+2026,5,Training majority,Anas carolinensis,20,0.0,0.0
+2026,5,Training majority,Anas platyrhynchos,20,0.0,0.0
+2026,5,Training majority,Anser albifrons,20,0.0,0.0
+2026,5,Training majority,Anser caerulescens,20,0.0,0.0
+2026,5,Training majority,Antigone canadensis,20,0.0,0.0
+2026,5,Training majority,Antrostomus arizonae,20,0.0,0.0
+2026,5,Training majority,Antrostomus carolinensis,20,0.0,0.0
+2026,5,Training majority,Antrostomus ridgwayi,20,0.0,0.0
+2026,5,Training majority,Antrostomus vociferus,20,0.0,0.0
+2026,5,Training majority,Archilochus alexandri,20,0.0,0.0
+2026,5,Training majority,Ardea alba,20,0.0,0.0
+2026,5,Training majority,Ardea herodias,20,0.0,0.0
+2026,5,Training majority,Athene cunicularia,20,0.0,0.0
+2026,5,Training majority,Aythya collaris,20,0.0,0.0
+2026,5,Training majority,Basilinna leucotis,20,0.0,0.0
+2026,5,Training majority,Branta bernicla,20,0.0,0.0
+2026,5,Training majority,Branta canadensis,20,0.0,0.0
+2026,5,Training majority,Branta hutchinsii,20,0.0,0.0
+2026,5,Training majority,Bucephala albeola,14,0.0,0.0
+2026,5,Training majority,Buteo platypterus,20,0.0,0.0
+2026,5,Training majority,Buteogallus anthracinus,20,0.0,0.0
+2026,5,Training majority,Calidris alpina,20,0.0,0.0
+2026,5,Training majority,Calidris minutilla,20,0.0,0.0
+2026,5,Training majority,Callipepla californica,20,0.0,0.0
+2026,5,Training majority,Callipepla gambelii,20,0.0,0.0
+2026,5,Training majority,Callipepla squamata,20,0.0,0.0
+2026,5,Training majority,Calothorax lucifer,20,0.0,0.0
+2026,5,Training majority,Calypte anna,20,0.0,0.0
+2026,5,Training majority,Calypte costae,20,0.0,0.0
+2026,5,Training majority,Chaetura pelagica,20,0.0,0.0
+2026,5,Training majority,Chaetura vauxi,20,0.0,0.0
+2026,5,Training majority,Charadrius vociferus,20,0.0,0.0
+2026,5,Training majority,Chloroceryle americana,20,0.0,0.0
+2026,5,Training majority,Chordeiles acutipennis,20,0.0,0.0
+2026,5,Training majority,Chordeiles minor,20,0.0,0.0
+2026,5,Training majority,Coccyzus americanus,20,0.0,0.0
+2026,5,Training majority,Colinus virginianus,20,0.0,0.0
+2026,5,Training majority,Columbina inca,20,0.0,0.0
+2026,5,Training majority,Columbina passerina,20,0.0,0.0
+2026,5,Training majority,Contopus virens,20,0.0,0.0
+2026,5,Training majority,Crotophaga sulcirostris,20,0.0,0.0
+2026,5,Training majority,Cygnus columbianus,20,0.0,0.0
+2026,5,Training majority,Cynanthus latirostris,20,0.0,0.0
+2026,5,Training majority,Cyrtonyx montezumae,20,0.0,0.0
+2026,5,Training majority,Dendrocygna bicolor,20,0.0,0.0
+2026,5,Training majority,Elaenia chilensis,20,0.0,0.0
+2026,5,Training majority,Empidonax virescens,19,0.0,0.0
+2026,5,Training majority,Falco sparverius,20,0.0,0.0
+2026,5,Training majority,Fulica americana,20,0.0,0.0
+2026,5,Training majority,Gallinula galeata,20,0.0,0.0
+2026,5,Training majority,Geococcyx californianus,20,0.0,0.0
+2026,5,Training majority,Glaucidium brasilianum,20,0.0,0.0
+2026,5,Training majority,Heliomaster constantii,20,0.0,0.0
+2026,5,Training majority,Lanius ludovicianus,20,0.0,0.0
+2026,5,Training majority,Larus brachyrhynchus,20,0.0,0.0
+2026,5,Training majority,Larus smithsonianus,20,0.0,0.0
+2026,5,Training majority,Laterallus jamaicensis,20,0.0,0.0
+2026,5,Training majority,Mareca americana,20,0.0,0.0
+2026,5,Training majority,Mareca strepera,20,0.0,0.0
+2026,5,Training majority,Megaceryle alcyon,20,0.0,0.0
+2026,5,Training majority,Melanerpes formicivorus,20,0.0,0.0
+2026,5,Training majority,Melanitta perspicillata,20,0.0,0.0
+2026,5,Training majority,Meleagris gallopavo,20,0.0,0.0
+2026,5,Training majority,Myiarchus crinitus,20,0.0,0.0
+2026,5,Training majority,Myiarchus tuberculifer,20,0.0,0.0
+2026,5,Training majority,Myiopsitta monachus,20,0.0,0.0
+2026,5,Training majority,Numenius americanus,20,0.0,0.0
+2026,5,Training majority,Oreortyx pictus,20,0.0,0.0
+2026,5,Training majority,Oxyura jamaicensis,20,0.0,0.0
+2026,5,Training majority,Parabuteo unicinctus,19,0.0,0.0
+2026,5,Training majority,Patagioenas fasciata,20,0.0,0.0
+2026,5,Training majority,Phalaenoptilus nuttallii,19,0.0,0.0
+2026,5,Training majority,Phasianus colchicus,20,0.0,0.0
+2026,5,Training majority,Pitangus sulphuratus,20,0.0,0.0
+2026,5,Training majority,Psittacara holochlorus,20,0.0,0.0
+2026,5,Training majority,Rallus limicola,20,0.0,0.0
+2026,5,Training majority,Saucerottia beryllina,19,0.0,0.0
+2026,5,Training majority,Sayornis phoebe,20,0.0,0.0
+2026,5,Training majority,Selasphorus calliope,20,0.0,0.0
+2026,5,Training majority,Selasphorus platycercus,20,0.0,0.0
+2026,5,Training majority,Selasphorus rufus,20,0.0,0.0
+2026,5,Training majority,Selasphorus sasin,20,0.0,0.0
+2026,5,Training majority,Spatula clypeata,20,0.0,0.0
+2026,5,Training majority,Spatula cyanoptera,20,0.0,0.0
+2026,5,Training majority,Spatula discors,20,0.0,0.0
+2026,5,Training majority,Sterna forsteri,20,0.0,0.0
+2026,5,Training majority,Sternula antillarum,20,0.0,0.0
+2026,5,Training majority,Streptopelia decaocto,20,0.0,0.0
+2026,5,Training majority,Strix varia,20,0.0,0.0
+2026,5,Training majority,Struthio camelus,15,0.0,0.0
+2026,5,Training majority,Tachybaptus dominicus,20,0.0,0.0
+2026,5,Training majority,Tringa melanoleuca,20,0.0,0.0
+2026,5,Training majority,Tyrannus couchii,20,0.0,0.0
+2026,5,Training majority,Tyrannus tyrannus,20,0.0,0.0
+2026,5,Training majority,Tyrannus vociferans,20,0.0,0.0
+2026,5,Training majority,Tyto furcata,20,0.0,0.0
+2026,5,Training majority,Zenaida asiatica,20,0.0,0.0
+2026,All,AdaBoost,Accipiter cooperii,20,0.0,0.0
+2026,All,AdaBoost,Aechmophorus clarkii,20,0.10869565217391304,0.25
+2026,All,AdaBoost,Aeronautes saxatalis,20,0.06666666666666667,0.1
+2026,All,AdaBoost,Aix sponsa,20,0.0,0.0
+2026,All,AdaBoost,Alectoris chukar,20,0.025,0.05
+2026,All,AdaBoost,Alopochen aegyptiaca,20,0.0,0.0
+2026,All,AdaBoost,Amazilia yucatanensis,20,0.0,0.0
+2026,All,AdaBoost,Anas acuta,20,0.08888888888888889,0.2
+2026,All,AdaBoost,Anas carolinensis,20,0.0,0.0
+2026,All,AdaBoost,Anas platyrhynchos,20,0.12903225806451613,0.2
+2026,All,AdaBoost,Anser albifrons,20,0.2857142857142857,0.3
+2026,All,AdaBoost,Anser caerulescens,20,0.13793103448275862,0.2
+2026,All,AdaBoost,Antigone canadensis,20,0.037037037037037035,0.05
+2026,All,AdaBoost,Antrostomus arizonae,20,0.7142857142857143,0.25
+2026,All,AdaBoost,Antrostomus carolinensis,20,0.5,0.1
+2026,All,AdaBoost,Antrostomus ridgwayi,20,0.0,0.0
+2026,All,AdaBoost,Antrostomus vociferus,20,0.5555555555555556,0.25
+2026,All,AdaBoost,Archilochus alexandri,20,0.08333333333333333,0.05
+2026,All,AdaBoost,Ardea alba,20,0.05,0.1
+2026,All,AdaBoost,Ardea herodias,20,0.19047619047619047,0.2
+2026,All,AdaBoost,Athene cunicularia,20,0.0,0.0
+2026,All,AdaBoost,Aythya collaris,20,0.05555555555555555,0.05
+2026,All,AdaBoost,Basilinna leucotis,20,0.2,0.15
+2026,All,AdaBoost,Branta bernicla,20,0.030303030303030304,0.05
+2026,All,AdaBoost,Branta canadensis,20,0.2727272727272727,0.3
+2026,All,AdaBoost,Branta hutchinsii,20,0.1111111111111111,0.1
+2026,All,AdaBoost,Bucephala albeola,14,0.0,0.0
+2026,All,AdaBoost,Buteo platypterus,20,0.2727272727272727,0.15
+2026,All,AdaBoost,Buteogallus anthracinus,20,0.05555555555555555,0.05
+2026,All,AdaBoost,Calidris alpina,20,0.0,0.0
+2026,All,AdaBoost,Calidris minutilla,20,0.047619047619047616,0.15
+2026,All,AdaBoost,Callipepla californica,20,0.0,0.0
+2026,All,AdaBoost,Callipepla gambelii,20,0.0,0.0
+2026,All,AdaBoost,Callipepla squamata,20,0.4,0.1
+2026,All,AdaBoost,Calothorax lucifer,20,0.03125,0.05
+2026,All,AdaBoost,Calypte anna,20,0.15384615384615385,0.1
+2026,All,AdaBoost,Calypte costae,20,0.25,0.05
+2026,All,AdaBoost,Chaetura pelagica,20,0.0967741935483871,0.15
+2026,All,AdaBoost,Chaetura vauxi,20,0.06818181818181818,0.15
+2026,All,AdaBoost,Charadrius vociferus,20,0.45454545454545453,0.25
+2026,All,AdaBoost,Chloroceryle americana,20,0.09523809523809523,0.1
+2026,All,AdaBoost,Chordeiles acutipennis,20,0.07692307692307693,0.1
+2026,All,AdaBoost,Chordeiles minor,20,0.42857142857142855,0.15
+2026,All,AdaBoost,Coccyzus americanus,20,0.0,0.0
+2026,All,AdaBoost,Colinus virginianus,20,0.125,0.05
+2026,All,AdaBoost,Columbina inca,20,0.041666666666666664,0.05
+2026,All,AdaBoost,Columbina passerina,20,0.08695652173913043,0.2
+2026,All,AdaBoost,Contopus virens,20,0.0,0.0
+2026,All,AdaBoost,Crotophaga sulcirostris,20,0.046511627906976744,0.1
+2026,All,AdaBoost,Cygnus columbianus,20,0.06666666666666667,0.1
+2026,All,AdaBoost,Cynanthus latirostris,20,0.21052631578947367,0.2
+2026,All,AdaBoost,Cyrtonyx montezumae,20,0.08333333333333333,0.05
+2026,All,AdaBoost,Dendrocygna bicolor,20,0.08,0.1
+2026,All,AdaBoost,Elaenia chilensis,20,0.0,0.0
+2026,All,AdaBoost,Empidonax virescens,19,0.13636363636363635,0.15789473684210525
+2026,All,AdaBoost,Falco sparverius,20,0.25,0.1
+2026,All,AdaBoost,Fulica americana,20,0.06451612903225806,0.1
+2026,All,AdaBoost,Gallinula galeata,20,0.043478260869565216,0.05
+2026,All,AdaBoost,Geococcyx californianus,20,0.0,0.0
+2026,All,AdaBoost,Glaucidium brasilianum,20,1.0,0.1
+2026,All,AdaBoost,Heliomaster constantii,20,0.05714285714285714,0.1
+2026,All,AdaBoost,Lanius ludovicianus,20,0.0,0.0
+2026,All,AdaBoost,Larus brachyrhynchus,20,0.22727272727272727,0.25
+2026,All,AdaBoost,Larus smithsonianus,20,0.26666666666666666,0.2
+2026,All,AdaBoost,Laterallus jamaicensis,20,0.0,0.0
+2026,All,AdaBoost,Mareca americana,20,0.08333333333333333,0.05
+2026,All,AdaBoost,Mareca strepera,20,0.0,0.0
+2026,All,AdaBoost,Megaceryle alcyon,20,0.06,0.15
+2026,All,AdaBoost,Melanerpes formicivorus,20,0.125,0.2
+2026,All,AdaBoost,Melanitta perspicillata,20,0.0,0.0
+2026,All,AdaBoost,Meleagris gallopavo,20,0.0,0.0
+2026,All,AdaBoost,Myiarchus crinitus,20,0.041666666666666664,0.05
+2026,All,AdaBoost,Myiarchus tuberculifer,20,0.045454545454545456,0.05
+2026,All,AdaBoost,Myiopsitta monachus,20,0.10526315789473684,0.2
+2026,All,AdaBoost,Numenius americanus,20,0.11428571428571428,0.2
+2026,All,AdaBoost,Oreortyx pictus,20,0.125,0.3
+2026,All,AdaBoost,Oxyura jamaicensis,20,0.07692307692307693,0.15
+2026,All,AdaBoost,Parabuteo unicinctus,19,0.0,0.0
+2026,All,AdaBoost,Patagioenas fasciata,20,0.0,0.0
+2026,All,AdaBoost,Phalaenoptilus nuttallii,19,0.07407407407407407,0.10526315789473684
+2026,All,AdaBoost,Phasianus colchicus,20,0.0,0.0
+2026,All,AdaBoost,Pitangus sulphuratus,20,0.18181818181818182,0.1
+2026,All,AdaBoost,Psittacara holochlorus,20,0.375,0.15
+2026,All,AdaBoost,Rallus limicola,20,0.0,0.0
+2026,All,AdaBoost,Saucerottia beryllina,19,0.0,0.0
+2026,All,AdaBoost,Sayornis phoebe,20,0.0,0.0
+2026,All,AdaBoost,Selasphorus calliope,20,0.0,0.0
+2026,All,AdaBoost,Selasphorus platycercus,20,0.4,0.1
+2026,All,AdaBoost,Selasphorus rufus,20,0.0,0.0
+2026,All,AdaBoost,Selasphorus sasin,20,0.09090909090909091,0.05
+2026,All,AdaBoost,Spatula clypeata,20,0.0,0.0
+2026,All,AdaBoost,Spatula cyanoptera,20,0.08333333333333333,0.2
+2026,All,AdaBoost,Spatula discors,20,0.045454545454545456,0.05
+2026,All,AdaBoost,Sterna forsteri,20,0.0,0.0
+2026,All,AdaBoost,Sternula antillarum,20,0.0,0.0
+2026,All,AdaBoost,Streptopelia decaocto,20,0.0,0.0
+2026,All,AdaBoost,Strix varia,20,0.03125,0.05
+2026,All,AdaBoost,Struthio camelus,15,0.0,0.0
+2026,All,AdaBoost,Tachybaptus dominicus,20,0.0,0.0
+2026,All,AdaBoost,Tringa melanoleuca,20,0.1111111111111111,0.05
+2026,All,AdaBoost,Tyrannus couchii,20,0.16666666666666666,0.05
+2026,All,AdaBoost,Tyrannus tyrannus,20,0.06666666666666667,0.05
+2026,All,AdaBoost,Tyrannus vociferans,20,0.0,0.0
+2026,All,AdaBoost,Tyto furcata,20,0.0,0.0
+2026,All,AdaBoost,Zenaida asiatica,20,0.08,0.1
+2026,All,Logistic,Accipiter cooperii,20,0.1111111111111111,0.05
+2026,All,Logistic,Aechmophorus clarkii,20,0.35294117647058826,0.3
+2026,All,Logistic,Aeronautes saxatalis,20,0.25,0.35
+2026,All,Logistic,Aix sponsa,20,0.07142857142857142,0.1
+2026,All,Logistic,Alectoris chukar,20,0.1875,0.15
+2026,All,Logistic,Alopochen aegyptiaca,20,0.15384615384615385,0.1
+2026,All,Logistic,Amazilia yucatanensis,20,0.2,0.1
+2026,All,Logistic,Anas acuta,20,0.20833333333333334,0.25
+2026,All,Logistic,Anas carolinensis,20,0.18181818181818182,0.2
+2026,All,Logistic,Anas platyrhynchos,20,0.3448275862068966,0.5
+2026,All,Logistic,Anser albifrons,20,0.4,0.3
+2026,All,Logistic,Anser caerulescens,20,0.2727272727272727,0.3
+2026,All,Logistic,Antigone canadensis,20,0.24,0.3
+2026,All,Logistic,Antrostomus arizonae,20,0.47619047619047616,0.5
+2026,All,Logistic,Antrostomus carolinensis,20,0.6666666666666666,0.5
+2026,All,Logistic,Antrostomus ridgwayi,20,0.5294117647058824,0.45
+2026,All,Logistic,Antrostomus vociferus,20,0.7058823529411765,0.6
+2026,All,Logistic,Archilochus alexandri,20,0.3333333333333333,0.3
+2026,All,Logistic,Ardea alba,20,0.18181818181818182,0.2
+2026,All,Logistic,Ardea herodias,20,0.5,0.45
+2026,All,Logistic,Athene cunicularia,20,0.0,0.0
+2026,All,Logistic,Aythya collaris,20,0.21052631578947367,0.2
+2026,All,Logistic,Basilinna leucotis,20,0.11764705882352941,0.2
+2026,All,Logistic,Branta bernicla,20,0.23529411764705882,0.4
+2026,All,Logistic,Branta canadensis,20,0.30434782608695654,0.35
+2026,All,Logistic,Branta hutchinsii,20,0.3333333333333333,0.35
+2026,All,Logistic,Bucephala albeola,14,0.047619047619047616,0.07142857142857142
+2026,All,Logistic,Buteo platypterus,20,0.4166666666666667,0.5
+2026,All,Logistic,Buteogallus anthracinus,20,0.29411764705882354,0.25
+2026,All,Logistic,Calidris alpina,20,0.15,0.15
+2026,All,Logistic,Calidris minutilla,20,0.15789473684210525,0.15
+2026,All,Logistic,Callipepla californica,20,0.0,0.0
+2026,All,Logistic,Callipepla gambelii,20,0.13043478260869565,0.15
+2026,All,Logistic,Callipepla squamata,20,0.3333333333333333,0.2
+2026,All,Logistic,Calothorax lucifer,20,0.2,0.2
+2026,All,Logistic,Calypte anna,20,0.09090909090909091,0.1
+2026,All,Logistic,Calypte costae,20,0.34782608695652173,0.4
+2026,All,Logistic,Chaetura pelagica,20,0.24,0.3
+2026,All,Logistic,Chaetura vauxi,20,0.3333333333333333,0.4
+2026,All,Logistic,Charadrius vociferus,20,0.5333333333333333,0.4
+2026,All,Logistic,Chloroceryle americana,20,0.13636363636363635,0.15
+2026,All,Logistic,Chordeiles acutipennis,20,0.16666666666666666,0.2
+2026,All,Logistic,Chordeiles minor,20,0.3888888888888889,0.35
+2026,All,Logistic,Coccyzus americanus,20,0.15384615384615385,0.1
+2026,All,Logistic,Colinus virginianus,20,0.058823529411764705,0.05
+2026,All,Logistic,Columbina inca,20,0.25,0.1
+2026,All,Logistic,Columbina passerina,20,0.23076923076923078,0.15
+2026,All,Logistic,Contopus virens,20,0.07407407407407407,0.1
+2026,All,Logistic,Crotophaga sulcirostris,20,0.13333333333333333,0.1
+2026,All,Logistic,Cygnus columbianus,20,0.5,0.45
+2026,All,Logistic,Cynanthus latirostris,20,0.11538461538461539,0.15
+2026,All,Logistic,Cyrtonyx montezumae,20,0.26666666666666666,0.2
+2026,All,Logistic,Dendrocygna bicolor,20,0.18181818181818182,0.2
+2026,All,Logistic,Elaenia chilensis,20,0.05,0.05
+2026,All,Logistic,Empidonax virescens,19,0.20833333333333334,0.2631578947368421
+2026,All,Logistic,Falco sparverius,20,0.4444444444444444,0.4
+2026,All,Logistic,Fulica americana,20,0.07142857142857142,0.05
+2026,All,Logistic,Gallinula galeata,20,0.0,0.0
+2026,All,Logistic,Geococcyx californianus,20,0.0,0.0
+2026,All,Logistic,Glaucidium brasilianum,20,0.6666666666666666,0.4
+2026,All,Logistic,Heliomaster constantii,20,0.09523809523809523,0.1
+2026,All,Logistic,Lanius ludovicianus,20,0.1875,0.15
+2026,All,Logistic,Larus brachyrhynchus,20,0.21739130434782608,0.25
+2026,All,Logistic,Larus smithsonianus,20,0.2222222222222222,0.2
+2026,All,Logistic,Laterallus jamaicensis,20,0.1875,0.15
+2026,All,Logistic,Mareca americana,20,0.2857142857142857,0.3
+2026,All,Logistic,Mareca strepera,20,0.11764705882352941,0.1
+2026,All,Logistic,Megaceryle alcyon,20,0.36,0.45
+2026,All,Logistic,Melanerpes formicivorus,20,0.25,0.3
+2026,All,Logistic,Melanitta perspicillata,20,0.23809523809523808,0.25
+2026,All,Logistic,Meleagris gallopavo,20,0.15789473684210525,0.15
+2026,All,Logistic,Myiarchus crinitus,20,0.047619047619047616,0.05
+2026,All,Logistic,Myiarchus tuberculifer,20,0.2,0.2
+2026,All,Logistic,Myiopsitta monachus,20,0.2,0.2
+2026,All,Logistic,Numenius americanus,20,0.391304347826087,0.45
+2026,All,Logistic,Oreortyx pictus,20,0.14285714285714285,0.2
+2026,All,Logistic,Oxyura jamaicensis,20,0.14285714285714285,0.15
+2026,All,Logistic,Parabuteo unicinctus,19,0.13333333333333333,0.10526315789473684
+2026,All,Logistic,Patagioenas fasciata,20,0.0,0.0
+2026,All,Logistic,Phalaenoptilus nuttallii,19,0.4090909090909091,0.47368421052631576
+2026,All,Logistic,Phasianus colchicus,20,0.3,0.3
+2026,All,Logistic,Pitangus sulphuratus,20,0.19047619047619047,0.2
+2026,All,Logistic,Psittacara holochlorus,20,0.35,0.35
+2026,All,Logistic,Rallus limicola,20,0.05555555555555555,0.05
+2026,All,Logistic,Saucerottia beryllina,19,0.05555555555555555,0.05263157894736842
+2026,All,Logistic,Sayornis phoebe,20,0.3181818181818182,0.35
+2026,All,Logistic,Selasphorus calliope,20,0.0,0.0
+2026,All,Logistic,Selasphorus platycercus,20,0.25,0.2
+2026,All,Logistic,Selasphorus rufus,20,0.0,0.0
+2026,All,Logistic,Selasphorus sasin,20,0.14285714285714285,0.1
+2026,All,Logistic,Spatula clypeata,20,0.09523809523809523,0.1
+2026,All,Logistic,Spatula cyanoptera,20,0.08,0.1
+2026,All,Logistic,Spatula discors,20,0.09523809523809523,0.1
+2026,All,Logistic,Sterna forsteri,20,0.14285714285714285,0.15
+2026,All,Logistic,Sternula antillarum,20,0.29411764705882354,0.25
+2026,All,Logistic,Streptopelia decaocto,20,0.125,0.15
+2026,All,Logistic,Strix varia,20,0.0,0.0
+2026,All,Logistic,Struthio camelus,15,0.0,0.0
+2026,All,Logistic,Tachybaptus dominicus,20,0.047619047619047616,0.05
+2026,All,Logistic,Tringa melanoleuca,20,0.42105263157894735,0.4
+2026,All,Logistic,Tyrannus couchii,20,0.047619047619047616,0.05
+2026,All,Logistic,Tyrannus tyrannus,20,0.21052631578947367,0.2
+2026,All,Logistic,Tyrannus vociferans,20,0.0,0.0
+2026,All,Logistic,Tyto furcata,20,0.05,0.05
+2026,All,Logistic,Zenaida asiatica,20,0.07692307692307693,0.1
+2026,All,Training majority,Accipiter cooperii,20,0.0,0.0
+2026,All,Training majority,Aechmophorus clarkii,20,0.0,0.0
+2026,All,Training majority,Aeronautes saxatalis,20,0.0,0.0
+2026,All,Training majority,Aix sponsa,20,0.0,0.0
+2026,All,Training majority,Alectoris chukar,20,0.0,0.0
+2026,All,Training majority,Alopochen aegyptiaca,20,0.0,0.0
+2026,All,Training majority,Amazilia yucatanensis,20,0.004739336492890996,0.1
+2026,All,Training majority,Anas acuta,20,0.0,0.0
+2026,All,Training majority,Anas carolinensis,20,0.0,0.0
+2026,All,Training majority,Anas platyrhynchos,20,0.0,0.0
+2026,All,Training majority,Anser albifrons,20,0.0,0.0
+2026,All,Training majority,Anser caerulescens,20,0.0,0.0
+2026,All,Training majority,Antigone canadensis,20,0.0,0.0
+2026,All,Training majority,Antrostomus arizonae,20,0.0,0.0
+2026,All,Training majority,Antrostomus carolinensis,20,0.0,0.0
+2026,All,Training majority,Antrostomus ridgwayi,20,0.0024096385542168677,0.1
+2026,All,Training majority,Antrostomus vociferus,20,0.0,0.0
+2026,All,Training majority,Archilochus alexandri,20,0.0,0.0
+2026,All,Training majority,Ardea alba,20,0.0,0.0
+2026,All,Training majority,Ardea herodias,20,0.0,0.0
+2026,All,Training majority,Athene cunicularia,20,0.0,0.0
+2026,All,Training majority,Aythya collaris,20,0.0,0.0
+2026,All,Training majority,Basilinna leucotis,20,0.0,0.0
+2026,All,Training majority,Branta bernicla,20,0.0,0.0
+2026,All,Training majority,Branta canadensis,20,0.0,0.0
+2026,All,Training majority,Branta hutchinsii,20,0.0,0.0
+2026,All,Training majority,Bucephala albeola,14,0.0,0.0
+2026,All,Training majority,Buteo platypterus,20,0.0,0.0
+2026,All,Training majority,Buteogallus anthracinus,20,0.0,0.0
+2026,All,Training majority,Calidris alpina,20,0.0,0.0
+2026,All,Training majority,Calidris minutilla,20,0.0,0.0
+2026,All,Training majority,Callipepla californica,20,0.0,0.0
+2026,All,Training majority,Callipepla gambelii,20,0.0,0.0
+2026,All,Training majority,Callipepla squamata,20,0.0,0.0
+2026,All,Training majority,Calothorax lucifer,20,0.002403846153846154,0.05
+2026,All,Training majority,Calypte anna,20,0.0,0.0
+2026,All,Training majority,Calypte costae,20,0.0,0.0
+2026,All,Training majority,Chaetura pelagica,20,0.0,0.0
+2026,All,Training majority,Chaetura vauxi,20,0.0,0.0
+2026,All,Training majority,Charadrius vociferus,20,0.0,0.0
+2026,All,Training majority,Chloroceryle americana,20,0.0,0.0
+2026,All,Training majority,Chordeiles acutipennis,20,0.0,0.0
+2026,All,Training majority,Chordeiles minor,20,0.0,0.0
+2026,All,Training majority,Coccyzus americanus,20,0.0,0.0
+2026,All,Training majority,Colinus virginianus,20,0.0,0.0
+2026,All,Training majority,Columbina inca,20,0.0,0.0
+2026,All,Training majority,Columbina passerina,20,0.0,0.0
+2026,All,Training majority,Contopus virens,20,0.0,0.0
+2026,All,Training majority,Crotophaga sulcirostris,20,0.0,0.0
+2026,All,Training majority,Cygnus columbianus,20,0.0,0.0
+2026,All,Training majority,Cynanthus latirostris,20,0.002398081534772182,0.05
+2026,All,Training majority,Cyrtonyx montezumae,20,0.0,0.0
+2026,All,Training majority,Dendrocygna bicolor,20,0.0,0.0
+2026,All,Training majority,Elaenia chilensis,20,0.0,0.0
+2026,All,Training majority,Empidonax virescens,19,0.0,0.0
+2026,All,Training majority,Falco sparverius,20,0.0,0.0
+2026,All,Training majority,Fulica americana,20,0.0,0.0
+2026,All,Training majority,Gallinula galeata,20,0.0,0.0
+2026,All,Training majority,Geococcyx californianus,20,0.0,0.0
+2026,All,Training majority,Glaucidium brasilianum,20,0.0,0.0
+2026,All,Training majority,Heliomaster constantii,20,0.0,0.0
+2026,All,Training majority,Lanius ludovicianus,20,0.0,0.0
+2026,All,Training majority,Larus brachyrhynchus,20,0.0,0.0
+2026,All,Training majority,Larus smithsonianus,20,0.0,0.0
+2026,All,Training majority,Laterallus jamaicensis,20,0.0,0.0
+2026,All,Training majority,Mareca americana,20,0.0,0.0
+2026,All,Training majority,Mareca strepera,20,0.0,0.0
+2026,All,Training majority,Megaceryle alcyon,20,0.0,0.0
+2026,All,Training majority,Melanerpes formicivorus,20,0.0,0.0
+2026,All,Training majority,Melanitta perspicillata,20,0.0,0.0
+2026,All,Training majority,Meleagris gallopavo,20,0.0,0.0
+2026,All,Training majority,Myiarchus crinitus,20,0.0,0.0
+2026,All,Training majority,Myiarchus tuberculifer,20,0.0,0.0
+2026,All,Training majority,Myiopsitta monachus,20,0.0,0.0
+2026,All,Training majority,Numenius americanus,20,0.0,0.0
+2026,All,Training majority,Oreortyx pictus,20,0.0,0.0
+2026,All,Training majority,Oxyura jamaicensis,20,0.0,0.0
+2026,All,Training majority,Parabuteo unicinctus,19,0.0,0.0
+2026,All,Training majority,Patagioenas fasciata,20,0.0,0.0
+2026,All,Training majority,Phalaenoptilus nuttallii,19,0.0,0.0
+2026,All,Training majority,Phasianus colchicus,20,0.0,0.0
+2026,All,Training majority,Pitangus sulphuratus,20,0.0,0.0
+2026,All,Training majority,Psittacara holochlorus,20,0.0,0.0
+2026,All,Training majority,Rallus limicola,20,0.0,0.0
+2026,All,Training majority,Saucerottia beryllina,19,0.0,0.0
+2026,All,Training majority,Sayornis phoebe,20,0.0,0.0
+2026,All,Training majority,Selasphorus calliope,20,0.0,0.0
+2026,All,Training majority,Selasphorus platycercus,20,0.0,0.0
+2026,All,Training majority,Selasphorus rufus,20,0.0,0.0
+2026,All,Training majority,Selasphorus sasin,20,0.0,0.0
+2026,All,Training majority,Spatula clypeata,20,0.0,0.0
+2026,All,Training majority,Spatula cyanoptera,20,0.0,0.0
+2026,All,Training majority,Spatula discors,20,0.0,0.0
+2026,All,Training majority,Sterna forsteri,20,0.0,0.0
+2026,All,Training majority,Sternula antillarum,20,0.0,0.0
+2026,All,Training majority,Streptopelia decaocto,20,0.0,0.0
+2026,All,Training majority,Strix varia,20,0.0,0.0
+2026,All,Training majority,Struthio camelus,15,0.0,0.0
+2026,All,Training majority,Tachybaptus dominicus,20,0.0,0.0
+2026,All,Training majority,Tringa melanoleuca,20,0.0,0.0
+2026,All,Training majority,Tyrannus couchii,20,0.0,0.0
+2026,All,Training majority,Tyrannus tyrannus,20,0.0,0.0
+2026,All,Training majority,Tyrannus vociferans,20,0.0,0.0
+2026,All,Training majority,Tyto furcata,20,0.0,0.0
+2026,All,Training majority,Zenaida asiatica,20,0.0,0.0
+5612,2,AdaBoost,Accipiter cooperii,20,0.011904761904761904,0.05
+5612,2,AdaBoost,Aechmophorus clarkii,20,0.022727272727272728,0.05
+5612,2,AdaBoost,Aeronautes saxatalis,20,0.0,0.0
+5612,2,AdaBoost,Aix sponsa,20,0.014388489208633094,0.1
+5612,2,AdaBoost,Alectoris chukar,20,0.01694915254237288,0.05
+5612,2,AdaBoost,Alopochen aegyptiaca,20,0.010309278350515464,0.05
+5612,2,AdaBoost,Amazilia yucatanensis,20,0.0,0.0
+5612,2,AdaBoost,Anas acuta,20,0.02,0.05
+5612,2,AdaBoost,Anas carolinensis,20,0.0,0.0
+5612,2,AdaBoost,Anas platyrhynchos,20,0.02,0.05
+5612,2,AdaBoost,Anser albifrons,20,0.0,0.0
+5612,2,AdaBoost,Anser caerulescens,20,0.0,0.0
+5612,2,AdaBoost,Antigone canadensis,20,0.0,0.0
+5612,2,AdaBoost,Antrostomus arizonae,20,0.21052631578947367,0.2
+5612,2,AdaBoost,Antrostomus carolinensis,20,0.09090909090909091,0.05
+5612,2,AdaBoost,Antrostomus ridgwayi,20,0.6666666666666666,0.2
+5612,2,AdaBoost,Antrostomus vociferus,20,0.5,0.05
+5612,2,AdaBoost,Archilochus alexandri,20,0.0,0.0
+5612,2,AdaBoost,Ardea alba,20,0.019736842105263157,0.15
+5612,2,AdaBoost,Ardea herodias,20,0.16666666666666666,0.05
+5612,2,AdaBoost,Athene cunicularia,20,0.0,0.0
+5612,2,AdaBoost,Aythya collaris,20,0.06896551724137931,0.1
+5612,2,AdaBoost,Basilinna leucotis,20,0.1,0.05
+5612,2,AdaBoost,Branta bernicla,20,0.09090909090909091,0.05
+5612,2,AdaBoost,Branta canadensis,20,0.0,0.0
+5612,2,AdaBoost,Branta hutchinsii,20,0.25,0.15
+5612,2,AdaBoost,Bucephala albeola,14,0.07142857142857142,0.07142857142857142
+5612,2,AdaBoost,Buteo platypterus,20,0.0,0.0
+5612,2,AdaBoost,Buteogallus anthracinus,20,0.0,0.0
+5612,2,AdaBoost,Calidris alpina,20,0.0,0.0
+5612,2,AdaBoost,Calidris minutilla,20,0.0,0.0
+5612,2,AdaBoost,Callipepla californica,20,0.0,0.0
+5612,2,AdaBoost,Callipepla gambelii,20,0.0,0.0
+5612,2,AdaBoost,Callipepla squamata,20,0.0,0.0
+5612,2,AdaBoost,Calothorax lucifer,20,0.0,0.0
+5612,2,AdaBoost,Calypte anna,20,0.0,0.0
+5612,2,AdaBoost,Calypte costae,20,0.14285714285714285,0.05
+5612,2,AdaBoost,Chaetura pelagica,20,0.0625,0.05
+5612,2,AdaBoost,Chaetura vauxi,20,0.0,0.0
+5612,2,AdaBoost,Charadrius vociferus,20,0.0,0.0
+5612,2,AdaBoost,Chloroceryle americana,20,0.0,0.0
+5612,2,AdaBoost,Chordeiles acutipennis,20,0.0,0.0
+5612,2,AdaBoost,Chordeiles minor,20,0.06666666666666667,0.05
+5612,2,AdaBoost,Coccyzus americanus,20,0.0,0.0
+5612,2,AdaBoost,Colinus virginianus,20,0.0,0.0
+5612,2,AdaBoost,Columbina inca,20,0.0,0.0
+5612,2,AdaBoost,Columbina passerina,20,0.2,0.05
+5612,2,AdaBoost,Contopus virens,20,0.2,0.05
+5612,2,AdaBoost,Crotophaga sulcirostris,20,0.020833333333333332,0.05
+5612,2,AdaBoost,Cygnus columbianus,20,0.0,0.0
+5612,2,AdaBoost,Cynanthus latirostris,20,0.07317073170731707,0.15
+5612,2,AdaBoost,Cyrtonyx montezumae,20,0.0,0.0
+5612,2,AdaBoost,Dendrocygna bicolor,20,0.2,0.05
+5612,2,AdaBoost,Elaenia chilensis,20,0.0,0.0
+5612,2,AdaBoost,Empidonax virescens,19,0.0,0.0
+5612,2,AdaBoost,Falco sparverius,20,0.5,0.05
+5612,2,AdaBoost,Fulica americana,20,0.0,0.0
+5612,2,AdaBoost,Gallinula galeata,20,0.0,0.0
+5612,2,AdaBoost,Geococcyx californianus,20,0.0,0.0
+5612,2,AdaBoost,Glaucidium brasilianum,20,0.0,0.0
+5612,2,AdaBoost,Heliomaster constantii,20,0.1111111111111111,0.05
+5612,2,AdaBoost,Lanius ludovicianus,20,0.0,0.0
+5612,2,AdaBoost,Larus brachyrhynchus,20,0.05263157894736842,0.05
+5612,2,AdaBoost,Larus smithsonianus,20,0.0,0.0
+5612,2,AdaBoost,Laterallus jamaicensis,20,0.05263157894736842,0.05
+5612,2,AdaBoost,Mareca americana,20,0.16666666666666666,0.05
+5612,2,AdaBoost,Mareca strepera,20,0.0,0.0
+5612,2,AdaBoost,Megaceryle alcyon,20,0.03333333333333333,0.05
+5612,2,AdaBoost,Melanerpes formicivorus,20,0.0,0.0
+5612,2,AdaBoost,Melanitta perspicillata,20,0.12,0.15
+5612,2,AdaBoost,Meleagris gallopavo,20,0.07317073170731707,0.15
+5612,2,AdaBoost,Myiarchus crinitus,20,0.0,0.0
+5612,2,AdaBoost,Myiarchus tuberculifer,20,0.0,0.0
+5612,2,AdaBoost,Myiopsitta monachus,20,0.0,0.0
+5612,2,AdaBoost,Numenius americanus,20,0.2,0.05
+5612,2,AdaBoost,Oreortyx pictus,20,0.03773584905660377,0.1
+5612,2,AdaBoost,Oxyura jamaicensis,20,0.0,0.0
+5612,2,AdaBoost,Parabuteo unicinctus,19,0.0,0.0
+5612,2,AdaBoost,Patagioenas fasciata,20,0.0,0.0
+5612,2,AdaBoost,Phalaenoptilus nuttallii,19,0.0,0.0
+5612,2,AdaBoost,Phasianus colchicus,20,0.0,0.0
+5612,2,AdaBoost,Pitangus sulphuratus,20,0.0,0.0
+5612,2,AdaBoost,Psittacara holochlorus,20,0.0,0.0
+5612,2,AdaBoost,Rallus limicola,20,0.04,0.1
+5612,2,AdaBoost,Saucerottia beryllina,19,0.0,0.0
+5612,2,AdaBoost,Sayornis phoebe,20,0.0,0.0
+5612,2,AdaBoost,Selasphorus calliope,20,0.1111111111111111,0.05
+5612,2,AdaBoost,Selasphorus platycercus,20,0.0,0.0
+5612,2,AdaBoost,Selasphorus rufus,20,0.1,0.05
+5612,2,AdaBoost,Selasphorus sasin,20,0.0,0.0
+5612,2,AdaBoost,Spatula clypeata,20,0.04,0.05
+5612,2,AdaBoost,Spatula cyanoptera,20,0.0,0.0
+5612,2,AdaBoost,Spatula discors,20,0.022727272727272728,0.05
+5612,2,AdaBoost,Sterna forsteri,20,0.0,0.0
+5612,2,AdaBoost,Sternula antillarum,20,0.0,0.0
+5612,2,AdaBoost,Streptopelia decaocto,20,0.0,0.0
+5612,2,AdaBoost,Strix varia,20,0.25,0.05
+5612,2,AdaBoost,Struthio camelus,15,0.0,0.0
+5612,2,AdaBoost,Tachybaptus dominicus,20,0.0,0.0
+5612,2,AdaBoost,Tringa melanoleuca,20,0.07692307692307693,0.05
+5612,2,AdaBoost,Tyrannus couchii,20,0.0,0.0
+5612,2,AdaBoost,Tyrannus tyrannus,20,0.0,0.0
+5612,2,AdaBoost,Tyrannus vociferans,20,0.0,0.0
+5612,2,AdaBoost,Tyto furcata,20,0.0,0.0
+5612,2,AdaBoost,Zenaida asiatica,20,0.0,0.0
+5612,2,Logistic,Accipiter cooperii,20,0.0,0.0
+5612,2,Logistic,Aechmophorus clarkii,20,0.034482758620689655,0.05
+5612,2,Logistic,Aeronautes saxatalis,20,0.05,0.1
+5612,2,Logistic,Aix sponsa,20,0.0,0.0
+5612,2,Logistic,Alectoris chukar,20,0.0625,0.05
+5612,2,Logistic,Alopochen aegyptiaca,20,0.16666666666666666,0.1
+5612,2,Logistic,Amazilia yucatanensis,20,0.08333333333333333,0.05
+5612,2,Logistic,Anas acuta,20,0.0,0.0
+5612,2,Logistic,Anas carolinensis,20,0.06896551724137931,0.1
+5612,2,Logistic,Anas platyrhynchos,20,0.09090909090909091,0.1
+5612,2,Logistic,Anser albifrons,20,0.08695652173913043,0.1
+5612,2,Logistic,Anser caerulescens,20,0.0,0.0
+5612,2,Logistic,Antigone canadensis,20,0.1111111111111111,0.15
+5612,2,Logistic,Antrostomus arizonae,20,0.6428571428571429,0.45
+5612,2,Logistic,Antrostomus carolinensis,20,0.6666666666666666,0.3
+5612,2,Logistic,Antrostomus ridgwayi,20,0.75,0.15
+5612,2,Logistic,Antrostomus vociferus,20,0.6363636363636364,0.35
+5612,2,Logistic,Archilochus alexandri,20,0.07692307692307693,0.1
+5612,2,Logistic,Ardea alba,20,0.0,0.0
+5612,2,Logistic,Ardea herodias,20,0.21428571428571427,0.15
+5612,2,Logistic,Athene cunicularia,20,0.0,0.0
+5612,2,Logistic,Aythya collaris,20,0.08695652173913043,0.2
+5612,2,Logistic,Basilinna leucotis,20,0.1875,0.15
+5612,2,Logistic,Branta bernicla,20,0.1282051282051282,0.25
+5612,2,Logistic,Branta canadensis,20,0.16,0.2
+5612,2,Logistic,Branta hutchinsii,20,0.25,0.2
+5612,2,Logistic,Bucephala albeola,14,0.05357142857142857,0.21428571428571427
+5612,2,Logistic,Buteo platypterus,20,0.17647058823529413,0.15
+5612,2,Logistic,Buteogallus anthracinus,20,0.0,0.0
+5612,2,Logistic,Calidris alpina,20,0.05263157894736842,0.05
+5612,2,Logistic,Calidris minutilla,20,0.0,0.0
+5612,2,Logistic,Callipepla californica,20,0.037037037037037035,0.05
+5612,2,Logistic,Callipepla gambelii,20,0.06666666666666667,0.05
+5612,2,Logistic,Callipepla squamata,20,0.07692307692307693,0.1
+5612,2,Logistic,Calothorax lucifer,20,0.041666666666666664,0.05
+5612,2,Logistic,Calypte anna,20,0.09090909090909091,0.1
+5612,2,Logistic,Calypte costae,20,0.42857142857142855,0.15
+5612,2,Logistic,Chaetura pelagica,20,0.1111111111111111,0.1
+5612,2,Logistic,Chaetura vauxi,20,0.21428571428571427,0.15
+5612,2,Logistic,Charadrius vociferus,20,0.0,0.0
+5612,2,Logistic,Chloroceryle americana,20,0.1111111111111111,0.1
+5612,2,Logistic,Chordeiles acutipennis,20,0.06896551724137931,0.1
+5612,2,Logistic,Chordeiles minor,20,0.05555555555555555,0.05
+5612,2,Logistic,Coccyzus americanus,20,0.07407407407407407,0.1
+5612,2,Logistic,Colinus virginianus,20,0.0,0.0
+5612,2,Logistic,Columbina inca,20,0.058823529411764705,0.05
+5612,2,Logistic,Columbina passerina,20,0.07692307692307693,0.1
+5612,2,Logistic,Contopus virens,20,0.07692307692307693,0.05
+5612,2,Logistic,Crotophaga sulcirostris,20,0.058823529411764705,0.1
+5612,2,Logistic,Cygnus columbianus,20,0.045454545454545456,0.05
+5612,2,Logistic,Cynanthus latirostris,20,0.041666666666666664,0.05
+5612,2,Logistic,Cyrtonyx montezumae,20,0.15,0.15
+5612,2,Logistic,Dendrocygna bicolor,20,0.0,0.0
+5612,2,Logistic,Elaenia chilensis,20,0.043478260869565216,0.05
+5612,2,Logistic,Empidonax virescens,19,0.034482758620689655,0.05263157894736842
+5612,2,Logistic,Falco sparverius,20,0.06666666666666667,0.05
+5612,2,Logistic,Fulica americana,20,0.0,0.0
+5612,2,Logistic,Gallinula galeata,20,0.07142857142857142,0.05
+5612,2,Logistic,Geococcyx californianus,20,0.0,0.0
+5612,2,Logistic,Glaucidium brasilianum,20,0.5,0.1
+5612,2,Logistic,Heliomaster constantii,20,0.043478260869565216,0.05
+5612,2,Logistic,Lanius ludovicianus,20,0.0,0.0
+5612,2,Logistic,Larus brachyrhynchus,20,0.15789473684210525,0.15
+5612,2,Logistic,Larus smithsonianus,20,0.18181818181818182,0.2
+5612,2,Logistic,Laterallus jamaicensis,20,0.1875,0.15
+5612,2,Logistic,Mareca americana,20,0.0,0.0
+5612,2,Logistic,Mareca strepera,20,0.025,0.05
+5612,2,Logistic,Megaceryle alcyon,20,0.3076923076923077,0.2
+5612,2,Logistic,Melanerpes formicivorus,20,0.11764705882352941,0.1
+5612,2,Logistic,Melanitta perspicillata,20,0.038461538461538464,0.05
+5612,2,Logistic,Meleagris gallopavo,20,0.0,0.0
+5612,2,Logistic,Myiarchus crinitus,20,0.21428571428571427,0.15
+5612,2,Logistic,Myiarchus tuberculifer,20,0.04,0.05
+5612,2,Logistic,Myiopsitta monachus,20,0.09523809523809523,0.1
+5612,2,Logistic,Numenius americanus,20,0.14285714285714285,0.15
+5612,2,Logistic,Oreortyx pictus,20,0.06666666666666667,0.1
+5612,2,Logistic,Oxyura jamaicensis,20,0.0,0.0
+5612,2,Logistic,Parabuteo unicinctus,19,0.0,0.0
+5612,2,Logistic,Patagioenas fasciata,20,0.0,0.0
+5612,2,Logistic,Phalaenoptilus nuttallii,19,0.23076923076923078,0.15789473684210525
+5612,2,Logistic,Phasianus colchicus,20,0.06666666666666667,0.05
+5612,2,Logistic,Pitangus sulphuratus,20,0.14285714285714285,0.1
+5612,2,Logistic,Psittacara holochlorus,20,0.1111111111111111,0.05
+5612,2,Logistic,Rallus limicola,20,0.0,0.0
+5612,2,Logistic,Saucerottia beryllina,19,0.0,0.0
+5612,2,Logistic,Sayornis phoebe,20,0.15789473684210525,0.15
+5612,2,Logistic,Selasphorus calliope,20,0.0,0.0
+5612,2,Logistic,Selasphorus platycercus,20,0.18181818181818182,0.1
+5612,2,Logistic,Selasphorus rufus,20,0.029411764705882353,0.05
+5612,2,Logistic,Selasphorus sasin,20,0.07142857142857142,0.05
+5612,2,Logistic,Spatula clypeata,20,0.037037037037037035,0.05
+5612,2,Logistic,Spatula cyanoptera,20,0.0,0.0
+5612,2,Logistic,Spatula discors,20,0.0,0.0
+5612,2,Logistic,Sterna forsteri,20,0.0,0.0
+5612,2,Logistic,Sternula antillarum,20,0.06451612903225806,0.1
+5612,2,Logistic,Streptopelia decaocto,20,0.05,0.05
+5612,2,Logistic,Strix varia,20,0.07692307692307693,0.05
+5612,2,Logistic,Struthio camelus,15,0.0,0.0
+5612,2,Logistic,Tachybaptus dominicus,20,0.04,0.05
+5612,2,Logistic,Tringa melanoleuca,20,0.07142857142857142,0.05
+5612,2,Logistic,Tyrannus couchii,20,0.0,0.0
+5612,2,Logistic,Tyrannus tyrannus,20,0.0,0.0
+5612,2,Logistic,Tyrannus vociferans,20,0.0,0.0
+5612,2,Logistic,Tyto furcata,20,0.1,0.1
+5612,2,Logistic,Zenaida asiatica,20,0.0,0.0
+5612,2,Training majority,Accipiter cooperii,20,0.009592326139088728,1.0
+5612,2,Training majority,Aechmophorus clarkii,20,0.0,0.0
+5612,2,Training majority,Aeronautes saxatalis,20,0.0,0.0
+5612,2,Training majority,Aix sponsa,20,0.0,0.0
+5612,2,Training majority,Alectoris chukar,20,0.0,0.0
+5612,2,Training majority,Alopochen aegyptiaca,20,0.0,0.0
+5612,2,Training majority,Amazilia yucatanensis,20,0.0,0.0
+5612,2,Training majority,Anas acuta,20,0.0,0.0
+5612,2,Training majority,Anas carolinensis,20,0.0,0.0
+5612,2,Training majority,Anas platyrhynchos,20,0.0,0.0
+5612,2,Training majority,Anser albifrons,20,0.0,0.0
+5612,2,Training majority,Anser caerulescens,20,0.0,0.0
+5612,2,Training majority,Antigone canadensis,20,0.0,0.0
+5612,2,Training majority,Antrostomus arizonae,20,0.0,0.0
+5612,2,Training majority,Antrostomus carolinensis,20,0.0,0.0
+5612,2,Training majority,Antrostomus ridgwayi,20,0.0,0.0
+5612,2,Training majority,Antrostomus vociferus,20,0.0,0.0
+5612,2,Training majority,Archilochus alexandri,20,0.0,0.0
+5612,2,Training majority,Ardea alba,20,0.0,0.0
+5612,2,Training majority,Ardea herodias,20,0.0,0.0
+5612,2,Training majority,Athene cunicularia,20,0.0,0.0
+5612,2,Training majority,Aythya collaris,20,0.0,0.0
+5612,2,Training majority,Basilinna leucotis,20,0.0,0.0
+5612,2,Training majority,Branta bernicla,20,0.0,0.0
+5612,2,Training majority,Branta canadensis,20,0.0,0.0
+5612,2,Training majority,Branta hutchinsii,20,0.0,0.0
+5612,2,Training majority,Bucephala albeola,14,0.0,0.0
+5612,2,Training majority,Buteo platypterus,20,0.0,0.0
+5612,2,Training majority,Buteogallus anthracinus,20,0.0,0.0
+5612,2,Training majority,Calidris alpina,20,0.0,0.0
+5612,2,Training majority,Calidris minutilla,20,0.0,0.0
+5612,2,Training majority,Callipepla californica,20,0.0,0.0
+5612,2,Training majority,Callipepla gambelii,20,0.0,0.0
+5612,2,Training majority,Callipepla squamata,20,0.0,0.0
+5612,2,Training majority,Calothorax lucifer,20,0.0,0.0
+5612,2,Training majority,Calypte anna,20,0.0,0.0
+5612,2,Training majority,Calypte costae,20,0.0,0.0
+5612,2,Training majority,Chaetura pelagica,20,0.0,0.0
+5612,2,Training majority,Chaetura vauxi,20,0.0,0.0
+5612,2,Training majority,Charadrius vociferus,20,0.0,0.0
+5612,2,Training majority,Chloroceryle americana,20,0.0,0.0
+5612,2,Training majority,Chordeiles acutipennis,20,0.0,0.0
+5612,2,Training majority,Chordeiles minor,20,0.0,0.0
+5612,2,Training majority,Coccyzus americanus,20,0.0,0.0
+5612,2,Training majority,Colinus virginianus,20,0.0,0.0
+5612,2,Training majority,Columbina inca,20,0.0,0.0
+5612,2,Training majority,Columbina passerina,20,0.0,0.0
+5612,2,Training majority,Contopus virens,20,0.0,0.0
+5612,2,Training majority,Crotophaga sulcirostris,20,0.0,0.0
+5612,2,Training majority,Cygnus columbianus,20,0.0,0.0
+5612,2,Training majority,Cynanthus latirostris,20,0.0,0.0
+5612,2,Training majority,Cyrtonyx montezumae,20,0.0,0.0
+5612,2,Training majority,Dendrocygna bicolor,20,0.0,0.0
+5612,2,Training majority,Elaenia chilensis,20,0.0,0.0
+5612,2,Training majority,Empidonax virescens,19,0.0,0.0
+5612,2,Training majority,Falco sparverius,20,0.0,0.0
+5612,2,Training majority,Fulica americana,20,0.0,0.0
+5612,2,Training majority,Gallinula galeata,20,0.0,0.0
+5612,2,Training majority,Geococcyx californianus,20,0.0,0.0
+5612,2,Training majority,Glaucidium brasilianum,20,0.0,0.0
+5612,2,Training majority,Heliomaster constantii,20,0.0,0.0
+5612,2,Training majority,Lanius ludovicianus,20,0.0,0.0
+5612,2,Training majority,Larus brachyrhynchus,20,0.0,0.0
+5612,2,Training majority,Larus smithsonianus,20,0.0,0.0
+5612,2,Training majority,Laterallus jamaicensis,20,0.0,0.0
+5612,2,Training majority,Mareca americana,20,0.0,0.0
+5612,2,Training majority,Mareca strepera,20,0.0,0.0
+5612,2,Training majority,Megaceryle alcyon,20,0.0,0.0
+5612,2,Training majority,Melanerpes formicivorus,20,0.0,0.0
+5612,2,Training majority,Melanitta perspicillata,20,0.0,0.0
+5612,2,Training majority,Meleagris gallopavo,20,0.0,0.0
+5612,2,Training majority,Myiarchus crinitus,20,0.0,0.0
+5612,2,Training majority,Myiarchus tuberculifer,20,0.0,0.0
+5612,2,Training majority,Myiopsitta monachus,20,0.0,0.0
+5612,2,Training majority,Numenius americanus,20,0.0,0.0
+5612,2,Training majority,Oreortyx pictus,20,0.0,0.0
+5612,2,Training majority,Oxyura jamaicensis,20,0.0,0.0
+5612,2,Training majority,Parabuteo unicinctus,19,0.0,0.0
+5612,2,Training majority,Patagioenas fasciata,20,0.0,0.0
+5612,2,Training majority,Phalaenoptilus nuttallii,19,0.0,0.0
+5612,2,Training majority,Phasianus colchicus,20,0.0,0.0
+5612,2,Training majority,Pitangus sulphuratus,20,0.0,0.0
+5612,2,Training majority,Psittacara holochlorus,20,0.0,0.0
+5612,2,Training majority,Rallus limicola,20,0.0,0.0
+5612,2,Training majority,Saucerottia beryllina,19,0.0,0.0
+5612,2,Training majority,Sayornis phoebe,20,0.0,0.0
+5612,2,Training majority,Selasphorus calliope,20,0.0,0.0
+5612,2,Training majority,Selasphorus platycercus,20,0.0,0.0
+5612,2,Training majority,Selasphorus rufus,20,0.0,0.0
+5612,2,Training majority,Selasphorus sasin,20,0.0,0.0
+5612,2,Training majority,Spatula clypeata,20,0.0,0.0
+5612,2,Training majority,Spatula cyanoptera,20,0.0,0.0
+5612,2,Training majority,Spatula discors,20,0.0,0.0
+5612,2,Training majority,Sterna forsteri,20,0.0,0.0
+5612,2,Training majority,Sternula antillarum,20,0.0,0.0
+5612,2,Training majority,Streptopelia decaocto,20,0.0,0.0
+5612,2,Training majority,Strix varia,20,0.0,0.0
+5612,2,Training majority,Struthio camelus,15,0.0,0.0
+5612,2,Training majority,Tachybaptus dominicus,20,0.0,0.0
+5612,2,Training majority,Tringa melanoleuca,20,0.0,0.0
+5612,2,Training majority,Tyrannus couchii,20,0.0,0.0
+5612,2,Training majority,Tyrannus tyrannus,20,0.0,0.0
+5612,2,Training majority,Tyrannus vociferans,20,0.0,0.0
+5612,2,Training majority,Tyto furcata,20,0.0,0.0
+5612,2,Training majority,Zenaida asiatica,20,0.0,0.0
+5612,5,AdaBoost,Accipiter cooperii,20,0.0,0.0
+5612,5,AdaBoost,Aechmophorus clarkii,20,0.034482758620689655,0.05
+5612,5,AdaBoost,Aeronautes saxatalis,20,0.0,0.0
+5612,5,AdaBoost,Aix sponsa,20,0.0,0.0
+5612,5,AdaBoost,Alectoris chukar,20,0.07142857142857142,0.05
+5612,5,AdaBoost,Alopochen aegyptiaca,20,0.0,0.0
+5612,5,AdaBoost,Amazilia yucatanensis,20,0.0,0.0
+5612,5,AdaBoost,Anas acuta,20,0.011235955056179775,0.05
+5612,5,AdaBoost,Anas carolinensis,20,0.020833333333333332,0.05
+5612,5,AdaBoost,Anas platyrhynchos,20,0.125,0.05
+5612,5,AdaBoost,Anser albifrons,20,0.0,0.0
+5612,5,AdaBoost,Anser caerulescens,20,0.125,0.1
+5612,5,AdaBoost,Antigone canadensis,20,0.06666666666666667,0.1
+5612,5,AdaBoost,Antrostomus arizonae,20,1.0,0.05
+5612,5,AdaBoost,Antrostomus carolinensis,20,0.0,0.0
+5612,5,AdaBoost,Antrostomus ridgwayi,20,0.375,0.15
+5612,5,AdaBoost,Antrostomus vociferus,20,0.5,0.15
+5612,5,AdaBoost,Archilochus alexandri,20,0.0,0.0
+5612,5,AdaBoost,Ardea alba,20,0.0,0.0
+5612,5,AdaBoost,Ardea herodias,20,0.07692307692307693,0.05
+5612,5,AdaBoost,Athene cunicularia,20,0.0,0.0
+5612,5,AdaBoost,Aythya collaris,20,0.025,0.05
+5612,5,AdaBoost,Basilinna leucotis,20,0.0,0.0
+5612,5,AdaBoost,Branta bernicla,20,0.13043478260869565,0.15
+5612,5,AdaBoost,Branta canadensis,20,0.26666666666666666,0.2
+5612,5,AdaBoost,Branta hutchinsii,20,0.07692307692307693,0.05
+5612,5,AdaBoost,Bucephala albeola,14,0.0,0.0
+5612,5,AdaBoost,Buteo platypterus,20,0.3333333333333333,0.05
+5612,5,AdaBoost,Buteogallus anthracinus,20,0.0,0.0
+5612,5,AdaBoost,Calidris alpina,20,0.0,0.0
+5612,5,AdaBoost,Calidris minutilla,20,0.0,0.0
+5612,5,AdaBoost,Callipepla californica,20,0.0,0.0
+5612,5,AdaBoost,Callipepla gambelii,20,0.0,0.0
+5612,5,AdaBoost,Callipepla squamata,20,0.12903225806451613,0.2
+5612,5,AdaBoost,Calothorax lucifer,20,0.06666666666666667,0.05
+5612,5,AdaBoost,Calypte anna,20,0.13636363636363635,0.15
+5612,5,AdaBoost,Calypte costae,20,0.0,0.0
+5612,5,AdaBoost,Chaetura pelagica,20,0.06896551724137931,0.1
+5612,5,AdaBoost,Chaetura vauxi,20,0.0,0.0
+5612,5,AdaBoost,Charadrius vociferus,20,0.2,0.05
+5612,5,AdaBoost,Chloroceryle americana,20,0.0,0.0
+5612,5,AdaBoost,Chordeiles acutipennis,20,0.0,0.0
+5612,5,AdaBoost,Chordeiles minor,20,0.0,0.0
+5612,5,AdaBoost,Coccyzus americanus,20,0.0,0.0
+5612,5,AdaBoost,Colinus virginianus,20,0.0,0.0
+5612,5,AdaBoost,Columbina inca,20,0.0,0.0
+5612,5,AdaBoost,Columbina passerina,20,0.16666666666666666,0.05
+5612,5,AdaBoost,Contopus virens,20,0.034482758620689655,0.05
+5612,5,AdaBoost,Crotophaga sulcirostris,20,0.0,0.0
+5612,5,AdaBoost,Cygnus columbianus,20,0.030303030303030304,0.05
+5612,5,AdaBoost,Cynanthus latirostris,20,0.07547169811320754,0.2
+5612,5,AdaBoost,Cyrtonyx montezumae,20,0.125,0.05
+5612,5,AdaBoost,Dendrocygna bicolor,20,0.0,0.0
+5612,5,AdaBoost,Elaenia chilensis,20,0.16666666666666666,0.05
+5612,5,AdaBoost,Empidonax virescens,19,0.0,0.0
+5612,5,AdaBoost,Falco sparverius,20,0.14285714285714285,0.15
+5612,5,AdaBoost,Fulica americana,20,0.0,0.0
+5612,5,AdaBoost,Gallinula galeata,20,0.0,0.0
+5612,5,AdaBoost,Geococcyx californianus,20,0.0,0.0
+5612,5,AdaBoost,Glaucidium brasilianum,20,0.6666666666666666,0.1
+5612,5,AdaBoost,Heliomaster constantii,20,0.0,0.0
+5612,5,AdaBoost,Lanius ludovicianus,20,0.0,0.0
+5612,5,AdaBoost,Larus brachyrhynchus,20,0.14285714285714285,0.1
+5612,5,AdaBoost,Larus smithsonianus,20,0.3333333333333333,0.05
+5612,5,AdaBoost,Laterallus jamaicensis,20,0.0,0.0
+5612,5,AdaBoost,Mareca americana,20,0.0,0.0
+5612,5,AdaBoost,Mareca strepera,20,0.07692307692307693,0.05
+5612,5,AdaBoost,Megaceryle alcyon,20,0.03225806451612903,0.05
+5612,5,AdaBoost,Melanerpes formicivorus,20,0.0,0.0
+5612,5,AdaBoost,Melanitta perspicillata,20,0.08888888888888889,0.2
+5612,5,AdaBoost,Meleagris gallopavo,20,0.058823529411764705,0.1
+5612,5,AdaBoost,Myiarchus crinitus,20,0.0,0.0
+5612,5,AdaBoost,Myiarchus tuberculifer,20,0.0,0.0
+5612,5,AdaBoost,Myiopsitta monachus,20,0.08,0.1
+5612,5,AdaBoost,Numenius americanus,20,0.15789473684210525,0.15
+5612,5,AdaBoost,Oreortyx pictus,20,0.11764705882352941,0.1
+5612,5,AdaBoost,Oxyura jamaicensis,20,0.0136986301369863,0.05
+5612,5,AdaBoost,Parabuteo unicinctus,19,0.0,0.0
+5612,5,AdaBoost,Patagioenas fasciata,20,0.029411764705882353,0.05
+5612,5,AdaBoost,Phalaenoptilus nuttallii,19,0.08333333333333333,0.05263157894736842
+5612,5,AdaBoost,Phasianus colchicus,20,0.0,0.0
+5612,5,AdaBoost,Pitangus sulphuratus,20,0.0,0.0
+5612,5,AdaBoost,Psittacara holochlorus,20,0.2,0.05
+5612,5,AdaBoost,Rallus limicola,20,0.03076923076923077,0.1
+5612,5,AdaBoost,Saucerottia beryllina,19,0.0,0.0
+5612,5,AdaBoost,Sayornis phoebe,20,0.0,0.0
+5612,5,AdaBoost,Selasphorus calliope,20,0.043478260869565216,0.1
+5612,5,AdaBoost,Selasphorus platycercus,20,0.0,0.0
+5612,5,AdaBoost,Selasphorus rufus,20,0.07692307692307693,0.05
+5612,5,AdaBoost,Selasphorus sasin,20,0.0,0.0
+5612,5,AdaBoost,Spatula clypeata,20,0.0,0.0
+5612,5,AdaBoost,Spatula cyanoptera,20,0.0,0.0
+5612,5,AdaBoost,Spatula discors,20,0.0,0.0
+5612,5,AdaBoost,Sterna forsteri,20,0.09090909090909091,0.1
+5612,5,AdaBoost,Sternula antillarum,20,0.05747126436781609,0.25
+5612,5,AdaBoost,Streptopelia decaocto,20,0.0,0.0
+5612,5,AdaBoost,Strix varia,20,0.0,0.0
+5612,5,AdaBoost,Struthio camelus,15,0.0625,0.06666666666666667
+5612,5,AdaBoost,Tachybaptus dominicus,20,0.0,0.0
+5612,5,AdaBoost,Tringa melanoleuca,20,0.125,0.05
+5612,5,AdaBoost,Tyrannus couchii,20,0.0,0.0
+5612,5,AdaBoost,Tyrannus tyrannus,20,0.3333333333333333,0.1
+5612,5,AdaBoost,Tyrannus vociferans,20,0.0,0.0
+5612,5,AdaBoost,Tyto furcata,20,0.0,0.0
+5612,5,AdaBoost,Zenaida asiatica,20,0.043478260869565216,0.05
+5612,5,Logistic,Accipiter cooperii,20,0.0,0.0
+5612,5,Logistic,Aechmophorus clarkii,20,0.14285714285714285,0.1
+5612,5,Logistic,Aeronautes saxatalis,20,0.16666666666666666,0.25
+5612,5,Logistic,Aix sponsa,20,0.03571428571428571,0.05
+5612,5,Logistic,Alectoris chukar,20,0.08695652173913043,0.1
+5612,5,Logistic,Alopochen aegyptiaca,20,0.13043478260869565,0.15
+5612,5,Logistic,Amazilia yucatanensis,20,0.0,0.0
+5612,5,Logistic,Anas acuta,20,0.1,0.1
+5612,5,Logistic,Anas carolinensis,20,0.05555555555555555,0.05
+5612,5,Logistic,Anas platyrhynchos,20,0.125,0.2
+5612,5,Logistic,Anser albifrons,20,0.08333333333333333,0.05
+5612,5,Logistic,Anser caerulescens,20,0.16666666666666666,0.1
+5612,5,Logistic,Antigone canadensis,20,0.1111111111111111,0.15
+5612,5,Logistic,Antrostomus arizonae,20,0.5,0.3
+5612,5,Logistic,Antrostomus carolinensis,20,0.5,0.4
+5612,5,Logistic,Antrostomus ridgwayi,20,0.7,0.35
+5612,5,Logistic,Antrostomus vociferus,20,0.6,0.6
+5612,5,Logistic,Archilochus alexandri,20,0.0625,0.05
+5612,5,Logistic,Ardea alba,20,0.05263157894736842,0.05
+5612,5,Logistic,Ardea herodias,20,0.35294117647058826,0.3
+5612,5,Logistic,Athene cunicularia,20,0.08,0.1
+5612,5,Logistic,Aythya collaris,20,0.0,0.0
+5612,5,Logistic,Basilinna leucotis,20,0.08695652173913043,0.1
+5612,5,Logistic,Branta bernicla,20,0.1,0.15
+5612,5,Logistic,Branta canadensis,20,0.36363636363636365,0.4
+5612,5,Logistic,Branta hutchinsii,20,0.25,0.25
+5612,5,Logistic,Bucephala albeola,14,0.0,0.0
+5612,5,Logistic,Buteo platypterus,20,0.4117647058823529,0.35
+5612,5,Logistic,Buteogallus anthracinus,20,0.16666666666666666,0.15
+5612,5,Logistic,Calidris alpina,20,0.045454545454545456,0.05
+5612,5,Logistic,Calidris minutilla,20,0.0,0.0
+5612,5,Logistic,Callipepla californica,20,0.06060606060606061,0.1
+5612,5,Logistic,Callipepla gambelii,20,0.0,0.0
+5612,5,Logistic,Callipepla squamata,20,0.08333333333333333,0.05
+5612,5,Logistic,Calothorax lucifer,20,0.05555555555555555,0.05
+5612,5,Logistic,Calypte anna,20,0.23809523809523808,0.25
+5612,5,Logistic,Calypte costae,20,0.15789473684210525,0.15
+5612,5,Logistic,Chaetura pelagica,20,0.17647058823529413,0.15
+5612,5,Logistic,Chaetura vauxi,20,0.05,0.05
+5612,5,Logistic,Charadrius vociferus,20,0.4666666666666667,0.35
+5612,5,Logistic,Chloroceryle americana,20,0.08333333333333333,0.05
+5612,5,Logistic,Chordeiles acutipennis,20,0.06451612903225806,0.1
+5612,5,Logistic,Chordeiles minor,20,0.2222222222222222,0.1
+5612,5,Logistic,Coccyzus americanus,20,0.05263157894736842,0.05
+5612,5,Logistic,Colinus virginianus,20,0.08695652173913043,0.1
+5612,5,Logistic,Columbina inca,20,0.13043478260869565,0.15
+5612,5,Logistic,Columbina passerina,20,0.3333333333333333,0.25
+5612,5,Logistic,Contopus virens,20,0.06666666666666667,0.05
+5612,5,Logistic,Crotophaga sulcirostris,20,0.0,0.0
+5612,5,Logistic,Cygnus columbianus,20,0.26666666666666666,0.2
+5612,5,Logistic,Cynanthus latirostris,20,0.12121212121212122,0.2
+5612,5,Logistic,Cyrtonyx montezumae,20,0.3076923076923077,0.2
+5612,5,Logistic,Dendrocygna bicolor,20,0.09090909090909091,0.1
+5612,5,Logistic,Elaenia chilensis,20,0.04,0.05
+5612,5,Logistic,Empidonax virescens,19,0.11764705882352941,0.10526315789473684
+5612,5,Logistic,Falco sparverius,20,0.38461538461538464,0.25
+5612,5,Logistic,Fulica americana,20,0.0,0.0
+5612,5,Logistic,Gallinula galeata,20,0.10526315789473684,0.1
+5612,5,Logistic,Geococcyx californianus,20,0.06451612903225806,0.1
+5612,5,Logistic,Glaucidium brasilianum,20,0.2222222222222222,0.1
+5612,5,Logistic,Heliomaster constantii,20,0.047619047619047616,0.05
+5612,5,Logistic,Lanius ludovicianus,20,0.0,0.0
+5612,5,Logistic,Larus brachyrhynchus,20,0.125,0.15
+5612,5,Logistic,Larus smithsonianus,20,0.21428571428571427,0.15
+5612,5,Logistic,Laterallus jamaicensis,20,0.14285714285714285,0.1
+5612,5,Logistic,Mareca americana,20,0.0,0.0
+5612,5,Logistic,Mareca strepera,20,0.03333333333333333,0.05
+5612,5,Logistic,Megaceryle alcyon,20,0.1875,0.15
+5612,5,Logistic,Melanerpes formicivorus,20,0.16,0.2
+5612,5,Logistic,Melanitta perspicillata,20,0.21428571428571427,0.15
+5612,5,Logistic,Meleagris gallopavo,20,0.0,0.0
+5612,5,Logistic,Myiarchus crinitus,20,0.047619047619047616,0.05
+5612,5,Logistic,Myiarchus tuberculifer,20,0.11764705882352941,0.1
+5612,5,Logistic,Myiopsitta monachus,20,0.21428571428571427,0.15
+5612,5,Logistic,Numenius americanus,20,0.29411764705882354,0.25
+5612,5,Logistic,Oreortyx pictus,20,0.16,0.2
+5612,5,Logistic,Oxyura jamaicensis,20,0.04,0.05
+5612,5,Logistic,Parabuteo unicinctus,19,0.0,0.0
+5612,5,Logistic,Patagioenas fasciata,20,0.10526315789473684,0.1
+5612,5,Logistic,Phalaenoptilus nuttallii,19,0.42857142857142855,0.3157894736842105
+5612,5,Logistic,Phasianus colchicus,20,0.21052631578947367,0.2
+5612,5,Logistic,Pitangus sulphuratus,20,0.21739130434782608,0.25
+5612,5,Logistic,Psittacara holochlorus,20,0.3157894736842105,0.3
+5612,5,Logistic,Rallus limicola,20,0.05,0.05
+5612,5,Logistic,Saucerottia beryllina,19,0.0,0.0
+5612,5,Logistic,Sayornis phoebe,20,0.125,0.2
+5612,5,Logistic,Selasphorus calliope,20,0.08333333333333333,0.1
+5612,5,Logistic,Selasphorus platycercus,20,0.38461538461538464,0.25
+5612,5,Logistic,Selasphorus rufus,20,0.058823529411764705,0.05
+5612,5,Logistic,Selasphorus sasin,20,0.125,0.1
+5612,5,Logistic,Spatula clypeata,20,0.037037037037037035,0.05
+5612,5,Logistic,Spatula cyanoptera,20,0.05263157894736842,0.05
+5612,5,Logistic,Spatula discors,20,0.038461538461538464,0.05
+5612,5,Logistic,Sterna forsteri,20,0.15789473684210525,0.15
+5612,5,Logistic,Sternula antillarum,20,0.12,0.15
+5612,5,Logistic,Streptopelia decaocto,20,0.043478260869565216,0.05
+5612,5,Logistic,Strix varia,20,0.0,0.0
+5612,5,Logistic,Struthio camelus,15,0.0,0.0
+5612,5,Logistic,Tachybaptus dominicus,20,0.0,0.0
+5612,5,Logistic,Tringa melanoleuca,20,0.35714285714285715,0.25
+5612,5,Logistic,Tyrannus couchii,20,0.0,0.0
+5612,5,Logistic,Tyrannus tyrannus,20,0.15384615384615385,0.1
+5612,5,Logistic,Tyrannus vociferans,20,0.038461538461538464,0.05
+5612,5,Logistic,Tyto furcata,20,0.06451612903225806,0.1
+5612,5,Logistic,Zenaida asiatica,20,0.04,0.05
+5612,5,Training majority,Accipiter cooperii,20,0.009592326139088728,1.0
+5612,5,Training majority,Aechmophorus clarkii,20,0.0,0.0
+5612,5,Training majority,Aeronautes saxatalis,20,0.0,0.0
+5612,5,Training majority,Aix sponsa,20,0.0,0.0
+5612,5,Training majority,Alectoris chukar,20,0.0,0.0
+5612,5,Training majority,Alopochen aegyptiaca,20,0.0,0.0
+5612,5,Training majority,Amazilia yucatanensis,20,0.0,0.0
+5612,5,Training majority,Anas acuta,20,0.0,0.0
+5612,5,Training majority,Anas carolinensis,20,0.0,0.0
+5612,5,Training majority,Anas platyrhynchos,20,0.0,0.0
+5612,5,Training majority,Anser albifrons,20,0.0,0.0
+5612,5,Training majority,Anser caerulescens,20,0.0,0.0
+5612,5,Training majority,Antigone canadensis,20,0.0,0.0
+5612,5,Training majority,Antrostomus arizonae,20,0.0,0.0
+5612,5,Training majority,Antrostomus carolinensis,20,0.0,0.0
+5612,5,Training majority,Antrostomus ridgwayi,20,0.0,0.0
+5612,5,Training majority,Antrostomus vociferus,20,0.0,0.0
+5612,5,Training majority,Archilochus alexandri,20,0.0,0.0
+5612,5,Training majority,Ardea alba,20,0.0,0.0
+5612,5,Training majority,Ardea herodias,20,0.0,0.0
+5612,5,Training majority,Athene cunicularia,20,0.0,0.0
+5612,5,Training majority,Aythya collaris,20,0.0,0.0
+5612,5,Training majority,Basilinna leucotis,20,0.0,0.0
+5612,5,Training majority,Branta bernicla,20,0.0,0.0
+5612,5,Training majority,Branta canadensis,20,0.0,0.0
+5612,5,Training majority,Branta hutchinsii,20,0.0,0.0
+5612,5,Training majority,Bucephala albeola,14,0.0,0.0
+5612,5,Training majority,Buteo platypterus,20,0.0,0.0
+5612,5,Training majority,Buteogallus anthracinus,20,0.0,0.0
+5612,5,Training majority,Calidris alpina,20,0.0,0.0
+5612,5,Training majority,Calidris minutilla,20,0.0,0.0
+5612,5,Training majority,Callipepla californica,20,0.0,0.0
+5612,5,Training majority,Callipepla gambelii,20,0.0,0.0
+5612,5,Training majority,Callipepla squamata,20,0.0,0.0
+5612,5,Training majority,Calothorax lucifer,20,0.0,0.0
+5612,5,Training majority,Calypte anna,20,0.0,0.0
+5612,5,Training majority,Calypte costae,20,0.0,0.0
+5612,5,Training majority,Chaetura pelagica,20,0.0,0.0
+5612,5,Training majority,Chaetura vauxi,20,0.0,0.0
+5612,5,Training majority,Charadrius vociferus,20,0.0,0.0
+5612,5,Training majority,Chloroceryle americana,20,0.0,0.0
+5612,5,Training majority,Chordeiles acutipennis,20,0.0,0.0
+5612,5,Training majority,Chordeiles minor,20,0.0,0.0
+5612,5,Training majority,Coccyzus americanus,20,0.0,0.0
+5612,5,Training majority,Colinus virginianus,20,0.0,0.0
+5612,5,Training majority,Columbina inca,20,0.0,0.0
+5612,5,Training majority,Columbina passerina,20,0.0,0.0
+5612,5,Training majority,Contopus virens,20,0.0,0.0
+5612,5,Training majority,Crotophaga sulcirostris,20,0.0,0.0
+5612,5,Training majority,Cygnus columbianus,20,0.0,0.0
+5612,5,Training majority,Cynanthus latirostris,20,0.0,0.0
+5612,5,Training majority,Cyrtonyx montezumae,20,0.0,0.0
+5612,5,Training majority,Dendrocygna bicolor,20,0.0,0.0
+5612,5,Training majority,Elaenia chilensis,20,0.0,0.0
+5612,5,Training majority,Empidonax virescens,19,0.0,0.0
+5612,5,Training majority,Falco sparverius,20,0.0,0.0
+5612,5,Training majority,Fulica americana,20,0.0,0.0
+5612,5,Training majority,Gallinula galeata,20,0.0,0.0
+5612,5,Training majority,Geococcyx californianus,20,0.0,0.0
+5612,5,Training majority,Glaucidium brasilianum,20,0.0,0.0
+5612,5,Training majority,Heliomaster constantii,20,0.0,0.0
+5612,5,Training majority,Lanius ludovicianus,20,0.0,0.0
+5612,5,Training majority,Larus brachyrhynchus,20,0.0,0.0
+5612,5,Training majority,Larus smithsonianus,20,0.0,0.0
+5612,5,Training majority,Laterallus jamaicensis,20,0.0,0.0
+5612,5,Training majority,Mareca americana,20,0.0,0.0
+5612,5,Training majority,Mareca strepera,20,0.0,0.0
+5612,5,Training majority,Megaceryle alcyon,20,0.0,0.0
+5612,5,Training majority,Melanerpes formicivorus,20,0.0,0.0
+5612,5,Training majority,Melanitta perspicillata,20,0.0,0.0
+5612,5,Training majority,Meleagris gallopavo,20,0.0,0.0
+5612,5,Training majority,Myiarchus crinitus,20,0.0,0.0
+5612,5,Training majority,Myiarchus tuberculifer,20,0.0,0.0
+5612,5,Training majority,Myiopsitta monachus,20,0.0,0.0
+5612,5,Training majority,Numenius americanus,20,0.0,0.0
+5612,5,Training majority,Oreortyx pictus,20,0.0,0.0
+5612,5,Training majority,Oxyura jamaicensis,20,0.0,0.0
+5612,5,Training majority,Parabuteo unicinctus,19,0.0,0.0
+5612,5,Training majority,Patagioenas fasciata,20,0.0,0.0
+5612,5,Training majority,Phalaenoptilus nuttallii,19,0.0,0.0
+5612,5,Training majority,Phasianus colchicus,20,0.0,0.0
+5612,5,Training majority,Pitangus sulphuratus,20,0.0,0.0
+5612,5,Training majority,Psittacara holochlorus,20,0.0,0.0
+5612,5,Training majority,Rallus limicola,20,0.0,0.0
+5612,5,Training majority,Saucerottia beryllina,19,0.0,0.0
+5612,5,Training majority,Sayornis phoebe,20,0.0,0.0
+5612,5,Training majority,Selasphorus calliope,20,0.0,0.0
+5612,5,Training majority,Selasphorus platycercus,20,0.0,0.0
+5612,5,Training majority,Selasphorus rufus,20,0.0,0.0
+5612,5,Training majority,Selasphorus sasin,20,0.0,0.0
+5612,5,Training majority,Spatula clypeata,20,0.0,0.0
+5612,5,Training majority,Spatula cyanoptera,20,0.0,0.0
+5612,5,Training majority,Spatula discors,20,0.0,0.0
+5612,5,Training majority,Sterna forsteri,20,0.0,0.0
+5612,5,Training majority,Sternula antillarum,20,0.0,0.0
+5612,5,Training majority,Streptopelia decaocto,20,0.0,0.0
+5612,5,Training majority,Strix varia,20,0.0,0.0
+5612,5,Training majority,Struthio camelus,15,0.0,0.0
+5612,5,Training majority,Tachybaptus dominicus,20,0.0,0.0
+5612,5,Training majority,Tringa melanoleuca,20,0.0,0.0
+5612,5,Training majority,Tyrannus couchii,20,0.0,0.0
+5612,5,Training majority,Tyrannus tyrannus,20,0.0,0.0
+5612,5,Training majority,Tyrannus vociferans,20,0.0,0.0
+5612,5,Training majority,Tyto furcata,20,0.0,0.0
+5612,5,Training majority,Zenaida asiatica,20,0.0,0.0
+5612,All,AdaBoost,Accipiter cooperii,20,0.0,0.0
+5612,All,AdaBoost,Aechmophorus clarkii,20,0.10869565217391304,0.25
+5612,All,AdaBoost,Aeronautes saxatalis,20,0.06666666666666667,0.1
+5612,All,AdaBoost,Aix sponsa,20,0.0,0.0
+5612,All,AdaBoost,Alectoris chukar,20,0.025,0.05
+5612,All,AdaBoost,Alopochen aegyptiaca,20,0.0,0.0
+5612,All,AdaBoost,Amazilia yucatanensis,20,0.0,0.0
+5612,All,AdaBoost,Anas acuta,20,0.08888888888888889,0.2
+5612,All,AdaBoost,Anas carolinensis,20,0.0,0.0
+5612,All,AdaBoost,Anas platyrhynchos,20,0.12903225806451613,0.2
+5612,All,AdaBoost,Anser albifrons,20,0.2857142857142857,0.3
+5612,All,AdaBoost,Anser caerulescens,20,0.13793103448275862,0.2
+5612,All,AdaBoost,Antigone canadensis,20,0.037037037037037035,0.05
+5612,All,AdaBoost,Antrostomus arizonae,20,0.7142857142857143,0.25
+5612,All,AdaBoost,Antrostomus carolinensis,20,0.5,0.1
+5612,All,AdaBoost,Antrostomus ridgwayi,20,0.0,0.0
+5612,All,AdaBoost,Antrostomus vociferus,20,0.5555555555555556,0.25
+5612,All,AdaBoost,Archilochus alexandri,20,0.08333333333333333,0.05
+5612,All,AdaBoost,Ardea alba,20,0.05,0.1
+5612,All,AdaBoost,Ardea herodias,20,0.19047619047619047,0.2
+5612,All,AdaBoost,Athene cunicularia,20,0.0,0.0
+5612,All,AdaBoost,Aythya collaris,20,0.05555555555555555,0.05
+5612,All,AdaBoost,Basilinna leucotis,20,0.2,0.15
+5612,All,AdaBoost,Branta bernicla,20,0.030303030303030304,0.05
+5612,All,AdaBoost,Branta canadensis,20,0.2727272727272727,0.3
+5612,All,AdaBoost,Branta hutchinsii,20,0.1111111111111111,0.1
+5612,All,AdaBoost,Bucephala albeola,14,0.0,0.0
+5612,All,AdaBoost,Buteo platypterus,20,0.2727272727272727,0.15
+5612,All,AdaBoost,Buteogallus anthracinus,20,0.05555555555555555,0.05
+5612,All,AdaBoost,Calidris alpina,20,0.0,0.0
+5612,All,AdaBoost,Calidris minutilla,20,0.047619047619047616,0.15
+5612,All,AdaBoost,Callipepla californica,20,0.0,0.0
+5612,All,AdaBoost,Callipepla gambelii,20,0.0,0.0
+5612,All,AdaBoost,Callipepla squamata,20,0.4,0.1
+5612,All,AdaBoost,Calothorax lucifer,20,0.03125,0.05
+5612,All,AdaBoost,Calypte anna,20,0.15384615384615385,0.1
+5612,All,AdaBoost,Calypte costae,20,0.25,0.05
+5612,All,AdaBoost,Chaetura pelagica,20,0.0967741935483871,0.15
+5612,All,AdaBoost,Chaetura vauxi,20,0.06818181818181818,0.15
+5612,All,AdaBoost,Charadrius vociferus,20,0.45454545454545453,0.25
+5612,All,AdaBoost,Chloroceryle americana,20,0.09523809523809523,0.1
+5612,All,AdaBoost,Chordeiles acutipennis,20,0.07692307692307693,0.1
+5612,All,AdaBoost,Chordeiles minor,20,0.42857142857142855,0.15
+5612,All,AdaBoost,Coccyzus americanus,20,0.0,0.0
+5612,All,AdaBoost,Colinus virginianus,20,0.125,0.05
+5612,All,AdaBoost,Columbina inca,20,0.041666666666666664,0.05
+5612,All,AdaBoost,Columbina passerina,20,0.08695652173913043,0.2
+5612,All,AdaBoost,Contopus virens,20,0.0,0.0
+5612,All,AdaBoost,Crotophaga sulcirostris,20,0.046511627906976744,0.1
+5612,All,AdaBoost,Cygnus columbianus,20,0.06666666666666667,0.1
+5612,All,AdaBoost,Cynanthus latirostris,20,0.21052631578947367,0.2
+5612,All,AdaBoost,Cyrtonyx montezumae,20,0.08333333333333333,0.05
+5612,All,AdaBoost,Dendrocygna bicolor,20,0.08,0.1
+5612,All,AdaBoost,Elaenia chilensis,20,0.0,0.0
+5612,All,AdaBoost,Empidonax virescens,19,0.13636363636363635,0.15789473684210525
+5612,All,AdaBoost,Falco sparverius,20,0.25,0.1
+5612,All,AdaBoost,Fulica americana,20,0.06451612903225806,0.1
+5612,All,AdaBoost,Gallinula galeata,20,0.043478260869565216,0.05
+5612,All,AdaBoost,Geococcyx californianus,20,0.0,0.0
+5612,All,AdaBoost,Glaucidium brasilianum,20,1.0,0.1
+5612,All,AdaBoost,Heliomaster constantii,20,0.05714285714285714,0.1
+5612,All,AdaBoost,Lanius ludovicianus,20,0.0,0.0
+5612,All,AdaBoost,Larus brachyrhynchus,20,0.22727272727272727,0.25
+5612,All,AdaBoost,Larus smithsonianus,20,0.26666666666666666,0.2
+5612,All,AdaBoost,Laterallus jamaicensis,20,0.0,0.0
+5612,All,AdaBoost,Mareca americana,20,0.08333333333333333,0.05
+5612,All,AdaBoost,Mareca strepera,20,0.0,0.0
+5612,All,AdaBoost,Megaceryle alcyon,20,0.06,0.15
+5612,All,AdaBoost,Melanerpes formicivorus,20,0.125,0.2
+5612,All,AdaBoost,Melanitta perspicillata,20,0.0,0.0
+5612,All,AdaBoost,Meleagris gallopavo,20,0.0,0.0
+5612,All,AdaBoost,Myiarchus crinitus,20,0.041666666666666664,0.05
+5612,All,AdaBoost,Myiarchus tuberculifer,20,0.045454545454545456,0.05
+5612,All,AdaBoost,Myiopsitta monachus,20,0.10526315789473684,0.2
+5612,All,AdaBoost,Numenius americanus,20,0.11428571428571428,0.2
+5612,All,AdaBoost,Oreortyx pictus,20,0.125,0.3
+5612,All,AdaBoost,Oxyura jamaicensis,20,0.07692307692307693,0.15
+5612,All,AdaBoost,Parabuteo unicinctus,19,0.0,0.0
+5612,All,AdaBoost,Patagioenas fasciata,20,0.0,0.0
+5612,All,AdaBoost,Phalaenoptilus nuttallii,19,0.07407407407407407,0.10526315789473684
+5612,All,AdaBoost,Phasianus colchicus,20,0.0,0.0
+5612,All,AdaBoost,Pitangus sulphuratus,20,0.18181818181818182,0.1
+5612,All,AdaBoost,Psittacara holochlorus,20,0.375,0.15
+5612,All,AdaBoost,Rallus limicola,20,0.0,0.0
+5612,All,AdaBoost,Saucerottia beryllina,19,0.0,0.0
+5612,All,AdaBoost,Sayornis phoebe,20,0.0,0.0
+5612,All,AdaBoost,Selasphorus calliope,20,0.0,0.0
+5612,All,AdaBoost,Selasphorus platycercus,20,0.4,0.1
+5612,All,AdaBoost,Selasphorus rufus,20,0.0,0.0
+5612,All,AdaBoost,Selasphorus sasin,20,0.09090909090909091,0.05
+5612,All,AdaBoost,Spatula clypeata,20,0.0,0.0
+5612,All,AdaBoost,Spatula cyanoptera,20,0.08333333333333333,0.2
+5612,All,AdaBoost,Spatula discors,20,0.045454545454545456,0.05
+5612,All,AdaBoost,Sterna forsteri,20,0.0,0.0
+5612,All,AdaBoost,Sternula antillarum,20,0.0,0.0
+5612,All,AdaBoost,Streptopelia decaocto,20,0.0,0.0
+5612,All,AdaBoost,Strix varia,20,0.03125,0.05
+5612,All,AdaBoost,Struthio camelus,15,0.0,0.0
+5612,All,AdaBoost,Tachybaptus dominicus,20,0.0,0.0
+5612,All,AdaBoost,Tringa melanoleuca,20,0.1111111111111111,0.05
+5612,All,AdaBoost,Tyrannus couchii,20,0.16666666666666666,0.05
+5612,All,AdaBoost,Tyrannus tyrannus,20,0.06666666666666667,0.05
+5612,All,AdaBoost,Tyrannus vociferans,20,0.0,0.0
+5612,All,AdaBoost,Tyto furcata,20,0.0,0.0
+5612,All,AdaBoost,Zenaida asiatica,20,0.08,0.1
+5612,All,Logistic,Accipiter cooperii,20,0.1111111111111111,0.05
+5612,All,Logistic,Aechmophorus clarkii,20,0.35294117647058826,0.3
+5612,All,Logistic,Aeronautes saxatalis,20,0.25,0.35
+5612,All,Logistic,Aix sponsa,20,0.07142857142857142,0.1
+5612,All,Logistic,Alectoris chukar,20,0.1875,0.15
+5612,All,Logistic,Alopochen aegyptiaca,20,0.15384615384615385,0.1
+5612,All,Logistic,Amazilia yucatanensis,20,0.2,0.1
+5612,All,Logistic,Anas acuta,20,0.20833333333333334,0.25
+5612,All,Logistic,Anas carolinensis,20,0.18181818181818182,0.2
+5612,All,Logistic,Anas platyrhynchos,20,0.3448275862068966,0.5
+5612,All,Logistic,Anser albifrons,20,0.4,0.3
+5612,All,Logistic,Anser caerulescens,20,0.2727272727272727,0.3
+5612,All,Logistic,Antigone canadensis,20,0.24,0.3
+5612,All,Logistic,Antrostomus arizonae,20,0.47619047619047616,0.5
+5612,All,Logistic,Antrostomus carolinensis,20,0.6666666666666666,0.5
+5612,All,Logistic,Antrostomus ridgwayi,20,0.5294117647058824,0.45
+5612,All,Logistic,Antrostomus vociferus,20,0.7058823529411765,0.6
+5612,All,Logistic,Archilochus alexandri,20,0.3333333333333333,0.3
+5612,All,Logistic,Ardea alba,20,0.18181818181818182,0.2
+5612,All,Logistic,Ardea herodias,20,0.5,0.45
+5612,All,Logistic,Athene cunicularia,20,0.0,0.0
+5612,All,Logistic,Aythya collaris,20,0.21052631578947367,0.2
+5612,All,Logistic,Basilinna leucotis,20,0.11764705882352941,0.2
+5612,All,Logistic,Branta bernicla,20,0.23529411764705882,0.4
+5612,All,Logistic,Branta canadensis,20,0.30434782608695654,0.35
+5612,All,Logistic,Branta hutchinsii,20,0.3333333333333333,0.35
+5612,All,Logistic,Bucephala albeola,14,0.047619047619047616,0.07142857142857142
+5612,All,Logistic,Buteo platypterus,20,0.4166666666666667,0.5
+5612,All,Logistic,Buteogallus anthracinus,20,0.29411764705882354,0.25
+5612,All,Logistic,Calidris alpina,20,0.15,0.15
+5612,All,Logistic,Calidris minutilla,20,0.15789473684210525,0.15
+5612,All,Logistic,Callipepla californica,20,0.0,0.0
+5612,All,Logistic,Callipepla gambelii,20,0.13043478260869565,0.15
+5612,All,Logistic,Callipepla squamata,20,0.3333333333333333,0.2
+5612,All,Logistic,Calothorax lucifer,20,0.2,0.2
+5612,All,Logistic,Calypte anna,20,0.09090909090909091,0.1
+5612,All,Logistic,Calypte costae,20,0.34782608695652173,0.4
+5612,All,Logistic,Chaetura pelagica,20,0.24,0.3
+5612,All,Logistic,Chaetura vauxi,20,0.3333333333333333,0.4
+5612,All,Logistic,Charadrius vociferus,20,0.5333333333333333,0.4
+5612,All,Logistic,Chloroceryle americana,20,0.13636363636363635,0.15
+5612,All,Logistic,Chordeiles acutipennis,20,0.16666666666666666,0.2
+5612,All,Logistic,Chordeiles minor,20,0.3888888888888889,0.35
+5612,All,Logistic,Coccyzus americanus,20,0.15384615384615385,0.1
+5612,All,Logistic,Colinus virginianus,20,0.058823529411764705,0.05
+5612,All,Logistic,Columbina inca,20,0.25,0.1
+5612,All,Logistic,Columbina passerina,20,0.23076923076923078,0.15
+5612,All,Logistic,Contopus virens,20,0.07407407407407407,0.1
+5612,All,Logistic,Crotophaga sulcirostris,20,0.13333333333333333,0.1
+5612,All,Logistic,Cygnus columbianus,20,0.5,0.45
+5612,All,Logistic,Cynanthus latirostris,20,0.11538461538461539,0.15
+5612,All,Logistic,Cyrtonyx montezumae,20,0.26666666666666666,0.2
+5612,All,Logistic,Dendrocygna bicolor,20,0.18181818181818182,0.2
+5612,All,Logistic,Elaenia chilensis,20,0.05,0.05
+5612,All,Logistic,Empidonax virescens,19,0.20833333333333334,0.2631578947368421
+5612,All,Logistic,Falco sparverius,20,0.4444444444444444,0.4
+5612,All,Logistic,Fulica americana,20,0.07142857142857142,0.05
+5612,All,Logistic,Gallinula galeata,20,0.0,0.0
+5612,All,Logistic,Geococcyx californianus,20,0.0,0.0
+5612,All,Logistic,Glaucidium brasilianum,20,0.6666666666666666,0.4
+5612,All,Logistic,Heliomaster constantii,20,0.09523809523809523,0.1
+5612,All,Logistic,Lanius ludovicianus,20,0.1875,0.15
+5612,All,Logistic,Larus brachyrhynchus,20,0.21739130434782608,0.25
+5612,All,Logistic,Larus smithsonianus,20,0.2222222222222222,0.2
+5612,All,Logistic,Laterallus jamaicensis,20,0.1875,0.15
+5612,All,Logistic,Mareca americana,20,0.2857142857142857,0.3
+5612,All,Logistic,Mareca strepera,20,0.11764705882352941,0.1
+5612,All,Logistic,Megaceryle alcyon,20,0.36,0.45
+5612,All,Logistic,Melanerpes formicivorus,20,0.25,0.3
+5612,All,Logistic,Melanitta perspicillata,20,0.23809523809523808,0.25
+5612,All,Logistic,Meleagris gallopavo,20,0.15789473684210525,0.15
+5612,All,Logistic,Myiarchus crinitus,20,0.047619047619047616,0.05
+5612,All,Logistic,Myiarchus tuberculifer,20,0.2,0.2
+5612,All,Logistic,Myiopsitta monachus,20,0.2,0.2
+5612,All,Logistic,Numenius americanus,20,0.391304347826087,0.45
+5612,All,Logistic,Oreortyx pictus,20,0.14285714285714285,0.2
+5612,All,Logistic,Oxyura jamaicensis,20,0.14285714285714285,0.15
+5612,All,Logistic,Parabuteo unicinctus,19,0.13333333333333333,0.10526315789473684
+5612,All,Logistic,Patagioenas fasciata,20,0.0,0.0
+5612,All,Logistic,Phalaenoptilus nuttallii,19,0.4090909090909091,0.47368421052631576
+5612,All,Logistic,Phasianus colchicus,20,0.3,0.3
+5612,All,Logistic,Pitangus sulphuratus,20,0.19047619047619047,0.2
+5612,All,Logistic,Psittacara holochlorus,20,0.35,0.35
+5612,All,Logistic,Rallus limicola,20,0.05555555555555555,0.05
+5612,All,Logistic,Saucerottia beryllina,19,0.05555555555555555,0.05263157894736842
+5612,All,Logistic,Sayornis phoebe,20,0.3181818181818182,0.35
+5612,All,Logistic,Selasphorus calliope,20,0.0,0.0
+5612,All,Logistic,Selasphorus platycercus,20,0.25,0.2
+5612,All,Logistic,Selasphorus rufus,20,0.0,0.0
+5612,All,Logistic,Selasphorus sasin,20,0.14285714285714285,0.1
+5612,All,Logistic,Spatula clypeata,20,0.09523809523809523,0.1
+5612,All,Logistic,Spatula cyanoptera,20,0.08,0.1
+5612,All,Logistic,Spatula discors,20,0.09523809523809523,0.1
+5612,All,Logistic,Sterna forsteri,20,0.14285714285714285,0.15
+5612,All,Logistic,Sternula antillarum,20,0.29411764705882354,0.25
+5612,All,Logistic,Streptopelia decaocto,20,0.125,0.15
+5612,All,Logistic,Strix varia,20,0.0,0.0
+5612,All,Logistic,Struthio camelus,15,0.0,0.0
+5612,All,Logistic,Tachybaptus dominicus,20,0.047619047619047616,0.05
+5612,All,Logistic,Tringa melanoleuca,20,0.42105263157894735,0.4
+5612,All,Logistic,Tyrannus couchii,20,0.047619047619047616,0.05
+5612,All,Logistic,Tyrannus tyrannus,20,0.21052631578947367,0.2
+5612,All,Logistic,Tyrannus vociferans,20,0.0,0.0
+5612,All,Logistic,Tyto furcata,20,0.05,0.05
+5612,All,Logistic,Zenaida asiatica,20,0.07692307692307693,0.1
+5612,All,Training majority,Accipiter cooperii,20,0.0,0.0
+5612,All,Training majority,Aechmophorus clarkii,20,0.0,0.0
+5612,All,Training majority,Aeronautes saxatalis,20,0.0,0.0
+5612,All,Training majority,Aix sponsa,20,0.0,0.0
+5612,All,Training majority,Alectoris chukar,20,0.0,0.0
+5612,All,Training majority,Alopochen aegyptiaca,20,0.0,0.0
+5612,All,Training majority,Amazilia yucatanensis,20,0.004739336492890996,0.1
+5612,All,Training majority,Anas acuta,20,0.0,0.0
+5612,All,Training majority,Anas carolinensis,20,0.0,0.0
+5612,All,Training majority,Anas platyrhynchos,20,0.0,0.0
+5612,All,Training majority,Anser albifrons,20,0.0,0.0
+5612,All,Training majority,Anser caerulescens,20,0.0,0.0
+5612,All,Training majority,Antigone canadensis,20,0.0,0.0
+5612,All,Training majority,Antrostomus arizonae,20,0.0,0.0
+5612,All,Training majority,Antrostomus carolinensis,20,0.0,0.0
+5612,All,Training majority,Antrostomus ridgwayi,20,0.0024096385542168677,0.1
+5612,All,Training majority,Antrostomus vociferus,20,0.0,0.0
+5612,All,Training majority,Archilochus alexandri,20,0.0,0.0
+5612,All,Training majority,Ardea alba,20,0.0,0.0
+5612,All,Training majority,Ardea herodias,20,0.0,0.0
+5612,All,Training majority,Athene cunicularia,20,0.0,0.0
+5612,All,Training majority,Aythya collaris,20,0.0,0.0
+5612,All,Training majority,Basilinna leucotis,20,0.0,0.0
+5612,All,Training majority,Branta bernicla,20,0.0,0.0
+5612,All,Training majority,Branta canadensis,20,0.0,0.0
+5612,All,Training majority,Branta hutchinsii,20,0.0,0.0
+5612,All,Training majority,Bucephala albeola,14,0.0,0.0
+5612,All,Training majority,Buteo platypterus,20,0.0,0.0
+5612,All,Training majority,Buteogallus anthracinus,20,0.0,0.0
+5612,All,Training majority,Calidris alpina,20,0.0,0.0
+5612,All,Training majority,Calidris minutilla,20,0.0,0.0
+5612,All,Training majority,Callipepla californica,20,0.0,0.0
+5612,All,Training majority,Callipepla gambelii,20,0.0,0.0
+5612,All,Training majority,Callipepla squamata,20,0.0,0.0
+5612,All,Training majority,Calothorax lucifer,20,0.002403846153846154,0.05
+5612,All,Training majority,Calypte anna,20,0.0,0.0
+5612,All,Training majority,Calypte costae,20,0.0,0.0
+5612,All,Training majority,Chaetura pelagica,20,0.0,0.0
+5612,All,Training majority,Chaetura vauxi,20,0.0,0.0
+5612,All,Training majority,Charadrius vociferus,20,0.0,0.0
+5612,All,Training majority,Chloroceryle americana,20,0.0,0.0
+5612,All,Training majority,Chordeiles acutipennis,20,0.0,0.0
+5612,All,Training majority,Chordeiles minor,20,0.0,0.0
+5612,All,Training majority,Coccyzus americanus,20,0.0,0.0
+5612,All,Training majority,Colinus virginianus,20,0.0,0.0
+5612,All,Training majority,Columbina inca,20,0.0,0.0
+5612,All,Training majority,Columbina passerina,20,0.0,0.0
+5612,All,Training majority,Contopus virens,20,0.0,0.0
+5612,All,Training majority,Crotophaga sulcirostris,20,0.0,0.0
+5612,All,Training majority,Cygnus columbianus,20,0.0,0.0
+5612,All,Training majority,Cynanthus latirostris,20,0.002398081534772182,0.05
+5612,All,Training majority,Cyrtonyx montezumae,20,0.0,0.0
+5612,All,Training majority,Dendrocygna bicolor,20,0.0,0.0
+5612,All,Training majority,Elaenia chilensis,20,0.0,0.0
+5612,All,Training majority,Empidonax virescens,19,0.0,0.0
+5612,All,Training majority,Falco sparverius,20,0.0,0.0
+5612,All,Training majority,Fulica americana,20,0.0,0.0
+5612,All,Training majority,Gallinula galeata,20,0.0,0.0
+5612,All,Training majority,Geococcyx californianus,20,0.0,0.0
+5612,All,Training majority,Glaucidium brasilianum,20,0.0,0.0
+5612,All,Training majority,Heliomaster constantii,20,0.0,0.0
+5612,All,Training majority,Lanius ludovicianus,20,0.0,0.0
+5612,All,Training majority,Larus brachyrhynchus,20,0.0,0.0
+5612,All,Training majority,Larus smithsonianus,20,0.0,0.0
+5612,All,Training majority,Laterallus jamaicensis,20,0.0,0.0
+5612,All,Training majority,Mareca americana,20,0.0,0.0
+5612,All,Training majority,Mareca strepera,20,0.0,0.0
+5612,All,Training majority,Megaceryle alcyon,20,0.0,0.0
+5612,All,Training majority,Melanerpes formicivorus,20,0.0,0.0
+5612,All,Training majority,Melanitta perspicillata,20,0.0,0.0
+5612,All,Training majority,Meleagris gallopavo,20,0.0,0.0
+5612,All,Training majority,Myiarchus crinitus,20,0.0,0.0
+5612,All,Training majority,Myiarchus tuberculifer,20,0.0,0.0
+5612,All,Training majority,Myiopsitta monachus,20,0.0,0.0
+5612,All,Training majority,Numenius americanus,20,0.0,0.0
+5612,All,Training majority,Oreortyx pictus,20,0.0,0.0
+5612,All,Training majority,Oxyura jamaicensis,20,0.0,0.0
+5612,All,Training majority,Parabuteo unicinctus,19,0.0,0.0
+5612,All,Training majority,Patagioenas fasciata,20,0.0,0.0
+5612,All,Training majority,Phalaenoptilus nuttallii,19,0.0,0.0
+5612,All,Training majority,Phasianus colchicus,20,0.0,0.0
+5612,All,Training majority,Pitangus sulphuratus,20,0.0,0.0
+5612,All,Training majority,Psittacara holochlorus,20,0.0,0.0
+5612,All,Training majority,Rallus limicola,20,0.0,0.0
+5612,All,Training majority,Saucerottia beryllina,19,0.0,0.0
+5612,All,Training majority,Sayornis phoebe,20,0.0,0.0
+5612,All,Training majority,Selasphorus calliope,20,0.0,0.0
+5612,All,Training majority,Selasphorus platycercus,20,0.0,0.0
+5612,All,Training majority,Selasphorus rufus,20,0.0,0.0
+5612,All,Training majority,Selasphorus sasin,20,0.0,0.0
+5612,All,Training majority,Spatula clypeata,20,0.0,0.0
+5612,All,Training majority,Spatula cyanoptera,20,0.0,0.0
+5612,All,Training majority,Spatula discors,20,0.0,0.0
+5612,All,Training majority,Sterna forsteri,20,0.0,0.0
+5612,All,Training majority,Sternula antillarum,20,0.0,0.0
+5612,All,Training majority,Streptopelia decaocto,20,0.0,0.0
+5612,All,Training majority,Strix varia,20,0.0,0.0
+5612,All,Training majority,Struthio camelus,15,0.0,0.0
+5612,All,Training majority,Tachybaptus dominicus,20,0.0,0.0
+5612,All,Training majority,Tringa melanoleuca,20,0.0,0.0
+5612,All,Training majority,Tyrannus couchii,20,0.0,0.0
+5612,All,Training majority,Tyrannus tyrannus,20,0.0,0.0
+5612,All,Training majority,Tyrannus vociferans,20,0.0,0.0
+5612,All,Training majority,Tyto furcata,20,0.0,0.0
+5612,All,Training majority,Zenaida asiatica,20,0.0,0.0
+104729,2,AdaBoost,Accipiter cooperii,20,0.01818181818181818,0.1
+104729,2,AdaBoost,Aechmophorus clarkii,20,0.10526315789473684,0.1
+104729,2,AdaBoost,Aeronautes saxatalis,20,0.0,0.0
+104729,2,AdaBoost,Aix sponsa,20,0.0,0.0
+104729,2,AdaBoost,Alectoris chukar,20,0.0,0.0
+104729,2,AdaBoost,Alopochen aegyptiaca,20,0.0,0.0
+104729,2,AdaBoost,Amazilia yucatanensis,20,0.041666666666666664,0.05
+104729,2,AdaBoost,Anas acuta,20,0.013513513513513514,0.05
+104729,2,AdaBoost,Anas carolinensis,20,0.0,0.0
+104729,2,AdaBoost,Anas platyrhynchos,20,0.06382978723404255,0.15
+104729,2,AdaBoost,Anser albifrons,20,0.0,0.0
+104729,2,AdaBoost,Anser caerulescens,20,0.0,0.0
+104729,2,AdaBoost,Antigone canadensis,20,0.019230769230769232,0.05
+104729,2,AdaBoost,Antrostomus arizonae,20,0.5,0.05
+104729,2,AdaBoost,Antrostomus carolinensis,20,0.14285714285714285,0.1
+104729,2,AdaBoost,Antrostomus ridgwayi,20,0.3333333333333333,0.05
+104729,2,AdaBoost,Antrostomus vociferus,20,0.14285714285714285,0.05
+104729,2,AdaBoost,Archilochus alexandri,20,0.0,0.0
+104729,2,AdaBoost,Ardea alba,20,0.06666666666666667,0.05
+104729,2,AdaBoost,Ardea herodias,20,0.125,0.1
+104729,2,AdaBoost,Athene cunicularia,20,0.0,0.0
+104729,2,AdaBoost,Aythya collaris,20,0.00980392156862745,0.05
+104729,2,AdaBoost,Basilinna leucotis,20,0.0,0.0
+104729,2,AdaBoost,Branta bernicla,20,0.047619047619047616,0.05
+104729,2,AdaBoost,Branta canadensis,20,0.2,0.05
+104729,2,AdaBoost,Branta hutchinsii,20,0.0,0.0
+104729,2,AdaBoost,Bucephala albeola,14,0.0,0.0
+104729,2,AdaBoost,Buteo platypterus,20,0.125,0.05
+104729,2,AdaBoost,Buteogallus anthracinus,20,0.0,0.0
+104729,2,AdaBoost,Calidris alpina,20,0.0,0.0
+104729,2,AdaBoost,Calidris minutilla,20,0.0,0.0
+104729,2,AdaBoost,Callipepla californica,20,0.043478260869565216,0.15
+104729,2,AdaBoost,Callipepla gambelii,20,0.0,0.0
+104729,2,AdaBoost,Callipepla squamata,20,0.0,0.0
+104729,2,AdaBoost,Calothorax lucifer,20,0.0,0.0
+104729,2,AdaBoost,Calypte anna,20,0.125,0.05
+104729,2,AdaBoost,Calypte costae,20,0.0,0.0
+104729,2,AdaBoost,Chaetura pelagica,20,0.0,0.0
+104729,2,AdaBoost,Chaetura vauxi,20,0.0,0.0
+104729,2,AdaBoost,Charadrius vociferus,20,0.5,0.05
+104729,2,AdaBoost,Chloroceryle americana,20,0.0,0.0
+104729,2,AdaBoost,Chordeiles acutipennis,20,0.0,0.0
+104729,2,AdaBoost,Chordeiles minor,20,0.07142857142857142,0.05
+104729,2,AdaBoost,Coccyzus americanus,20,0.0,0.0
+104729,2,AdaBoost,Colinus virginianus,20,0.0,0.0
+104729,2,AdaBoost,Columbina inca,20,0.0,0.0
+104729,2,AdaBoost,Columbina passerina,20,0.0,0.0
+104729,2,AdaBoost,Contopus virens,20,0.0,0.0
+104729,2,AdaBoost,Crotophaga sulcirostris,20,0.0,0.0
+104729,2,AdaBoost,Cygnus columbianus,20,0.0,0.0
+104729,2,AdaBoost,Cynanthus latirostris,20,0.0,0.0
+104729,2,AdaBoost,Cyrtonyx montezumae,20,0.06666666666666667,0.05
+104729,2,AdaBoost,Dendrocygna bicolor,20,0.25,0.1
+104729,2,AdaBoost,Elaenia chilensis,20,0.0,0.0
+104729,2,AdaBoost,Empidonax virescens,19,0.05263157894736842,0.05263157894736842
+104729,2,AdaBoost,Falco sparverius,20,0.0,0.0
+104729,2,AdaBoost,Fulica americana,20,0.0,0.0
+104729,2,AdaBoost,Gallinula galeata,20,0.15384615384615385,0.1
+104729,2,AdaBoost,Geococcyx californianus,20,0.0,0.0
+104729,2,AdaBoost,Glaucidium brasilianum,20,0.0,0.0
+104729,2,AdaBoost,Heliomaster constantii,20,0.0,0.0
+104729,2,AdaBoost,Lanius ludovicianus,20,0.3333333333333333,0.05
+104729,2,AdaBoost,Larus brachyrhynchus,20,0.0,0.0
+104729,2,AdaBoost,Larus smithsonianus,20,0.0,0.0
+104729,2,AdaBoost,Laterallus jamaicensis,20,0.0,0.0
+104729,2,AdaBoost,Mareca americana,20,0.0,0.0
+104729,2,AdaBoost,Mareca strepera,20,0.0,0.0
+104729,2,AdaBoost,Megaceryle alcyon,20,0.25,0.05
+104729,2,AdaBoost,Melanerpes formicivorus,20,0.1276595744680851,0.3
+104729,2,AdaBoost,Melanitta perspicillata,20,0.0,0.0
+104729,2,AdaBoost,Meleagris gallopavo,20,0.0,0.0
+104729,2,AdaBoost,Myiarchus crinitus,20,0.0,0.0
+104729,2,AdaBoost,Myiarchus tuberculifer,20,0.0,0.0
+104729,2,AdaBoost,Myiopsitta monachus,20,0.0,0.0
+104729,2,AdaBoost,Numenius americanus,20,0.4,0.2
+104729,2,AdaBoost,Oreortyx pictus,20,0.25,0.05
+104729,2,AdaBoost,Oxyura jamaicensis,20,0.012658227848101266,0.05
+104729,2,AdaBoost,Parabuteo unicinctus,19,0.0,0.0
+104729,2,AdaBoost,Patagioenas fasciata,20,0.0,0.0
+104729,2,AdaBoost,Phalaenoptilus nuttallii,19,0.0,0.0
+104729,2,AdaBoost,Phasianus colchicus,20,0.022222222222222223,0.05
+104729,2,AdaBoost,Pitangus sulphuratus,20,0.0,0.0
+104729,2,AdaBoost,Psittacara holochlorus,20,0.0,0.0
+104729,2,AdaBoost,Rallus limicola,20,0.0,0.0
+104729,2,AdaBoost,Saucerottia beryllina,19,0.0,0.0
+104729,2,AdaBoost,Sayornis phoebe,20,0.0,0.0
+104729,2,AdaBoost,Selasphorus calliope,20,0.012987012987012988,0.05
+104729,2,AdaBoost,Selasphorus platycercus,20,0.07692307692307693,0.05
+104729,2,AdaBoost,Selasphorus rufus,20,0.0,0.0
+104729,2,AdaBoost,Selasphorus sasin,20,0.047619047619047616,0.05
+104729,2,AdaBoost,Spatula clypeata,20,0.0,0.0
+104729,2,AdaBoost,Spatula cyanoptera,20,0.07692307692307693,0.05
+104729,2,AdaBoost,Spatula discors,20,0.0,0.0
+104729,2,AdaBoost,Sterna forsteri,20,0.38461538461538464,0.25
+104729,2,AdaBoost,Sternula antillarum,20,0.0,0.0
+104729,2,AdaBoost,Streptopelia decaocto,20,0.0,0.0
+104729,2,AdaBoost,Strix varia,20,0.0,0.0
+104729,2,AdaBoost,Struthio camelus,15,0.25,0.06666666666666667
+104729,2,AdaBoost,Tachybaptus dominicus,20,0.0,0.0
+104729,2,AdaBoost,Tringa melanoleuca,20,0.0,0.0
+104729,2,AdaBoost,Tyrannus couchii,20,0.0,0.0
+104729,2,AdaBoost,Tyrannus tyrannus,20,0.0,0.0
+104729,2,AdaBoost,Tyrannus vociferans,20,0.07142857142857142,0.05
+104729,2,AdaBoost,Tyto furcata,20,0.0,0.0
+104729,2,AdaBoost,Zenaida asiatica,20,0.0,0.0
+104729,2,Logistic,Accipiter cooperii,20,0.09090909090909091,0.1
+104729,2,Logistic,Aechmophorus clarkii,20,0.2727272727272727,0.15
+104729,2,Logistic,Aeronautes saxatalis,20,0.10344827586206896,0.15
+104729,2,Logistic,Aix sponsa,20,0.0,0.0
+104729,2,Logistic,Alectoris chukar,20,0.037037037037037035,0.05
+104729,2,Logistic,Alopochen aegyptiaca,20,0.08333333333333333,0.05
+104729,2,Logistic,Amazilia yucatanensis,20,0.0,0.0
+104729,2,Logistic,Anas acuta,20,0.08333333333333333,0.1
+104729,2,Logistic,Anas carolinensis,20,0.1,0.1
+104729,2,Logistic,Anas platyrhynchos,20,0.027777777777777776,0.05
+104729,2,Logistic,Anser albifrons,20,0.09090909090909091,0.05
+104729,2,Logistic,Anser caerulescens,20,0.16666666666666666,0.05
+104729,2,Logistic,Antigone canadensis,20,0.05263157894736842,0.1
+104729,2,Logistic,Antrostomus arizonae,20,0.2777777777777778,0.25
+104729,2,Logistic,Antrostomus carolinensis,20,0.21428571428571427,0.15
+104729,2,Logistic,Antrostomus ridgwayi,20,0.8,0.2
+104729,2,Logistic,Antrostomus vociferus,20,0.5,0.4
+104729,2,Logistic,Archilochus alexandri,20,0.11764705882352941,0.1
+104729,2,Logistic,Ardea alba,20,0.10344827586206896,0.15
+104729,2,Logistic,Ardea herodias,20,0.15384615384615385,0.1
+104729,2,Logistic,Athene cunicularia,20,0.0,0.0
+104729,2,Logistic,Aythya collaris,20,0.06451612903225806,0.1
+104729,2,Logistic,Basilinna leucotis,20,0.0,0.0
+104729,2,Logistic,Branta bernicla,20,0.05714285714285714,0.1
+104729,2,Logistic,Branta canadensis,20,0.23076923076923078,0.15
+104729,2,Logistic,Branta hutchinsii,20,0.17647058823529413,0.15
+104729,2,Logistic,Bucephala albeola,14,0.0,0.0
+104729,2,Logistic,Buteo platypterus,20,0.16666666666666666,0.1
+104729,2,Logistic,Buteogallus anthracinus,20,0.11538461538461539,0.15
+104729,2,Logistic,Calidris alpina,20,0.043478260869565216,0.05
+104729,2,Logistic,Calidris minutilla,20,0.03571428571428571,0.05
+104729,2,Logistic,Callipepla californica,20,0.0,0.0
+104729,2,Logistic,Callipepla gambelii,20,0.0,0.0
+104729,2,Logistic,Callipepla squamata,20,0.2,0.1
+104729,2,Logistic,Calothorax lucifer,20,0.16,0.2
+104729,2,Logistic,Calypte anna,20,0.05263157894736842,0.05
+104729,2,Logistic,Calypte costae,20,0.0,0.0
+104729,2,Logistic,Chaetura pelagica,20,0.06666666666666667,0.05
+104729,2,Logistic,Chaetura vauxi,20,0.18181818181818182,0.2
+104729,2,Logistic,Charadrius vociferus,20,0.45454545454545453,0.25
+104729,2,Logistic,Chloroceryle americana,20,0.07692307692307693,0.05
+104729,2,Logistic,Chordeiles acutipennis,20,0.05,0.05
+104729,2,Logistic,Chordeiles minor,20,0.14285714285714285,0.1
+104729,2,Logistic,Coccyzus americanus,20,0.0,0.0
+104729,2,Logistic,Colinus virginianus,20,0.1,0.1
+104729,2,Logistic,Columbina inca,20,0.041666666666666664,0.05
+104729,2,Logistic,Columbina passerina,20,0.0,0.0
+104729,2,Logistic,Contopus virens,20,0.0,0.0
+104729,2,Logistic,Crotophaga sulcirostris,20,0.09090909090909091,0.1
+104729,2,Logistic,Cygnus columbianus,20,0.07692307692307693,0.1
+104729,2,Logistic,Cynanthus latirostris,20,0.043478260869565216,0.05
+104729,2,Logistic,Cyrtonyx montezumae,20,0.19230769230769232,0.25
+104729,2,Logistic,Dendrocygna bicolor,20,0.0,0.0
+104729,2,Logistic,Elaenia chilensis,20,0.05,0.05
+104729,2,Logistic,Empidonax virescens,19,0.07692307692307693,0.10526315789473684
+104729,2,Logistic,Falco sparverius,20,0.2727272727272727,0.15
+104729,2,Logistic,Fulica americana,20,0.0,0.0
+104729,2,Logistic,Gallinula galeata,20,0.13636363636363635,0.15
+104729,2,Logistic,Geococcyx californianus,20,0.0,0.0
+104729,2,Logistic,Glaucidium brasilianum,20,0.2727272727272727,0.15
+104729,2,Logistic,Heliomaster constantii,20,0.043478260869565216,0.05
+104729,2,Logistic,Lanius ludovicianus,20,0.0,0.0
+104729,2,Logistic,Larus brachyrhynchus,20,0.0,0.0
+104729,2,Logistic,Larus smithsonianus,20,0.11764705882352941,0.1
+104729,2,Logistic,Laterallus jamaicensis,20,0.043478260869565216,0.05
+104729,2,Logistic,Mareca americana,20,0.09090909090909091,0.1
+104729,2,Logistic,Mareca strepera,20,0.0,0.0
+104729,2,Logistic,Megaceryle alcyon,20,0.3333333333333333,0.45
+104729,2,Logistic,Melanerpes formicivorus,20,0.1111111111111111,0.1
+104729,2,Logistic,Melanitta perspicillata,20,0.058823529411764705,0.05
+104729,2,Logistic,Meleagris gallopavo,20,0.041666666666666664,0.05
+104729,2,Logistic,Myiarchus crinitus,20,0.0,0.0
+104729,2,Logistic,Myiarchus tuberculifer,20,0.10526315789473684,0.1
+104729,2,Logistic,Myiopsitta monachus,20,0.2,0.1
+104729,2,Logistic,Numenius americanus,20,0.23076923076923078,0.3
+104729,2,Logistic,Oreortyx pictus,20,0.07142857142857142,0.05
+104729,2,Logistic,Oxyura jamaicensis,20,0.027777777777777776,0.05
+104729,2,Logistic,Parabuteo unicinctus,19,0.0,0.0
+104729,2,Logistic,Patagioenas fasciata,20,0.14285714285714285,0.2
+104729,2,Logistic,Phalaenoptilus nuttallii,19,0.09090909090909091,0.05263157894736842
+104729,2,Logistic,Phasianus colchicus,20,0.23809523809523808,0.25
+104729,2,Logistic,Pitangus sulphuratus,20,0.047619047619047616,0.05
+104729,2,Logistic,Psittacara holochlorus,20,0.125,0.05
+104729,2,Logistic,Rallus limicola,20,0.09090909090909091,0.05
+104729,2,Logistic,Saucerottia beryllina,19,0.0,0.0
+104729,2,Logistic,Sayornis phoebe,20,0.05555555555555555,0.05
+104729,2,Logistic,Selasphorus calliope,20,0.0,0.0
+104729,2,Logistic,Selasphorus platycercus,20,0.23076923076923078,0.15
+104729,2,Logistic,Selasphorus rufus,20,0.0,0.0
+104729,2,Logistic,Selasphorus sasin,20,0.04,0.05
+104729,2,Logistic,Spatula clypeata,20,0.0,0.0
+104729,2,Logistic,Spatula cyanoptera,20,0.06451612903225806,0.1
+104729,2,Logistic,Spatula discors,20,0.04,0.05
+104729,2,Logistic,Sterna forsteri,20,0.375,0.3
+104729,2,Logistic,Sternula antillarum,20,0.043478260869565216,0.05
+104729,2,Logistic,Streptopelia decaocto,20,0.16,0.2
+104729,2,Logistic,Strix varia,20,0.14285714285714285,0.05
+104729,2,Logistic,Struthio camelus,15,0.0,0.0
+104729,2,Logistic,Tachybaptus dominicus,20,0.0,0.0
+104729,2,Logistic,Tringa melanoleuca,20,0.2631578947368421,0.25
+104729,2,Logistic,Tyrannus couchii,20,0.0,0.0
+104729,2,Logistic,Tyrannus tyrannus,20,0.0,0.0
+104729,2,Logistic,Tyrannus vociferans,20,0.0,0.0
+104729,2,Logistic,Tyto furcata,20,0.1111111111111111,0.1
+104729,2,Logistic,Zenaida asiatica,20,0.041666666666666664,0.05
+104729,2,Training majority,Accipiter cooperii,20,0.009592326139088728,1.0
+104729,2,Training majority,Aechmophorus clarkii,20,0.0,0.0
+104729,2,Training majority,Aeronautes saxatalis,20,0.0,0.0
+104729,2,Training majority,Aix sponsa,20,0.0,0.0
+104729,2,Training majority,Alectoris chukar,20,0.0,0.0
+104729,2,Training majority,Alopochen aegyptiaca,20,0.0,0.0
+104729,2,Training majority,Amazilia yucatanensis,20,0.0,0.0
+104729,2,Training majority,Anas acuta,20,0.0,0.0
+104729,2,Training majority,Anas carolinensis,20,0.0,0.0
+104729,2,Training majority,Anas platyrhynchos,20,0.0,0.0
+104729,2,Training majority,Anser albifrons,20,0.0,0.0
+104729,2,Training majority,Anser caerulescens,20,0.0,0.0
+104729,2,Training majority,Antigone canadensis,20,0.0,0.0
+104729,2,Training majority,Antrostomus arizonae,20,0.0,0.0
+104729,2,Training majority,Antrostomus carolinensis,20,0.0,0.0
+104729,2,Training majority,Antrostomus ridgwayi,20,0.0,0.0
+104729,2,Training majority,Antrostomus vociferus,20,0.0,0.0
+104729,2,Training majority,Archilochus alexandri,20,0.0,0.0
+104729,2,Training majority,Ardea alba,20,0.0,0.0
+104729,2,Training majority,Ardea herodias,20,0.0,0.0
+104729,2,Training majority,Athene cunicularia,20,0.0,0.0
+104729,2,Training majority,Aythya collaris,20,0.0,0.0
+104729,2,Training majority,Basilinna leucotis,20,0.0,0.0
+104729,2,Training majority,Branta bernicla,20,0.0,0.0
+104729,2,Training majority,Branta canadensis,20,0.0,0.0
+104729,2,Training majority,Branta hutchinsii,20,0.0,0.0
+104729,2,Training majority,Bucephala albeola,14,0.0,0.0
+104729,2,Training majority,Buteo platypterus,20,0.0,0.0
+104729,2,Training majority,Buteogallus anthracinus,20,0.0,0.0
+104729,2,Training majority,Calidris alpina,20,0.0,0.0
+104729,2,Training majority,Calidris minutilla,20,0.0,0.0
+104729,2,Training majority,Callipepla californica,20,0.0,0.0
+104729,2,Training majority,Callipepla gambelii,20,0.0,0.0
+104729,2,Training majority,Callipepla squamata,20,0.0,0.0
+104729,2,Training majority,Calothorax lucifer,20,0.0,0.0
+104729,2,Training majority,Calypte anna,20,0.0,0.0
+104729,2,Training majority,Calypte costae,20,0.0,0.0
+104729,2,Training majority,Chaetura pelagica,20,0.0,0.0
+104729,2,Training majority,Chaetura vauxi,20,0.0,0.0
+104729,2,Training majority,Charadrius vociferus,20,0.0,0.0
+104729,2,Training majority,Chloroceryle americana,20,0.0,0.0
+104729,2,Training majority,Chordeiles acutipennis,20,0.0,0.0
+104729,2,Training majority,Chordeiles minor,20,0.0,0.0
+104729,2,Training majority,Coccyzus americanus,20,0.0,0.0
+104729,2,Training majority,Colinus virginianus,20,0.0,0.0
+104729,2,Training majority,Columbina inca,20,0.0,0.0
+104729,2,Training majority,Columbina passerina,20,0.0,0.0
+104729,2,Training majority,Contopus virens,20,0.0,0.0
+104729,2,Training majority,Crotophaga sulcirostris,20,0.0,0.0
+104729,2,Training majority,Cygnus columbianus,20,0.0,0.0
+104729,2,Training majority,Cynanthus latirostris,20,0.0,0.0
+104729,2,Training majority,Cyrtonyx montezumae,20,0.0,0.0
+104729,2,Training majority,Dendrocygna bicolor,20,0.0,0.0
+104729,2,Training majority,Elaenia chilensis,20,0.0,0.0
+104729,2,Training majority,Empidonax virescens,19,0.0,0.0
+104729,2,Training majority,Falco sparverius,20,0.0,0.0
+104729,2,Training majority,Fulica americana,20,0.0,0.0
+104729,2,Training majority,Gallinula galeata,20,0.0,0.0
+104729,2,Training majority,Geococcyx californianus,20,0.0,0.0
+104729,2,Training majority,Glaucidium brasilianum,20,0.0,0.0
+104729,2,Training majority,Heliomaster constantii,20,0.0,0.0
+104729,2,Training majority,Lanius ludovicianus,20,0.0,0.0
+104729,2,Training majority,Larus brachyrhynchus,20,0.0,0.0
+104729,2,Training majority,Larus smithsonianus,20,0.0,0.0
+104729,2,Training majority,Laterallus jamaicensis,20,0.0,0.0
+104729,2,Training majority,Mareca americana,20,0.0,0.0
+104729,2,Training majority,Mareca strepera,20,0.0,0.0
+104729,2,Training majority,Megaceryle alcyon,20,0.0,0.0
+104729,2,Training majority,Melanerpes formicivorus,20,0.0,0.0
+104729,2,Training majority,Melanitta perspicillata,20,0.0,0.0
+104729,2,Training majority,Meleagris gallopavo,20,0.0,0.0
+104729,2,Training majority,Myiarchus crinitus,20,0.0,0.0
+104729,2,Training majority,Myiarchus tuberculifer,20,0.0,0.0
+104729,2,Training majority,Myiopsitta monachus,20,0.0,0.0
+104729,2,Training majority,Numenius americanus,20,0.0,0.0
+104729,2,Training majority,Oreortyx pictus,20,0.0,0.0
+104729,2,Training majority,Oxyura jamaicensis,20,0.0,0.0
+104729,2,Training majority,Parabuteo unicinctus,19,0.0,0.0
+104729,2,Training majority,Patagioenas fasciata,20,0.0,0.0
+104729,2,Training majority,Phalaenoptilus nuttallii,19,0.0,0.0
+104729,2,Training majority,Phasianus colchicus,20,0.0,0.0
+104729,2,Training majority,Pitangus sulphuratus,20,0.0,0.0
+104729,2,Training majority,Psittacara holochlorus,20,0.0,0.0
+104729,2,Training majority,Rallus limicola,20,0.0,0.0
+104729,2,Training majority,Saucerottia beryllina,19,0.0,0.0
+104729,2,Training majority,Sayornis phoebe,20,0.0,0.0
+104729,2,Training majority,Selasphorus calliope,20,0.0,0.0
+104729,2,Training majority,Selasphorus platycercus,20,0.0,0.0
+104729,2,Training majority,Selasphorus rufus,20,0.0,0.0
+104729,2,Training majority,Selasphorus sasin,20,0.0,0.0
+104729,2,Training majority,Spatula clypeata,20,0.0,0.0
+104729,2,Training majority,Spatula cyanoptera,20,0.0,0.0
+104729,2,Training majority,Spatula discors,20,0.0,0.0
+104729,2,Training majority,Sterna forsteri,20,0.0,0.0
+104729,2,Training majority,Sternula antillarum,20,0.0,0.0
+104729,2,Training majority,Streptopelia decaocto,20,0.0,0.0
+104729,2,Training majority,Strix varia,20,0.0,0.0
+104729,2,Training majority,Struthio camelus,15,0.0,0.0
+104729,2,Training majority,Tachybaptus dominicus,20,0.0,0.0
+104729,2,Training majority,Tringa melanoleuca,20,0.0,0.0
+104729,2,Training majority,Tyrannus couchii,20,0.0,0.0
+104729,2,Training majority,Tyrannus tyrannus,20,0.0,0.0
+104729,2,Training majority,Tyrannus vociferans,20,0.0,0.0
+104729,2,Training majority,Tyto furcata,20,0.0,0.0
+104729,2,Training majority,Zenaida asiatica,20,0.0,0.0
+104729,5,AdaBoost,Accipiter cooperii,20,0.0,0.0
+104729,5,AdaBoost,Aechmophorus clarkii,20,0.22727272727272727,0.25
+104729,5,AdaBoost,Aeronautes saxatalis,20,0.0,0.0
+104729,5,AdaBoost,Aix sponsa,20,0.03333333333333333,0.05
+104729,5,AdaBoost,Alectoris chukar,20,0.10344827586206896,0.15
+104729,5,AdaBoost,Alopochen aegyptiaca,20,0.14285714285714285,0.05
+104729,5,AdaBoost,Amazilia yucatanensis,20,0.0,0.0
+104729,5,AdaBoost,Anas acuta,20,0.08888888888888889,0.2
+104729,5,AdaBoost,Anas carolinensis,20,0.01694915254237288,0.05
+104729,5,AdaBoost,Anas platyrhynchos,20,0.08333333333333333,0.25
+104729,5,AdaBoost,Anser albifrons,20,0.047619047619047616,0.05
+104729,5,AdaBoost,Anser caerulescens,20,0.18181818181818182,0.1
+104729,5,AdaBoost,Antigone canadensis,20,0.014285714285714285,0.05
+104729,5,AdaBoost,Antrostomus arizonae,20,0.375,0.15
+104729,5,AdaBoost,Antrostomus carolinensis,20,1.0,0.05
+104729,5,AdaBoost,Antrostomus ridgwayi,20,1.0,0.2
+104729,5,AdaBoost,Antrostomus vociferus,20,1.0,0.1
+104729,5,AdaBoost,Archilochus alexandri,20,0.045454545454545456,0.05
+104729,5,AdaBoost,Ardea alba,20,0.043478260869565216,0.05
+104729,5,AdaBoost,Ardea herodias,20,0.05555555555555555,0.05
+104729,5,AdaBoost,Athene cunicularia,20,0.0,0.0
+104729,5,AdaBoost,Aythya collaris,20,0.0,0.0
+104729,5,AdaBoost,Basilinna leucotis,20,0.0,0.0
+104729,5,AdaBoost,Branta bernicla,20,0.1111111111111111,0.05
+104729,5,AdaBoost,Branta canadensis,20,0.0625,0.05
+104729,5,AdaBoost,Branta hutchinsii,20,0.0,0.0
+104729,5,AdaBoost,Bucephala albeola,14,0.0,0.0
+104729,5,AdaBoost,Buteo platypterus,20,0.6666666666666666,0.1
+104729,5,AdaBoost,Buteogallus anthracinus,20,0.0,0.0
+104729,5,AdaBoost,Calidris alpina,20,0.0,0.0
+104729,5,AdaBoost,Calidris minutilla,20,0.0,0.0
+104729,5,AdaBoost,Callipepla californica,20,0.0,0.0
+104729,5,AdaBoost,Callipepla gambelii,20,0.0,0.0
+104729,5,AdaBoost,Callipepla squamata,20,0.047619047619047616,0.05
+104729,5,AdaBoost,Calothorax lucifer,20,0.0,0.0
+104729,5,AdaBoost,Calypte anna,20,0.0,0.0
+104729,5,AdaBoost,Calypte costae,20,0.16666666666666666,0.05
+104729,5,AdaBoost,Chaetura pelagica,20,0.07894736842105263,0.15
+104729,5,AdaBoost,Chaetura vauxi,20,0.0,0.0
+104729,5,AdaBoost,Charadrius vociferus,20,0.75,0.15
+104729,5,AdaBoost,Chloroceryle americana,20,0.0,0.0
+104729,5,AdaBoost,Chordeiles acutipennis,20,0.0,0.0
+104729,5,AdaBoost,Chordeiles minor,20,0.3333333333333333,0.05
+104729,5,AdaBoost,Coccyzus americanus,20,0.0,0.0
+104729,5,AdaBoost,Colinus virginianus,20,0.046511627906976744,0.1
+104729,5,AdaBoost,Columbina inca,20,0.018867924528301886,0.05
+104729,5,AdaBoost,Columbina passerina,20,0.0,0.0
+104729,5,AdaBoost,Contopus virens,20,0.027777777777777776,0.05
+104729,5,AdaBoost,Crotophaga sulcirostris,20,0.0,0.0
+104729,5,AdaBoost,Cygnus columbianus,20,0.0,0.0
+104729,5,AdaBoost,Cynanthus latirostris,20,0.045454545454545456,0.1
+104729,5,AdaBoost,Cyrtonyx montezumae,20,0.0,0.0
+104729,5,AdaBoost,Dendrocygna bicolor,20,0.2,0.05
+104729,5,AdaBoost,Elaenia chilensis,20,0.07692307692307693,0.05
+104729,5,AdaBoost,Empidonax virescens,19,0.04081632653061224,0.10526315789473684
+104729,5,AdaBoost,Falco sparverius,20,0.25,0.05
+104729,5,AdaBoost,Fulica americana,20,0.0,0.0
+104729,5,AdaBoost,Gallinula galeata,20,0.037037037037037035,0.05
+104729,5,AdaBoost,Geococcyx californianus,20,0.0,0.0
+104729,5,AdaBoost,Glaucidium brasilianum,20,0.75,0.15
+104729,5,AdaBoost,Heliomaster constantii,20,0.0,0.0
+104729,5,AdaBoost,Lanius ludovicianus,20,0.0,0.0
+104729,5,AdaBoost,Larus brachyrhynchus,20,0.11538461538461539,0.15
+104729,5,AdaBoost,Larus smithsonianus,20,0.25,0.1
+104729,5,AdaBoost,Laterallus jamaicensis,20,0.0,0.0
+104729,5,AdaBoost,Mareca americana,20,0.0,0.0
+104729,5,AdaBoost,Mareca strepera,20,0.0,0.0
+104729,5,AdaBoost,Megaceryle alcyon,20,0.09523809523809523,0.1
+104729,5,AdaBoost,Melanerpes formicivorus,20,0.041666666666666664,0.05
+104729,5,AdaBoost,Melanitta perspicillata,20,0.4,0.3
+104729,5,AdaBoost,Meleagris gallopavo,20,0.0,0.0
+104729,5,AdaBoost,Myiarchus crinitus,20,0.0,0.0
+104729,5,AdaBoost,Myiarchus tuberculifer,20,0.09090909090909091,0.05
+104729,5,AdaBoost,Myiopsitta monachus,20,0.022727272727272728,0.05
+104729,5,AdaBoost,Numenius americanus,20,0.07142857142857142,0.15
+104729,5,AdaBoost,Oreortyx pictus,20,0.09523809523809523,0.1
+104729,5,AdaBoost,Oxyura jamaicensis,20,0.0,0.0
+104729,5,AdaBoost,Parabuteo unicinctus,19,0.0,0.0
+104729,5,AdaBoost,Patagioenas fasciata,20,0.031746031746031744,0.1
+104729,5,AdaBoost,Phalaenoptilus nuttallii,19,0.0,0.0
+104729,5,AdaBoost,Phasianus colchicus,20,0.14285714285714285,0.05
+104729,5,AdaBoost,Pitangus sulphuratus,20,0.14285714285714285,0.05
+104729,5,AdaBoost,Psittacara holochlorus,20,0.16666666666666666,0.1
+104729,5,AdaBoost,Rallus limicola,20,0.1,0.05
+104729,5,AdaBoost,Saucerottia beryllina,19,0.0,0.0
+104729,5,AdaBoost,Sayornis phoebe,20,0.041666666666666664,0.1
+104729,5,AdaBoost,Selasphorus calliope,20,0.06666666666666667,0.05
+104729,5,AdaBoost,Selasphorus platycercus,20,0.0,0.0
+104729,5,AdaBoost,Selasphorus rufus,20,0.043478260869565216,0.05
+104729,5,AdaBoost,Selasphorus sasin,20,0.0,0.0
+104729,5,AdaBoost,Spatula clypeata,20,0.03225806451612903,0.05
+104729,5,AdaBoost,Spatula cyanoptera,20,0.0,0.0
+104729,5,AdaBoost,Spatula discors,20,0.045454545454545456,0.1
+104729,5,AdaBoost,Sterna forsteri,20,0.1,0.1
+104729,5,AdaBoost,Sternula antillarum,20,0.029411764705882353,0.05
+104729,5,AdaBoost,Streptopelia decaocto,20,0.1111111111111111,0.05
+104729,5,AdaBoost,Strix varia,20,0.0,0.0
+104729,5,AdaBoost,Struthio camelus,15,0.0,0.0
+104729,5,AdaBoost,Tachybaptus dominicus,20,0.0,0.0
+104729,5,AdaBoost,Tringa melanoleuca,20,0.12,0.15
+104729,5,AdaBoost,Tyrannus couchii,20,0.0,0.0
+104729,5,AdaBoost,Tyrannus tyrannus,20,0.25,0.05
+104729,5,AdaBoost,Tyrannus vociferans,20,0.022727272727272728,0.05
+104729,5,AdaBoost,Tyto furcata,20,0.0,0.0
+104729,5,AdaBoost,Zenaida asiatica,20,0.0,0.0
+104729,5,Logistic,Accipiter cooperii,20,0.08695652173913043,0.1
+104729,5,Logistic,Aechmophorus clarkii,20,0.09523809523809523,0.1
+104729,5,Logistic,Aeronautes saxatalis,20,0.19047619047619047,0.2
+104729,5,Logistic,Aix sponsa,20,0.043478260869565216,0.05
+104729,5,Logistic,Alectoris chukar,20,0.11764705882352941,0.1
+104729,5,Logistic,Alopochen aegyptiaca,20,0.6,0.15
+104729,5,Logistic,Amazilia yucatanensis,20,0.0,0.0
+104729,5,Logistic,Anas acuta,20,0.23333333333333334,0.35
+104729,5,Logistic,Anas carolinensis,20,0.11764705882352941,0.1
+104729,5,Logistic,Anas platyrhynchos,20,0.1388888888888889,0.25
+104729,5,Logistic,Anser albifrons,20,0.19047619047619047,0.2
+104729,5,Logistic,Anser caerulescens,20,0.125,0.1
+104729,5,Logistic,Antigone canadensis,20,0.038461538461538464,0.05
+104729,5,Logistic,Antrostomus arizonae,20,0.4444444444444444,0.4
+104729,5,Logistic,Antrostomus carolinensis,20,0.5,0.15
+104729,5,Logistic,Antrostomus ridgwayi,20,0.5,0.3
+104729,5,Logistic,Antrostomus vociferus,20,0.625,0.5
+104729,5,Logistic,Archilochus alexandri,20,0.13043478260869565,0.15
+104729,5,Logistic,Ardea alba,20,0.125,0.1
+104729,5,Logistic,Ardea herodias,20,0.2692307692307692,0.35
+104729,5,Logistic,Athene cunicularia,20,0.0,0.0
+104729,5,Logistic,Aythya collaris,20,0.058823529411764705,0.05
+104729,5,Logistic,Basilinna leucotis,20,0.07407407407407407,0.1
+104729,5,Logistic,Branta bernicla,20,0.13636363636363635,0.15
+104729,5,Logistic,Branta canadensis,20,0.17857142857142858,0.25
+104729,5,Logistic,Branta hutchinsii,20,0.14285714285714285,0.15
+104729,5,Logistic,Bucephala albeola,14,0.02857142857142857,0.07142857142857142
+104729,5,Logistic,Buteo platypterus,20,0.4666666666666667,0.35
+104729,5,Logistic,Buteogallus anthracinus,20,0.11764705882352941,0.1
+104729,5,Logistic,Calidris alpina,20,0.0,0.0
+104729,5,Logistic,Calidris minutilla,20,0.2,0.15
+104729,5,Logistic,Callipepla californica,20,0.0,0.0
+104729,5,Logistic,Callipepla gambelii,20,0.2,0.15
+104729,5,Logistic,Callipepla squamata,20,0.125,0.05
+104729,5,Logistic,Calothorax lucifer,20,0.18181818181818182,0.2
+104729,5,Logistic,Calypte anna,20,0.05,0.05
+104729,5,Logistic,Calypte costae,20,0.2,0.2
+104729,5,Logistic,Chaetura pelagica,20,0.1875,0.15
+104729,5,Logistic,Chaetura vauxi,20,0.27586206896551724,0.4
+104729,5,Logistic,Charadrius vociferus,20,0.4117647058823529,0.35
+104729,5,Logistic,Chloroceryle americana,20,0.1111111111111111,0.1
+104729,5,Logistic,Chordeiles acutipennis,20,0.03225806451612903,0.05
+104729,5,Logistic,Chordeiles minor,20,0.2857142857142857,0.2
+104729,5,Logistic,Coccyzus americanus,20,0.15384615384615385,0.1
+104729,5,Logistic,Colinus virginianus,20,0.10526315789473684,0.1
+104729,5,Logistic,Columbina inca,20,0.21052631578947367,0.2
+104729,5,Logistic,Columbina passerina,20,0.14285714285714285,0.1
+104729,5,Logistic,Contopus virens,20,0.08333333333333333,0.05
+104729,5,Logistic,Crotophaga sulcirostris,20,0.03225806451612903,0.05
+104729,5,Logistic,Cygnus columbianus,20,0.2857142857142857,0.1
+104729,5,Logistic,Cynanthus latirostris,20,0.047619047619047616,0.05
+104729,5,Logistic,Cyrtonyx montezumae,20,0.15789473684210525,0.15
+104729,5,Logistic,Dendrocygna bicolor,20,0.0,0.0
+104729,5,Logistic,Elaenia chilensis,20,0.05263157894736842,0.05
+104729,5,Logistic,Empidonax virescens,19,0.1111111111111111,0.15789473684210525
+104729,5,Logistic,Falco sparverius,20,0.4,0.3
+104729,5,Logistic,Fulica americana,20,0.038461538461538464,0.05
+104729,5,Logistic,Gallinula galeata,20,0.07692307692307693,0.1
+104729,5,Logistic,Geococcyx californianus,20,0.0,0.0
+104729,5,Logistic,Glaucidium brasilianum,20,0.5,0.25
+104729,5,Logistic,Heliomaster constantii,20,0.09523809523809523,0.1
+104729,5,Logistic,Lanius ludovicianus,20,0.0,0.0
+104729,5,Logistic,Larus brachyrhynchus,20,0.08333333333333333,0.1
+104729,5,Logistic,Larus smithsonianus,20,0.25925925925925924,0.35
+104729,5,Logistic,Laterallus jamaicensis,20,0.1111111111111111,0.1
+104729,5,Logistic,Mareca americana,20,0.13636363636363635,0.15
+104729,5,Logistic,Mareca strepera,20,0.0,0.0
+104729,5,Logistic,Megaceryle alcyon,20,0.2962962962962963,0.4
+104729,5,Logistic,Melanerpes formicivorus,20,0.2,0.25
+104729,5,Logistic,Melanitta perspicillata,20,0.19047619047619047,0.2
+104729,5,Logistic,Meleagris gallopavo,20,0.05263157894736842,0.05
+104729,5,Logistic,Myiarchus crinitus,20,0.13043478260869565,0.15
+104729,5,Logistic,Myiarchus tuberculifer,20,0.058823529411764705,0.05
+104729,5,Logistic,Myiopsitta monachus,20,0.2777777777777778,0.25
+104729,5,Logistic,Numenius americanus,20,0.3684210526315789,0.35
+104729,5,Logistic,Oreortyx pictus,20,0.09523809523809523,0.1
+104729,5,Logistic,Oxyura jamaicensis,20,0.047619047619047616,0.05
+104729,5,Logistic,Parabuteo unicinctus,19,0.1111111111111111,0.05263157894736842
+104729,5,Logistic,Patagioenas fasciata,20,0.0625,0.05
+104729,5,Logistic,Phalaenoptilus nuttallii,19,0.21052631578947367,0.21052631578947367
+104729,5,Logistic,Phasianus colchicus,20,0.2608695652173913,0.3
+104729,5,Logistic,Pitangus sulphuratus,20,0.21428571428571427,0.15
+104729,5,Logistic,Psittacara holochlorus,20,0.4166666666666667,0.25
+104729,5,Logistic,Rallus limicola,20,0.05,0.05
+104729,5,Logistic,Saucerottia beryllina,19,0.06896551724137931,0.10526315789473684
+104729,5,Logistic,Sayornis phoebe,20,0.2222222222222222,0.2
+104729,5,Logistic,Selasphorus calliope,20,0.0,0.0
+104729,5,Logistic,Selasphorus platycercus,20,0.29411764705882354,0.25
+104729,5,Logistic,Selasphorus rufus,20,0.0,0.0
+104729,5,Logistic,Selasphorus sasin,20,0.10526315789473684,0.1
+104729,5,Logistic,Spatula clypeata,20,0.045454545454545456,0.05
+104729,5,Logistic,Spatula cyanoptera,20,0.038461538461538464,0.05
+104729,5,Logistic,Spatula discors,20,0.04,0.05
+104729,5,Logistic,Sterna forsteri,20,0.25,0.1
+104729,5,Logistic,Sternula antillarum,20,0.15789473684210525,0.15
+104729,5,Logistic,Streptopelia decaocto,20,0.1111111111111111,0.15
+104729,5,Logistic,Strix varia,20,0.058823529411764705,0.05
+104729,5,Logistic,Struthio camelus,15,0.0,0.0
+104729,5,Logistic,Tachybaptus dominicus,20,0.0,0.0
+104729,5,Logistic,Tringa melanoleuca,20,0.2413793103448276,0.35
+104729,5,Logistic,Tyrannus couchii,20,0.04,0.05
+104729,5,Logistic,Tyrannus tyrannus,20,0.17647058823529413,0.15
+104729,5,Logistic,Tyrannus vociferans,20,0.0,0.0
+104729,5,Logistic,Tyto furcata,20,0.07692307692307693,0.1
+104729,5,Logistic,Zenaida asiatica,20,0.0,0.0
+104729,5,Training majority,Accipiter cooperii,20,0.009592326139088728,1.0
+104729,5,Training majority,Aechmophorus clarkii,20,0.0,0.0
+104729,5,Training majority,Aeronautes saxatalis,20,0.0,0.0
+104729,5,Training majority,Aix sponsa,20,0.0,0.0
+104729,5,Training majority,Alectoris chukar,20,0.0,0.0
+104729,5,Training majority,Alopochen aegyptiaca,20,0.0,0.0
+104729,5,Training majority,Amazilia yucatanensis,20,0.0,0.0
+104729,5,Training majority,Anas acuta,20,0.0,0.0
+104729,5,Training majority,Anas carolinensis,20,0.0,0.0
+104729,5,Training majority,Anas platyrhynchos,20,0.0,0.0
+104729,5,Training majority,Anser albifrons,20,0.0,0.0
+104729,5,Training majority,Anser caerulescens,20,0.0,0.0
+104729,5,Training majority,Antigone canadensis,20,0.0,0.0
+104729,5,Training majority,Antrostomus arizonae,20,0.0,0.0
+104729,5,Training majority,Antrostomus carolinensis,20,0.0,0.0
+104729,5,Training majority,Antrostomus ridgwayi,20,0.0,0.0
+104729,5,Training majority,Antrostomus vociferus,20,0.0,0.0
+104729,5,Training majority,Archilochus alexandri,20,0.0,0.0
+104729,5,Training majority,Ardea alba,20,0.0,0.0
+104729,5,Training majority,Ardea herodias,20,0.0,0.0
+104729,5,Training majority,Athene cunicularia,20,0.0,0.0
+104729,5,Training majority,Aythya collaris,20,0.0,0.0
+104729,5,Training majority,Basilinna leucotis,20,0.0,0.0
+104729,5,Training majority,Branta bernicla,20,0.0,0.0
+104729,5,Training majority,Branta canadensis,20,0.0,0.0
+104729,5,Training majority,Branta hutchinsii,20,0.0,0.0
+104729,5,Training majority,Bucephala albeola,14,0.0,0.0
+104729,5,Training majority,Buteo platypterus,20,0.0,0.0
+104729,5,Training majority,Buteogallus anthracinus,20,0.0,0.0
+104729,5,Training majority,Calidris alpina,20,0.0,0.0
+104729,5,Training majority,Calidris minutilla,20,0.0,0.0
+104729,5,Training majority,Callipepla californica,20,0.0,0.0
+104729,5,Training majority,Callipepla gambelii,20,0.0,0.0
+104729,5,Training majority,Callipepla squamata,20,0.0,0.0
+104729,5,Training majority,Calothorax lucifer,20,0.0,0.0
+104729,5,Training majority,Calypte anna,20,0.0,0.0
+104729,5,Training majority,Calypte costae,20,0.0,0.0
+104729,5,Training majority,Chaetura pelagica,20,0.0,0.0
+104729,5,Training majority,Chaetura vauxi,20,0.0,0.0
+104729,5,Training majority,Charadrius vociferus,20,0.0,0.0
+104729,5,Training majority,Chloroceryle americana,20,0.0,0.0
+104729,5,Training majority,Chordeiles acutipennis,20,0.0,0.0
+104729,5,Training majority,Chordeiles minor,20,0.0,0.0
+104729,5,Training majority,Coccyzus americanus,20,0.0,0.0
+104729,5,Training majority,Colinus virginianus,20,0.0,0.0
+104729,5,Training majority,Columbina inca,20,0.0,0.0
+104729,5,Training majority,Columbina passerina,20,0.0,0.0
+104729,5,Training majority,Contopus virens,20,0.0,0.0
+104729,5,Training majority,Crotophaga sulcirostris,20,0.0,0.0
+104729,5,Training majority,Cygnus columbianus,20,0.0,0.0
+104729,5,Training majority,Cynanthus latirostris,20,0.0,0.0
+104729,5,Training majority,Cyrtonyx montezumae,20,0.0,0.0
+104729,5,Training majority,Dendrocygna bicolor,20,0.0,0.0
+104729,5,Training majority,Elaenia chilensis,20,0.0,0.0
+104729,5,Training majority,Empidonax virescens,19,0.0,0.0
+104729,5,Training majority,Falco sparverius,20,0.0,0.0
+104729,5,Training majority,Fulica americana,20,0.0,0.0
+104729,5,Training majority,Gallinula galeata,20,0.0,0.0
+104729,5,Training majority,Geococcyx californianus,20,0.0,0.0
+104729,5,Training majority,Glaucidium brasilianum,20,0.0,0.0
+104729,5,Training majority,Heliomaster constantii,20,0.0,0.0
+104729,5,Training majority,Lanius ludovicianus,20,0.0,0.0
+104729,5,Training majority,Larus brachyrhynchus,20,0.0,0.0
+104729,5,Training majority,Larus smithsonianus,20,0.0,0.0
+104729,5,Training majority,Laterallus jamaicensis,20,0.0,0.0
+104729,5,Training majority,Mareca americana,20,0.0,0.0
+104729,5,Training majority,Mareca strepera,20,0.0,0.0
+104729,5,Training majority,Megaceryle alcyon,20,0.0,0.0
+104729,5,Training majority,Melanerpes formicivorus,20,0.0,0.0
+104729,5,Training majority,Melanitta perspicillata,20,0.0,0.0
+104729,5,Training majority,Meleagris gallopavo,20,0.0,0.0
+104729,5,Training majority,Myiarchus crinitus,20,0.0,0.0
+104729,5,Training majority,Myiarchus tuberculifer,20,0.0,0.0
+104729,5,Training majority,Myiopsitta monachus,20,0.0,0.0
+104729,5,Training majority,Numenius americanus,20,0.0,0.0
+104729,5,Training majority,Oreortyx pictus,20,0.0,0.0
+104729,5,Training majority,Oxyura jamaicensis,20,0.0,0.0
+104729,5,Training majority,Parabuteo unicinctus,19,0.0,0.0
+104729,5,Training majority,Patagioenas fasciata,20,0.0,0.0
+104729,5,Training majority,Phalaenoptilus nuttallii,19,0.0,0.0
+104729,5,Training majority,Phasianus colchicus,20,0.0,0.0
+104729,5,Training majority,Pitangus sulphuratus,20,0.0,0.0
+104729,5,Training majority,Psittacara holochlorus,20,0.0,0.0
+104729,5,Training majority,Rallus limicola,20,0.0,0.0
+104729,5,Training majority,Saucerottia beryllina,19,0.0,0.0
+104729,5,Training majority,Sayornis phoebe,20,0.0,0.0
+104729,5,Training majority,Selasphorus calliope,20,0.0,0.0
+104729,5,Training majority,Selasphorus platycercus,20,0.0,0.0
+104729,5,Training majority,Selasphorus rufus,20,0.0,0.0
+104729,5,Training majority,Selasphorus sasin,20,0.0,0.0
+104729,5,Training majority,Spatula clypeata,20,0.0,0.0
+104729,5,Training majority,Spatula cyanoptera,20,0.0,0.0
+104729,5,Training majority,Spatula discors,20,0.0,0.0
+104729,5,Training majority,Sterna forsteri,20,0.0,0.0
+104729,5,Training majority,Sternula antillarum,20,0.0,0.0
+104729,5,Training majority,Streptopelia decaocto,20,0.0,0.0
+104729,5,Training majority,Strix varia,20,0.0,0.0
+104729,5,Training majority,Struthio camelus,15,0.0,0.0
+104729,5,Training majority,Tachybaptus dominicus,20,0.0,0.0
+104729,5,Training majority,Tringa melanoleuca,20,0.0,0.0
+104729,5,Training majority,Tyrannus couchii,20,0.0,0.0
+104729,5,Training majority,Tyrannus tyrannus,20,0.0,0.0
+104729,5,Training majority,Tyrannus vociferans,20,0.0,0.0
+104729,5,Training majority,Tyto furcata,20,0.0,0.0
+104729,5,Training majority,Zenaida asiatica,20,0.0,0.0
+104729,All,AdaBoost,Accipiter cooperii,20,0.0,0.0
+104729,All,AdaBoost,Aechmophorus clarkii,20,0.10869565217391304,0.25
+104729,All,AdaBoost,Aeronautes saxatalis,20,0.06666666666666667,0.1
+104729,All,AdaBoost,Aix sponsa,20,0.0,0.0
+104729,All,AdaBoost,Alectoris chukar,20,0.025,0.05
+104729,All,AdaBoost,Alopochen aegyptiaca,20,0.0,0.0
+104729,All,AdaBoost,Amazilia yucatanensis,20,0.0,0.0
+104729,All,AdaBoost,Anas acuta,20,0.08888888888888889,0.2
+104729,All,AdaBoost,Anas carolinensis,20,0.0,0.0
+104729,All,AdaBoost,Anas platyrhynchos,20,0.12903225806451613,0.2
+104729,All,AdaBoost,Anser albifrons,20,0.2857142857142857,0.3
+104729,All,AdaBoost,Anser caerulescens,20,0.13793103448275862,0.2
+104729,All,AdaBoost,Antigone canadensis,20,0.037037037037037035,0.05
+104729,All,AdaBoost,Antrostomus arizonae,20,0.7142857142857143,0.25
+104729,All,AdaBoost,Antrostomus carolinensis,20,0.5,0.1
+104729,All,AdaBoost,Antrostomus ridgwayi,20,0.0,0.0
+104729,All,AdaBoost,Antrostomus vociferus,20,0.5555555555555556,0.25
+104729,All,AdaBoost,Archilochus alexandri,20,0.08333333333333333,0.05
+104729,All,AdaBoost,Ardea alba,20,0.05,0.1
+104729,All,AdaBoost,Ardea herodias,20,0.19047619047619047,0.2
+104729,All,AdaBoost,Athene cunicularia,20,0.0,0.0
+104729,All,AdaBoost,Aythya collaris,20,0.05555555555555555,0.05
+104729,All,AdaBoost,Basilinna leucotis,20,0.2,0.15
+104729,All,AdaBoost,Branta bernicla,20,0.030303030303030304,0.05
+104729,All,AdaBoost,Branta canadensis,20,0.2727272727272727,0.3
+104729,All,AdaBoost,Branta hutchinsii,20,0.1111111111111111,0.1
+104729,All,AdaBoost,Bucephala albeola,14,0.0,0.0
+104729,All,AdaBoost,Buteo platypterus,20,0.2727272727272727,0.15
+104729,All,AdaBoost,Buteogallus anthracinus,20,0.05555555555555555,0.05
+104729,All,AdaBoost,Calidris alpina,20,0.0,0.0
+104729,All,AdaBoost,Calidris minutilla,20,0.047619047619047616,0.15
+104729,All,AdaBoost,Callipepla californica,20,0.0,0.0
+104729,All,AdaBoost,Callipepla gambelii,20,0.0,0.0
+104729,All,AdaBoost,Callipepla squamata,20,0.4,0.1
+104729,All,AdaBoost,Calothorax lucifer,20,0.03125,0.05
+104729,All,AdaBoost,Calypte anna,20,0.15384615384615385,0.1
+104729,All,AdaBoost,Calypte costae,20,0.25,0.05
+104729,All,AdaBoost,Chaetura pelagica,20,0.0967741935483871,0.15
+104729,All,AdaBoost,Chaetura vauxi,20,0.06818181818181818,0.15
+104729,All,AdaBoost,Charadrius vociferus,20,0.45454545454545453,0.25
+104729,All,AdaBoost,Chloroceryle americana,20,0.09523809523809523,0.1
+104729,All,AdaBoost,Chordeiles acutipennis,20,0.07692307692307693,0.1
+104729,All,AdaBoost,Chordeiles minor,20,0.42857142857142855,0.15
+104729,All,AdaBoost,Coccyzus americanus,20,0.0,0.0
+104729,All,AdaBoost,Colinus virginianus,20,0.125,0.05
+104729,All,AdaBoost,Columbina inca,20,0.041666666666666664,0.05
+104729,All,AdaBoost,Columbina passerina,20,0.08695652173913043,0.2
+104729,All,AdaBoost,Contopus virens,20,0.0,0.0
+104729,All,AdaBoost,Crotophaga sulcirostris,20,0.046511627906976744,0.1
+104729,All,AdaBoost,Cygnus columbianus,20,0.06666666666666667,0.1
+104729,All,AdaBoost,Cynanthus latirostris,20,0.21052631578947367,0.2
+104729,All,AdaBoost,Cyrtonyx montezumae,20,0.08333333333333333,0.05
+104729,All,AdaBoost,Dendrocygna bicolor,20,0.08,0.1
+104729,All,AdaBoost,Elaenia chilensis,20,0.0,0.0
+104729,All,AdaBoost,Empidonax virescens,19,0.13636363636363635,0.15789473684210525
+104729,All,AdaBoost,Falco sparverius,20,0.25,0.1
+104729,All,AdaBoost,Fulica americana,20,0.06451612903225806,0.1
+104729,All,AdaBoost,Gallinula galeata,20,0.043478260869565216,0.05
+104729,All,AdaBoost,Geococcyx californianus,20,0.0,0.0
+104729,All,AdaBoost,Glaucidium brasilianum,20,1.0,0.1
+104729,All,AdaBoost,Heliomaster constantii,20,0.05714285714285714,0.1
+104729,All,AdaBoost,Lanius ludovicianus,20,0.0,0.0
+104729,All,AdaBoost,Larus brachyrhynchus,20,0.22727272727272727,0.25
+104729,All,AdaBoost,Larus smithsonianus,20,0.26666666666666666,0.2
+104729,All,AdaBoost,Laterallus jamaicensis,20,0.0,0.0
+104729,All,AdaBoost,Mareca americana,20,0.08333333333333333,0.05
+104729,All,AdaBoost,Mareca strepera,20,0.0,0.0
+104729,All,AdaBoost,Megaceryle alcyon,20,0.06,0.15
+104729,All,AdaBoost,Melanerpes formicivorus,20,0.125,0.2
+104729,All,AdaBoost,Melanitta perspicillata,20,0.0,0.0
+104729,All,AdaBoost,Meleagris gallopavo,20,0.0,0.0
+104729,All,AdaBoost,Myiarchus crinitus,20,0.041666666666666664,0.05
+104729,All,AdaBoost,Myiarchus tuberculifer,20,0.045454545454545456,0.05
+104729,All,AdaBoost,Myiopsitta monachus,20,0.10526315789473684,0.2
+104729,All,AdaBoost,Numenius americanus,20,0.11428571428571428,0.2
+104729,All,AdaBoost,Oreortyx pictus,20,0.125,0.3
+104729,All,AdaBoost,Oxyura jamaicensis,20,0.07692307692307693,0.15
+104729,All,AdaBoost,Parabuteo unicinctus,19,0.0,0.0
+104729,All,AdaBoost,Patagioenas fasciata,20,0.0,0.0
+104729,All,AdaBoost,Phalaenoptilus nuttallii,19,0.07407407407407407,0.10526315789473684
+104729,All,AdaBoost,Phasianus colchicus,20,0.0,0.0
+104729,All,AdaBoost,Pitangus sulphuratus,20,0.18181818181818182,0.1
+104729,All,AdaBoost,Psittacara holochlorus,20,0.375,0.15
+104729,All,AdaBoost,Rallus limicola,20,0.0,0.0
+104729,All,AdaBoost,Saucerottia beryllina,19,0.0,0.0
+104729,All,AdaBoost,Sayornis phoebe,20,0.0,0.0
+104729,All,AdaBoost,Selasphorus calliope,20,0.0,0.0
+104729,All,AdaBoost,Selasphorus platycercus,20,0.4,0.1
+104729,All,AdaBoost,Selasphorus rufus,20,0.0,0.0
+104729,All,AdaBoost,Selasphorus sasin,20,0.09090909090909091,0.05
+104729,All,AdaBoost,Spatula clypeata,20,0.0,0.0
+104729,All,AdaBoost,Spatula cyanoptera,20,0.08333333333333333,0.2
+104729,All,AdaBoost,Spatula discors,20,0.045454545454545456,0.05
+104729,All,AdaBoost,Sterna forsteri,20,0.0,0.0
+104729,All,AdaBoost,Sternula antillarum,20,0.0,0.0
+104729,All,AdaBoost,Streptopelia decaocto,20,0.0,0.0
+104729,All,AdaBoost,Strix varia,20,0.03125,0.05
+104729,All,AdaBoost,Struthio camelus,15,0.0,0.0
+104729,All,AdaBoost,Tachybaptus dominicus,20,0.0,0.0
+104729,All,AdaBoost,Tringa melanoleuca,20,0.1111111111111111,0.05
+104729,All,AdaBoost,Tyrannus couchii,20,0.16666666666666666,0.05
+104729,All,AdaBoost,Tyrannus tyrannus,20,0.06666666666666667,0.05
+104729,All,AdaBoost,Tyrannus vociferans,20,0.0,0.0
+104729,All,AdaBoost,Tyto furcata,20,0.0,0.0
+104729,All,AdaBoost,Zenaida asiatica,20,0.08,0.1
+104729,All,Logistic,Accipiter cooperii,20,0.1111111111111111,0.05
+104729,All,Logistic,Aechmophorus clarkii,20,0.35294117647058826,0.3
+104729,All,Logistic,Aeronautes saxatalis,20,0.25,0.35
+104729,All,Logistic,Aix sponsa,20,0.07142857142857142,0.1
+104729,All,Logistic,Alectoris chukar,20,0.1875,0.15
+104729,All,Logistic,Alopochen aegyptiaca,20,0.15384615384615385,0.1
+104729,All,Logistic,Amazilia yucatanensis,20,0.2,0.1
+104729,All,Logistic,Anas acuta,20,0.20833333333333334,0.25
+104729,All,Logistic,Anas carolinensis,20,0.18181818181818182,0.2
+104729,All,Logistic,Anas platyrhynchos,20,0.3448275862068966,0.5
+104729,All,Logistic,Anser albifrons,20,0.4,0.3
+104729,All,Logistic,Anser caerulescens,20,0.2727272727272727,0.3
+104729,All,Logistic,Antigone canadensis,20,0.24,0.3
+104729,All,Logistic,Antrostomus arizonae,20,0.47619047619047616,0.5
+104729,All,Logistic,Antrostomus carolinensis,20,0.6666666666666666,0.5
+104729,All,Logistic,Antrostomus ridgwayi,20,0.5294117647058824,0.45
+104729,All,Logistic,Antrostomus vociferus,20,0.7058823529411765,0.6
+104729,All,Logistic,Archilochus alexandri,20,0.3333333333333333,0.3
+104729,All,Logistic,Ardea alba,20,0.18181818181818182,0.2
+104729,All,Logistic,Ardea herodias,20,0.5,0.45
+104729,All,Logistic,Athene cunicularia,20,0.0,0.0
+104729,All,Logistic,Aythya collaris,20,0.21052631578947367,0.2
+104729,All,Logistic,Basilinna leucotis,20,0.11764705882352941,0.2
+104729,All,Logistic,Branta bernicla,20,0.23529411764705882,0.4
+104729,All,Logistic,Branta canadensis,20,0.30434782608695654,0.35
+104729,All,Logistic,Branta hutchinsii,20,0.3333333333333333,0.35
+104729,All,Logistic,Bucephala albeola,14,0.047619047619047616,0.07142857142857142
+104729,All,Logistic,Buteo platypterus,20,0.4166666666666667,0.5
+104729,All,Logistic,Buteogallus anthracinus,20,0.29411764705882354,0.25
+104729,All,Logistic,Calidris alpina,20,0.15,0.15
+104729,All,Logistic,Calidris minutilla,20,0.15789473684210525,0.15
+104729,All,Logistic,Callipepla californica,20,0.0,0.0
+104729,All,Logistic,Callipepla gambelii,20,0.13043478260869565,0.15
+104729,All,Logistic,Callipepla squamata,20,0.3333333333333333,0.2
+104729,All,Logistic,Calothorax lucifer,20,0.2,0.2
+104729,All,Logistic,Calypte anna,20,0.09090909090909091,0.1
+104729,All,Logistic,Calypte costae,20,0.34782608695652173,0.4
+104729,All,Logistic,Chaetura pelagica,20,0.24,0.3
+104729,All,Logistic,Chaetura vauxi,20,0.3333333333333333,0.4
+104729,All,Logistic,Charadrius vociferus,20,0.5333333333333333,0.4
+104729,All,Logistic,Chloroceryle americana,20,0.13636363636363635,0.15
+104729,All,Logistic,Chordeiles acutipennis,20,0.16666666666666666,0.2
+104729,All,Logistic,Chordeiles minor,20,0.3888888888888889,0.35
+104729,All,Logistic,Coccyzus americanus,20,0.15384615384615385,0.1
+104729,All,Logistic,Colinus virginianus,20,0.058823529411764705,0.05
+104729,All,Logistic,Columbina inca,20,0.25,0.1
+104729,All,Logistic,Columbina passerina,20,0.23076923076923078,0.15
+104729,All,Logistic,Contopus virens,20,0.07407407407407407,0.1
+104729,All,Logistic,Crotophaga sulcirostris,20,0.13333333333333333,0.1
+104729,All,Logistic,Cygnus columbianus,20,0.5,0.45
+104729,All,Logistic,Cynanthus latirostris,20,0.11538461538461539,0.15
+104729,All,Logistic,Cyrtonyx montezumae,20,0.26666666666666666,0.2
+104729,All,Logistic,Dendrocygna bicolor,20,0.18181818181818182,0.2
+104729,All,Logistic,Elaenia chilensis,20,0.05,0.05
+104729,All,Logistic,Empidonax virescens,19,0.20833333333333334,0.2631578947368421
+104729,All,Logistic,Falco sparverius,20,0.4444444444444444,0.4
+104729,All,Logistic,Fulica americana,20,0.07142857142857142,0.05
+104729,All,Logistic,Gallinula galeata,20,0.0,0.0
+104729,All,Logistic,Geococcyx californianus,20,0.0,0.0
+104729,All,Logistic,Glaucidium brasilianum,20,0.6666666666666666,0.4
+104729,All,Logistic,Heliomaster constantii,20,0.09523809523809523,0.1
+104729,All,Logistic,Lanius ludovicianus,20,0.1875,0.15
+104729,All,Logistic,Larus brachyrhynchus,20,0.21739130434782608,0.25
+104729,All,Logistic,Larus smithsonianus,20,0.2222222222222222,0.2
+104729,All,Logistic,Laterallus jamaicensis,20,0.1875,0.15
+104729,All,Logistic,Mareca americana,20,0.2857142857142857,0.3
+104729,All,Logistic,Mareca strepera,20,0.11764705882352941,0.1
+104729,All,Logistic,Megaceryle alcyon,20,0.36,0.45
+104729,All,Logistic,Melanerpes formicivorus,20,0.25,0.3
+104729,All,Logistic,Melanitta perspicillata,20,0.23809523809523808,0.25
+104729,All,Logistic,Meleagris gallopavo,20,0.15789473684210525,0.15
+104729,All,Logistic,Myiarchus crinitus,20,0.047619047619047616,0.05
+104729,All,Logistic,Myiarchus tuberculifer,20,0.2,0.2
+104729,All,Logistic,Myiopsitta monachus,20,0.2,0.2
+104729,All,Logistic,Numenius americanus,20,0.391304347826087,0.45
+104729,All,Logistic,Oreortyx pictus,20,0.14285714285714285,0.2
+104729,All,Logistic,Oxyura jamaicensis,20,0.14285714285714285,0.15
+104729,All,Logistic,Parabuteo unicinctus,19,0.13333333333333333,0.10526315789473684
+104729,All,Logistic,Patagioenas fasciata,20,0.0,0.0
+104729,All,Logistic,Phalaenoptilus nuttallii,19,0.4090909090909091,0.47368421052631576
+104729,All,Logistic,Phasianus colchicus,20,0.3,0.3
+104729,All,Logistic,Pitangus sulphuratus,20,0.19047619047619047,0.2
+104729,All,Logistic,Psittacara holochlorus,20,0.35,0.35
+104729,All,Logistic,Rallus limicola,20,0.05555555555555555,0.05
+104729,All,Logistic,Saucerottia beryllina,19,0.05555555555555555,0.05263157894736842
+104729,All,Logistic,Sayornis phoebe,20,0.3181818181818182,0.35
+104729,All,Logistic,Selasphorus calliope,20,0.0,0.0
+104729,All,Logistic,Selasphorus platycercus,20,0.25,0.2
+104729,All,Logistic,Selasphorus rufus,20,0.0,0.0
+104729,All,Logistic,Selasphorus sasin,20,0.14285714285714285,0.1
+104729,All,Logistic,Spatula clypeata,20,0.09523809523809523,0.1
+104729,All,Logistic,Spatula cyanoptera,20,0.08,0.1
+104729,All,Logistic,Spatula discors,20,0.09523809523809523,0.1
+104729,All,Logistic,Sterna forsteri,20,0.14285714285714285,0.15
+104729,All,Logistic,Sternula antillarum,20,0.29411764705882354,0.25
+104729,All,Logistic,Streptopelia decaocto,20,0.125,0.15
+104729,All,Logistic,Strix varia,20,0.0,0.0
+104729,All,Logistic,Struthio camelus,15,0.0,0.0
+104729,All,Logistic,Tachybaptus dominicus,20,0.047619047619047616,0.05
+104729,All,Logistic,Tringa melanoleuca,20,0.42105263157894735,0.4
+104729,All,Logistic,Tyrannus couchii,20,0.047619047619047616,0.05
+104729,All,Logistic,Tyrannus tyrannus,20,0.21052631578947367,0.2
+104729,All,Logistic,Tyrannus vociferans,20,0.0,0.0
+104729,All,Logistic,Tyto furcata,20,0.05,0.05
+104729,All,Logistic,Zenaida asiatica,20,0.07692307692307693,0.1
+104729,All,Training majority,Accipiter cooperii,20,0.0,0.0
+104729,All,Training majority,Aechmophorus clarkii,20,0.0,0.0
+104729,All,Training majority,Aeronautes saxatalis,20,0.0,0.0
+104729,All,Training majority,Aix sponsa,20,0.0,0.0
+104729,All,Training majority,Alectoris chukar,20,0.0,0.0
+104729,All,Training majority,Alopochen aegyptiaca,20,0.0,0.0
+104729,All,Training majority,Amazilia yucatanensis,20,0.004739336492890996,0.1
+104729,All,Training majority,Anas acuta,20,0.0,0.0
+104729,All,Training majority,Anas carolinensis,20,0.0,0.0
+104729,All,Training majority,Anas platyrhynchos,20,0.0,0.0
+104729,All,Training majority,Anser albifrons,20,0.0,0.0
+104729,All,Training majority,Anser caerulescens,20,0.0,0.0
+104729,All,Training majority,Antigone canadensis,20,0.0,0.0
+104729,All,Training majority,Antrostomus arizonae,20,0.0,0.0
+104729,All,Training majority,Antrostomus carolinensis,20,0.0,0.0
+104729,All,Training majority,Antrostomus ridgwayi,20,0.0024096385542168677,0.1
+104729,All,Training majority,Antrostomus vociferus,20,0.0,0.0
+104729,All,Training majority,Archilochus alexandri,20,0.0,0.0
+104729,All,Training majority,Ardea alba,20,0.0,0.0
+104729,All,Training majority,Ardea herodias,20,0.0,0.0
+104729,All,Training majority,Athene cunicularia,20,0.0,0.0
+104729,All,Training majority,Aythya collaris,20,0.0,0.0
+104729,All,Training majority,Basilinna leucotis,20,0.0,0.0
+104729,All,Training majority,Branta bernicla,20,0.0,0.0
+104729,All,Training majority,Branta canadensis,20,0.0,0.0
+104729,All,Training majority,Branta hutchinsii,20,0.0,0.0
+104729,All,Training majority,Bucephala albeola,14,0.0,0.0
+104729,All,Training majority,Buteo platypterus,20,0.0,0.0
+104729,All,Training majority,Buteogallus anthracinus,20,0.0,0.0
+104729,All,Training majority,Calidris alpina,20,0.0,0.0
+104729,All,Training majority,Calidris minutilla,20,0.0,0.0
+104729,All,Training majority,Callipepla californica,20,0.0,0.0
+104729,All,Training majority,Callipepla gambelii,20,0.0,0.0
+104729,All,Training majority,Callipepla squamata,20,0.0,0.0
+104729,All,Training majority,Calothorax lucifer,20,0.002403846153846154,0.05
+104729,All,Training majority,Calypte anna,20,0.0,0.0
+104729,All,Training majority,Calypte costae,20,0.0,0.0
+104729,All,Training majority,Chaetura pelagica,20,0.0,0.0
+104729,All,Training majority,Chaetura vauxi,20,0.0,0.0
+104729,All,Training majority,Charadrius vociferus,20,0.0,0.0
+104729,All,Training majority,Chloroceryle americana,20,0.0,0.0
+104729,All,Training majority,Chordeiles acutipennis,20,0.0,0.0
+104729,All,Training majority,Chordeiles minor,20,0.0,0.0
+104729,All,Training majority,Coccyzus americanus,20,0.0,0.0
+104729,All,Training majority,Colinus virginianus,20,0.0,0.0
+104729,All,Training majority,Columbina inca,20,0.0,0.0
+104729,All,Training majority,Columbina passerina,20,0.0,0.0
+104729,All,Training majority,Contopus virens,20,0.0,0.0
+104729,All,Training majority,Crotophaga sulcirostris,20,0.0,0.0
+104729,All,Training majority,Cygnus columbianus,20,0.0,0.0
+104729,All,Training majority,Cynanthus latirostris,20,0.002398081534772182,0.05
+104729,All,Training majority,Cyrtonyx montezumae,20,0.0,0.0
+104729,All,Training majority,Dendrocygna bicolor,20,0.0,0.0
+104729,All,Training majority,Elaenia chilensis,20,0.0,0.0
+104729,All,Training majority,Empidonax virescens,19,0.0,0.0
+104729,All,Training majority,Falco sparverius,20,0.0,0.0
+104729,All,Training majority,Fulica americana,20,0.0,0.0
+104729,All,Training majority,Gallinula galeata,20,0.0,0.0
+104729,All,Training majority,Geococcyx californianus,20,0.0,0.0
+104729,All,Training majority,Glaucidium brasilianum,20,0.0,0.0
+104729,All,Training majority,Heliomaster constantii,20,0.0,0.0
+104729,All,Training majority,Lanius ludovicianus,20,0.0,0.0
+104729,All,Training majority,Larus brachyrhynchus,20,0.0,0.0
+104729,All,Training majority,Larus smithsonianus,20,0.0,0.0
+104729,All,Training majority,Laterallus jamaicensis,20,0.0,0.0
+104729,All,Training majority,Mareca americana,20,0.0,0.0
+104729,All,Training majority,Mareca strepera,20,0.0,0.0
+104729,All,Training majority,Megaceryle alcyon,20,0.0,0.0
+104729,All,Training majority,Melanerpes formicivorus,20,0.0,0.0
+104729,All,Training majority,Melanitta perspicillata,20,0.0,0.0
+104729,All,Training majority,Meleagris gallopavo,20,0.0,0.0
+104729,All,Training majority,Myiarchus crinitus,20,0.0,0.0
+104729,All,Training majority,Myiarchus tuberculifer,20,0.0,0.0
+104729,All,Training majority,Myiopsitta monachus,20,0.0,0.0
+104729,All,Training majority,Numenius americanus,20,0.0,0.0
+104729,All,Training majority,Oreortyx pictus,20,0.0,0.0
+104729,All,Training majority,Oxyura jamaicensis,20,0.0,0.0
+104729,All,Training majority,Parabuteo unicinctus,19,0.0,0.0
+104729,All,Training majority,Patagioenas fasciata,20,0.0,0.0
+104729,All,Training majority,Phalaenoptilus nuttallii,19,0.0,0.0
+104729,All,Training majority,Phasianus colchicus,20,0.0,0.0
+104729,All,Training majority,Pitangus sulphuratus,20,0.0,0.0
+104729,All,Training majority,Psittacara holochlorus,20,0.0,0.0
+104729,All,Training majority,Rallus limicola,20,0.0,0.0
+104729,All,Training majority,Saucerottia beryllina,19,0.0,0.0
+104729,All,Training majority,Sayornis phoebe,20,0.0,0.0
+104729,All,Training majority,Selasphorus calliope,20,0.0,0.0
+104729,All,Training majority,Selasphorus platycercus,20,0.0,0.0
+104729,All,Training majority,Selasphorus rufus,20,0.0,0.0
+104729,All,Training majority,Selasphorus sasin,20,0.0,0.0
+104729,All,Training majority,Spatula clypeata,20,0.0,0.0
+104729,All,Training majority,Spatula cyanoptera,20,0.0,0.0
+104729,All,Training majority,Spatula discors,20,0.0,0.0
+104729,All,Training majority,Sterna forsteri,20,0.0,0.0
+104729,All,Training majority,Sternula antillarum,20,0.0,0.0
+104729,All,Training majority,Streptopelia decaocto,20,0.0,0.0
+104729,All,Training majority,Strix varia,20,0.0,0.0
+104729,All,Training majority,Struthio camelus,15,0.0,0.0
+104729,All,Training majority,Tachybaptus dominicus,20,0.0,0.0
+104729,All,Training majority,Tringa melanoleuca,20,0.0,0.0
+104729,All,Training majority,Tyrannus couchii,20,0.0,0.0
+104729,All,Training majority,Tyrannus tyrannus,20,0.0,0.0
+104729,All,Training majority,Tyrannus vociferans,20,0.0,0.0
+104729,All,Training majority,Tyto furcata,20,0.0,0.0
+104729,All,Training majority,Zenaida asiatica,20,0.0,0.0

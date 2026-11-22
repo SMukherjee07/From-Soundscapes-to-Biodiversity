@@ -1,0 +1,10 @@
+PASS: All target folds exactly match previous expansion folds.
+PASS: TX rerun reproduces every previous threshold-search prediction and probability.
+PASS: 54 summaries, each using all 184 development recordings.
+PASS: Installed model source hashes and result copies match.
+PASS: New journal figures and links resolve to installed files.
+PASS: Earlier journal source preserved as an exact prefix.
+PASS: All explicit publication paths exist.
+Legacy test files were not opened.
+Browser verification blocked: in-app browser could not reach local preview server.
+PASS: npm run check and npm run build after installation. Build reports a nonfatal large-bundle warning.

@@ -1,0 +1,29 @@
+{
+  "seed": 5612,
+  "purpose": "Test training-data quantity with unchanged handcrafted acoustic features and identical held-out recordings across training sizes.",
+  "original_species_count": 108,
+  "target_per_species": 20,
+  "species_selection": "All original development species; no performance-based species selection. Missing or unsupported species are reported.",
+  "candidate_filters": "US; state-name locality plus bounding box; A/B/C quality; 2-120 seconds; valid coordinates and audio; omit explicit captive/zoo/aviary metadata.",
+  "sampling": "Greedy, favour new 0.1-degree location cells, then less-used recordists, balance states within species and globally, seeded SHA256 tie-break.",
+  "old_ids_excluded": 507,
+  "selected_recordings": 1283,
+  "state_counts": {
+    "CA": 505,
+    "AZ": 535,
+    "TX": 243
+  },
+  "feature_policy": "Exact original notebook 50 feature definitions; all complete nonoverlapping 10-second windows averaged per recording, short files use whole duration.",
+  "species_support_rule": "At least 10 usable recordings across at least 5 distinct location cells; fixed before scores.",
+  "validation": "5 spatially grouped outer folds; learning curves share test rows and fixed model settings. Nested training subsets only; no threshold search using test labels.",
+  "learning_curve_sizes": "Regional: 184, 500 and all available outer-training recordings. Species: 2, 5 and all available training examples per supported species.",
+  "legacy_test_opened": false,
+  "limitations": [
+    "Repeated development follow-up; curated focal-species clips are not passive soundscape detection.",
+    "0.1-degree cells are spatial blocks, not guaranteed independent populations.",
+    "Recordists may occur in more than one spatial block.",
+    "State contrasts can reflect species composition and recording conditions."
+  ],
+  "original_source_sha256": "be779d073291967b2090cc5d4e9b7fcc7d0db213772d4f21c57acf48cfdede08",
+  "selection_sha256": "074fac6ede82164484450a8d344fd5a77af238f941c163f87cdc0b48938581fe"
+}

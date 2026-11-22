@@ -1,0 +1,81 @@
+scheme,fold,family,objective,candidate,threshold,inner_score
+Locations,0,Logistic,Fixed threshold accuracy,"C=1, weights=None",0.5,0.7103448275862069
+Locations,0,Logistic,Accuracy,"C=1, weights=None",0.45000000000000007,0.7172413793103448
+Locations,0,Logistic,Balanced recall,"C=1, weights=None",0.45000000000000007,0.6847368421052631
+Locations,0,Logistic,Macro F1,"C=1, weights=None",0.45000000000000007,0.6855994499973558
+Locations,0,AdaBoost,Fixed threshold accuracy,"depth=2, leaf=10, rate=0.3, weights=None",0.5,0.6758620689655173
+Locations,0,AdaBoost,Accuracy,"depth=2, leaf=10, rate=0.3, weights=None",0.5,0.6758620689655173
+Locations,0,AdaBoost,Balanced recall,"depth=2, leaf=10, rate=0.3, weights=balanced",0.375,0.661578947368421
+Locations,0,AdaBoost,Macro F1,"depth=2, leaf=10, rate=0.3, weights=None",0.42500000000000004,0.6363362760834671
+Locations,1,Logistic,Fixed threshold accuracy,"C=1, weights=None",0.5,0.6756756756756757
+Locations,1,Logistic,Accuracy,"C=1, weights=None",0.45000000000000007,0.6824324324324325
+Locations,1,Logistic,Balanced recall,"C=1, weights=balanced",0.225,0.6679245283018868
+Locations,1,Logistic,Macro F1,"C=1, weights=None",0.325,0.6468468468468469
+Locations,1,AdaBoost,Fixed threshold accuracy,"depth=1, leaf=10, rate=0.3, weights=None",0.5,0.7094594594594594
+Locations,1,AdaBoost,Accuracy,"depth=1, leaf=10, rate=0.3, weights=None",0.5,0.7094594594594594
+Locations,1,AdaBoost,Balanced recall,"depth=2, leaf=10, rate=0.3, weights=balanced",0.42500000000000004,0.6742800397219464
+Locations,1,AdaBoost,Macro F1,"depth=1, leaf=10, rate=0.3, weights=None",0.5,0.6703103144588924
+Locations,2,Logistic,Fixed threshold accuracy,"C=0.1, weights=balanced",0.5,0.668918918918919
+Locations,2,Logistic,Accuracy,"C=0.1, weights=None",0.475,0.6824324324324325
+Locations,2,Logistic,Balanced recall,"C=0.1, weights=balanced",0.42500000000000004,0.6617415287628055
+Locations,2,Logistic,Macro F1,"C=0.1, weights=None",0.375,0.6493060592871995
+Locations,2,AdaBoost,Fixed threshold accuracy,"depth=1, leaf=3, rate=0.3, weights=None",0.5,0.6283783783783784
+Locations,2,AdaBoost,Accuracy,"depth=2, leaf=3, rate=0.05, weights=balanced",0.8,0.6756756756756757
+Locations,2,AdaBoost,Balanced recall,"depth=2, leaf=3, rate=0.3, weights=balanced",0.42500000000000004,0.6560283687943262
+Locations,2,AdaBoost,Macro F1,"depth=2, leaf=10, rate=0.3, weights=None",0.45000000000000007,0.6391597899474869
+Locations,3,Logistic,Fixed threshold accuracy,"C=1, weights=None",0.5,0.7074829931972789
+Locations,3,Logistic,Accuracy,"C=1, weights=balanced",0.525,0.7210884353741497
+Locations,3,Logistic,Balanced recall,"C=1, weights=None",0.4,0.7025291047771979
+Locations,3,Logistic,Macro F1,"C=1, weights=None",0.4,0.6971153846153846
+Locations,3,AdaBoost,Fixed threshold accuracy,"depth=1, leaf=3, rate=0.3, weights=balanced",0.5,0.6802721088435374
+Locations,3,AdaBoost,Accuracy,"depth=1, leaf=3, rate=0.05, weights=balanced",0.775,0.7210884353741497
+Locations,3,AdaBoost,Balanced recall,"depth=1, leaf=3, rate=0.05, weights=None",0.375,0.7112605379365717
+Locations,3,AdaBoost,Macro F1,"depth=1, leaf=3, rate=0.05, weights=balanced",0.775,0.6908120863899861
+Locations,4,Logistic,Fixed threshold accuracy,"C=0.1, weights=None",0.5,0.6621621621621622
+Locations,4,Logistic,Accuracy,"C=0.1, weights=None",0.6,0.6891891891891891
+Locations,4,Logistic,Balanced recall,"C=1, weights=balanced",0.325,0.6656816390858944
+Locations,4,Logistic,Macro F1,"C=1, weights=balanced",0.325,0.6483250244606998
+Locations,4,AdaBoost,Fixed threshold accuracy,"depth=1, leaf=3, rate=0.05, weights=None",0.5,0.6486486486486487
+Locations,4,AdaBoost,Accuracy,"depth=2, leaf=10, rate=0.3, weights=None",0.525,0.6824324324324325
+Locations,4,AdaBoost,Balanced recall,"depth=1, leaf=10, rate=0.3, weights=None",0.45000000000000007,0.6432230102442869
+Locations,4,AdaBoost,Macro F1,"depth=1, leaf=3, rate=0.05, weights=balanced",0.775,0.6349920208907587
+Species + locations,0,Logistic,Fixed threshold accuracy,"C=1, weights=None",0.5,0.7021276595744681
+Species + locations,0,Logistic,Accuracy,"C=1, weights=None",0.5,0.7021276595744681
+Species + locations,0,Logistic,Balanced recall,"C=1, weights=balanced",0.5,0.6724256292906179
+Species + locations,0,Logistic,Macro F1,"C=1, weights=balanced",0.5,0.6683467741935484
+Species + locations,0,AdaBoost,Fixed threshold accuracy,"depth=1, leaf=3, rate=0.05, weights=None",0.5,0.6524822695035462
+Species + locations,0,AdaBoost,Accuracy,"depth=2, leaf=10, rate=0.05, weights=None",0.7000000000000001,0.6879432624113475
+Species + locations,0,AdaBoost,Balanced recall,"depth=1, leaf=3, rate=0.05, weights=balanced",0.275,0.6358123569794051
+Species + locations,0,AdaBoost,Macro F1,"depth=2, leaf=10, rate=0.3, weights=None",0.45000000000000007,0.5912149225972321
+Species + locations,1,Logistic,Fixed threshold accuracy,"C=1, weights=None",0.5,0.684931506849315
+Species + locations,1,Logistic,Accuracy,"C=1, weights=None",0.42500000000000004,0.7054794520547946
+Species + locations,1,Logistic,Balanced recall,"C=1, weights=balanced",0.45000000000000007,0.6807017543859649
+Species + locations,1,Logistic,Macro F1,"C=1, weights=None",0.42500000000000004,0.6775055221657162
+Species + locations,1,AdaBoost,Fixed threshold accuracy,"depth=2, leaf=10, rate=0.3, weights=balanced",0.5,0.6917808219178082
+Species + locations,1,AdaBoost,Accuracy,"depth=2, leaf=10, rate=0.3, weights=balanced",0.525,0.7123287671232876
+Species + locations,1,AdaBoost,Balanced recall,"depth=2, leaf=10, rate=0.3, weights=None",0.4,0.6536635706914344
+Species + locations,1,AdaBoost,Macro F1,"depth=2, leaf=10, rate=0.3, weights=balanced",0.525,0.6538722059155566
+Species + locations,2,Logistic,Fixed threshold accuracy,"C=0.1, weights=balanced",0.5,0.6756756756756757
+Species + locations,2,Logistic,Accuracy,"C=0.1, weights=None",0.4,0.6891891891891891
+Species + locations,2,Logistic,Balanced recall,"C=1, weights=balanced",0.35,0.6908983451536643
+Species + locations,2,Logistic,Macro F1,"C=1, weights=balanced",0.35,0.6745730994152046
+Species + locations,2,AdaBoost,Fixed threshold accuracy,"depth=1, leaf=3, rate=0.3, weights=None",0.5,0.6891891891891891
+Species + locations,2,AdaBoost,Accuracy,"depth=2, leaf=10, rate=0.05, weights=None",0.6,0.6959459459459459
+Species + locations,2,AdaBoost,Balanced recall,"depth=2, leaf=10, rate=0.05, weights=balanced",0.5,0.6631205673758864
+Species + locations,2,AdaBoost,Macro F1,"depth=1, leaf=3, rate=0.3, weights=None",0.5,0.6590544871794872
+Species + locations,3,Logistic,Fixed threshold accuracy,"C=1, weights=balanced",0.5,0.68
+Species + locations,3,Logistic,Accuracy,"C=1, weights=balanced",0.5,0.68
+Species + locations,3,Logistic,Balanced recall,"C=0.1, weights=None",0.275,0.6835106382978724
+Species + locations,3,Logistic,Macro F1,"C=1, weights=balanced",0.4,0.6666666666666666
+Species + locations,3,AdaBoost,Fixed threshold accuracy,"depth=2, leaf=3, rate=0.05, weights=None",0.5,0.7066666666666667
+Species + locations,3,AdaBoost,Accuracy,"depth=2, leaf=3, rate=0.05, weights=None",0.625,0.7133333333333334
+Species + locations,3,AdaBoost,Balanced recall,"depth=2, leaf=3, rate=0.05, weights=None",0.5,0.6793313069908815
+Species + locations,3,AdaBoost,Macro F1,"depth=2, leaf=3, rate=0.05, weights=None",0.5,0.681712962962963
+Species + locations,4,Logistic,Fixed threshold accuracy,"C=0.1, weights=balanced",0.5,0.6821192052980133
+Species + locations,4,Logistic,Accuracy,"C=0.1, weights=balanced",0.5,0.6821192052980133
+Species + locations,4,Logistic,Balanced recall,"C=0.1, weights=balanced",0.5,0.675625233296006
+Species + locations,4,Logistic,Macro F1,"C=0.1, weights=balanced",0.5,0.6699453551912569
+Species + locations,4,AdaBoost,Fixed threshold accuracy,"depth=2, leaf=3, rate=0.3, weights=None",0.5,0.7284768211920529
+Species + locations,4,AdaBoost,Accuracy,"depth=2, leaf=3, rate=0.3, weights=None",0.5,0.7284768211920529
+Species + locations,4,AdaBoost,Balanced recall,"depth=2, leaf=3, rate=0.3, weights=None",0.5,0.6748786860768943
+Species + locations,4,AdaBoost,Macro F1,"depth=2, leaf=3, rate=0.3, weights=None",0.5,0.6814837680712044

@@ -1,0 +1,123 @@
+EXPANDED BIRD DATA: RESULTS
+
+Usable new regional recordings: 1270; states: {'AZ': 534, 'CA': 500, 'TX': 236}.
+Combined species collection: 2128 recordings, including 858 usable global supplements; represented original species: 108/108.
+Closed-set identification cohort: 105 original species, 2085 recordings. Every species meeting at least 10 usable recordings and 5 spatial cells is included.
+
+QUESTION 1: DOES ADDING DATA HELP THE ORIGINAL REGIONAL MODELS?
+The following models are evaluated on identical new held-out recordings. Original training excludes any original recording in a held-out 0.1-degree spatial cell. Augmented training adds the other new recordings. Settings are fixed, with no held-out threshold tuning. These scores cannot be compared directly with the earlier 75% figure because the evaluation population differs.
+
+            training target             model    n  accuracy  precision  recall  balanced_accuracy
+Original development     AZ          AdaBoost 1270    0.6126     0.5682  0.3277             0.5735
+Original development     AZ          Logistic 1270    0.6071     0.5636  0.2903             0.5636
+Original development     AZ Training majority 1270    0.5795     0.0000  0.0000             0.5000
+Original development     CA          AdaBoost 1270    0.6142     0.5154  0.3340             0.5651
+Original development     CA          Logistic 1270    0.5969     0.4810  0.3040             0.5455
+Original development     CA Training majority 1270    0.6063     0.0000  0.0000             0.5000
+Original development     TX          AdaBoost 1270    0.6780     0.2254  0.3008             0.5324
+Original development     TX          Logistic 1270    0.7102     0.2500  0.2797             0.5441
+Original development     TX Training majority 1270    0.8142     0.0000  0.0000             0.5000
+   Original plus new     AZ          AdaBoost 1270    0.6370     0.6017  0.4045             0.6051
+   Original plus new     AZ          Logistic 1270    0.6346     0.5902  0.4288             0.6064
+   Original plus new     AZ Training majority 1270    0.5795     0.0000  0.0000             0.5000
+   Original plus new     CA          AdaBoost 1270    0.6449     0.5718  0.3900             0.6002
+   Original plus new     CA          Logistic 1270    0.6472     0.5751  0.3980             0.6035
+   Original plus new     CA Training majority 1270    0.6063     0.0000  0.0000             0.5000
+   Original plus new     TX          AdaBoost 1270    0.8134     0.4872  0.0805             0.5306
+   Original plus new     TX          Logistic 1270    0.8102     0.4194  0.0551             0.5188
+   Original plus new     TX Training majority 1270    0.8142     0.0000  0.0000             0.5000
+
+Observed regional changes: logistic California accuracy rises from 59.7% to 64.7%, Arizona from 60.7% to 63.5%. Texas rises to 81.0% but remains below the 81.4% majority baseline, with only 5.5% Texas recall. Descriptive paired spatial-bootstrap intervals include zero for both Arizona gains and for California AdaBoost; California logistic has a positive interval. These intervals omit some model-fitting uncertainty.
+
+target             model  accuracy_change   lower  upper
+    AZ          AdaBoost           0.0244 -0.0117 0.0609
+    AZ          Logistic           0.0276 -0.0132 0.0737
+    AZ Training majority           0.0000  0.0000 0.0000
+    CA          AdaBoost           0.0307 -0.0092 0.0657
+    CA          Logistic           0.0504  0.0090 0.0902
+    CA Training majority           0.0000  0.0000 0.0000
+    TX          AdaBoost           0.1354  0.0895 0.1783
+    TX          Logistic           0.1000  0.0597 0.1404
+    TX Training majority           0.0000  0.0000 0.0000
+
+QUESTION 2: DOES TRAINING-SET SIZE HELP WITHIN THE SAME COLLECTION?
+Five spatial outer folds; training sizes 184, 500, and all available. Three seeded nested subsets; all held-out recordings are identical across sizes and models. Seed means are descriptive, not independent replications.
+
+   task size             model  accuracy  precision  recall  macro_f1  balanced_accuracy
+     AZ  184          AdaBoost    0.6094     0.5414  0.4694    0.5904             0.5902
+     AZ  184          Logistic    0.6239     0.5643  0.4619    0.6017             0.6017
+     AZ  184 Training majority    0.5795     0.0000  0.0000    0.3669             0.5000
+     AZ  500          AdaBoost    0.6223     0.5643  0.4501    0.5984             0.5987
+     AZ  500          Logistic    0.6328     0.5789  0.4663    0.6102             0.6100
+     AZ  500 Training majority    0.5795     0.0000  0.0000    0.3669             0.5000
+     AZ  All          AdaBoost    0.6299     0.5788  0.4401    0.6031             0.6039
+     AZ  All          Logistic    0.6394     0.5918  0.4588    0.6146             0.6146
+     AZ  All Training majority    0.5795     0.0000  0.0000    0.3669             0.5000
+     CA  184          AdaBoost    0.6189     0.5183  0.4440    0.5890             0.5882
+     CA  184          Logistic    0.6273     0.5327  0.4353    0.5944             0.5936
+     CA  184 Training majority    0.6063     0.0000  0.0000    0.3775             0.5000
+     CA  500          AdaBoost    0.6367     0.5495  0.4280    0.6008             0.6001
+     CA  500          Logistic    0.6404     0.5572  0.4200    0.6020             0.6018
+     CA  500 Training majority    0.6063     0.0000  0.0000    0.3775             0.5000
+     CA  All          AdaBoost    0.6409     0.5632  0.3920    0.5964             0.5973
+     CA  All          Logistic    0.6449     0.5660  0.4200    0.6060             0.6055
+     CA  All Training majority    0.6063     0.0000  0.0000    0.3775             0.5000
+Species    2          AdaBoost    0.0515     0.0740  0.0504    0.0499             0.0504
+Species    2          Logistic    0.1237     0.1421  0.1230    0.1246             0.1230
+Species    2 Training majority    0.0201     0.0004  0.0185    0.0007             0.0185
+Species    5          AdaBoost    0.0849     0.1235  0.0862    0.0881             0.0862
+Species    5          Logistic    0.1812     0.1984  0.1815    0.1832             0.1815
+Species    5 Training majority    0.0201     0.0004  0.0185    0.0007             0.0185
+Species  All          AdaBoost    0.1384     0.1762  0.1323    0.1284             0.1323
+Species  All          Logistic    0.2568     0.2562  0.2487    0.2478             0.2487
+Species  All Training majority    0.0110     0.0007  0.0102    0.0013             0.0102
+     TX  184          AdaBoost    0.7900     0.2884  0.0890    0.5082             0.5195
+     TX  184          Logistic    0.7979     0.2717  0.0523    0.4870             0.5102
+     TX  184 Training majority    0.8142     0.0000  0.0000    0.4488             0.5000
+     TX  500          AdaBoost    0.8076     0.3933  0.0621    0.4996             0.5200
+     TX  500          Logistic    0.8060     0.3343  0.0438    0.4845             0.5119
+     TX  500 Training majority    0.8142     0.0000  0.0000    0.4488             0.5000
+     TX  All          AdaBoost    0.8102     0.4138  0.0508    0.4923             0.5172
+     TX  All          Logistic    0.8087     0.3478  0.0339    0.4776             0.5097
+     TX  All Training majority    0.8142     0.0000  0.0000    0.4488             0.5000
+
+QUESTION 3: DOES MORE DATA PER SPECIES HELP?
+The global supplemented cohort uses 2, 5, and all available training recordings per species. Features, model settings, species roster and held-out recordings stay fixed. Species precision and recall are macro averages, weighting each species equally. This is focal-label closed-set identification, not multilabel soundscape identification.
+
+   task size             model  accuracy  precision  recall  macro_f1  balanced_accuracy
+Species    2          AdaBoost    0.0302     0.0556  0.0301    0.0311             0.0301
+Species    2          Logistic    0.0843     0.1033  0.0839    0.0868             0.0839
+Species    2 Training majority    0.0096     0.0001  0.0095    0.0002             0.0095
+Species    5          AdaBoost    0.0467     0.0805  0.0464    0.0473             0.0464
+Species    5          Logistic    0.1343     0.1488  0.1336    0.1370             0.1336
+Species    5 Training majority    0.0096     0.0001  0.0095    0.0002             0.0095
+Species  All          AdaBoost    0.0844     0.1080  0.0839    0.0814             0.0839
+Species  All          Logistic    0.2082     0.2122  0.2073    0.2067             0.2073
+Species  All Training majority    0.0029     0.0001  0.0029    0.0002             0.0029
+
+Paired accuracy change from 2/class to all training; descriptive 95% spatial-block bootstrap bounds:
+   task             model  accuracy_change   lower   upper    n  spatial_groups
+Species          Logistic           0.1239  0.1052  0.1439 2085            1149
+Species          AdaBoost           0.0542  0.0427  0.0663 2085            1149
+Species Training majority          -0.0067 -0.0115 -0.0019 2085            1149
+
+HOW DATA WERE COLLECTED
+Xeno-canto API v3, using the existing locally configured credential. Credentials are never saved in outputs. Regional metadata: all returned pages for US California, Arizona and Texas localities. Global supplement: first 500 available API records per original taxon. Both retain A/B/C quality, 2-120 seconds, coordinates, available audio, and exclude explicit captive/zoo/aviary metadata. Sample selection favours new spatial cells and diverse recordists, using deterministic seed 5612 ties. The target was 20 recordings per original species; full availability and exclusions are saved, including unsupported species. Raw audio remains local, with per-recording source and Creative Commons license URLs retained.
+
+VALIDATION AND LIMITATIONS
+- The original 52-recording test set was not opened. Previous recording IDs were excluded from the new downloads.
+- Original feature extraction was reproduced on development recordings from all three states, including multiple-window recordings. The same 50 handcrafted features are used.
+- Exact duplicate downloaded audio is removed using SHA-256 before folds. All windows from a recording are averaged into one row.
+- Imputation and scaling are fitted only on each training subset. State, species, location and recordist metadata are excluded from acoustic predictors.
+- Fixed parameters isolate data volume. This experiment does not establish that these parameters are optimal for the larger dataset.
+- Spatial cells can share recordists and neighbouring habitats; the bootstrap is descriptive and does not cover all model-fitting uncertainty.
+- Clips are curated focal-species recordings; sampling is not representative of all birds or environments. Expanded species results apply only to the disclosed supported roster.
+- Larger training sets can improve performance without reaching 90%. A majority-state baseline may itself be high; precision and recall remain necessary.
+- Earlier analyses and the website Introduction are preserved. No commit, push or deployment is performed.
+
+Uniform random guessing among the supported species has expected accuracy 0.95%; the training-majority baseline is reported above.
+
+Reading the species learning curve:
+Logistic: accuracy 8.4% with 2 training recordings/class to 20.8% with all training data; full-data macro precision 21.2%, macro recall 20.7%.
+AdaBoost: accuracy 3.0% with 2 training recordings/class to 8.4% with all training data; full-data macro precision 10.8%, macro recall 8.4%.
+More data can therefore be evaluated as a contributing factor without claiming that small sample size explains every remaining error.

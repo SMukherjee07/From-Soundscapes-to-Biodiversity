@@ -1,0 +1,1105 @@
+target,scheme,fold,family,objective,recording_id,actual,predicted
+CA,Locations,0,Training majority,Baseline,1080401,0,0
+CA,Locations,0,Training majority,Baseline,130831,0,0
+CA,Locations,0,Training majority,Baseline,132208,0,0
+CA,Locations,0,Training majority,Baseline,132209,0,0
+CA,Locations,0,Training majority,Baseline,132328,0,0
+CA,Locations,0,Training majority,Baseline,132452,0,0
+CA,Locations,0,Training majority,Baseline,132684,0,0
+CA,Locations,0,Training majority,Baseline,132844,0,0
+CA,Locations,0,Training majority,Baseline,132890,0,0
+CA,Locations,0,Training majority,Baseline,132946,1,0
+CA,Locations,0,Training majority,Baseline,132967,0,0
+CA,Locations,0,Training majority,Baseline,132968,0,0
+CA,Locations,0,Training majority,Baseline,133346,0,0
+CA,Locations,0,Training majority,Baseline,133556,0,0
+CA,Locations,0,Training majority,Baseline,145955,0,0
+CA,Locations,0,Training majority,Baseline,145957,0,0
+CA,Locations,0,Training majority,Baseline,150244,1,0
+CA,Locations,0,Training majority,Baseline,167459,1,0
+CA,Locations,0,Training majority,Baseline,17795,1,0
+CA,Locations,0,Training majority,Baseline,200277,0,0
+CA,Locations,0,Training majority,Baseline,233658,0,0
+CA,Locations,0,Training majority,Baseline,277744,0,0
+CA,Locations,0,Training majority,Baseline,278460,0,0
+CA,Locations,0,Training majority,Baseline,288791,0,0
+CA,Locations,0,Training majority,Baseline,318524,0,0
+CA,Locations,0,Training majority,Baseline,321717,0,0
+CA,Locations,0,Training majority,Baseline,321736,0,0
+CA,Locations,0,Training majority,Baseline,34952,0,0
+CA,Locations,0,Training majority,Baseline,363448,1,0
+CA,Locations,0,Training majority,Baseline,377125,1,0
+CA,Locations,0,Training majority,Baseline,452611,0,0
+CA,Locations,0,Training majority,Baseline,527676,1,0
+CA,Locations,0,Training majority,Baseline,585340,1,0
+CA,Locations,0,Training majority,Baseline,652385,1,0
+CA,Locations,0,Training majority,Baseline,666132,1,0
+CA,Locations,0,Training majority,Baseline,669065,1,0
+CA,Locations,0,Training majority,Baseline,779907,1,0
+CA,Locations,0,Training majority,Baseline,845953,0,0
+CA,Locations,0,Training majority,Baseline,877615,1,0
+CA,Locations,1,Training majority,Baseline,1106496,0,0
+CA,Locations,1,Training majority,Baseline,1152009,1,0
+CA,Locations,1,Training majority,Baseline,120845,0,0
+CA,Locations,1,Training majority,Baseline,121403,0,0
+CA,Locations,1,Training majority,Baseline,141468,0,0
+CA,Locations,1,Training majority,Baseline,154976,0,0
+CA,Locations,1,Training majority,Baseline,154983,0,0
+CA,Locations,1,Training majority,Baseline,163344,1,0
+CA,Locations,1,Training majority,Baseline,163349,1,0
+CA,Locations,1,Training majority,Baseline,218535,0,0
+CA,Locations,1,Training majority,Baseline,230019,0,0
+CA,Locations,1,Training majority,Baseline,232953,1,0
+CA,Locations,1,Training majority,Baseline,282613,1,0
+CA,Locations,1,Training majority,Baseline,299108,0,0
+CA,Locations,1,Training majority,Baseline,317033,1,0
+CA,Locations,1,Training majority,Baseline,321958,0,0
+CA,Locations,1,Training majority,Baseline,324293,0,0
+CA,Locations,1,Training majority,Baseline,416763,0,0
+CA,Locations,1,Training majority,Baseline,445707,1,0
+CA,Locations,1,Training majority,Baseline,450846,1,0
+CA,Locations,1,Training majority,Baseline,465656,1,0
+CA,Locations,1,Training majority,Baseline,534824,0,0
+CA,Locations,1,Training majority,Baseline,541633,1,0
+CA,Locations,1,Training majority,Baseline,583809,0,0
+CA,Locations,1,Training majority,Baseline,619062,1,0
+CA,Locations,1,Training majority,Baseline,623628,0,0
+CA,Locations,1,Training majority,Baseline,623629,0,0
+CA,Locations,1,Training majority,Baseline,624546,0,0
+CA,Locations,1,Training majority,Baseline,660470,1,0
+CA,Locations,1,Training majority,Baseline,700909,0,0
+CA,Locations,1,Training majority,Baseline,705767,0,0
+CA,Locations,1,Training majority,Baseline,710475,0,0
+CA,Locations,1,Training majority,Baseline,720644,1,0
+CA,Locations,1,Training majority,Baseline,731959,0,0
+CA,Locations,1,Training majority,Baseline,75505,0,0
+CA,Locations,1,Training majority,Baseline,941132,0,0
+CA,Locations,2,Training majority,Baseline,1089596,1,0
+CA,Locations,2,Training majority,Baseline,109164,0,0
+CA,Locations,2,Training majority,Baseline,109171,0,0
+CA,Locations,2,Training majority,Baseline,123582,0,0
+CA,Locations,2,Training majority,Baseline,132942,0,0
+CA,Locations,2,Training majority,Baseline,132948,0,0
+CA,Locations,2,Training majority,Baseline,154199,0,0
+CA,Locations,2,Training majority,Baseline,175369,0,0
+CA,Locations,2,Training majority,Baseline,195342,1,0
+CA,Locations,2,Training majority,Baseline,222338,0,0
+CA,Locations,2,Training majority,Baseline,230023,0,0
+CA,Locations,2,Training majority,Baseline,231963,0,0
+CA,Locations,2,Training majority,Baseline,251890,0,0
+CA,Locations,2,Training majority,Baseline,265347,0,0
+CA,Locations,2,Training majority,Baseline,323984,1,0
+CA,Locations,2,Training majority,Baseline,34088,0,0
+CA,Locations,2,Training majority,Baseline,384977,1,0
+CA,Locations,2,Training majority,Baseline,48224,0,0
+CA,Locations,2,Training majority,Baseline,503346,1,0
+CA,Locations,2,Training majority,Baseline,547258,1,0
+CA,Locations,2,Training majority,Baseline,551487,0,0
+CA,Locations,2,Training majority,Baseline,552939,1,0
+CA,Locations,2,Training majority,Baseline,565888,0,0
+CA,Locations,2,Training majority,Baseline,574647,1,0
+CA,Locations,2,Training majority,Baseline,611001,0,0
+CA,Locations,2,Training majority,Baseline,611977,0,0
+CA,Locations,2,Training majority,Baseline,611978,0,0
+CA,Locations,2,Training majority,Baseline,614743,0,0
+CA,Locations,2,Training majority,Baseline,632234,0,0
+CA,Locations,2,Training majority,Baseline,691650,1,0
+CA,Locations,2,Training majority,Baseline,70990,0,0
+CA,Locations,2,Training majority,Baseline,799409,1,0
+CA,Locations,2,Training majority,Baseline,900944,0,0
+CA,Locations,2,Training majority,Baseline,964245,1,0
+CA,Locations,2,Training majority,Baseline,964250,1,0
+CA,Locations,2,Training majority,Baseline,964290,1,0
+CA,Locations,3,Training majority,Baseline,114789,0,0
+CA,Locations,3,Training majority,Baseline,123297,0,0
+CA,Locations,3,Training majority,Baseline,134480,1,0
+CA,Locations,3,Training majority,Baseline,135420,1,0
+CA,Locations,3,Training majority,Baseline,135438,1,0
+CA,Locations,3,Training majority,Baseline,1382,0,0
+CA,Locations,3,Training majority,Baseline,140011,0,0
+CA,Locations,3,Training majority,Baseline,163986,1,0
+CA,Locations,3,Training majority,Baseline,193254,0,0
+CA,Locations,3,Training majority,Baseline,193255,0,0
+CA,Locations,3,Training majority,Baseline,210719,0,0
+CA,Locations,3,Training majority,Baseline,256444,1,0
+CA,Locations,3,Training majority,Baseline,265124,1,0
+CA,Locations,3,Training majority,Baseline,286971,1,0
+CA,Locations,3,Training majority,Baseline,297543,0,0
+CA,Locations,3,Training majority,Baseline,297547,0,0
+CA,Locations,3,Training majority,Baseline,297550,0,0
+CA,Locations,3,Training majority,Baseline,34329,0,0
+CA,Locations,3,Training majority,Baseline,345878,1,0
+CA,Locations,3,Training majority,Baseline,428179,0,0
+CA,Locations,3,Training majority,Baseline,452506,0,0
+CA,Locations,3,Training majority,Baseline,452515,0,0
+CA,Locations,3,Training majority,Baseline,452706,0,0
+CA,Locations,3,Training majority,Baseline,453026,0,0
+CA,Locations,3,Training majority,Baseline,453180,0,0
+CA,Locations,3,Training majority,Baseline,458919,1,0
+CA,Locations,3,Training majority,Baseline,461828,1,0
+CA,Locations,3,Training majority,Baseline,511453,0,0
+CA,Locations,3,Training majority,Baseline,511471,0,0
+CA,Locations,3,Training majority,Baseline,533394,1,0
+CA,Locations,3,Training majority,Baseline,562113,0,0
+CA,Locations,3,Training majority,Baseline,578134,1,0
+CA,Locations,3,Training majority,Baseline,57994,0,0
+CA,Locations,3,Training majority,Baseline,585126,1,0
+CA,Locations,3,Training majority,Baseline,705765,0,0
+CA,Locations,3,Training majority,Baseline,772323,0,0
+CA,Locations,3,Training majority,Baseline,87027,0,0
+CA,Locations,4,Training majority,Baseline,1080405,0,0
+CA,Locations,4,Training majority,Baseline,130846,0,0
+CA,Locations,4,Training majority,Baseline,144038,1,0
+CA,Locations,4,Training majority,Baseline,147270,0,0
+CA,Locations,4,Training majority,Baseline,147312,0,0
+CA,Locations,4,Training majority,Baseline,196870,0,0
+CA,Locations,4,Training majority,Baseline,196879,0,0
+CA,Locations,4,Training majority,Baseline,212892,1,0
+CA,Locations,4,Training majority,Baseline,218539,0,0
+CA,Locations,4,Training majority,Baseline,227104,0,0
+CA,Locations,4,Training majority,Baseline,254988,0,0
+CA,Locations,4,Training majority,Baseline,297470,1,0
+CA,Locations,4,Training majority,Baseline,312735,0,0
+CA,Locations,4,Training majority,Baseline,357823,1,0
+CA,Locations,4,Training majority,Baseline,361084,1,0
+CA,Locations,4,Training majority,Baseline,362097,1,0
+CA,Locations,4,Training majority,Baseline,380363,1,0
+CA,Locations,4,Training majority,Baseline,392829,0,0
+CA,Locations,4,Training majority,Baseline,395208,1,0
+CA,Locations,4,Training majority,Baseline,404749,0,0
+CA,Locations,4,Training majority,Baseline,408852,0,0
+CA,Locations,4,Training majority,Baseline,449497,1,0
+CA,Locations,4,Training majority,Baseline,452094,1,0
+CA,Locations,4,Training majority,Baseline,452502,0,0
+CA,Locations,4,Training majority,Baseline,452826,0,0
+CA,Locations,4,Training majority,Baseline,452998,0,0
+CA,Locations,4,Training majority,Baseline,453003,0,0
+CA,Locations,4,Training majority,Baseline,453004,0,0
+CA,Locations,4,Training majority,Baseline,567440,0,0
+CA,Locations,4,Training majority,Baseline,608776,0,0
+CA,Locations,4,Training majority,Baseline,608781,0,0
+CA,Locations,4,Training majority,Baseline,691005,1,0
+CA,Locations,4,Training majority,Baseline,750809,0,0
+CA,Locations,4,Training majority,Baseline,807038,1,0
+CA,Locations,4,Training majority,Baseline,952203,1,0
+CA,Locations,4,Training majority,Baseline,974054,0,0
+CA,Species + locations,0,Training majority,Baseline,1080401,0,0
+CA,Species + locations,0,Training majority,Baseline,123297,0,0
+CA,Species + locations,0,Training majority,Baseline,132208,0,0
+CA,Species + locations,0,Training majority,Baseline,132209,0,0
+CA,Species + locations,0,Training majority,Baseline,132328,0,0
+CA,Species + locations,0,Training majority,Baseline,132452,0,0
+CA,Species + locations,0,Training majority,Baseline,132684,0,0
+CA,Species + locations,0,Training majority,Baseline,132844,0,0
+CA,Species + locations,0,Training majority,Baseline,132890,0,0
+CA,Species + locations,0,Training majority,Baseline,132967,0,0
+CA,Species + locations,0,Training majority,Baseline,132968,0,0
+CA,Species + locations,0,Training majority,Baseline,133346,0,0
+CA,Species + locations,0,Training majority,Baseline,133556,0,0
+CA,Species + locations,0,Training majority,Baseline,145955,0,0
+CA,Species + locations,0,Training majority,Baseline,145957,0,0
+CA,Species + locations,0,Training majority,Baseline,193254,0,0
+CA,Species + locations,0,Training majority,Baseline,193255,0,0
+CA,Species + locations,0,Training majority,Baseline,297543,0,0
+CA,Species + locations,0,Training majority,Baseline,297547,0,0
+CA,Species + locations,0,Training majority,Baseline,297550,0,0
+CA,Species + locations,0,Training majority,Baseline,321717,0,0
+CA,Species + locations,0,Training majority,Baseline,321736,0,0
+CA,Species + locations,0,Training majority,Baseline,34952,0,0
+CA,Species + locations,0,Training majority,Baseline,357823,1,0
+CA,Species + locations,0,Training majority,Baseline,377125,1,0
+CA,Species + locations,0,Training majority,Baseline,48224,0,0
+CA,Species + locations,0,Training majority,Baseline,541633,1,0
+CA,Species + locations,0,Training majority,Baseline,547258,1,0
+CA,Species + locations,0,Training majority,Baseline,552939,1,0
+CA,Species + locations,0,Training majority,Baseline,57994,0,0
+CA,Species + locations,0,Training majority,Baseline,585126,1,0
+CA,Species + locations,0,Training majority,Baseline,619062,1,0
+CA,Species + locations,0,Training majority,Baseline,652385,1,0
+CA,Species + locations,0,Training majority,Baseline,669065,1,0
+CA,Species + locations,0,Training majority,Baseline,691005,1,0
+CA,Species + locations,0,Training majority,Baseline,691650,1,0
+CA,Species + locations,0,Training majority,Baseline,705765,0,0
+CA,Species + locations,0,Training majority,Baseline,731959,0,0
+CA,Species + locations,0,Training majority,Baseline,772323,0,0
+CA,Species + locations,0,Training majority,Baseline,845953,0,0
+CA,Species + locations,0,Training majority,Baseline,877615,1,0
+CA,Species + locations,0,Training majority,Baseline,900944,0,0
+CA,Species + locations,0,Training majority,Baseline,952203,1,0
+CA,Species + locations,1,Training majority,Baseline,114789,0,0
+CA,Species + locations,1,Training majority,Baseline,121403,0,0
+CA,Species + locations,1,Training majority,Baseline,141468,0,0
+CA,Species + locations,1,Training majority,Baseline,163986,1,0
+CA,Species + locations,1,Training majority,Baseline,17795,1,0
+CA,Species + locations,1,Training majority,Baseline,210719,0,0
+CA,Species + locations,1,Training majority,Baseline,277744,0,0
+CA,Species + locations,1,Training majority,Baseline,286971,1,0
+CA,Species + locations,1,Training majority,Baseline,297470,1,0
+CA,Species + locations,1,Training majority,Baseline,299108,0,0
+CA,Species + locations,1,Training majority,Baseline,312735,0,0
+CA,Species + locations,1,Training majority,Baseline,323984,1,0
+CA,Species + locations,1,Training majority,Baseline,324293,0,0
+CA,Species + locations,1,Training majority,Baseline,34088,0,0
+CA,Species + locations,1,Training majority,Baseline,345878,1,0
+CA,Species + locations,1,Training majority,Baseline,362097,1,0
+CA,Species + locations,1,Training majority,Baseline,384977,1,0
+CA,Species + locations,1,Training majority,Baseline,408852,0,0
+CA,Species + locations,1,Training majority,Baseline,452706,0,0
+CA,Species + locations,1,Training majority,Baseline,452826,0,0
+CA,Species + locations,1,Training majority,Baseline,453026,0,0
+CA,Species + locations,1,Training majority,Baseline,461828,1,0
+CA,Species + locations,1,Training majority,Baseline,465656,1,0
+CA,Species + locations,1,Training majority,Baseline,533394,1,0
+CA,Species + locations,1,Training majority,Baseline,534824,0,0
+CA,Species + locations,1,Training majority,Baseline,583809,0,0
+CA,Species + locations,1,Training majority,Baseline,611001,0,0
+CA,Species + locations,1,Training majority,Baseline,611977,0,0
+CA,Species + locations,1,Training majority,Baseline,611978,0,0
+CA,Species + locations,1,Training majority,Baseline,623628,0,0
+CA,Species + locations,1,Training majority,Baseline,623629,0,0
+CA,Species + locations,1,Training majority,Baseline,624546,0,0
+CA,Species + locations,1,Training majority,Baseline,632234,0,0
+CA,Species + locations,1,Training majority,Baseline,666132,1,0
+CA,Species + locations,1,Training majority,Baseline,700909,0,0
+CA,Species + locations,1,Training majority,Baseline,710475,0,0
+CA,Species + locations,1,Training majority,Baseline,779907,1,0
+CA,Species + locations,1,Training majority,Baseline,941132,0,0
+CA,Species + locations,2,Training majority,Baseline,130846,0,0
+CA,Species + locations,2,Training majority,Baseline,134480,1,0
+CA,Species + locations,2,Training majority,Baseline,135420,1,0
+CA,Species + locations,2,Training majority,Baseline,135438,1,0
+CA,Species + locations,2,Training majority,Baseline,163344,1,0
+CA,Species + locations,2,Training majority,Baseline,163349,1,0
+CA,Species + locations,2,Training majority,Baseline,175369,0,0
+CA,Species + locations,2,Training majority,Baseline,218535,0,0
+CA,Species + locations,2,Training majority,Baseline,218539,0,0
+CA,Species + locations,2,Training majority,Baseline,227104,0,0
+CA,Species + locations,2,Training majority,Baseline,230019,0,0
+CA,Species + locations,2,Training majority,Baseline,251890,0,0
+CA,Species + locations,2,Training majority,Baseline,256444,1,0
+CA,Species + locations,2,Training majority,Baseline,265124,1,0
+CA,Species + locations,2,Training majority,Baseline,265347,0,0
+CA,Species + locations,2,Training majority,Baseline,318524,0,0
+CA,Species + locations,2,Training majority,Baseline,34329,0,0
+CA,Species + locations,2,Training majority,Baseline,392829,0,0
+CA,Species + locations,2,Training majority,Baseline,416763,0,0
+CA,Species + locations,2,Training majority,Baseline,428179,0,0
+CA,Species + locations,2,Training majority,Baseline,450846,1,0
+CA,Species + locations,2,Training majority,Baseline,452502,0,0
+CA,Species + locations,2,Training majority,Baseline,452998,0,0
+CA,Species + locations,2,Training majority,Baseline,453003,0,0
+CA,Species + locations,2,Training majority,Baseline,453004,0,0
+CA,Species + locations,2,Training majority,Baseline,567440,0,0
+CA,Species + locations,2,Training majority,Baseline,574647,1,0
+CA,Species + locations,2,Training majority,Baseline,608776,0,0
+CA,Species + locations,2,Training majority,Baseline,608781,0,0
+CA,Species + locations,2,Training majority,Baseline,660470,1,0
+CA,Species + locations,2,Training majority,Baseline,70990,0,0
+CA,Species + locations,2,Training majority,Baseline,750809,0,0
+CA,Species + locations,2,Training majority,Baseline,87027,0,0
+CA,Species + locations,2,Training majority,Baseline,964245,1,0
+CA,Species + locations,2,Training majority,Baseline,964250,1,0
+CA,Species + locations,2,Training majority,Baseline,964290,1,0
+CA,Species + locations,3,Training majority,Baseline,1089596,1,0
+CA,Species + locations,3,Training majority,Baseline,109164,0,0
+CA,Species + locations,3,Training majority,Baseline,109171,0,0
+CA,Species + locations,3,Training majority,Baseline,1106496,0,0
+CA,Species + locations,3,Training majority,Baseline,120845,0,0
+CA,Species + locations,3,Training majority,Baseline,123582,0,0
+CA,Species + locations,3,Training majority,Baseline,1382,0,0
+CA,Species + locations,3,Training majority,Baseline,140011,0,0
+CA,Species + locations,3,Training majority,Baseline,147270,0,0
+CA,Species + locations,3,Training majority,Baseline,150244,1,0
+CA,Species + locations,3,Training majority,Baseline,154199,0,0
+CA,Species + locations,3,Training majority,Baseline,154976,0,0
+CA,Species + locations,3,Training majority,Baseline,154983,0,0
+CA,Species + locations,3,Training majority,Baseline,195342,1,0
+CA,Species + locations,3,Training majority,Baseline,212892,1,0
+CA,Species + locations,3,Training majority,Baseline,233658,0,0
+CA,Species + locations,3,Training majority,Baseline,254988,0,0
+CA,Species + locations,3,Training majority,Baseline,317033,1,0
+CA,Species + locations,3,Training majority,Baseline,321958,0,0
+CA,Species + locations,3,Training majority,Baseline,363448,1,0
+CA,Species + locations,3,Training majority,Baseline,404749,0,0
+CA,Species + locations,3,Training majority,Baseline,445707,1,0
+CA,Species + locations,3,Training majority,Baseline,452094,1,0
+CA,Species + locations,3,Training majority,Baseline,452611,0,0
+CA,Species + locations,3,Training majority,Baseline,458919,1,0
+CA,Species + locations,3,Training majority,Baseline,503346,1,0
+CA,Species + locations,3,Training majority,Baseline,511453,0,0
+CA,Species + locations,3,Training majority,Baseline,511471,0,0
+CA,Species + locations,3,Training majority,Baseline,527676,1,0
+CA,Species + locations,3,Training majority,Baseline,551487,0,0
+CA,Species + locations,3,Training majority,Baseline,562113,0,0
+CA,Species + locations,3,Training majority,Baseline,578134,1,0
+CA,Species + locations,3,Training majority,Baseline,720644,1,0
+CA,Species + locations,3,Training majority,Baseline,974054,0,0
+CA,Species + locations,4,Training majority,Baseline,1080405,0,0
+CA,Species + locations,4,Training majority,Baseline,1152009,1,0
+CA,Species + locations,4,Training majority,Baseline,130831,0,0
+CA,Species + locations,4,Training majority,Baseline,132942,0,0
+CA,Species + locations,4,Training majority,Baseline,132946,1,0
+CA,Species + locations,4,Training majority,Baseline,132948,0,0
+CA,Species + locations,4,Training majority,Baseline,144038,1,0
+CA,Species + locations,4,Training majority,Baseline,147312,0,0
+CA,Species + locations,4,Training majority,Baseline,167459,1,0
+CA,Species + locations,4,Training majority,Baseline,196870,0,0
+CA,Species + locations,4,Training majority,Baseline,196879,0,0
+CA,Species + locations,4,Training majority,Baseline,200277,0,0
+CA,Species + locations,4,Training majority,Baseline,222338,0,0
+CA,Species + locations,4,Training majority,Baseline,230023,0,0
+CA,Species + locations,4,Training majority,Baseline,231963,0,0
+CA,Species + locations,4,Training majority,Baseline,232953,1,0
+CA,Species + locations,4,Training majority,Baseline,278460,0,0
+CA,Species + locations,4,Training majority,Baseline,282613,1,0
+CA,Species + locations,4,Training majority,Baseline,288791,0,0
+CA,Species + locations,4,Training majority,Baseline,361084,1,0
+CA,Species + locations,4,Training majority,Baseline,380363,1,0
+CA,Species + locations,4,Training majority,Baseline,395208,1,0
+CA,Species + locations,4,Training majority,Baseline,449497,1,0
+CA,Species + locations,4,Training majority,Baseline,452506,0,0
+CA,Species + locations,4,Training majority,Baseline,452515,0,0
+CA,Species + locations,4,Training majority,Baseline,453180,0,0
+CA,Species + locations,4,Training majority,Baseline,565888,0,0
+CA,Species + locations,4,Training majority,Baseline,585340,1,0
+CA,Species + locations,4,Training majority,Baseline,614743,0,0
+CA,Species + locations,4,Training majority,Baseline,705767,0,0
+CA,Species + locations,4,Training majority,Baseline,75505,0,0
+CA,Species + locations,4,Training majority,Baseline,799409,1,0
+CA,Species + locations,4,Training majority,Baseline,807038,1,0
+AZ,Locations,0,Training majority,Baseline,1080401,1,0
+AZ,Locations,0,Training majority,Baseline,130831,0,0
+AZ,Locations,0,Training majority,Baseline,132208,1,0
+AZ,Locations,0,Training majority,Baseline,132209,1,0
+AZ,Locations,0,Training majority,Baseline,132328,1,0
+AZ,Locations,0,Training majority,Baseline,132452,1,0
+AZ,Locations,0,Training majority,Baseline,132684,1,0
+AZ,Locations,0,Training majority,Baseline,132844,1,0
+AZ,Locations,0,Training majority,Baseline,132890,1,0
+AZ,Locations,0,Training majority,Baseline,132946,0,0
+AZ,Locations,0,Training majority,Baseline,132967,1,0
+AZ,Locations,0,Training majority,Baseline,132968,1,0
+AZ,Locations,0,Training majority,Baseline,133346,1,0
+AZ,Locations,0,Training majority,Baseline,133556,1,0
+AZ,Locations,0,Training majority,Baseline,145955,1,0
+AZ,Locations,0,Training majority,Baseline,145957,1,0
+AZ,Locations,0,Training majority,Baseline,150244,0,0
+AZ,Locations,0,Training majority,Baseline,167459,0,0
+AZ,Locations,0,Training majority,Baseline,17795,0,0
+AZ,Locations,0,Training majority,Baseline,200277,0,0
+AZ,Locations,0,Training majority,Baseline,233658,0,0
+AZ,Locations,0,Training majority,Baseline,277744,0,0
+AZ,Locations,0,Training majority,Baseline,278460,0,0
+AZ,Locations,0,Training majority,Baseline,288791,0,0
+AZ,Locations,0,Training majority,Baseline,318524,0,0
+AZ,Locations,0,Training majority,Baseline,321717,1,0
+AZ,Locations,0,Training majority,Baseline,321736,1,0
+AZ,Locations,0,Training majority,Baseline,34952,0,0
+AZ,Locations,0,Training majority,Baseline,363448,0,0
+AZ,Locations,0,Training majority,Baseline,377125,0,0
+AZ,Locations,0,Training majority,Baseline,452611,0,0
+AZ,Locations,0,Training majority,Baseline,527676,0,0
+AZ,Locations,0,Training majority,Baseline,585340,0,0
+AZ,Locations,0,Training majority,Baseline,652385,0,0
+AZ,Locations,0,Training majority,Baseline,666132,0,0
+AZ,Locations,0,Training majority,Baseline,669065,0,0
+AZ,Locations,0,Training majority,Baseline,779907,0,0
+AZ,Locations,0,Training majority,Baseline,845953,0,0
+AZ,Locations,0,Training majority,Baseline,877615,0,0
+AZ,Locations,1,Training majority,Baseline,1106496,0,0
+AZ,Locations,1,Training majority,Baseline,1152009,0,0
+AZ,Locations,1,Training majority,Baseline,120845,1,0
+AZ,Locations,1,Training majority,Baseline,121403,1,0
+AZ,Locations,1,Training majority,Baseline,141468,0,0
+AZ,Locations,1,Training majority,Baseline,154976,0,0
+AZ,Locations,1,Training majority,Baseline,154983,0,0
+AZ,Locations,1,Training majority,Baseline,163344,0,0
+AZ,Locations,1,Training majority,Baseline,163349,0,0
+AZ,Locations,1,Training majority,Baseline,218535,1,0
+AZ,Locations,1,Training majority,Baseline,230019,0,0
+AZ,Locations,1,Training majority,Baseline,232953,0,0
+AZ,Locations,1,Training majority,Baseline,282613,0,0
+AZ,Locations,1,Training majority,Baseline,299108,0,0
+AZ,Locations,1,Training majority,Baseline,317033,0,0
+AZ,Locations,1,Training majority,Baseline,321958,1,0
+AZ,Locations,1,Training majority,Baseline,324293,1,0
+AZ,Locations,1,Training majority,Baseline,416763,0,0
+AZ,Locations,1,Training majority,Baseline,445707,0,0
+AZ,Locations,1,Training majority,Baseline,450846,0,0
+AZ,Locations,1,Training majority,Baseline,465656,0,0
+AZ,Locations,1,Training majority,Baseline,534824,0,0
+AZ,Locations,1,Training majority,Baseline,541633,0,0
+AZ,Locations,1,Training majority,Baseline,583809,1,0
+AZ,Locations,1,Training majority,Baseline,619062,0,0
+AZ,Locations,1,Training majority,Baseline,623628,1,0
+AZ,Locations,1,Training majority,Baseline,623629,1,0
+AZ,Locations,1,Training majority,Baseline,624546,1,0
+AZ,Locations,1,Training majority,Baseline,660470,0,0
+AZ,Locations,1,Training majority,Baseline,700909,1,0
+AZ,Locations,1,Training majority,Baseline,705767,0,0
+AZ,Locations,1,Training majority,Baseline,710475,1,0
+AZ,Locations,1,Training majority,Baseline,720644,0,0
+AZ,Locations,1,Training majority,Baseline,731959,0,0
+AZ,Locations,1,Training majority,Baseline,75505,1,0
+AZ,Locations,1,Training majority,Baseline,941132,1,0
+AZ,Locations,2,Training majority,Baseline,1089596,0,0
+AZ,Locations,2,Training majority,Baseline,109164,0,0
+AZ,Locations,2,Training majority,Baseline,109171,0,0
+AZ,Locations,2,Training majority,Baseline,123582,0,0
+AZ,Locations,2,Training majority,Baseline,132942,1,0
+AZ,Locations,2,Training majority,Baseline,132948,1,0
+AZ,Locations,2,Training majority,Baseline,154199,1,0
+AZ,Locations,2,Training majority,Baseline,175369,1,0
+AZ,Locations,2,Training majority,Baseline,195342,0,0
+AZ,Locations,2,Training majority,Baseline,222338,0,0
+AZ,Locations,2,Training majority,Baseline,230023,0,0
+AZ,Locations,2,Training majority,Baseline,231963,0,0
+AZ,Locations,2,Training majority,Baseline,251890,1,0
+AZ,Locations,2,Training majority,Baseline,265347,1,0
+AZ,Locations,2,Training majority,Baseline,323984,0,0
+AZ,Locations,2,Training majority,Baseline,34088,0,0
+AZ,Locations,2,Training majority,Baseline,384977,0,0
+AZ,Locations,2,Training majority,Baseline,48224,1,0
+AZ,Locations,2,Training majority,Baseline,503346,0,0
+AZ,Locations,2,Training majority,Baseline,547258,0,0
+AZ,Locations,2,Training majority,Baseline,551487,1,0
+AZ,Locations,2,Training majority,Baseline,552939,0,0
+AZ,Locations,2,Training majority,Baseline,565888,0,0
+AZ,Locations,2,Training majority,Baseline,574647,0,0
+AZ,Locations,2,Training majority,Baseline,611001,1,0
+AZ,Locations,2,Training majority,Baseline,611977,1,0
+AZ,Locations,2,Training majority,Baseline,611978,1,0
+AZ,Locations,2,Training majority,Baseline,614743,0,0
+AZ,Locations,2,Training majority,Baseline,632234,1,0
+AZ,Locations,2,Training majority,Baseline,691650,0,0
+AZ,Locations,2,Training majority,Baseline,70990,0,0
+AZ,Locations,2,Training majority,Baseline,799409,0,0
+AZ,Locations,2,Training majority,Baseline,900944,0,0
+AZ,Locations,2,Training majority,Baseline,964245,0,0
+AZ,Locations,2,Training majority,Baseline,964250,0,0
+AZ,Locations,2,Training majority,Baseline,964290,0,0
+AZ,Locations,3,Training majority,Baseline,114789,1,0
+AZ,Locations,3,Training majority,Baseline,123297,0,0
+AZ,Locations,3,Training majority,Baseline,134480,0,0
+AZ,Locations,3,Training majority,Baseline,135420,0,0
+AZ,Locations,3,Training majority,Baseline,135438,0,0
+AZ,Locations,3,Training majority,Baseline,1382,0,0
+AZ,Locations,3,Training majority,Baseline,140011,1,0
+AZ,Locations,3,Training majority,Baseline,163986,0,0
+AZ,Locations,3,Training majority,Baseline,193254,1,0
+AZ,Locations,3,Training majority,Baseline,193255,1,0
+AZ,Locations,3,Training majority,Baseline,210719,0,0
+AZ,Locations,3,Training majority,Baseline,256444,0,0
+AZ,Locations,3,Training majority,Baseline,265124,0,0
+AZ,Locations,3,Training majority,Baseline,286971,0,0
+AZ,Locations,3,Training majority,Baseline,297543,0,0
+AZ,Locations,3,Training majority,Baseline,297547,0,0
+AZ,Locations,3,Training majority,Baseline,297550,0,0
+AZ,Locations,3,Training majority,Baseline,34329,1,0
+AZ,Locations,3,Training majority,Baseline,345878,0,0
+AZ,Locations,3,Training majority,Baseline,428179,0,0
+AZ,Locations,3,Training majority,Baseline,452506,1,0
+AZ,Locations,3,Training majority,Baseline,452515,1,0
+AZ,Locations,3,Training majority,Baseline,452706,0,0
+AZ,Locations,3,Training majority,Baseline,453026,0,0
+AZ,Locations,3,Training majority,Baseline,453180,1,0
+AZ,Locations,3,Training majority,Baseline,458919,0,0
+AZ,Locations,3,Training majority,Baseline,461828,0,0
+AZ,Locations,3,Training majority,Baseline,511453,1,0
+AZ,Locations,3,Training majority,Baseline,511471,1,0
+AZ,Locations,3,Training majority,Baseline,533394,0,0
+AZ,Locations,3,Training majority,Baseline,562113,1,0
+AZ,Locations,3,Training majority,Baseline,578134,0,0
+AZ,Locations,3,Training majority,Baseline,57994,0,0
+AZ,Locations,3,Training majority,Baseline,585126,0,0
+AZ,Locations,3,Training majority,Baseline,705765,0,0
+AZ,Locations,3,Training majority,Baseline,772323,1,0
+AZ,Locations,3,Training majority,Baseline,87027,1,0
+AZ,Locations,4,Training majority,Baseline,1080405,1,0
+AZ,Locations,4,Training majority,Baseline,130846,0,0
+AZ,Locations,4,Training majority,Baseline,144038,0,0
+AZ,Locations,4,Training majority,Baseline,147270,0,0
+AZ,Locations,4,Training majority,Baseline,147312,0,0
+AZ,Locations,4,Training majority,Baseline,196870,1,0
+AZ,Locations,4,Training majority,Baseline,196879,1,0
+AZ,Locations,4,Training majority,Baseline,212892,0,0
+AZ,Locations,4,Training majority,Baseline,218539,1,0
+AZ,Locations,4,Training majority,Baseline,227104,1,0
+AZ,Locations,4,Training majority,Baseline,254988,1,0
+AZ,Locations,4,Training majority,Baseline,297470,0,0
+AZ,Locations,4,Training majority,Baseline,312735,0,0
+AZ,Locations,4,Training majority,Baseline,357823,0,0
+AZ,Locations,4,Training majority,Baseline,361084,0,0
+AZ,Locations,4,Training majority,Baseline,362097,0,0
+AZ,Locations,4,Training majority,Baseline,380363,0,0
+AZ,Locations,4,Training majority,Baseline,392829,0,0
+AZ,Locations,4,Training majority,Baseline,395208,0,0
+AZ,Locations,4,Training majority,Baseline,404749,0,0
+AZ,Locations,4,Training majority,Baseline,408852,1,0
+AZ,Locations,4,Training majority,Baseline,449497,0,0
+AZ,Locations,4,Training majority,Baseline,452094,0,0
+AZ,Locations,4,Training majority,Baseline,452502,1,0
+AZ,Locations,4,Training majority,Baseline,452826,0,0
+AZ,Locations,4,Training majority,Baseline,452998,0,0
+AZ,Locations,4,Training majority,Baseline,453003,0,0
+AZ,Locations,4,Training majority,Baseline,453004,0,0
+AZ,Locations,4,Training majority,Baseline,567440,1,0
+AZ,Locations,4,Training majority,Baseline,608776,1,0
+AZ,Locations,4,Training majority,Baseline,608781,1,0
+AZ,Locations,4,Training majority,Baseline,691005,0,0
+AZ,Locations,4,Training majority,Baseline,750809,0,0
+AZ,Locations,4,Training majority,Baseline,807038,0,0
+AZ,Locations,4,Training majority,Baseline,952203,0,0
+AZ,Locations,4,Training majority,Baseline,974054,1,0
+AZ,Species + locations,0,Training majority,Baseline,1080401,1,0
+AZ,Species + locations,0,Training majority,Baseline,123297,0,0
+AZ,Species + locations,0,Training majority,Baseline,132208,1,0
+AZ,Species + locations,0,Training majority,Baseline,132209,1,0
+AZ,Species + locations,0,Training majority,Baseline,132328,1,0
+AZ,Species + locations,0,Training majority,Baseline,132452,1,0
+AZ,Species + locations,0,Training majority,Baseline,132684,1,0
+AZ,Species + locations,0,Training majority,Baseline,132844,1,0
+AZ,Species + locations,0,Training majority,Baseline,132890,1,0
+AZ,Species + locations,0,Training majority,Baseline,132967,1,0
+AZ,Species + locations,0,Training majority,Baseline,132968,1,0
+AZ,Species + locations,0,Training majority,Baseline,133346,1,0
+AZ,Species + locations,0,Training majority,Baseline,133556,1,0
+AZ,Species + locations,0,Training majority,Baseline,145955,1,0
+AZ,Species + locations,0,Training majority,Baseline,145957,1,0
+AZ,Species + locations,0,Training majority,Baseline,193254,1,0
+AZ,Species + locations,0,Training majority,Baseline,193255,1,0
+AZ,Species + locations,0,Training majority,Baseline,297543,0,0
+AZ,Species + locations,0,Training majority,Baseline,297547,0,0
+AZ,Species + locations,0,Training majority,Baseline,297550,0,0
+AZ,Species + locations,0,Training majority,Baseline,321717,1,0
+AZ,Species + locations,0,Training majority,Baseline,321736,1,0
+AZ,Species + locations,0,Training majority,Baseline,34952,0,0
+AZ,Species + locations,0,Training majority,Baseline,357823,0,0
+AZ,Species + locations,0,Training majority,Baseline,377125,0,0
+AZ,Species + locations,0,Training majority,Baseline,48224,1,0
+AZ,Species + locations,0,Training majority,Baseline,541633,0,0
+AZ,Species + locations,0,Training majority,Baseline,547258,0,0
+AZ,Species + locations,0,Training majority,Baseline,552939,0,0
+AZ,Species + locations,0,Training majority,Baseline,57994,0,0
+AZ,Species + locations,0,Training majority,Baseline,585126,0,0
+AZ,Species + locations,0,Training majority,Baseline,619062,0,0
+AZ,Species + locations,0,Training majority,Baseline,652385,0,0
+AZ,Species + locations,0,Training majority,Baseline,669065,0,0
+AZ,Species + locations,0,Training majority,Baseline,691005,0,0
+AZ,Species + locations,0,Training majority,Baseline,691650,0,0
+AZ,Species + locations,0,Training majority,Baseline,705765,0,0
+AZ,Species + locations,0,Training majority,Baseline,731959,0,0
+AZ,Species + locations,0,Training majority,Baseline,772323,1,0
+AZ,Species + locations,0,Training majority,Baseline,845953,0,0
+AZ,Species + locations,0,Training majority,Baseline,877615,0,0
+AZ,Species + locations,0,Training majority,Baseline,900944,0,0
+AZ,Species + locations,0,Training majority,Baseline,952203,0,0
+AZ,Species + locations,1,Training majority,Baseline,114789,1,0
+AZ,Species + locations,1,Training majority,Baseline,121403,1,0
+AZ,Species + locations,1,Training majority,Baseline,141468,0,0
+AZ,Species + locations,1,Training majority,Baseline,163986,0,0
+AZ,Species + locations,1,Training majority,Baseline,17795,0,0
+AZ,Species + locations,1,Training majority,Baseline,210719,0,0
+AZ,Species + locations,1,Training majority,Baseline,277744,0,0
+AZ,Species + locations,1,Training majority,Baseline,286971,0,0
+AZ,Species + locations,1,Training majority,Baseline,297470,0,0
+AZ,Species + locations,1,Training majority,Baseline,299108,0,0
+AZ,Species + locations,1,Training majority,Baseline,312735,0,0
+AZ,Species + locations,1,Training majority,Baseline,323984,0,0
+AZ,Species + locations,1,Training majority,Baseline,324293,1,0
+AZ,Species + locations,1,Training majority,Baseline,34088,0,0
+AZ,Species + locations,1,Training majority,Baseline,345878,0,0
+AZ,Species + locations,1,Training majority,Baseline,362097,0,0
+AZ,Species + locations,1,Training majority,Baseline,384977,0,0
+AZ,Species + locations,1,Training majority,Baseline,408852,1,0
+AZ,Species + locations,1,Training majority,Baseline,452706,0,0
+AZ,Species + locations,1,Training majority,Baseline,452826,0,0
+AZ,Species + locations,1,Training majority,Baseline,453026,0,0
+AZ,Species + locations,1,Training majority,Baseline,461828,0,0
+AZ,Species + locations,1,Training majority,Baseline,465656,0,0
+AZ,Species + locations,1,Training majority,Baseline,533394,0,0
+AZ,Species + locations,1,Training majority,Baseline,534824,0,0
+AZ,Species + locations,1,Training majority,Baseline,583809,1,0
+AZ,Species + locations,1,Training majority,Baseline,611001,1,0
+AZ,Species + locations,1,Training majority,Baseline,611977,1,0
+AZ,Species + locations,1,Training majority,Baseline,611978,1,0
+AZ,Species + locations,1,Training majority,Baseline,623628,1,0
+AZ,Species + locations,1,Training majority,Baseline,623629,1,0
+AZ,Species + locations,1,Training majority,Baseline,624546,1,0
+AZ,Species + locations,1,Training majority,Baseline,632234,1,0
+AZ,Species + locations,1,Training majority,Baseline,666132,0,0
+AZ,Species + locations,1,Training majority,Baseline,700909,1,0
+AZ,Species + locations,1,Training majority,Baseline,710475,1,0
+AZ,Species + locations,1,Training majority,Baseline,779907,0,0
+AZ,Species + locations,1,Training majority,Baseline,941132,1,0
+AZ,Species + locations,2,Training majority,Baseline,130846,0,0
+AZ,Species + locations,2,Training majority,Baseline,134480,0,0
+AZ,Species + locations,2,Training majority,Baseline,135420,0,0
+AZ,Species + locations,2,Training majority,Baseline,135438,0,0
+AZ,Species + locations,2,Training majority,Baseline,163344,0,0
+AZ,Species + locations,2,Training majority,Baseline,163349,0,0
+AZ,Species + locations,2,Training majority,Baseline,175369,1,0
+AZ,Species + locations,2,Training majority,Baseline,218535,1,0
+AZ,Species + locations,2,Training majority,Baseline,218539,1,0
+AZ,Species + locations,2,Training majority,Baseline,227104,1,0
+AZ,Species + locations,2,Training majority,Baseline,230019,0,0
+AZ,Species + locations,2,Training majority,Baseline,251890,1,0
+AZ,Species + locations,2,Training majority,Baseline,256444,0,0
+AZ,Species + locations,2,Training majority,Baseline,265124,0,0
+AZ,Species + locations,2,Training majority,Baseline,265347,1,0
+AZ,Species + locations,2,Training majority,Baseline,318524,0,0
+AZ,Species + locations,2,Training majority,Baseline,34329,1,0
+AZ,Species + locations,2,Training majority,Baseline,392829,0,0
+AZ,Species + locations,2,Training majority,Baseline,416763,0,0
+AZ,Species + locations,2,Training majority,Baseline,428179,0,0
+AZ,Species + locations,2,Training majority,Baseline,450846,0,0
+AZ,Species + locations,2,Training majority,Baseline,452502,1,0
+AZ,Species + locations,2,Training majority,Baseline,452998,0,0
+AZ,Species + locations,2,Training majority,Baseline,453003,0,0
+AZ,Species + locations,2,Training majority,Baseline,453004,0,0
+AZ,Species + locations,2,Training majority,Baseline,567440,1,0
+AZ,Species + locations,2,Training majority,Baseline,574647,0,0
+AZ,Species + locations,2,Training majority,Baseline,608776,1,0
+AZ,Species + locations,2,Training majority,Baseline,608781,1,0
+AZ,Species + locations,2,Training majority,Baseline,660470,0,0
+AZ,Species + locations,2,Training majority,Baseline,70990,0,0
+AZ,Species + locations,2,Training majority,Baseline,750809,0,0
+AZ,Species + locations,2,Training majority,Baseline,87027,1,0
+AZ,Species + locations,2,Training majority,Baseline,964245,0,0
+AZ,Species + locations,2,Training majority,Baseline,964250,0,0
+AZ,Species + locations,2,Training majority,Baseline,964290,0,0
+AZ,Species + locations,3,Training majority,Baseline,1089596,0,0
+AZ,Species + locations,3,Training majority,Baseline,109164,0,0
+AZ,Species + locations,3,Training majority,Baseline,109171,0,0
+AZ,Species + locations,3,Training majority,Baseline,1106496,0,0
+AZ,Species + locations,3,Training majority,Baseline,120845,1,0
+AZ,Species + locations,3,Training majority,Baseline,123582,0,0
+AZ,Species + locations,3,Training majority,Baseline,1382,0,0
+AZ,Species + locations,3,Training majority,Baseline,140011,1,0
+AZ,Species + locations,3,Training majority,Baseline,147270,0,0
+AZ,Species + locations,3,Training majority,Baseline,150244,0,0
+AZ,Species + locations,3,Training majority,Baseline,154199,1,0
+AZ,Species + locations,3,Training majority,Baseline,154976,0,0
+AZ,Species + locations,3,Training majority,Baseline,154983,0,0
+AZ,Species + locations,3,Training majority,Baseline,195342,0,0
+AZ,Species + locations,3,Training majority,Baseline,212892,0,0
+AZ,Species + locations,3,Training majority,Baseline,233658,0,0
+AZ,Species + locations,3,Training majority,Baseline,254988,1,0
+AZ,Species + locations,3,Training majority,Baseline,317033,0,0
+AZ,Species + locations,3,Training majority,Baseline,321958,1,0
+AZ,Species + locations,3,Training majority,Baseline,363448,0,0
+AZ,Species + locations,3,Training majority,Baseline,404749,0,0
+AZ,Species + locations,3,Training majority,Baseline,445707,0,0
+AZ,Species + locations,3,Training majority,Baseline,452094,0,0
+AZ,Species + locations,3,Training majority,Baseline,452611,0,0
+AZ,Species + locations,3,Training majority,Baseline,458919,0,0
+AZ,Species + locations,3,Training majority,Baseline,503346,0,0
+AZ,Species + locations,3,Training majority,Baseline,511453,1,0
+AZ,Species + locations,3,Training majority,Baseline,511471,1,0
+AZ,Species + locations,3,Training majority,Baseline,527676,0,0
+AZ,Species + locations,3,Training majority,Baseline,551487,1,0
+AZ,Species + locations,3,Training majority,Baseline,562113,1,0
+AZ,Species + locations,3,Training majority,Baseline,578134,0,0
+AZ,Species + locations,3,Training majority,Baseline,720644,0,0
+AZ,Species + locations,3,Training majority,Baseline,974054,1,0
+AZ,Species + locations,4,Training majority,Baseline,1080405,1,0
+AZ,Species + locations,4,Training majority,Baseline,1152009,0,0
+AZ,Species + locations,4,Training majority,Baseline,130831,0,0
+AZ,Species + locations,4,Training majority,Baseline,132942,1,0
+AZ,Species + locations,4,Training majority,Baseline,132946,0,0
+AZ,Species + locations,4,Training majority,Baseline,132948,1,0
+AZ,Species + locations,4,Training majority,Baseline,144038,0,0
+AZ,Species + locations,4,Training majority,Baseline,147312,0,0
+AZ,Species + locations,4,Training majority,Baseline,167459,0,0
+AZ,Species + locations,4,Training majority,Baseline,196870,1,0
+AZ,Species + locations,4,Training majority,Baseline,196879,1,0
+AZ,Species + locations,4,Training majority,Baseline,200277,0,0
+AZ,Species + locations,4,Training majority,Baseline,222338,0,0
+AZ,Species + locations,4,Training majority,Baseline,230023,0,0
+AZ,Species + locations,4,Training majority,Baseline,231963,0,0
+AZ,Species + locations,4,Training majority,Baseline,232953,0,0
+AZ,Species + locations,4,Training majority,Baseline,278460,0,0
+AZ,Species + locations,4,Training majority,Baseline,282613,0,0
+AZ,Species + locations,4,Training majority,Baseline,288791,0,0
+AZ,Species + locations,4,Training majority,Baseline,361084,0,0
+AZ,Species + locations,4,Training majority,Baseline,380363,0,0
+AZ,Species + locations,4,Training majority,Baseline,395208,0,0
+AZ,Species + locations,4,Training majority,Baseline,449497,0,0
+AZ,Species + locations,4,Training majority,Baseline,452506,1,0
+AZ,Species + locations,4,Training majority,Baseline,452515,1,0
+AZ,Species + locations,4,Training majority,Baseline,453180,1,0
+AZ,Species + locations,4,Training majority,Baseline,565888,0,0
+AZ,Species + locations,4,Training majority,Baseline,585340,0,0
+AZ,Species + locations,4,Training majority,Baseline,614743,0,0
+AZ,Species + locations,4,Training majority,Baseline,705767,0,0
+AZ,Species + locations,4,Training majority,Baseline,75505,1,0
+AZ,Species + locations,4,Training majority,Baseline,799409,0,0
+AZ,Species + locations,4,Training majority,Baseline,807038,0,0
+TX,Locations,0,Training majority,Baseline,1080401,0,0
+TX,Locations,0,Training majority,Baseline,130831,1,0
+TX,Locations,0,Training majority,Baseline,132208,0,0
+TX,Locations,0,Training majority,Baseline,132209,0,0
+TX,Locations,0,Training majority,Baseline,132328,0,0
+TX,Locations,0,Training majority,Baseline,132452,0,0
+TX,Locations,0,Training majority,Baseline,132684,0,0
+TX,Locations,0,Training majority,Baseline,132844,0,0
+TX,Locations,0,Training majority,Baseline,132890,0,0
+TX,Locations,0,Training majority,Baseline,132946,0,0
+TX,Locations,0,Training majority,Baseline,132967,0,0
+TX,Locations,0,Training majority,Baseline,132968,0,0
+TX,Locations,0,Training majority,Baseline,133346,0,0
+TX,Locations,0,Training majority,Baseline,133556,0,0
+TX,Locations,0,Training majority,Baseline,145955,0,0
+TX,Locations,0,Training majority,Baseline,145957,0,0
+TX,Locations,0,Training majority,Baseline,150244,0,0
+TX,Locations,0,Training majority,Baseline,167459,0,0
+TX,Locations,0,Training majority,Baseline,17795,0,0
+TX,Locations,0,Training majority,Baseline,200277,1,0
+TX,Locations,0,Training majority,Baseline,233658,1,0
+TX,Locations,0,Training majority,Baseline,277744,1,0
+TX,Locations,0,Training majority,Baseline,278460,1,0
+TX,Locations,0,Training majority,Baseline,288791,1,0
+TX,Locations,0,Training majority,Baseline,318524,1,0
+TX,Locations,0,Training majority,Baseline,321717,0,0
+TX,Locations,0,Training majority,Baseline,321736,0,0
+TX,Locations,0,Training majority,Baseline,34952,1,0
+TX,Locations,0,Training majority,Baseline,363448,0,0
+TX,Locations,0,Training majority,Baseline,377125,0,0
+TX,Locations,0,Training majority,Baseline,452611,1,0
+TX,Locations,0,Training majority,Baseline,527676,0,0
+TX,Locations,0,Training majority,Baseline,585340,0,0
+TX,Locations,0,Training majority,Baseline,652385,0,0
+TX,Locations,0,Training majority,Baseline,666132,0,0
+TX,Locations,0,Training majority,Baseline,669065,0,0
+TX,Locations,0,Training majority,Baseline,779907,0,0
+TX,Locations,0,Training majority,Baseline,845953,1,0
+TX,Locations,0,Training majority,Baseline,877615,0,0
+TX,Locations,1,Training majority,Baseline,1106496,1,0
+TX,Locations,1,Training majority,Baseline,1152009,0,0
+TX,Locations,1,Training majority,Baseline,120845,0,0
+TX,Locations,1,Training majority,Baseline,121403,0,0
+TX,Locations,1,Training majority,Baseline,141468,1,0
+TX,Locations,1,Training majority,Baseline,154976,1,0
+TX,Locations,1,Training majority,Baseline,154983,1,0
+TX,Locations,1,Training majority,Baseline,163344,0,0
+TX,Locations,1,Training majority,Baseline,163349,0,0
+TX,Locations,1,Training majority,Baseline,218535,0,0
+TX,Locations,1,Training majority,Baseline,230019,1,0
+TX,Locations,1,Training majority,Baseline,232953,0,0
+TX,Locations,1,Training majority,Baseline,282613,0,0
+TX,Locations,1,Training majority,Baseline,299108,1,0
+TX,Locations,1,Training majority,Baseline,317033,0,0
+TX,Locations,1,Training majority,Baseline,321958,0,0
+TX,Locations,1,Training majority,Baseline,324293,0,0
+TX,Locations,1,Training majority,Baseline,416763,1,0
+TX,Locations,1,Training majority,Baseline,445707,0,0
+TX,Locations,1,Training majority,Baseline,450846,0,0
+TX,Locations,1,Training majority,Baseline,465656,0,0
+TX,Locations,1,Training majority,Baseline,534824,1,0
+TX,Locations,1,Training majority,Baseline,541633,0,0
+TX,Locations,1,Training majority,Baseline,583809,0,0
+TX,Locations,1,Training majority,Baseline,619062,0,0
+TX,Locations,1,Training majority,Baseline,623628,0,0
+TX,Locations,1,Training majority,Baseline,623629,0,0
+TX,Locations,1,Training majority,Baseline,624546,0,0
+TX,Locations,1,Training majority,Baseline,660470,0,0
+TX,Locations,1,Training majority,Baseline,700909,0,0
+TX,Locations,1,Training majority,Baseline,705767,1,0
+TX,Locations,1,Training majority,Baseline,710475,0,0
+TX,Locations,1,Training majority,Baseline,720644,0,0
+TX,Locations,1,Training majority,Baseline,731959,1,0
+TX,Locations,1,Training majority,Baseline,75505,0,0
+TX,Locations,1,Training majority,Baseline,941132,0,0
+TX,Locations,2,Training majority,Baseline,1089596,0,0
+TX,Locations,2,Training majority,Baseline,109164,1,0
+TX,Locations,2,Training majority,Baseline,109171,1,0
+TX,Locations,2,Training majority,Baseline,123582,1,0
+TX,Locations,2,Training majority,Baseline,132942,0,0
+TX,Locations,2,Training majority,Baseline,132948,0,0
+TX,Locations,2,Training majority,Baseline,154199,0,0
+TX,Locations,2,Training majority,Baseline,175369,0,0
+TX,Locations,2,Training majority,Baseline,195342,0,0
+TX,Locations,2,Training majority,Baseline,222338,1,0
+TX,Locations,2,Training majority,Baseline,230023,1,0
+TX,Locations,2,Training majority,Baseline,231963,1,0
+TX,Locations,2,Training majority,Baseline,251890,0,0
+TX,Locations,2,Training majority,Baseline,265347,0,0
+TX,Locations,2,Training majority,Baseline,323984,0,0
+TX,Locations,2,Training majority,Baseline,34088,1,0
+TX,Locations,2,Training majority,Baseline,384977,0,0
+TX,Locations,2,Training majority,Baseline,48224,0,0
+TX,Locations,2,Training majority,Baseline,503346,0,0
+TX,Locations,2,Training majority,Baseline,547258,0,0
+TX,Locations,2,Training majority,Baseline,551487,0,0
+TX,Locations,2,Training majority,Baseline,552939,0,0
+TX,Locations,2,Training majority,Baseline,565888,1,0
+TX,Locations,2,Training majority,Baseline,574647,0,0
+TX,Locations,2,Training majority,Baseline,611001,0,0
+TX,Locations,2,Training majority,Baseline,611977,0,0
+TX,Locations,2,Training majority,Baseline,611978,0,0
+TX,Locations,2,Training majority,Baseline,614743,1,0
+TX,Locations,2,Training majority,Baseline,632234,0,0
+TX,Locations,2,Training majority,Baseline,691650,0,0
+TX,Locations,2,Training majority,Baseline,70990,1,0
+TX,Locations,2,Training majority,Baseline,799409,0,0
+TX,Locations,2,Training majority,Baseline,900944,1,0
+TX,Locations,2,Training majority,Baseline,964245,0,0
+TX,Locations,2,Training majority,Baseline,964250,0,0
+TX,Locations,2,Training majority,Baseline,964290,0,0
+TX,Locations,3,Training majority,Baseline,114789,0,0
+TX,Locations,3,Training majority,Baseline,123297,1,0
+TX,Locations,3,Training majority,Baseline,134480,0,0
+TX,Locations,3,Training majority,Baseline,135420,0,0
+TX,Locations,3,Training majority,Baseline,135438,0,0
+TX,Locations,3,Training majority,Baseline,1382,1,0
+TX,Locations,3,Training majority,Baseline,140011,0,0
+TX,Locations,3,Training majority,Baseline,163986,0,0
+TX,Locations,3,Training majority,Baseline,193254,0,0
+TX,Locations,3,Training majority,Baseline,193255,0,0
+TX,Locations,3,Training majority,Baseline,210719,1,0
+TX,Locations,3,Training majority,Baseline,256444,0,0
+TX,Locations,3,Training majority,Baseline,265124,0,0
+TX,Locations,3,Training majority,Baseline,286971,0,0
+TX,Locations,3,Training majority,Baseline,297543,1,0
+TX,Locations,3,Training majority,Baseline,297547,1,0
+TX,Locations,3,Training majority,Baseline,297550,1,0
+TX,Locations,3,Training majority,Baseline,34329,0,0
+TX,Locations,3,Training majority,Baseline,345878,0,0
+TX,Locations,3,Training majority,Baseline,428179,1,0
+TX,Locations,3,Training majority,Baseline,452506,0,0
+TX,Locations,3,Training majority,Baseline,452515,0,0
+TX,Locations,3,Training majority,Baseline,452706,1,0
+TX,Locations,3,Training majority,Baseline,453026,1,0
+TX,Locations,3,Training majority,Baseline,453180,0,0
+TX,Locations,3,Training majority,Baseline,458919,0,0
+TX,Locations,3,Training majority,Baseline,461828,0,0
+TX,Locations,3,Training majority,Baseline,511453,0,0
+TX,Locations,3,Training majority,Baseline,511471,0,0
+TX,Locations,3,Training majority,Baseline,533394,0,0
+TX,Locations,3,Training majority,Baseline,562113,0,0
+TX,Locations,3,Training majority,Baseline,578134,0,0
+TX,Locations,3,Training majority,Baseline,57994,1,0
+TX,Locations,3,Training majority,Baseline,585126,0,0
+TX,Locations,3,Training majority,Baseline,705765,1,0
+TX,Locations,3,Training majority,Baseline,772323,0,0
+TX,Locations,3,Training majority,Baseline,87027,0,0
+TX,Locations,4,Training majority,Baseline,1080405,0,0
+TX,Locations,4,Training majority,Baseline,130846,1,0
+TX,Locations,4,Training majority,Baseline,144038,0,0
+TX,Locations,4,Training majority,Baseline,147270,1,0
+TX,Locations,4,Training majority,Baseline,147312,1,0
+TX,Locations,4,Training majority,Baseline,196870,0,0
+TX,Locations,4,Training majority,Baseline,196879,0,0
+TX,Locations,4,Training majority,Baseline,212892,0,0
+TX,Locations,4,Training majority,Baseline,218539,0,0
+TX,Locations,4,Training majority,Baseline,227104,0,0
+TX,Locations,4,Training majority,Baseline,254988,0,0
+TX,Locations,4,Training majority,Baseline,297470,0,0
+TX,Locations,4,Training majority,Baseline,312735,1,0
+TX,Locations,4,Training majority,Baseline,357823,0,0
+TX,Locations,4,Training majority,Baseline,361084,0,0
+TX,Locations,4,Training majority,Baseline,362097,0,0
+TX,Locations,4,Training majority,Baseline,380363,0,0
+TX,Locations,4,Training majority,Baseline,392829,1,0
+TX,Locations,4,Training majority,Baseline,395208,0,0
+TX,Locations,4,Training majority,Baseline,404749,1,0
+TX,Locations,4,Training majority,Baseline,408852,0,0
+TX,Locations,4,Training majority,Baseline,449497,0,0
+TX,Locations,4,Training majority,Baseline,452094,0,0
+TX,Locations,4,Training majority,Baseline,452502,0,0
+TX,Locations,4,Training majority,Baseline,452826,1,0
+TX,Locations,4,Training majority,Baseline,452998,1,0
+TX,Locations,4,Training majority,Baseline,453003,1,0
+TX,Locations,4,Training majority,Baseline,453004,1,0
+TX,Locations,4,Training majority,Baseline,567440,0,0
+TX,Locations,4,Training majority,Baseline,608776,0,0
+TX,Locations,4,Training majority,Baseline,608781,0,0
+TX,Locations,4,Training majority,Baseline,691005,0,0
+TX,Locations,4,Training majority,Baseline,750809,1,0
+TX,Locations,4,Training majority,Baseline,807038,0,0
+TX,Locations,4,Training majority,Baseline,952203,0,0
+TX,Locations,4,Training majority,Baseline,974054,0,0
+TX,Species + locations,0,Training majority,Baseline,1080401,0,0
+TX,Species + locations,0,Training majority,Baseline,123297,1,0
+TX,Species + locations,0,Training majority,Baseline,132208,0,0
+TX,Species + locations,0,Training majority,Baseline,132209,0,0
+TX,Species + locations,0,Training majority,Baseline,132328,0,0
+TX,Species + locations,0,Training majority,Baseline,132452,0,0
+TX,Species + locations,0,Training majority,Baseline,132684,0,0
+TX,Species + locations,0,Training majority,Baseline,132844,0,0
+TX,Species + locations,0,Training majority,Baseline,132890,0,0
+TX,Species + locations,0,Training majority,Baseline,132967,0,0
+TX,Species + locations,0,Training majority,Baseline,132968,0,0
+TX,Species + locations,0,Training majority,Baseline,133346,0,0
+TX,Species + locations,0,Training majority,Baseline,133556,0,0
+TX,Species + locations,0,Training majority,Baseline,145955,0,0
+TX,Species + locations,0,Training majority,Baseline,145957,0,0
+TX,Species + locations,0,Training majority,Baseline,193254,0,0
+TX,Species + locations,0,Training majority,Baseline,193255,0,0
+TX,Species + locations,0,Training majority,Baseline,297543,1,0
+TX,Species + locations,0,Training majority,Baseline,297547,1,0
+TX,Species + locations,0,Training majority,Baseline,297550,1,0
+TX,Species + locations,0,Training majority,Baseline,321717,0,0
+TX,Species + locations,0,Training majority,Baseline,321736,0,0
+TX,Species + locations,0,Training majority,Baseline,34952,1,0
+TX,Species + locations,0,Training majority,Baseline,357823,0,0
+TX,Species + locations,0,Training majority,Baseline,377125,0,0
+TX,Species + locations,0,Training majority,Baseline,48224,0,0
+TX,Species + locations,0,Training majority,Baseline,541633,0,0
+TX,Species + locations,0,Training majority,Baseline,547258,0,0
+TX,Species + locations,0,Training majority,Baseline,552939,0,0
+TX,Species + locations,0,Training majority,Baseline,57994,1,0
+TX,Species + locations,0,Training majority,Baseline,585126,0,0
+TX,Species + locations,0,Training majority,Baseline,619062,0,0
+TX,Species + locations,0,Training majority,Baseline,652385,0,0
+TX,Species + locations,0,Training majority,Baseline,669065,0,0
+TX,Species + locations,0,Training majority,Baseline,691005,0,0
+TX,Species + locations,0,Training majority,Baseline,691650,0,0
+TX,Species + locations,0,Training majority,Baseline,705765,1,0
+TX,Species + locations,0,Training majority,Baseline,731959,1,0
+TX,Species + locations,0,Training majority,Baseline,772323,0,0
+TX,Species + locations,0,Training majority,Baseline,845953,1,0
+TX,Species + locations,0,Training majority,Baseline,877615,0,0
+TX,Species + locations,0,Training majority,Baseline,900944,1,0
+TX,Species + locations,0,Training majority,Baseline,952203,0,0
+TX,Species + locations,1,Training majority,Baseline,114789,0,0
+TX,Species + locations,1,Training majority,Baseline,121403,0,0
+TX,Species + locations,1,Training majority,Baseline,141468,1,0
+TX,Species + locations,1,Training majority,Baseline,163986,0,0
+TX,Species + locations,1,Training majority,Baseline,17795,0,0
+TX,Species + locations,1,Training majority,Baseline,210719,1,0
+TX,Species + locations,1,Training majority,Baseline,277744,1,0
+TX,Species + locations,1,Training majority,Baseline,286971,0,0
+TX,Species + locations,1,Training majority,Baseline,297470,0,0
+TX,Species + locations,1,Training majority,Baseline,299108,1,0
+TX,Species + locations,1,Training majority,Baseline,312735,1,0
+TX,Species + locations,1,Training majority,Baseline,323984,0,0
+TX,Species + locations,1,Training majority,Baseline,324293,0,0
+TX,Species + locations,1,Training majority,Baseline,34088,1,0
+TX,Species + locations,1,Training majority,Baseline,345878,0,0
+TX,Species + locations,1,Training majority,Baseline,362097,0,0
+TX,Species + locations,1,Training majority,Baseline,384977,0,0
+TX,Species + locations,1,Training majority,Baseline,408852,0,0
+TX,Species + locations,1,Training majority,Baseline,452706,1,0
+TX,Species + locations,1,Training majority,Baseline,452826,1,0
+TX,Species + locations,1,Training majority,Baseline,453026,1,0
+TX,Species + locations,1,Training majority,Baseline,461828,0,0
+TX,Species + locations,1,Training majority,Baseline,465656,0,0
+TX,Species + locations,1,Training majority,Baseline,533394,0,0
+TX,Species + locations,1,Training majority,Baseline,534824,1,0
+TX,Species + locations,1,Training majority,Baseline,583809,0,0
+TX,Species + locations,1,Training majority,Baseline,611001,0,0
+TX,Species + locations,1,Training majority,Baseline,611977,0,0
+TX,Species + locations,1,Training majority,Baseline,611978,0,0
+TX,Species + locations,1,Training majority,Baseline,623628,0,0
+TX,Species + locations,1,Training majority,Baseline,623629,0,0
+TX,Species + locations,1,Training majority,Baseline,624546,0,0
+TX,Species + locations,1,Training majority,Baseline,632234,0,0
+TX,Species + locations,1,Training majority,Baseline,666132,0,0
+TX,Species + locations,1,Training majority,Baseline,700909,0,0
+TX,Species + locations,1,Training majority,Baseline,710475,0,0
+TX,Species + locations,1,Training majority,Baseline,779907,0,0
+TX,Species + locations,1,Training majority,Baseline,941132,0,0
+TX,Species + locations,2,Training majority,Baseline,130846,1,0
+TX,Species + locations,2,Training majority,Baseline,134480,0,0
+TX,Species + locations,2,Training majority,Baseline,135420,0,0
+TX,Species + locations,2,Training majority,Baseline,135438,0,0
+TX,Species + locations,2,Training majority,Baseline,163344,0,0
+TX,Species + locations,2,Training majority,Baseline,163349,0,0
+TX,Species + locations,2,Training majority,Baseline,175369,0,0
+TX,Species + locations,2,Training majority,Baseline,218535,0,0
+TX,Species + locations,2,Training majority,Baseline,218539,0,0
+TX,Species + locations,2,Training majority,Baseline,227104,0,0
+TX,Species + locations,2,Training majority,Baseline,230019,1,0
+TX,Species + locations,2,Training majority,Baseline,251890,0,0
+TX,Species + locations,2,Training majority,Baseline,256444,0,0
+TX,Species + locations,2,Training majority,Baseline,265124,0,0
+TX,Species + locations,2,Training majority,Baseline,265347,0,0
+TX,Species + locations,2,Training majority,Baseline,318524,1,0
+TX,Species + locations,2,Training majority,Baseline,34329,0,0
+TX,Species + locations,2,Training majority,Baseline,392829,1,0
+TX,Species + locations,2,Training majority,Baseline,416763,1,0
+TX,Species + locations,2,Training majority,Baseline,428179,1,0
+TX,Species + locations,2,Training majority,Baseline,450846,0,0
+TX,Species + locations,2,Training majority,Baseline,452502,0,0
+TX,Species + locations,2,Training majority,Baseline,452998,1,0
+TX,Species + locations,2,Training majority,Baseline,453003,1,0
+TX,Species + locations,2,Training majority,Baseline,453004,1,0
+TX,Species + locations,2,Training majority,Baseline,567440,0,0
+TX,Species + locations,2,Training majority,Baseline,574647,0,0
+TX,Species + locations,2,Training majority,Baseline,608776,0,0
+TX,Species + locations,2,Training majority,Baseline,608781,0,0
+TX,Species + locations,2,Training majority,Baseline,660470,0,0
+TX,Species + locations,2,Training majority,Baseline,70990,1,0
+TX,Species + locations,2,Training majority,Baseline,750809,1,0
+TX,Species + locations,2,Training majority,Baseline,87027,0,0
+TX,Species + locations,2,Training majority,Baseline,964245,0,0
+TX,Species + locations,2,Training majority,Baseline,964250,0,0
+TX,Species + locations,2,Training majority,Baseline,964290,0,0
+TX,Species + locations,3,Training majority,Baseline,1089596,0,0
+TX,Species + locations,3,Training majority,Baseline,109164,1,0
+TX,Species + locations,3,Training majority,Baseline,109171,1,0
+TX,Species + locations,3,Training majority,Baseline,1106496,1,0
+TX,Species + locations,3,Training majority,Baseline,120845,0,0
+TX,Species + locations,3,Training majority,Baseline,123582,1,0
+TX,Species + locations,3,Training majority,Baseline,1382,1,0
+TX,Species + locations,3,Training majority,Baseline,140011,0,0
+TX,Species + locations,3,Training majority,Baseline,147270,1,0
+TX,Species + locations,3,Training majority,Baseline,150244,0,0
+TX,Species + locations,3,Training majority,Baseline,154199,0,0
+TX,Species + locations,3,Training majority,Baseline,154976,1,0
+TX,Species + locations,3,Training majority,Baseline,154983,1,0
+TX,Species + locations,3,Training majority,Baseline,195342,0,0
+TX,Species + locations,3,Training majority,Baseline,212892,0,0
+TX,Species + locations,3,Training majority,Baseline,233658,1,0
+TX,Species + locations,3,Training majority,Baseline,254988,0,0
+TX,Species + locations,3,Training majority,Baseline,317033,0,0
+TX,Species + locations,3,Training majority,Baseline,321958,0,0
+TX,Species + locations,3,Training majority,Baseline,363448,0,0
+TX,Species + locations,3,Training majority,Baseline,404749,1,0
+TX,Species + locations,3,Training majority,Baseline,445707,0,0
+TX,Species + locations,3,Training majority,Baseline,452094,0,0
+TX,Species + locations,3,Training majority,Baseline,452611,1,0
+TX,Species + locations,3,Training majority,Baseline,458919,0,0
+TX,Species + locations,3,Training majority,Baseline,503346,0,0
+TX,Species + locations,3,Training majority,Baseline,511453,0,0
+TX,Species + locations,3,Training majority,Baseline,511471,0,0
+TX,Species + locations,3,Training majority,Baseline,527676,0,0
+TX,Species + locations,3,Training majority,Baseline,551487,0,0
+TX,Species + locations,3,Training majority,Baseline,562113,0,0
+TX,Species + locations,3,Training majority,Baseline,578134,0,0
+TX,Species + locations,3,Training majority,Baseline,720644,0,0
+TX,Species + locations,3,Training majority,Baseline,974054,0,0
+TX,Species + locations,4,Training majority,Baseline,1080405,0,0
+TX,Species + locations,4,Training majority,Baseline,1152009,0,0
+TX,Species + locations,4,Training majority,Baseline,130831,1,0
+TX,Species + locations,4,Training majority,Baseline,132942,0,0
+TX,Species + locations,4,Training majority,Baseline,132946,0,0
+TX,Species + locations,4,Training majority,Baseline,132948,0,0
+TX,Species + locations,4,Training majority,Baseline,144038,0,0
+TX,Species + locations,4,Training majority,Baseline,147312,1,0
+TX,Species + locations,4,Training majority,Baseline,167459,0,0
+TX,Species + locations,4,Training majority,Baseline,196870,0,0
+TX,Species + locations,4,Training majority,Baseline,196879,0,0
+TX,Species + locations,4,Training majority,Baseline,200277,1,0
+TX,Species + locations,4,Training majority,Baseline,222338,1,0
+TX,Species + locations,4,Training majority,Baseline,230023,1,0
+TX,Species + locations,4,Training majority,Baseline,231963,1,0
+TX,Species + locations,4,Training majority,Baseline,232953,0,0
+TX,Species + locations,4,Training majority,Baseline,278460,1,0
+TX,Species + locations,4,Training majority,Baseline,282613,0,0
+TX,Species + locations,4,Training majority,Baseline,288791,1,0
+TX,Species + locations,4,Training majority,Baseline,361084,0,0
+TX,Species + locations,4,Training majority,Baseline,380363,0,0
+TX,Species + locations,4,Training majority,Baseline,395208,0,0
+TX,Species + locations,4,Training majority,Baseline,449497,0,0
+TX,Species + locations,4,Training majority,Baseline,452506,0,0
+TX,Species + locations,4,Training majority,Baseline,452515,0,0
+TX,Species + locations,4,Training majority,Baseline,453180,0,0
+TX,Species + locations,4,Training majority,Baseline,565888,1,0
+TX,Species + locations,4,Training majority,Baseline,585340,0,0
+TX,Species + locations,4,Training majority,Baseline,614743,1,0
+TX,Species + locations,4,Training majority,Baseline,705767,1,0
+TX,Species + locations,4,Training majority,Baseline,75505,0,0
+TX,Species + locations,4,Training majority,Baseline,799409,0,0
+TX,Species + locations,4,Training majority,Baseline,807038,0,0

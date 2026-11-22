@@ -1,0 +1,10 @@
+PASS expanded_birds_v1: unique recordings/audio hashes, no original IDs, all50 acoustic predictors, predeclared species support, spatial separation, every training-subset hash, matched test rows and recomputed accuracy/precision/recall.
+PASS expanded_birds_v1: public result copies match source files byte for byte.
+PASS expanded_species_v1: unique recordings/audio hashes, no original IDs, all50 acoustic predictors, predeclared species support, spatial separation, every training-subset hash, matched test rows and recomputed accuracy/precision/recall.
+PASS expanded_species_v1: public result copies match source files byte for byte.
+PASS earlier journal content preserved as an exact prefix; new links and figures exist; every explicit publication path exists.
+Legacy test files were not opened.
+No commit, push or deployment was performed.
+PASS installed Python scripts compile; npm run check and npm run build pass. Build retains a nonfatal large-bundle warning.
+PASS IntroductionContent.tsx has no Git diff.
+Browser visual testing remains outstanding.

@@ -1,0 +1,19 @@
+{
+  "created_before_scores": true,
+  "purpose": "Expand focal bird species classification across original108 species; global supplements never enter regional comparisons.",
+  "target_per_species": 20,
+  "metadata_budget": "First500 API records per original taxon; cached independently, not chosen by classification scores.",
+  "filters": "Same A/B/C,2-120seconds, coordinates, available audio, no explicit captive/zoo/aviary; all countries allowed.",
+  "selection": "Top up usable regional recordings toward20per species, favour new spatial cells and less-used recordists, seed5612 hash ties.",
+  "regional_base_n": 1270,
+  "global_selected": 862,
+  "metadata_unavailable": [],
+  "species_support_rule": "At least10usable recordings and5spatial cells; include every qualifying original species.",
+  "validation": "Same2,5,All-per-class fixed-model learning protocol as regional-species pilot; 5spatial outerfolds and3training-subset seeds.",
+  "limits": [
+    "Different geographic scope from regional-only cohort; compare training sizes within this cohort, not accuracy across different species sets.",
+    "Focal-label closed-set classification; not detection of all simultaneously audible species.",
+    "Taxonomy aliases are not guessed or merged."
+  ],
+  "legacy_test_opened": false
+}

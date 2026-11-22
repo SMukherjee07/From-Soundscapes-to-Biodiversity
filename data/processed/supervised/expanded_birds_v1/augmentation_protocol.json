@@ -1,0 +1,9 @@
+{
+  "created_before_scores": true,
+  "baseline": "Original development data excluding any test spatial cell",
+  "augmented": "Same original rows plus new outer-training rows",
+  "outer_folds": "Identical new-recording spatial folds used in regional learning curves",
+  "models": "Same fixed settings as regional learning curves",
+  "legacy_test_opened": false,
+  "interpretation": "Direct new-data augmentation comparison; collection composition changes too. Matched-size learning curves separately examine volume within the new collection."
+}

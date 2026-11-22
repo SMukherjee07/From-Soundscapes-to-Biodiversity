@@ -1,0 +1,372 @@
+{
+  "rows": [
+    {
+      "scheme": "Locations",
+      "family": "AdaBoost",
+      "objective": "Accuracy",
+      "n": 184,
+      "accuracy": 0.625,
+      "balanced_accuracy": 0.5640729327170005,
+      "macro_f1": 0.5636363636363637,
+      "precision": 0.46938775510204084,
+      "recall": 0.3484848484848485,
+      "average_precision": 0.42367039836883014,
+      "auc": 0.6090138674884439,
+      "matrix": [
+        [
+          92,
+          26
+        ],
+        [
+          43,
+          23
+        ]
+      ]
+    },
+    {
+      "scheme": "Locations",
+      "family": "AdaBoost",
+      "objective": "Balanced recall",
+      "n": 184,
+      "accuracy": 0.5760869565217391,
+      "balanced_accuracy": 0.5826913199794556,
+      "macro_f1": 0.5674502712477396,
+      "precision": 0.43478260869565216,
+      "recall": 0.6060606060606061,
+      "average_precision": 0.4565395841345319,
+      "auc": 0.616397021058038,
+      "matrix": [
+        [
+          66,
+          52
+        ],
+        [
+          26,
+          40
+        ]
+      ]
+    },
+    {
+      "scheme": "Locations",
+      "family": "AdaBoost",
+      "objective": "Fixed threshold accuracy",
+      "n": 184,
+      "accuracy": 0.6086956521739131,
+      "balanced_accuracy": 0.5546995377503852,
+      "macro_f1": 0.5548387096774194,
+      "precision": 0.4444444444444444,
+      "recall": 0.36363636363636365,
+      "average_precision": 0.41663426443769697,
+      "auc": 0.5997688751926039,
+      "matrix": [
+        [
+          88,
+          30
+        ],
+        [
+          42,
+          24
+        ]
+      ]
+    },
+    {
+      "scheme": "Locations",
+      "family": "AdaBoost",
+      "objective": "Macro F1",
+      "n": 184,
+      "accuracy": 0.6358695652173914,
+      "balanced_accuracy": 0.6126091422701592,
+      "macro_f1": 0.6104528075330995,
+      "precision": 0.49295774647887325,
+      "recall": 0.5303030303030303,
+      "average_precision": 0.41722190618049937,
+      "auc": 0.6047765793528506,
+      "matrix": [
+        [
+          82,
+          36
+        ],
+        [
+          31,
+          35
+        ]
+      ]
+    },
+    {
+      "scheme": "Locations",
+      "family": "Logistic",
+      "objective": "Accuracy",
+      "n": 184,
+      "accuracy": 0.5978260869565217,
+      "balanced_accuracy": 0.5529019003595275,
+      "macro_f1": 0.5534566443657353,
+      "precision": 0.43333333333333335,
+      "recall": 0.3939393939393939,
+      "average_precision": 0.42625496917831585,
+      "auc": 0.6111967128916281,
+      "matrix": [
+        [
+          84,
+          34
+        ],
+        [
+          40,
+          26
+        ]
+      ]
+    },
+    {
+      "scheme": "Locations",
+      "family": "Logistic",
+      "objective": "Balanced recall",
+      "n": 184,
+      "accuracy": 0.592391304347826,
+      "balanced_accuracy": 0.5920647149460709,
+      "macro_f1": 0.5804833561331509,
+      "precision": 0.4482758620689655,
+      "recall": 0.5909090909090909,
+      "average_precision": 0.4297107878715427,
+      "auc": 0.607216230097586,
+      "matrix": [
+        [
+          70,
+          48
+        ],
+        [
+          27,
+          39
+        ]
+      ]
+    },
+    {
+      "scheme": "Locations",
+      "family": "Logistic",
+      "objective": "Fixed threshold accuracy",
+      "n": 184,
+      "accuracy": 0.5869565217391305,
+      "balanced_accuracy": 0.5410888546481767,
+      "macro_f1": 0.5413879050242687,
+      "precision": 0.4166666666666667,
+      "recall": 0.3787878787878788,
+      "average_precision": 0.43209188989069824,
+      "auc": 0.5996404725218285,
+      "matrix": [
+        [
+          83,
+          35
+        ],
+        [
+          41,
+          25
+        ]
+      ]
+    },
+    {
+      "scheme": "Locations",
+      "family": "Logistic",
+      "objective": "Macro F1",
+      "n": 184,
+      "accuracy": 0.592391304347826,
+      "balanced_accuracy": 0.5787108371854135,
+      "macro_f1": 0.5732178753672491,
+      "precision": 0.4430379746835443,
+      "recall": 0.5303030303030303,
+      "average_precision": 0.4355014324806366,
+      "auc": 0.6155624036979969,
+      "matrix": [
+        [
+          74,
+          44
+        ],
+        [
+          31,
+          35
+        ]
+      ]
+    },
+    {
+      "scheme": "Species + locations",
+      "family": "AdaBoost",
+      "objective": "Accuracy",
+      "n": 184,
+      "accuracy": 0.6304347826086957,
+      "balanced_accuracy": 0.5349255264509502,
+      "macro_f1": 0.5142102810995496,
+      "precision": 0.4642857142857143,
+      "recall": 0.19696969696969696,
+      "average_precision": 0.44713478205927926,
+      "auc": 0.5859655880842322,
+      "matrix": [
+        [
+          103,
+          15
+        ],
+        [
+          53,
+          13
+        ]
+      ]
+    },
+    {
+      "scheme": "Species + locations",
+      "family": "AdaBoost",
+      "objective": "Balanced recall",
+      "n": 184,
+      "accuracy": 0.5815217391304348,
+      "balanced_accuracy": 0.5802516692347202,
+      "macro_f1": 0.569296245630035,
+      "precision": 0.4367816091954023,
+      "recall": 0.5757575757575758,
+      "average_precision": 0.4911666510402838,
+      "auc": 0.6284026707755522,
+      "matrix": [
+        [
+          69,
+          49
+        ],
+        [
+          28,
+          38
+        ]
+      ]
+    },
+    {
+      "scheme": "Species + locations",
+      "family": "AdaBoost",
+      "objective": "Fixed threshold accuracy",
+      "n": 184,
+      "accuracy": 0.6141304347826086,
+      "balanced_accuracy": 0.5489214175654854,
+      "macro_f1": 0.546625021690092,
+      "precision": 0.44680851063829785,
+      "recall": 0.3181818181818182,
+      "average_precision": 0.4767032516400488,
+      "auc": 0.6130585516178737,
+      "matrix": [
+        [
+          92,
+          26
+        ],
+        [
+          45,
+          21
+        ]
+      ]
+    },
+    {
+      "scheme": "Species + locations",
+      "family": "AdaBoost",
+      "objective": "Macro F1",
+      "n": 184,
+      "accuracy": 0.6304347826086957,
+      "balanced_accuracy": 0.5816640986132512,
+      "macro_f1": 0.583100093296015,
+      "precision": 0.48214285714285715,
+      "recall": 0.4090909090909091,
+      "average_precision": 0.4880602645851544,
+      "auc": 0.6175526450950181,
+      "matrix": [
+        [
+          89,
+          29
+        ],
+        [
+          39,
+          27
+        ]
+      ]
+    },
+    {
+      "scheme": "Species + locations",
+      "family": "Logistic",
+      "objective": "Accuracy",
+      "n": 184,
+      "accuracy": 0.5869565217391305,
+      "balanced_accuracy": 0.534411915767848,
+      "macro_f1": 0.5340530454484873,
+      "precision": 0.4107142857142857,
+      "recall": 0.3484848484848485,
+      "average_precision": 0.42608267578843606,
+      "auc": 0.5947611710323575,
+      "matrix": [
+        [
+          85,
+          33
+        ],
+        [
+          43,
+          23
+        ]
+      ]
+    },
+    {
+      "scheme": "Species + locations",
+      "family": "Logistic",
+      "objective": "Balanced recall",
+      "n": 184,
+      "accuracy": 0.5815217391304348,
+      "balanced_accuracy": 0.5735747303543913,
+      "macro_f1": 0.5658116514970427,
+      "precision": 0.43373493975903615,
+      "recall": 0.5454545454545454,
+      "average_precision": 0.44682455977586544,
+      "auc": 0.6208269131997946,
+      "matrix": [
+        [
+          71,
+          47
+        ],
+        [
+          30,
+          36
+        ]
+      ]
+    },
+    {
+      "scheme": "Species + locations",
+      "family": "Logistic",
+      "objective": "Fixed threshold accuracy",
+      "n": 184,
+      "accuracy": 0.592391304347826,
+      "balanced_accuracy": 0.5419876733436055,
+      "macro_f1": 0.5420607267297163,
+      "precision": 0.42105263157894735,
+      "recall": 0.36363636363636365,
+      "average_precision": 0.42523208477119656,
+      "auc": 0.5927067282999487,
+      "matrix": [
+        [
+          85,
+          33
+        ],
+        [
+          42,
+          24
+        ]
+      ]
+    },
+    {
+      "scheme": "Species + locations",
+      "family": "Logistic",
+      "objective": "Macro F1",
+      "n": 184,
+      "accuracy": 0.6086956521739131,
+      "balanced_accuracy": 0.5847457627118644,
+      "macro_f1": 0.5826086956521739,
+      "precision": 0.4583333333333333,
+      "recall": 0.5,
+      "average_precision": 0.4335512102273454,
+      "auc": 0.6070878274268104,
+      "matrix": [
+        [
+          79,
+          39
+        ],
+        [
+          33,
+          33
+        ]
+      ]
+    }
+  ]
+}

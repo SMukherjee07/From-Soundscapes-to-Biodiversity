@@ -1,0 +1,86 @@
+[
+  {
+    "scheme": "Locations",
+    "fold": 3,
+    "candidate": "depth=1, leaf=3, rate=0.05, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Locations",
+    "fold": 3,
+    "candidate": "depth=1, leaf=3, rate=0.3, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Locations",
+    "fold": 3,
+    "candidate": "depth=1, leaf=10, rate=0.05, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Locations",
+    "fold": 3,
+    "candidate": "depth=1, leaf=10, rate=0.3, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Locations",
+    "fold": 4,
+    "candidate": "depth=1, leaf=3, rate=0.05, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Locations",
+    "fold": 4,
+    "candidate": "depth=1, leaf=3, rate=0.3, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Locations",
+    "fold": 4,
+    "candidate": "depth=1, leaf=10, rate=0.05, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Locations",
+    "fold": 4,
+    "candidate": "depth=1, leaf=10, rate=0.3, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Species + locations",
+    "fold": 1,
+    "candidate": "depth=1, leaf=3, rate=0.05, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Species + locations",
+    "fold": 1,
+    "candidate": "depth=1, leaf=3, rate=0.3, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Species + locations",
+    "fold": 1,
+    "candidate": "depth=1, leaf=10, rate=0.05, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Species + locations",
+    "fold": 1,
+    "candidate": "depth=1, leaf=10, rate=0.3, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Species + locations",
+    "fold": 4,
+    "candidate": "depth=2, leaf=10, rate=0.05, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  },
+  {
+    "scheme": "Species + locations",
+    "fold": 4,
+    "candidate": "depth=2, leaf=10, rate=0.3, weights=balanced",
+    "error": "BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit."
+  }
+]
