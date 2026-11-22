@@ -1,4 +1,36 @@
+
+# Preserve downloaded reference bytes so recorded checksums remain valid.
+data/raw/external/** -text
+data/reference/** -text
+
+# Preserve extension artifacts and source bytes for recorded provenance hashes.
+data/processed/supervised/species_audit_v1/** -text
+data/processed/supervised/expanded_models_v1/** -text
+data/processed/biodiversity/richness_pilot_v1/** -text
+data/processed/biodiversity/richness_nested_v1/** -text
+research/src/supervised/species_audit.py -text
+research/src/supervised/expanded_models.py -text
+research/src/supervised/richness_pilot.py -text
+research/src/supervised/richness_nested.py -text
+website/client/public/research/species_audit_v1/** -text
+website/client/public/research/expanded_models_v1/** -text
+website/client/public/research/richness_pilot_v1/** -text
+website/client/public/research/richness_nested_v1/** -text
+
+# Expanded regression and AdaBoost provenance.
+data/processed/supervised/regression_adaboost_expansion_v1/** -text
+website/client/public/research/regression_adaboost_expansion_v1/** -text
+research/src/supervised/regression_adaboost_expansion.py -text
+research/src/supervised/expansion_references.py -text
+research/src/supervised/expansion_convergence_audit.py -text
 
-# Preserve downloaded reference bytes so recorded checksums remain valid.
-data/raw/external/** -text
-data/reference/** -text
+data/raw/hja_birds/** -text
+data/processed/biodiversity/hja_birds_v1/** -text
+data/processed/biodiversity/hja_features_v1/** -text
+data/processed/supervised/regional_perspective_v1/** -text
+website/client/public/research/hja_birds_v1/** -text
+website/client/public/research/hja_features_v1/** -text
+website/client/public/research/regional_perspective_v1/** -text
+research/src/supervised/bird_presence.py -text
+research/src/supervised/bird_feature_search.py -text
+research/src/supervised/regional_perspective.py -text

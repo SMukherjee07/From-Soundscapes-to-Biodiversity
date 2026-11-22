@@ -1,0 +1,55 @@
+scenario,seed,fold,n,known_species_rows
+Location grouped,5612,0,39,19
+Location grouped,5612,1,36,18
+Location grouped,5612,2,36,16
+Location grouped,5612,3,37,18
+Location grouped,5612,4,36,19
+Location grouped,2026,0,39,19
+Location grouped,2026,1,37,17
+Location grouped,2026,2,36,18
+Location grouped,2026,3,36,19
+Location grouped,2026,4,36,15
+Location grouped,104729,0,39,20
+Location grouped,104729,1,36,18
+Location grouped,104729,2,36,21
+Location grouped,104729,3,37,23
+Location grouped,104729,4,36,15
+Species residualized,5612,0,39,19
+Species residualized,5612,1,36,18
+Species residualized,5612,2,36,16
+Species residualized,5612,3,37,18
+Species residualized,5612,4,36,19
+Species residualized,2026,0,39,19
+Species residualized,2026,1,37,17
+Species residualized,2026,2,36,18
+Species residualized,2026,3,36,19
+Species residualized,2026,4,36,15
+Species residualized,104729,0,39,20
+Species residualized,104729,1,36,18
+Species residualized,104729,2,36,21
+Species residualized,104729,3,37,23
+Species residualized,104729,4,36,15
+Unseen species + locations,5612,0,43,0
+Unseen species + locations,5612,1,38,0
+Unseen species + locations,5612,2,36,0
+Unseen species + locations,5612,3,34,0
+Unseen species + locations,5612,4,33,0
+Unseen species + locations,2026,0,44,0
+Unseen species + locations,2026,1,35,0
+Unseen species + locations,2026,2,35,0
+Unseen species + locations,2026,3,34,0
+Unseen species + locations,2026,4,36,0
+Unseen species + locations,104729,0,42,0
+Unseen species + locations,104729,1,37,0
+Unseen species + locations,104729,2,35,0
+Unseen species + locations,104729,3,35,0
+Unseen species + locations,104729,4,35,0
+AZ–CA species matched,5612,0,18,18
+AZ–CA species matched,5612,1,18,10
+AZ–CA species matched,5612,2,18,10
+AZ–CA species matched,2026,0,18,18
+AZ–CA species matched,2026,1,18,16
+AZ–CA species matched,2026,2,18,14
+AZ–CA species matched,104729,0,18,12
+AZ–CA species matched,104729,1,18,6
+AZ–CA species matched,104729,2,18,12

@@ -1,0 +1,317 @@
+{
+  "n_development": 184,
+  "species": 108,
+  "singleton_species": 63,
+  "shared_species": 28,
+  "shared_species_rows": 87,
+  "three_state_species": 4,
+  "matched_three_state_rows": 12,
+  "locations": 136,
+  "joint_components": 79,
+  "largest_component": 32,
+  "matched_support": [
+    {
+      "contrast": "AZ vs CA",
+      "species": 21,
+      "recordings": 54,
+      "locations": 41,
+      "status": "Exploratory CV"
+    },
+    {
+      "contrast": "AZ vs TX",
+      "species": 8,
+      "recordings": 16,
+      "locations": 13,
+      "status": "Descriptive only: too little support for stable CV"
+    },
+    {
+      "contrast": "CA vs TX",
+      "species": 7,
+      "recordings": 14,
+      "locations": 14,
+      "status": "Descriptive only: too little support for stable CV"
+    }
+  ],
+  "skipped_folds": [],
+  "comparison": [
+    {
+      "scenario": "AZ\u2013CA species matched",
+      "model": "AdaBoost 25",
+      "mean_accuracy": 0.49382716049382713,
+      "min_accuracy": 0.42592592592592593,
+      "max_accuracy": 0.6296296296296297,
+      "mean_macro_f1": 0.4872861467443492,
+      "mean_balanced_accuracy": 0.49382716049382713,
+      "n": 54
+    },
+    {
+      "scenario": "AZ\u2013CA species matched",
+      "model": "Gini depth 3",
+      "mean_accuracy": 0.5246913580246914,
+      "min_accuracy": 0.48148148148148145,
+      "max_accuracy": 0.5740740740740741,
+      "mean_macro_f1": 0.5186995531591163,
+      "mean_balanced_accuracy": 0.5246913580246914,
+      "n": 54
+    },
+    {
+      "scenario": "AZ\u2013CA species matched",
+      "model": "Logistic C=0.1",
+      "mean_accuracy": 0.4876543209876543,
+      "min_accuracy": 0.4444444444444444,
+      "max_accuracy": 0.5370370370370371,
+      "mean_macro_f1": 0.4851865116016059,
+      "mean_balanced_accuracy": 0.48765432098765427,
+      "n": 54
+    },
+    {
+      "scenario": "AZ\u2013CA species matched",
+      "model": "Multinomial NB",
+      "mean_accuracy": 0.5493827160493827,
+      "min_accuracy": 0.5185185185185185,
+      "max_accuracy": 0.5740740740740741,
+      "mean_macro_f1": 0.5484485277848973,
+      "mean_balanced_accuracy": 0.5493827160493827,
+      "n": 54
+    },
+    {
+      "scenario": "AZ\u2013CA species matched",
+      "model": "Prior",
+      "mean_accuracy": 0.5,
+      "min_accuracy": 0.5,
+      "max_accuracy": 0.5,
+      "mean_macro_f1": 0.3333333333333333,
+      "mean_balanced_accuracy": 0.5,
+      "n": 54
+    },
+    {
+      "scenario": "AZ\u2013CA species matched",
+      "model": "Species-only lookup",
+      "mean_accuracy": 0.19135802469135801,
+      "min_accuracy": 0.12962962962962962,
+      "max_accuracy": 0.24074074074074073,
+      "mean_macro_f1": 0.17035300345410387,
+      "mean_balanced_accuracy": 0.19135802469135801,
+      "n": 54
+    },
+    {
+      "scenario": "Location grouped",
+      "model": "AdaBoost 25",
+      "mean_accuracy": 0.4855072463768116,
+      "min_accuracy": 0.4673913043478261,
+      "max_accuracy": 0.5108695652173914,
+      "mean_macro_f1": 0.47403069786238317,
+      "mean_balanced_accuracy": 0.4762741102363744,
+      "n": 184
+    },
+    {
+      "scenario": "Location grouped",
+      "model": "Gini depth 3",
+      "mean_accuracy": 0.43478260869565216,
+      "min_accuracy": 0.4076086956521739,
+      "max_accuracy": 0.4782608695652174,
+      "mean_macro_f1": 0.4209875621721162,
+      "mean_balanced_accuracy": 0.4243606847380432,
+      "n": 184
+    },
+    {
+      "scenario": "Location grouped",
+      "model": "Logistic C=0.1",
+      "mean_accuracy": 0.463768115942029,
+      "min_accuracy": 0.45108695652173914,
+      "max_accuracy": 0.47282608695652173,
+      "mean_macro_f1": 0.45743934145191706,
+      "mean_balanced_accuracy": 0.4566389585257509,
+      "n": 184
+    },
+    {
+      "scenario": "Location grouped",
+      "model": "Multinomial NB",
+      "mean_accuracy": 0.5072463768115942,
+      "min_accuracy": 0.4945652173913043,
+      "max_accuracy": 0.5163043478260869,
+      "mean_macro_f1": 0.4976034918572583,
+      "mean_balanced_accuracy": 0.49867030244388727,
+      "n": 184
+    },
+    {
+      "scenario": "Location grouped",
+      "model": "Prior",
+      "mean_accuracy": 0.3423913043478261,
+      "min_accuracy": 0.3423913043478261,
+      "max_accuracy": 0.3423913043478261,
+      "mean_macro_f1": 0.24131121642969985,
+      "mean_balanced_accuracy": 0.3191919191919192,
+      "n": 184
+    },
+    {
+      "scenario": "Location grouped",
+      "model": "Species-only lookup",
+      "mean_accuracy": 0.2608695652173913,
+      "min_accuracy": 0.2391304347826087,
+      "max_accuracy": 0.2826086956521739,
+      "mean_macro_f1": 0.20041120200245732,
+      "mean_balanced_accuracy": 0.24364154364154364,
+      "n": 184
+    },
+    {
+      "scenario": "Species residualized",
+      "model": "AdaBoost 25",
+      "mean_accuracy": 0.3768115942028986,
+      "min_accuracy": 0.3641304347826087,
+      "max_accuracy": 0.391304347826087,
+      "mean_macro_f1": 0.3200241879313725,
+      "mean_balanced_accuracy": 0.35670786236823976,
+      "n": 184
+    },
+    {
+      "scenario": "Species residualized",
+      "model": "Gini depth 3",
+      "mean_accuracy": 0.3858695652173913,
+      "min_accuracy": 0.3695652173913043,
+      "max_accuracy": 0.41304347826086957,
+      "mean_macro_f1": 0.3472066326499152,
+      "mean_balanced_accuracy": 0.3686590139420329,
+      "n": 184
+    },
+    {
+      "scenario": "Species residualized",
+      "model": "Logistic C=0.1",
+      "mean_accuracy": 0.39673913043478254,
+      "min_accuracy": 0.3695652173913043,
+      "max_accuracy": 0.41304347826086957,
+      "mean_macro_f1": 0.3962099703199969,
+      "mean_balanced_accuracy": 0.3931091270713912,
+      "n": 184
+    },
+    {
+      "scenario": "Species residualized",
+      "model": "Multinomial NB",
+      "mean_accuracy": 0.38768115942028986,
+      "min_accuracy": 0.3695652173913043,
+      "max_accuracy": 0.41847826086956524,
+      "mean_macro_f1": 0.3015741919749761,
+      "mean_balanced_accuracy": 0.36304066304066307,
+      "n": 184
+    },
+    {
+      "scenario": "Species residualized",
+      "model": "Prior",
+      "mean_accuracy": 0.3423913043478261,
+      "min_accuracy": 0.3423913043478261,
+      "max_accuracy": 0.3423913043478261,
+      "mean_macro_f1": 0.24131121642969985,
+      "mean_balanced_accuracy": 0.3191919191919192,
+      "n": 184
+    },
+    {
+      "scenario": "Species residualized",
+      "model": "Species-only lookup",
+      "mean_accuracy": 0.2608695652173913,
+      "min_accuracy": 0.2391304347826087,
+      "max_accuracy": 0.2826086956521739,
+      "mean_macro_f1": 0.20041120200245732,
+      "mean_balanced_accuracy": 0.24364154364154364,
+      "n": 184
+    },
+    {
+      "scenario": "Unseen species + locations",
+      "model": "AdaBoost 25",
+      "mean_accuracy": 0.47282608695652173,
+      "min_accuracy": 0.41304347826086957,
+      "max_accuracy": 0.5217391304347826,
+      "mean_macro_f1": 0.4654589065069635,
+      "mean_balanced_accuracy": 0.4655471013961579,
+      "n": 184
+    },
+    {
+      "scenario": "Unseen species + locations",
+      "model": "Gini depth 3",
+      "mean_accuracy": 0.4329710144927536,
+      "min_accuracy": 0.40217391304347827,
+      "max_accuracy": 0.4945652173913043,
+      "mean_macro_f1": 0.41834330305337336,
+      "mean_balanced_accuracy": 0.42275341709303976,
+      "n": 184
+    },
+    {
+      "scenario": "Unseen species + locations",
+      "model": "Logistic C=0.1",
+      "mean_accuracy": 0.4963768115942029,
+      "min_accuracy": 0.46195652173913043,
+      "max_accuracy": 0.5489130434782609,
+      "mean_macro_f1": 0.494084454590123,
+      "mean_balanced_accuracy": 0.49269717005566066,
+      "n": 184
+    },
+    {
+      "scenario": "Unseen species + locations",
+      "model": "Multinomial NB",
+      "mean_accuracy": 0.483695652173913,
+      "min_accuracy": 0.43478260869565216,
+      "max_accuracy": 0.5163043478260869,
+      "mean_macro_f1": 0.47689257327922857,
+      "mean_balanced_accuracy": 0.47727394897206227,
+      "n": 184
+    },
+    {
+      "scenario": "Unseen species + locations",
+      "model": "Prior",
+      "mean_accuracy": 0.3170289855072464,
+      "min_accuracy": 0.30978260869565216,
+      "max_accuracy": 0.32608695652173914,
+      "mean_macro_f1": 0.23259637044344558,
+      "mean_balanced_accuracy": 0.295959595959596,
+      "n": 184
+    },
+    {
+      "scenario": "Unseen species + locations",
+      "model": "Species-only lookup",
+      "mean_accuracy": 0.3170289855072464,
+      "min_accuracy": 0.30978260869565216,
+      "max_accuracy": 0.32608695652173914,
+      "mean_macro_f1": 0.23259637044344558,
+      "mean_balanced_accuracy": 0.295959595959596,
+      "n": 184
+    }
+  ],
+  "metadata": [
+    {
+      "state": "AZ",
+      "n": 66,
+      "species": 42,
+      "locations": 34,
+      "median_duration_seconds": 31.776000000000003,
+      "q1_duration": 14.458671875,
+      "q3_duration": 59.25877551020408,
+      "missing_quality": 0,
+      "missing_hour": 2,
+      "median_reported_hour": 9.5
+    },
+    {
+      "state": "CA",
+      "n": 65,
+      "species": 45,
+      "locations": 56,
+      "median_duration_seconds": 24.36,
+      "q1_duration": 16.128,
+      "q3_duration": 58.29079365079365,
+      "missing_quality": 0,
+      "missing_hour": 1,
+      "median_reported_hour": 10.0
+    },
+    {
+      "state": "TX",
+      "n": 53,
+      "species": 53,
+      "locations": 46,
+      "median_duration_seconds": 18.484104308390023,
+      "q1_duration": 10.396734693877551,
+      "q3_duration": 44.832,
+      "missing_quality": 0,
+      "missing_hour": 2,
+      "median_reported_hour": 10.0
+    }
+  ],
+  "interpretation": "Exploratory repeated OOF diagnostics; range across seeds is sensitivity, not a confidence interval. No new test score or final-model selection."
+}

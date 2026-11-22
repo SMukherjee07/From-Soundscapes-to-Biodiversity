@@ -1,3 +1,26 @@
+# Research checkpoint — 21 November 2026
+
+The original 52-row regional test was evaluated November 1. Part 4 legacy comparisons are already scored and unchanged. The new extension never loads that legacy test. All regional controls use the 184 development recordings; Study B uses only its seven previously development-reserved sessions.
+
+## New evidence
+
+- Species controls: 108 development species, 63 singletons; only four species span all three states. Balanced AZ–CA control: 54 recordings / 21 species; fixed NB averages 54.9% across three grouped split seeds against 50% prior.
+- Expanded models: five outer/three inner grouped folds. NB 27, logistic 12, tree 9, AdaBoost 12 candidates. Joint species/location grouping changes the ranking: NB 83/184 versus prior 57/184; tree 70/184. No new model is promoted on the legacy test.
+- Biological reference: 420 one-minute intervals, seven sessions, one site. Four acoustic indices predict annotated named-species richness. Fixed linear pooled RMSE 1.186, MAE 0.792, R² 0.309, versus training-mean RMSE 1.605. However, all seven within-session R² values are negative and 53 predictions are negative. No dependable minute-level estimator is established.
+- Nested biological sensitivity: index-family selection worsens linear RMSE to 1.527. Poisson index/alpha selection yields RMSE 1.395 but MAE 0.926, worse than the constant-zero MAE 0.886. More tuning does not reliably solve sparse session support.
+
+## Reproduction and presentation
+
+Notebooks: `06_Species_confounding_audit.ipynb`, `07_Expanded_grouped_models.ipynb`, `08_Annotated_richness_pilot.ipynb`. Complete modules live in research/src/supervised. Data, protocols, folds, candidate scores, predictions and plots are in species_audit_v1, expanded_models_v1, richness_pilot_v1 and richness_nested_v1, mirrored as website downloads. The journal highlights the extension and answers all ten original research questions in Conclusions → Research Answers.
+
+## What remains unresolved
+
+New independent sites/sessions, recordist and nearby-location dependence, representative species coverage, verified unknown-label handling and operational count reliability remain unresolved. Study B pilot indices are hand-built; BirdNET training-overlap questions still apply to the separate earlier inference pilot. No additional downloads or external deployment were performed for this extension.
+
+---
+
+## Historical checkpoint, retained for cohort provenance
+
 # Research checkpoint — 1 November 2026
 
 ## Scope and evidence status
@@ -43,9 +66,9 @@ First fixed recording: SSW_002_20170225_020001Z.flac. Unfiltered acoustic infere
 Processed CSV/JSON, figures, small fitted trees, audit evidence, external annotation metadata and code are versioned. Virtual environments, original research audio, model weights, generated WAV excerpts, temporary ZIP tails, install logs and credentials remain local. Paths inside historical manifests record the original execution machine; notebooks require the documented project layout and may contain sequential execution dependencies.
 
 ## Remaining work
-1. Finalize website copy and integrate actual artifacts with clear development/pilot labels.
+1. Completed in later updates: supervised content, species controls, expanded models and pilot richness artifacts integrated in website source.
 2. Complete Study B label audit, taxonomy mapping and reference-based evaluation.
-3. Complete registered generalization analyses and freeze final evaluation protocol.
+3. Historical final evaluation completed; new development-only extensions are summarized above. No further legacy-test tuning.
 4. Completed: regional holdout evaluated after saved model/protocol freeze. Do not retune on its results.
 5. Complete source attribution, data/code links and assignment checklist.
 

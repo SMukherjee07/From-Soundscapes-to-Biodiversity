@@ -1,0 +1,6 @@
+fold,inner_rmse,parameters
+0,349.0711370974659,"{'polynomialfeatures__degree': 1, 'ridge__alpha': 10}"
+1,290.4375190985113,"{'polynomialfeatures__degree': 1, 'ridge__alpha': 0.001}"
+2,319.6973443656913,"{'polynomialfeatures__degree': 1, 'ridge__alpha': 0.001}"
+3,334.1526221467088,"{'polynomialfeatures__degree': 1, 'ridge__alpha': 0.001}"
+4,335.2997703846825,"{'polynomialfeatures__degree': 1, 'ridge__alpha': 0.001}"

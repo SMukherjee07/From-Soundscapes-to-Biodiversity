@@ -1,0 +1,32 @@
+task,scheme,fold,model,inner_accuracy,parameters
+Binary,Locations,0,LogisticRegression,0.7312925170068026,"{'model__C': 0.1, 'model__class_weight': None, 'shape': SelectKBest(k=25)}"
+Binary,Locations,0,AdaBoostClassifier,0.7515589569160998,"{'adaboostclassifier__n_estimators': 150, 'adaboostclassifier__learning_rate': 0.3, 'adaboostclassifier__estimator__min_samples_leaf': 10, 'adaboostclassifier__estimator__max_depth': 4}"
+Three states,Locations,0,AdaBoostClassifier,0.5592403628117913,"{'adaboostclassifier__n_estimators': 75, 'adaboostclassifier__learning_rate': 0.05, 'adaboostclassifier__estimator__min_samples_leaf': 5, 'adaboostclassifier__estimator__max_depth': 2}"
+Binary,Locations,1,LogisticRegression,0.7225850340136054,"{'model__C': 1, 'model__class_weight': None, 'scale': PowerTransformer()}"
+Binary,Locations,1,AdaBoostClassifier,0.7096598639455781,"{'adaboostclassifier__n_estimators': 150, 'adaboostclassifier__learning_rate': 0.1, 'adaboostclassifier__estimator__min_samples_leaf': 10, 'adaboostclassifier__estimator__max_depth': 3}"
+Three states,Locations,1,AdaBoostClassifier,0.5136054421768708,"{'adaboostclassifier__n_estimators': 300, 'adaboostclassifier__learning_rate': 0.1, 'adaboostclassifier__estimator__min_samples_leaf': 5, 'adaboostclassifier__estimator__max_depth': 2}"
+Binary,Locations,2,LogisticRegression,0.7297959183673468,"{'model__C': 10, 'model__class_weight': None, 'shape': SelectKBest(k=25)}"
+Binary,Locations,2,AdaBoostClassifier,0.7095238095238096,"{'adaboostclassifier__n_estimators': 25, 'adaboostclassifier__learning_rate': 0.3, 'adaboostclassifier__estimator__min_samples_leaf': 3, 'adaboostclassifier__estimator__max_depth': 2}"
+Three states,Locations,2,AdaBoostClassifier,0.493469387755102,"{'adaboostclassifier__n_estimators': 150, 'adaboostclassifier__learning_rate': 0.05, 'adaboostclassifier__estimator__min_samples_leaf': 3, 'adaboostclassifier__estimator__max_depth': 1}"
+Binary,Locations,3,LogisticRegression,0.7278911564625851,"{'model__C': 0.1, 'select': ColumnTransformer(transformers=[('temporal', 'passthrough',
+                                 ['temporal_entropy_mean', 'rms_mean_mean',
+                                  'rms_std_mean', 'zcr_mean_mean',
+                                  'zcr_std_mean'])]), 'shape': PolynomialFeatures(include_bias=False)}"
+Binary,Locations,3,AdaBoostClassifier,0.7278911564625851,"{'adaboostclassifier__n_estimators': 75, 'adaboostclassifier__learning_rate': 0.3, 'adaboostclassifier__estimator__min_samples_leaf': 3, 'adaboostclassifier__estimator__max_depth': 2}"
+Three states,Locations,3,AdaBoostClassifier,0.5374149659863945,"{'adaboostclassifier__n_estimators': 25, 'adaboostclassifier__learning_rate': 0.3, 'adaboostclassifier__estimator__min_samples_leaf': 3, 'adaboostclassifier__estimator__max_depth': 2}"
+Binary,Locations,4,LogisticRegression,0.7368707482993196,"{'model__C': 0.1, 'model__class_weight': None, 'shape': SelectKBest(k=25)}"
+Binary,Locations,4,AdaBoostClassifier,0.7163265306122448,"{'adaboostclassifier__n_estimators': 150, 'adaboostclassifier__learning_rate': 0.3, 'adaboostclassifier__estimator__min_samples_leaf': 1, 'adaboostclassifier__estimator__max_depth': 2}"
+Three states,Locations,4,AdaBoostClassifier,0.5133333333333333,"{'adaboostclassifier__n_estimators': 75, 'adaboostclassifier__learning_rate': 0.01, 'adaboostclassifier__estimator__min_samples_leaf': 3, 'adaboostclassifier__estimator__max_depth': 1}"
+Binary,Species + locations,0,LogisticRegression,0.75177304964539,"{'model__C': 0.1, 'model__class_weight': None}"
+Binary,Species + locations,0,AdaBoostClassifier,0.7304964539007092,"{'adaboostclassifier__n_estimators': 75, 'adaboostclassifier__learning_rate': 0.01, 'adaboostclassifier__estimator__min_samples_leaf': 3, 'adaboostclassifier__estimator__max_depth': 2}"
+Binary,Species + locations,1,LogisticRegression,0.712244472256988,"{'model__C': 0.1, 'model__class_weight': None, 'model__l1_ratio': 0.5, 'model__solver': 'saga'}"
+Binary,Species + locations,1,AdaBoostClassifier,0.6789302600472813,"{'adaboostclassifier__n_estimators': 300, 'adaboostclassifier__learning_rate': 0.01, 'adaboostclassifier__estimator__min_samples_leaf': 1, 'adaboostclassifier__estimator__max_depth': 4}"
+Binary,Species + locations,2,LogisticRegression,0.7158119658119658,"{'model__C': 0.001, 'model__class_weight': None, 'scale': PowerTransformer()}"
+Binary,Species + locations,2,AdaBoostClassifier,0.7441239316239315,"{'adaboostclassifier__n_estimators': 150, 'adaboostclassifier__learning_rate': 1.0, 'adaboostclassifier__estimator__min_samples_leaf': 5, 'adaboostclassifier__estimator__max_depth': 2}"
+Binary,Species + locations,3,LogisticRegression,0.7200000000000001,"{'model__C': 0.001, 'model__class_weight': None, 'scale': PowerTransformer()}"
+Binary,Species + locations,3,AdaBoostClassifier,0.7266666666666666,"{'adaboostclassifier__n_estimators': 300, 'adaboostclassifier__learning_rate': 0.01, 'adaboostclassifier__estimator__min_samples_leaf': 10, 'adaboostclassifier__estimator__max_depth': 4}"
+Binary,Species + locations,4,LogisticRegression,0.7280643738977073,"{'model__C': 0.1, 'select': ColumnTransformer(transformers=[('temporal', 'passthrough',
+                                 ['temporal_entropy_mean', 'rms_mean_mean',
+                                  'rms_std_mean', 'zcr_mean_mean',
+                                  'zcr_std_mean'])]), 'shape': PolynomialFeatures(include_bias=False)}"
+Binary,Species + locations,4,AdaBoostClassifier,0.7095458553791887,"{'adaboostclassifier__n_estimators': 25, 'adaboostclassifier__learning_rate': 0.1, 'adaboostclassifier__estimator__min_samples_leaf': 5, 'adaboostclassifier__estimator__max_depth': 1}"

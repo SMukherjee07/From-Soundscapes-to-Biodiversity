@@ -1047,11 +1047,275 @@ export const researchChapters: Record<string, ResearchChapter> = {
             ]
           }
         ]
+      },
+      {
+        "label": "Species Controls",
+        "title": "Does regional discrimination survive a species control?",
+        "blocks": [
+          {
+            "kind": "note",
+            "title": "A closer look · development recordings only",
+            "text": "All regional extensions use only the original 184 development recordings. The 52 legacy-test recordings were not loaded, rescored or used to select models. These are exploratory controls after earlier research, not a new final test."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Species composition is a plausible confound because a focal-bird recording contains strong information about the recorded bird. Four complementary checks probe that concern: a species-only lookup; acoustic models after species residualization; validation with both species and location held out; and a balanced AZ–CA matched subset."
+          },
+          {
+            "kind": "table",
+            "caption": "Available support constrains the experiment",
+            "head": [
+              "Control",
+              "Species",
+              "Recordings",
+              "Interpretation"
+            ],
+            "rows": [
+              [
+                "Full development",
+                "108",
+                "184",
+                "63 singleton species"
+              ],
+              [
+                "Species shared across states",
+                "28",
+                "87",
+                "Shared does not mean balanced"
+              ],
+              [
+                "Exact three-state matching",
+                "4",
+                "12",
+                "Too sparse for a stable comparison"
+              ],
+              [
+                "Matched AZ–CA",
+                "21",
+                "54",
+                "Exploratory grouped CV"
+              ],
+              [
+                "Matched AZ–TX",
+                "8",
+                "16",
+                "Support only"
+              ],
+              [
+                "Matched CA–TX",
+                "7",
+                "14",
+                "Support only"
+              ]
+            ]
+          },
+          {
+            "kind": "figure",
+            "file": "species_audit_v1/species_overlap.png",
+            "caption": "Development-only species-by-state counts. Most shared species have just one or two examples per state.",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "Fixed NB, logistic, Gini tree and AdaBoost configurations are evaluated with seeds 5612, 2026 and 104729. Full-cohort validation has five folds; AZ–CA matching uses three. Every fold keeps exact-coordinate groups separate. The joint split uses connected components: sharing either a species or a coordinate links recordings, preventing both forms of overlap."
+          },
+          {
+            "kind": "figure",
+            "file": "species_audit_v1/audit_comparison.png",
+            "caption": "Mean pooled OOF accuracy and its range across three seeds. Ranges are sensitivity to fold assignment, not confidence intervals; the matched panel has a binary target.",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "Fixed NB averages 50.7% under location grouping and 48.4% under joint species/location grouping. The species-only lookup averages 26.1% under location grouping, below the 34.2% prior. Only 275 of 552 validation appearances across seeds have a species present in training. In the joint split, all species are unseen and the lookup necessarily falls back to the training prior. This weak lookup cannot rule out species confounding."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Residualization subtracts each training species mean within a fold; unknown validation species use the global training mean. This removes some species-associated information but may also remove regional signal. Singleton training species become zero residuals, and repeated zero values collapse some quantile bins in NB. The resulting lower accuracy is a sensitivity result, not a causal estimate of the amount of species confounding. Known species labels are privileged metadata unavailable to a purely acoustic deployment model."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Matched AZ–CA NB averages 54.9% versus a 50% prior. Logistic, the tree and AdaBoost average 48.8%, 52.5% and 49.4%. Counts are balanced per species across the complete matched subset, though not necessarily within individual folds. These small differences and sparse examples support caution; they neither establish a strong independent state signal nor prove its absence."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Executed species audit notebook",
+                "href": "/research/species_audit_v1/06_Species_confounding_audit.ipynb"
+              },
+              {
+                "label": "Complete reproducible module",
+                "href": "/research/species_audit_v1/species_audit.py"
+              },
+              {
+                "label": "All comparison results",
+                "href": "/research/species_audit_v1/comparison.csv"
+              },
+              {
+                "label": "OOF predictions",
+                "href": "/research/species_audit_v1/oof_predictions.csv"
+              },
+              {
+                "label": "Matched support and manifests",
+                "href": "/research/species_audit_v1/matched_support.csv"
+              },
+              {
+                "label": "Development dataset",
+                "href": "/research/species_audit_v1/audit_development_data.csv"
+              },
+              {
+                "label": "Protocol",
+                "href": "/research/species_audit_v1/protocol.json"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Expanded Models",
+        "title": "Broader searches, stricter questions",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "The same model families are tested in expanded forms. NB searches 3/5/8 quantile bins and smoothing 0.1/1/10 across three feature families (27 candidates). Logistic searches C = 0.01/0.1/1/10 across the same families (12 candidates). Trees search depth 1/3/5 and leaf size 3/5/10 (nine candidates). AdaBoost searches depth-1 stumps or depth-2 trees, 25/100 rounds, and learning rate 0.05/0.2/1 (12 candidates). The original Part 4 stump model remains unchanged."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Feature families are all 50 measurements, 24 without MFCCs, or five temporal measurements. Five outer grouped folds evaluate the complete selection process. Within each outer training set, three grouped inner folds choose settings by mean macro-F1. Imputation, scaling and quantile boundaries are fitted inside those inner folds. Both outer and inner splits use seed 5612. The second scheme holds out joint species/location components, not just locations."
+          },
+          {
+            "kind": "figure",
+            "file": "expanded_models_v1/nested_comparison.png",
+            "caption": "Nested outer-fold accuracy under two separation rules. All models use the same 184 development recordings; the original legacy test is untouched.",
+            "collapsed": false
+          },
+          {
+            "kind": "table",
+            "caption": "Expanded nested development results",
+            "head": [
+              "Split",
+              "Model",
+              "Pooled accuracy",
+              "Mean fold macro-F1",
+              "Fold SD"
+            ],
+            "rows": [
+              [
+                "Location grouped",
+                "AdaBoost",
+                "45.7%",
+                "0.437",
+                "0.069"
+              ],
+              [
+                "Location grouped",
+                "Decision tree",
+                "51.1%",
+                "0.496",
+                "0.135"
+              ],
+              [
+                "Location grouped",
+                "Logistic",
+                "46.7%",
+                "0.458",
+                "0.063"
+              ],
+              [
+                "Location grouped",
+                "Multinomial NB",
+                "48.4%",
+                "0.461",
+                "0.042"
+              ],
+              [
+                "Location grouped",
+                "Prior",
+                "34.2%",
+                "0.170",
+                "0.005"
+              ],
+              [
+                "Unseen species + locations",
+                "AdaBoost",
+                "44.0%",
+                "0.411",
+                "0.131"
+              ],
+              [
+                "Unseen species + locations",
+                "Decision tree",
+                "38.0%",
+                "0.344",
+                "0.067"
+              ],
+              [
+                "Unseen species + locations",
+                "Logistic",
+                "42.4%",
+                "0.408",
+                "0.061"
+              ],
+              [
+                "Unseen species + locations",
+                "Multinomial NB",
+                "45.1%",
+                "0.409",
+                "0.071"
+              ],
+              [
+                "Unseen species + locations",
+                "Prior",
+                "31.0%",
+                "0.157",
+                "0.011"
+              ]
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "The tree is strongest under location grouping (94/184), but its joint-held-out score falls to 70/184. NB reaches 83/184 under joint grouping versus 57/184 for the prior. The model ordering changes with the validation question. Larger parameter searches therefore do not establish a single best ecological model, and none is promoted to a new final-test winner."
+          },
+          {
+            "kind": "paragraph",
+            "text": "NB chooses the 24-feature non-MFCC representation in three of five outer folds under each scheme. Other folds select temporal features or all 50 features. Logistic also changes families across folds. This suggests redundancy and selection instability, not proof that MFCCs are intrinsically harmful. Outer-fold SD describes fold variability; it is not a confidence interval. Prior exploration of this cohort still limits prospective interpretation."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Executed expanded-model notebook",
+                "href": "/research/expanded_models_v1/07_Expanded_grouped_models.ipynb"
+              },
+              {
+                "label": "Complete search module",
+                "href": "/research/expanded_models_v1/expanded_models.py"
+              },
+              {
+                "label": "Selected settings by outer fold",
+                "href": "/research/expanded_models_v1/selected_settings.csv"
+              },
+              {
+                "label": "All inner candidate scores",
+                "href": "/research/expanded_models_v1/inner_search_scores.csv"
+              },
+              {
+                "label": "Outer predictions",
+                "href": "/research/expanded_models_v1/oof_predictions.csv"
+              },
+              {
+                "label": "Protocol",
+                "href": "/research/expanded_models_v1/protocol.json"
+              }
+            ]
+          }
+        ]
       }
     ]
   },
   "Biodiversity": {
-    "stage": "Study B · engineering pilot · biological scoring pending",
+    "stage": "Study B · annotated richness pilot · BirdNET validation unresolved",
     "pages": [
       {
         "label": "Biological Reference",
@@ -1161,6 +1425,339 @@ export const researchChapters: Record<string, ResearchChapter> = {
             ]
           }
         ]
+      },
+      {
+        "label": "Richness Pilot",
+        "title": "From acoustic indices to an annotated biological target",
+        "blocks": [
+          {
+            "kind": "note",
+            "title": "Study B · new biological-reference result",
+            "text": "Seven previously selected development-reserved sessions provide 420 one-minute intervals. This is an exploratory, single-site pilot, not 420 independent sites or a new external test. It remains separate from the CA/AZ/TX focal-recording study."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The target is annotated_named_richness: distinct named species with positive-duration annotation overlap in each minute. Unknown calls are flagged but not counted as named species. Target values range from zero to seven; 243 intervals contain zero named annotations and 25 contain unknown annotations. An unannotated or unidentified bird can still be present."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Features are computed directly from the existing 32 kHz mono recordings: ACI, ADI, NDSI and bioacoustic index. Fixed 60-second windows use a Hann spectrogram with 1024 samples and 512 overlap, without detrending or per-window amplitude normalization. ACI/ADI/BI use amplitude spectra; NDSI uses power. ADI covers 0–10 kHz, NDSI compares 1–2 against 2–8 kHz, and BI covers 2–8 kHz. These band names are conventional proxies, not verified sound-source labels."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Leave-one-session-out validation trains on six complete sessions and evaluates the seventh. All minutes from a recording stay together; there is one file per selected session. Each fold fits median imputation and standardization on training data only. The fixed comparison uses LinearRegression, PoissonRegressor with alpha = 1, and a training-mean predictor. No BirdNET scores or annotation-derived quantities enter as predictors."
+          },
+          {
+            "kind": "table",
+            "caption": "Pooled out-of-session pilot predictions, n=420",
+            "head": [
+              "Model",
+              "RMSE species/min",
+              "MAE species/min",
+              "Pooled R²",
+              "Negative predictions"
+            ],
+            "rows": [
+              [
+                "Linear",
+                "1.186",
+                "0.792",
+                "0.309",
+                "53"
+              ],
+              [
+                "Poisson alpha=1",
+                "1.405",
+                "0.977",
+                "0.029",
+                "0"
+              ],
+              [
+                "Training mean",
+                "1.605",
+                "1.138",
+                "-0.266",
+                "0"
+              ]
+            ]
+          },
+          {
+            "kind": "figure",
+            "file": "richness_pilot_v1/richness_predictions.png",
+            "caption": "Every prediction comes from a model trained on the other six sessions. Colors show the held-out session; the diagonal marks perfect prediction.",
+            "collapsed": false
+          },
+          {
+            "kind": "figure",
+            "file": "richness_pilot_v1/session_errors.png",
+            "caption": "Errors vary substantially across sessions. The June session is particularly difficult; this does not identify season as the cause.",
+            "collapsed": false
+          },
+          {
+            "kind": "note",
+            "title": "The pooled score is not the whole answer",
+            "text": "Linear regression has pooled R² 0.309 but negative within-session R² for all seven held-out sessions. It improves on the training-mean baseline in four of seven sessions by RMSE and produces 53 negative counts. Within-session R² compares predictions with that session’s observed mean; this is a diagnostic reference, not a deployable baseline learned from training. Positive pooled performance can coexist with poor prediction of fluctuations within each session. It is not ready for operational richness estimation."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Mean annotated richness ranges from 0.05 in the selected May session to 3.8 in June. These are selected sessions, not estimates of monthly biodiversity. With one site and one selected file per month, time of day, month, weather, sound conditions and session are not separable. No causal explanation of June errors is established."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Executed richness notebook",
+                "href": "/research/richness_pilot_v1/08_Annotated_richness_pilot.ipynb"
+              },
+              {
+                "label": "Complete audio-feature and modeling code",
+                "href": "/research/richness_pilot_v1/richness_pilot.py"
+              },
+              {
+                "label": "420 intervals with indices and reference",
+                "href": "/research/richness_pilot_v1/interval_features_and_reference.csv"
+              },
+              {
+                "label": "Session-level scores",
+                "href": "/research/richness_pilot_v1/session_scores.csv"
+              },
+              {
+                "label": "OOF predictions",
+                "href": "/research/richness_pilot_v1/oof_predictions.csv"
+              },
+              {
+                "label": "Audio hashes, not audio downloads",
+                "href": "/research/richness_pilot_v1/audio_provenance.csv"
+              },
+              {
+                "label": "Protocol and band definitions",
+                "href": "/research/richness_pilot_v1/protocol.json"
+              }
+            ]
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Sapsucker Woods source and attribution",
+                "href": "https://doi.org/10.5281/zenodo.7079380"
+              },
+              {
+                "label": "scikit-maad acoustic-index reference",
+                "href": "https://scikit-maad.github.io/maad.features.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Richness Sensitivity",
+        "title": "Does tuning improve the biological relationship?",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "A transparent nested follow-up asks whether a single index works better than all four and whether Poisson regularization helps. Each of seven outer folds holds out a complete session. Six inner leave-one-session-out folds choose the index set by mean MAE. Linear regression compares the four individual indices with all four together. Poisson compares those five sets at alpha = 0.01, 0.1, 1 and 10. This is an exploratory reanalysis after the fixed pilot, not fresh confirmation."
+          },
+          {
+            "kind": "figure",
+            "file": "richness_nested_v1/richness_model_comparison.png",
+            "caption": "All fixed and nested pilot approaches are retained. RMSE and MAE can rank predictions differently in a zero-heavy count target.",
+            "collapsed": false
+          },
+          {
+            "kind": "table",
+            "caption": "Nested sensitivity and two baselines",
+            "head": [
+              "Model",
+              "RMSE",
+              "MAE",
+              "R²",
+              "Negative counts"
+            ],
+            "rows": [
+              [
+                "Constant zero",
+                "1.679",
+                "0.886",
+                "-0.386",
+                "0"
+              ],
+              [
+                "Nested Poisson",
+                "1.395",
+                "0.926",
+                "0.044",
+                "0"
+              ],
+              [
+                "Nested linear",
+                "1.527",
+                "0.947",
+                "-0.147",
+                "76"
+              ],
+              [
+                "Training mean",
+                "1.605",
+                "1.138",
+                "-0.266",
+                "0"
+              ]
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Nested linear regression worsens to RMSE 1.527 and produces 76 negative predictions. Nested Poisson remains nonnegative and reaches RMSE 1.395, but its MAE of 0.926 is worse than simply predicting zero (0.886). The zero baseline exploits the many zero-annotation minutes and fails to estimate richer intervals. Its RMSE is 1.679. A model must be judged on both the target distribution and the errors that matter biologically."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Bioacoustic index alone is selected in six of seven Poisson outer fits; the other uses all four indices. This recurring selection is exploratory evidence of usefulness, not independent proof of a stable biodiversity indicator. The fixed four-index linear model retains the lowest observed pooled RMSE, but its negative counts and uniformly negative within-session R² prevent a strong reliability claim. More tuning is not a substitute for more independent sessions."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Nested sensitivity module",
+                "href": "/research/richness_nested_v1/richness_nested.py"
+              },
+              {
+                "label": "Selected index sets and penalties",
+                "href": "/research/richness_nested_v1/selected_settings.csv"
+              },
+              {
+                "label": "All inner search results",
+                "href": "/research/richness_nested_v1/inner_scores.csv"
+              },
+              {
+                "label": "All model comparisons",
+                "href": "/research/richness_nested_v1/all_pilot_comparisons.csv"
+              },
+              {
+                "label": "Protocol",
+                "href": "/research/richness_nested_v1/protocol.json"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Bird Benchmark",
+        "title": "From bird presence to species counts",
+        "lead": "A separate bird-only test of what acoustic models can support.",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Bird monitoring begins with two distinct questions: is a bird audible, and how many named species can be heard? A model may answer the first well while still struggling with the second. We test these questions on annotated forest recordings rather than treating recording state as a biological label."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Logistic regression reaches 83.4% accuracy, 87.7% precision and 80.9% recall for annotated bird presence. AdaBoost reaches 87.0% accuracy, 87.8% precision and 88.3% recall. The training-majority baseline reaches 54.4%; the provided segmentation flag reaches 85.3%."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The exploratory feature follow-up uses the same outer site folds. Feature-focused AdaBoost reaches 85.1% accuracy, 83.8% precision and 90.0% recall. Nonlinear logistic reaches 81.9% accuracy, 83.2% precision and 83.5% recall. Eight nonlinear logistic settings learn a curved feature representation inside training folds. Twelve AdaBoost settings compare spectral, segment and combined feature groups. This follow-up was designed after examining the first results, so it is not a new independent confirmation."
+          },
+          {
+            "kind": "viz",
+            "name": "birdPresence"
+          },
+          {
+            "kind": "figure",
+            "file": "hja_birds_v1/bird_benchmark.png",
+            "caption": "All 645 clips are included. Classification measures annotated bird presence; regression measures annotated species counts. The dashed 90% line is a reference, not a selection rule."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Ridge predicts annotated species counts with RMSE 0.878, MAE 0.680 and R² 0.440; Poisson has RMSE 0.948, MAE 0.765 and R² 0.348. The training-mean RMSE is 1.178. Ridge produces 6 negative count predictions; Poisson stays nonnegative."
+          },
+          {
+            "kind": "heading",
+            "text": "What did the models learn from?"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The H. J. Andrews forest benchmark supplies 645 ten-second recordings represented by 259 acoustic and segmentation features, with 19 bird-species labels. We combine those labels into bird presence and sum them for annotated richness. There are 351 positive clips and 294 with no named bird annotation. Location and all species labels are excluded from the predictors."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Five outer folds hold out whole location groups. Three inner folds choose regularization, class weighting, AdaBoost depth and learning rate, and the decision threshold. Eight logistic and six AdaBoost configurations are compared; Ridge searches six penalties and Poisson four. Every clip receives a prediction from a model that did not train on its location."
+          },
+          {
+            "kind": "figure",
+            "file": "hja_birds_v1/site_transfer.png",
+            "caption": "Accuracy at each held-out location. These locations share a single forest benchmark, so this is not a test across continents or habitat types."
+          },
+          {
+            "kind": "note",
+            "title": "Where the evidence stops",
+            "text": "This is a bird-presence benchmark, not a replacement score for the California–Arizona–Texas classifier. The features were supplied by the benchmark: upstream segmentation and codebook fitting were not rebuilt inside our folds. The result therefore evaluates downstream models on provided representations, not a fully independent end-to-end audio system. Absence of an annotation is not proof that a bird is ecologically absent."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The original paper describes 13 sites, while the downloaded feature table contains 12 distinct location codes. We use and report those 12 groups. The mirror also contains an outdated text description; our sample and label counts come from the actual file. Site-bootstrap intervals resample saved predictions and do not refit models; they describe sensitivity to these sites."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Presence scores",
+                "href": "/research/hja_birds_v1/presence_summary.csv"
+              },
+              {
+                "label": "Richness scores",
+                "href": "/research/hja_birds_v1/richness_summary.csv"
+              },
+              {
+                "label": "Presence predictions",
+                "href": "/research/hja_birds_v1/presence_predictions.csv"
+              },
+              {
+                "label": "Richness predictions",
+                "href": "/research/hja_birds_v1/richness_predictions.csv"
+              },
+              {
+                "label": "Settings and thresholds",
+                "href": "/research/hja_birds_v1/selected_settings.csv"
+              },
+              {
+                "label": "Site sensitivity",
+                "href": "/research/hja_birds_v1/site_bootstrap.csv"
+              },
+              {
+                "label": "Protocol",
+                "href": "/research/hja_birds_v1/protocol.json"
+              },
+              {
+                "label": "Complete source",
+                "href": "/research/hja_birds_v1/bird_presence.py"
+              },
+              {
+                "label": "Dataset paper",
+                "href": "https://malea.winkler.site/Publications/mlsp2013ma.pdf"
+              },
+              {
+                "label": "Mulan source",
+                "href": "https://mulan.sourceforge.net/datasets-mlc.html"
+              },
+              {
+                "label": "Feature follow-up scores",
+                "href": "/research/hja_features_v1/summary.csv"
+              },
+              {
+                "label": "Feature follow-up predictions",
+                "href": "/research/hja_features_v1/presence_predictions.csv"
+              },
+              {
+                "label": "Feature follow-up source",
+                "href": "/research/hja_features_v1/bird_feature_search.py"
+              },
+              {
+                "label": "Executed bird notebook",
+                "href": "/research/hja_birds_v1/11_Bird_presence_and_richness.ipynb"
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -1206,6 +1803,202 @@ export const researchChapters: Record<string, ResearchChapter> = {
                 "href": "https://github.com/SMukherjee07/From-Soundscapes-to-Biodiversity/blob/main/docs/research-status.md"
               }
             ]
+          }
+        ]
+      },
+      {
+        "label": "Research Answers",
+        "title": "Ten questions, answered to the strength of the evidence",
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "01 · How does the acoustic character of recordings differ across California, Arizona, and Texas?"
+          },
+          {
+            "kind": "note",
+            "title": "Descriptive regional differences, limited causal interpretation",
+            "text": "Development median spectral centroid is 3469 Hz in Arizona, 2306 Hz in California and 2985 Hz in Texas. Median ACI is much closer: 434.0, 433.4 and 426.0, respectively. Different descriptors therefore do not tell the same regional story. These are distributions of acquired focal recordings, not representative soundscape averages for entire states."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Species, recorder, habitat and acquisition choices remain entangled with region. The 184 development recordings supply these summaries; earlier EDA used historical cohorts. New independent sites, balanced species and recorded conditions are needed to separate geographic from sampling mechanisms."
+          },
+          {
+            "kind": "heading",
+            "text": "02 · How much acoustic variation occurs among recordings of different bird species?"
+          },
+          {
+            "kind": "note",
+            "title": "Species association is supported; its size is sample-dependent",
+            "text": "Historical PCA analysis of 172 recordings from 56 species reported a state-adjusted species partial R² of 0.477 across nine retained components. That is a historical multivariate association, not classifier accuracy. In the new development-only subset, 45 species have repeated observations (121 recordings); descriptive between-species fractions are 0.479 for ACI and 0.641 for ADI. These unadjusted variance fractions are inflated by sparse groups and are not independent causal effect estimates."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Of 108 development species, 63 are singletons. Species-level variance and new-species identification cannot be estimated reliably for those species. The new species-held-out validation addresses transfer of regional discrimination, not accurate identification of unseen species."
+          },
+          {
+            "kind": "heading",
+            "text": "03 · Which acoustic characteristics tend to vary together?"
+          },
+          {
+            "kind": "note",
+            "title": "Strong redundancy is directly observed",
+            "text": "Development Spearman correlation is 0.952 between mean zero-crossing rate and spectral centroid, 0.926 between spectral centroid and rolloff, and 0.987 between the two NDSI-related summaries. The original Part 4 linear model reconstructs spectral centroid with legacy-test R² 0.934. This strong reconstruction is consistent with shared frequency information, not an independent biological relationship."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Correlation does not identify which measurement is biologically meaningful. All feature-family choices in the expanded model search occur inside inner training folds. Their instability across outer folds argues against declaring a single universally best acoustic feature set."
+          },
+          {
+            "kind": "heading",
+            "text": "04 · How do duration, recording quality, season, and time of day differ across regions?"
+          },
+          {
+            "kind": "note",
+            "title": "Sampling conditions differ and are incompletely observed",
+            "text": "Development median duration is 31.8 seconds in AZ, 24.4 in CA and 18.5 in TX. Quality A/B counts are AZ 14/52, CA 23/42 and TX 16/37. Spring contributes AZ 22/66, CA 24/65 and TX 25/53 recordings. Median reported hour is 9.5, 10 and 10, with five missing hours overall. These descriptions reveal unequal recording conditions and seasonal coverage."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Reported local clock times are not a common solar-time measure. Season and time are not randomized, and the data do not support attributing model errors to one condition independently. In Study B, one selected session per month also entangles month, time of day and session."
+          },
+          {
+            "kind": "heading",
+            "text": "05 · How evenly are species represented within the acquired acoustic sample?"
+          },
+          {
+            "kind": "note",
+            "title": "Strongly uneven; overlap limits controlled comparisons",
+            "text": "There are 108 species among 184 development recordings, including 63 singleton species. Only 28 species occur in multiple states, covering 87 recordings. Texas has 53 recordings and 53 species in development. Only four species occur in all three states, so equal-count three-state matching would yield just 12 recordings. These are sampling counts, not ecological species-richness comparisons among states."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The defensible matched analysis is limited to AZ–CA: 54 recordings, 21 shared species and equal counts per species per state. AZ–TX and CA–TX yield only 16 and 14 matched recordings; their support is reported without fitting unstable comparative CV experiments."
+          },
+          {
+            "kind": "heading",
+            "text": "06 · How does the geographic distribution of recordings shape the patterns visible in the data?"
+          },
+          {
+            "kind": "note",
+            "title": "The unit of separation materially changes the result",
+            "text": "The development cohort occupies 136 exact-coordinate groups. Linking any recordings sharing either a species or a coordinate produces 79 connected components; the largest contains 32 recordings. Holding out these components prevents both species and exact-location overlap. The expanded tree achieves 51.1% location-grouped OOF accuracy but 38.0% under this stricter split. These are different validation conditions, not a paired causal effect of species."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Exact coordinates do not guarantee separation from nearby sites or shared recordists. Species composition can also correlate with unmeasured habitat and recording conditions even when species names do not cross folds. No claim of geographic representativeness follows from grouped CV alone."
+          },
+          {
+            "kind": "heading",
+            "text": "07 · How consistently do acoustic characteristics distinguish different groups of recordings?"
+          },
+          {
+            "kind": "note",
+            "title": "Modest discrimination, sensitive to task and validation design",
+            "text": "Fixed-model repeated grouped CV gives NB mean OOF accuracy 50.7%, ranging 49.5–51.6% across three seeds. Its species-and-location-held-out mean is 48.4%, ranging 43.5–51.6%. In the separate expanded nested search, NB scores 45.1% on species-and-location-held-out folds versus a 31.0% prior baseline. These protocols answer different questions; repeated fixed settings and nested tuning should not be merged into one ranking."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The historical 52-row test remains unchanged: three-state NB 27/52, selected tree 17/52, Part 4 AdaBoost 21/52. It was previously inspected and is not fresh confirmation of the extensions. Seed ranges and fold SDs are sensitivity summaries, not confidence intervals."
+          },
+          {
+            "kind": "heading",
+            "text": "08 · Can patterns among many acoustic measurements reveal meaningful ecological or geographic structure?"
+          },
+          {
+            "kind": "note",
+            "title": "Acoustic structure exists; ecological meaning needs independent evidence",
+            "text": "Historical K-means and hierarchical analyses found two-cluster solutions with silhouettes 0.1402 and 0.1840; these suggest weak separation rather than sharply distinct communities. The historical density-based methods did not find a multi-cluster solution meeting the saved coverage criterion. Species association in PCA and new grouped prediction show structure in acoustic measurements, but a cluster is not automatically an ecological community."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Expanded NB and logistic searches compare all 50 features, 24 non-MFCC features and five temporal features. Selected families differ across folds. Thus a simpler representation can be useful, but we do not infer a universal ecological axis or choose a favorable representation using test scores."
+          },
+          {
+            "kind": "heading",
+            "text": "09 · How reliably can acoustic information distinguish species or other meaningful groups across regions?"
+          },
+          {
+            "kind": "note",
+            "title": "Some regional transfer; species identification remains untested",
+            "text": "On the balanced AZ–CA species-matched subset, fixed NB averages 54.9% accuracy against 50% for the prior; logistic averages 48.8%, the tree 52.5% and AdaBoost 49.4%. Holding species composition more nearly constant leaves only modest separation in this small contrast. In the broader cohort, some discrimination survives holding out species and locations together. This does not support the simple conclusion that all regional performance is memorized species identity."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The species-only lookup is weak because many species are unseen or sparsely represented; on matched folds it can be systematically misleading when the held-out row belongs to the other state. Its failure does not rule out species confounding. Species identification itself would require a separate adequately replicated target and evaluation design."
+          },
+          {
+            "kind": "heading",
+            "text": "10 · When does acoustic information provide useful evidence of biodiversity—and when does that evidence become uncertain?"
+          },
+          {
+            "kind": "note",
+            "title": "Biological evidence at coarse scales, unreliable minute-level estimates",
+            "text": "Study B now supplies a direct biological reference: 420 one-minute intervals from seven development-reserved Sapsucker Woods sessions. A fixed four-index linear model achieves pooled out-of-session RMSE 1.186 species/minute and R² 0.309, versus RMSE 1.605 for the training-mean baseline. Yet all seven within-session R² values are negative, and 53 predictions are negative counts. It captures some broad differences while failing to estimate minute-to-minute richness dependably."
+          },
+          {
+            "kind": "paragraph",
+            "text": "There are 243 intervals with zero named species and 25 with unknown annotations. Zero named annotations do not prove absence. Nested index selection worsens linear performance (RMSE 1.527; R² −0.147); nested Poisson remains nonnegative but weak (RMSE 1.395; R² 0.044). Seven sessions at one site cannot establish cross-habitat reliability. New independently reserved sessions and sites are necessary before operational biodiversity estimation."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "All ten answers as editable data",
+                "href": "/research/species_audit_v1/research_question_answers.csv"
+              },
+              {
+                "label": "Regional medians",
+                "href": "/research/species_audit_v1/regional_feature_medians.csv"
+              },
+              {
+                "label": "Species variance descriptors",
+                "href": "/research/species_audit_v1/descriptive_species_variance.csv"
+              },
+              {
+                "label": "Correlations",
+                "href": "/research/species_audit_v1/feature_correlations.csv"
+              },
+              {
+                "label": "Duration and time summaries",
+                "href": "/research/species_audit_v1/metadata_by_state.csv"
+              },
+              {
+                "label": "Quality counts",
+                "href": "/research/species_audit_v1/quality_by_state.csv"
+              },
+              {
+                "label": "Season counts",
+                "href": "/research/species_audit_v1/season_by_state.csv"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Bird Evidence",
+        "title": "Two additional questions about birds",
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "Can acoustic features detect annotated bird presence at held-out forest locations?"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Logistic regression reaches 83.4% accuracy, 87.7% precision and 80.9% recall for annotated bird presence. AdaBoost reaches 87.0% accuracy, 87.8% precision and 88.3% recall. The training-majority baseline reaches 54.4%; the provided segmentation flag reaches 85.3%."
+          },
+          {
+            "kind": "heading",
+            "text": "Can regression estimate the number of annotated bird species in a short clip?"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Ridge predicts annotated species counts with RMSE 0.878, MAE 0.680 and R² 0.440; Poisson has RMSE 0.948, MAE 0.765 and R² 0.348. The training-mean RMSE is 1.178. Ridge produces 6 negative count predictions; Poisson stays nonnegative."
+          },
+          {
+            "kind": "note",
+            "title": "Keep the claims separate",
+            "text": "Bird presence, audible species counts and geographic origin are different targets. Success on one does not validate the others. This supplied-feature benchmark expands the bird evidence while retaining all earlier regional and richness limitations."
           }
         ]
       }
@@ -1376,19 +2169,29 @@ export const researchChapters: Record<string, ResearchChapter> = {
     ]
   },
   "Regression": {
-    "stage": "PART 4 · STUDY A · ACOUSTIC RECONSTRUCTION + BINARY REGION",
+    "stage": "REGRESSION · FROM MEASUREMENTS TO MEANING",
     "pages": [
       {
         "label": "Overview",
-        "title": "What can a straight line tell us about sound?",
+        "title": "What can one measurement tell us about another?",
         "blocks": [
           {
             "kind": "paragraph",
-            "text": "Linear regression predicts a continuous quantity. Here the target is spectral_centroid_mean_mean, the average spectral centroid in hertz: a measure of where the spectrum’s energy is centered. Five temporal measurements describe amplitude, temporal entropy and zero-crossing behavior. This asks which acoustic measurements carry overlapping information, one of the project’s original research questions."
+            "text": "A recording holds several kinds of information at once. Some describe the sound itself: how quickly the waveform changes, how its loudness varies, or where its energy lies across frequencies. Others concern the world around the microphone. Before asking sound to describe a bird community, it helps to understand which of its measurements repeat the same information—and which answer a different question."
           },
           {
             "kind": "paragraph",
-            "text": "The predictors are temporal_entropy_mean, rms_mean_mean, rms_std_mean, zcr_mean_mean and zcr_std_mean. Spectral centroid, bandwidth, rolloff, spectral entropy, MFCCs and spectral indices are excluded from this regression. Zero-crossing rate and spectral centroid are physically related, but neither is a deterministic formula for the other in general audio. Predicting one from the other is acoustic reconstruction, not ecological validation."
+            "text": "Linear regression describes a relationship with a weighted sum. Each input contributes to a predicted number, and the model chooses those contributions to make its errors as small as possible. Our first target is spectral centroid, measured in hertz. It is the balance point of a sound’s frequency distribution: a recording with more high-frequency energy generally has a higher centroid."
+          },
+          {
+            "kind": "figure",
+            "file": "narrative/spectral_centroid_story.png",
+            "caption": "Illustration, not recorded study data. The dashed line marks the energy-weighted center of each spectrum. Spectral centroid describes sound; it does not count species.",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "We ask whether five measurements of the waveform can reconstruct that balance point. These describe changes in amplitude, temporal entropy—a measure of how evenly energy is distributed through time—and zero-crossing rate, the fraction of samples where the waveform changes sign. Other frequency measurements are excluded from the inputs. A successful prediction would reveal shared acoustic information, rather than a direct measure of biodiversity."
           },
           {
             "kind": "figure",
@@ -1397,12 +2200,16 @@ export const researchChapters: Record<string, ResearchChapter> = {
             "collapsed": false
           },
           {
-            "kind": "paragraph",
-            "text": "Logistic regression answers a two-class question: is this recording from Texas (is_texas = 1), or from California/Arizona (0)? This fixed geographic contrast tests regional discrimination. It does not separate species, measure habitat quality or imply that California and Arizona are ecologically identical."
+            "kind": "heading",
+            "text": "When the answer is a category"
           },
           {
             "kind": "paragraph",
-            "text": "A linear score z = intercept + Σ βⱼxⱼ becomes p = 1/(1+exp(−z)) through the sigmoid. The fixed threshold is 0.5: probabilities above it predict Texas; below it predict California/Arizona. At an exact tie, this scikit-learn classifier selects class 0. The threshold is never optimized on test labels."
+            "text": "Logistic regression asks a different question: is a recording from Texas, or from California or Arizona? Instead of predicting a number of hertz, it estimates the probability of belonging to the Texas group. The model first adds the weighted measurements into a score. A sigmoid—a smooth S-shaped curve—turns that score into a value between zero and one."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The decision threshold is fixed at 0.5. A probability above that value predicts Texas; a lower value predicts California or Arizona. An exact tie is assigned to the latter group by this implementation. The combined California–Arizona category is a comparison group for this experiment, not a claim that the two landscapes are ecologically alike."
           },
           {
             "kind": "figure",
@@ -1413,29 +2220,29 @@ export const researchChapters: Record<string, ResearchChapter> = {
           {
             "kind": "viz",
             "name": "part4Sigmoid"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The expanded experiments below ask whether changing the way a model represents sound, limits its complexity, or learns from difficult recordings improves its predictions. The target and the recordings stay fixed. This matters because a better score is only useful when it answers the same question under an equally demanding test."
           }
         ]
       },
       {
         "label": "Data Prep",
-        "title": "Two targets, one traceable partition",
+        "title": "Keep the question separate from its answer",
         "blocks": [
           {
+            "kind": "paragraph",
+            "text": "A model learns from examples, so the meaning of an example matters. Here, one row represents one recording. The regional collection contains 236 eligible recordings: 184 for developing the models and 52 in the earlier comparison set. Recordings made at identical coordinates stay together. Pieces cut from the same recording are never treated as independent examples on opposite sides of the split."
+          },
+          {
+            "kind": "paragraph",
+            "text": "During development, the recordings are divided into five groups of folds. A model learns from four folds and predicts the fifth, rotating until each fold has been left out once. The split also tries to retain a reasonable mix of states. This gives settings a chance to fail on recordings they were not fitted to. It cannot eliminate every shared influence: nearby sites, the same recordist, or related species may still connect recordings."
+          },
+          {
             "kind": "note",
-            "title": "A reused test, disclosed",
-            "text": "The fixed 52-recording test was first evaluated on November 1, 2026. Part 4 is a post-test exploratory extension. New settings were chosen only on the 184 development recordings and frozen before this additional scoring, but that does not undo prior knowledge of the test. These are legacy-test comparisons, not fresh prospective estimates. No settings were changed after these scores were observed."
-          },
-          {
-            "kind": "paragraph",
-            "text": "The corrected cohort remains 236 recordings: 184 development (CA 65, AZ 66, TX 53) and 52 legacy test (CA 20, AZ 13, TX 19). The original five-fold StratifiedGroupKFold split used shuffle=True and seed 42, with its first fold reserved. We reuse its exact manifest; no reshuffling creates a supposedly fresh test."
-          },
-          {
-            "kind": "paragraph",
-            "text": "Recordings and exact-coordinate groups are disjoint across development and test. All windows derived from a recording stay with that recording. Inside development, five StratifiedGroupKFold folds use seed 5612 and the original three-state labels for stratification. Every transformer is fitted anew on the training side of each fold. Group separation prevents exact-location leakage but not shared species, recordists or nearby sites."
-          },
-          {
-            "kind": "paragraph",
-            "text": "For classification, the predictors are the same 50 numeric acoustic measurements as Part 3. IDs, partition, location, state, species and the derived is_texas label are excluded from inputs. Inputs are finite; a training-median imputer is retained in each pipeline for reproducibility. There are no categorical predictors to one-hot encode. State is a supervised target, not an encoded input."
+            "title": "How to read these results",
+            "text": "The 52-recording comparison set had already been examined in the earlier study. New settings were chosen using the separate development recordings, but the comparison is still exploratory. The later species controls and broader model searches use development data only. A new, independently reserved sample is needed to confirm how well these models work beyond this collection."
           },
           {
             "kind": "figure",
@@ -1482,29 +2289,46 @@ export const researchChapters: Record<string, ResearchChapter> = {
           },
           {
             "kind": "paragraph",
-            "text": "Linear regression uses only the five prespecified temporal inputs; its numeric target is never also an input. Median imputation and standardization are fitted on development training rows, followed by LinearRegression with an intercept. Standardization changes coefficient units, so reported coefficients are converted back to original units."
+            "text": "For the numeric prediction, the target column is spectral_centroid_mean_mean. The five inputs are temporal_entropy_mean, rms_mean_mean, rms_std_mean, zcr_mean_mean and zcr_std_mean. The centroid itself, other spectral summaries and MFCCs—compact descriptions of spectral shape—are not inputs to this model."
           },
           {
             "kind": "paragraph",
-            "text": "Logistic regression uses all 50 acoustic predictors, training-median imputation, StandardScaler and L2 regularization. Candidate C values are 0.01, 0.1, 1 and 10; mean-fold macro-F1 selects C = 0.1. Macro-F1 balances attention to the two classes, rather than rewarding only the larger CA/AZ group. The resulting selected validation score is not an unbiased performance estimate."
+            "text": "For the two-class prediction, is_texas is 1 for Texas and 0 for California or Arizona. The model uses the same 50 numeric acoustic inputs as the earlier classifiers. Recording identity, species, coordinates and state are kept out of those inputs. They remain available for checking the sample and understanding its limitations."
           },
           {
             "kind": "paragraph",
-            "text": "The binary Naive Bayes comparator is refitted on precisely the same rows, features and binary labels. It retains the Part 3 method: five training-derived quantile bins per feature, one-hot bin tokens, MultinomialNB with alpha = 1 and empirical class priors. Its fixed historical settings are not newly tuned for the binary outcome. Comparing this binary accuracy to historical three-state accuracy would be misleading."
+            "text": "Measurements have different units and scales. Logistic and linear regression therefore standardize each input using the training rows: subtract its training mean and divide by its training standard deviation. Any missing value would be replaced with a training-derived median. These steps are repeated within each training fold, so a validation recording cannot influence how its inputs are prepared."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The Naive Bayes comparison is fitted again using the same two classes, recordings and acoustic measurements. It keeps the earlier method: divide each measurement into five training-derived ranges, encode the occupied range, and apply smoothing of 1. This is a fair binary comparison. The earlier three-state accuracy answers a different question and cannot be used as its score."
+          },
+          {
+            "kind": "note",
+            "title": "An expanded search, not a new final test",
+            "text": "These experiments use only the 184 development recordings. The earlier 52-recording comparison set is unchanged. Five outer validation folds assess settings chosen within three inner folds. Every reported prediction is made for a recording excluded from that model’s training data. The collection has already been explored, so these are stronger development checks, not independent confirmation."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The expanded regional comparison has two versions. One holds out exact locations. The other holds out linked groups of species and locations, so neither a species nor its exact recording coordinates can appear on both sides. For the binary task, the labels remain Texas versus California/Arizona. For the three-state task, they remain Arizona, California and Texas. No rows are removed to make the score look better."
           }
         ]
       },
       {
         "label": "Code",
-        "title": "Reproduce the prediction, inspect the evidence",
+        "title": "Following the analysis from a row to a prediction",
         "blocks": [
           {
             "kind": "paragraph",
-            "text": "Run the notebook from the repository root or research/notebooks. The complete companion module separates development selection from evaluation. The freeze records versions, exact inputs and their SHA-256 hashes; evaluation refuses changed inputs. Existing artifacts are reused. To independently rerun, choose a new output directory; do not delete the historical record."
+            "text": "The complete Python notebook follows the data through preparation, fitting, prediction and interpretation. LinearRegression fits the numeric relationship. LogisticRegression fits the two-class relationship, with regularization to restrain overly large coefficients. Four strengths are compared during development; C = 0.1 is selected. Smaller C means stronger restraint."
           },
           {
             "kind": "paragraph",
-            "text": "Command sequence: python research/src/supervised/part4.py select, then python research/src/supervised/part4.py evaluate. The first command fits only development folds; the second verifies the freeze before opening the legacy test. Both notebooks contain executable loading, fitting/reporting, coefficient interpretation and figure inspection cells."
+            "text": "Selection uses macro-F1, which gives each class equal weight when combining the ability to find that class and the reliability of its predictions. This helps prevent the larger California–Arizona group from dominating the choice. The 0.5 probability threshold is fixed throughout."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The code separates choosing settings from scoring the earlier comparison set. Saved protocols identify the inputs and settings, while the notebooks retain predictions, figures and coefficient tables. The broader studies ask additional questions without replacing these original results."
           },
           {
             "kind": "links",
@@ -1543,17 +2367,59 @@ export const researchChapters: Record<string, ResearchChapter> = {
                 "href": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html"
               }
             ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "The broader code separates model selection from evaluation with nested grouped validation. For this search, settings maximize inner-validation accuracy; class-balanced accuracy and Texas recall are reported alongside it. This differs from the earlier macro-F1 selection rule, and the earlier results are retained. The decision threshold remains 0.5; it is not adjusted after viewing the outer predictions."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Complete expanded regression notebook",
+                "href": "/research/regression_adaboost_expansion_v1/09_Regression_expanded.ipynb"
+              },
+              {
+                "label": "Complete expanded AdaBoost notebook",
+                "href": "/research/regression_adaboost_expansion_v1/10_AdaBoost_expanded.ipynb"
+              },
+              {
+                "label": "Full nested-search Python code",
+                "href": "/research/regression_adaboost_expansion_v1/regression_adaboost_expansion.py"
+              },
+              {
+                "label": "Fixed settings on identical folds",
+                "href": "/research/regression_adaboost_expansion_v1/expansion_references.py"
+              },
+              {
+                "label": "All selected settings",
+                "href": "/research/regression_adaboost_expansion_v1/selected_settings.csv"
+              },
+              {
+                "label": "All inner candidate results",
+                "href": "/research/regression_adaboost_expansion_v1/inner_candidate_scores.csv"
+              },
+              {
+                "label": "Experiment protocol",
+                "href": "/research/regression_adaboost_expansion_v1/protocol.json"
+              }
+            ]
           }
         ]
       },
       {
         "label": "Results",
-        "title": "Strong acoustic reconstruction, modest regional discrimination",
+        "title": "A close acoustic relationship—and a harder regional question",
         "blocks": [
           {
             "kind": "note",
-            "title": "A reused test, disclosed",
-            "text": "The fixed 52-recording test was first evaluated on November 1, 2026. Part 4 is a post-test exploratory extension. New settings were chosen only on the 184 development recordings and frozen before this additional scoring, but that does not undo prior knowledge of the test. These are legacy-test comparisons, not fresh prospective estimates. No settings were changed after these scores were observed."
+            "title": "Read the two kinds of evidence separately",
+            "text": "The original results below use the earlier 52-recording comparison set. The new Model Laboratory uses only the 184 development recordings and reports predictions from nested validation. Those percentages should not be treated as before-and-after scores on one test."
+          },
+          {
+            "kind": "note",
+            "title": "How to read these results",
+            "text": "The 52-recording comparison set had already been examined in the earlier study. New settings were chosen using the separate development recordings, but the comparison is still exploratory. The later species controls and broader model searches use development data only. A new, independently reserved sample is needed to confirm how well these models work beyond this collection."
           },
           {
             "kind": "table",
@@ -1587,11 +2453,15 @@ export const researchChapters: Record<string, ResearchChapter> = {
           },
           {
             "kind": "paragraph",
-            "text": "The training-mean baseline predicts one development-derived centroid for every test recording. Linear regression reduces its RMSE from 1017.0 to 259.1 Hz. Development-fold RMSE ranges from 279.2 to 413.7 Hz. The high R² is consistent with related acoustic measurements carrying shared frequency information. It does not show that sound predicts biodiversity."
+            "text": "The linear model predicts spectral centroid with a typical squared-error scale, or RMSE, of 259 Hz. Its mean absolute error is 217 Hz. A simpler model that always predicts the training average has an RMSE of 1,017 Hz. The R² of 0.934 means the fitted relationship accounts for much of the variation in this comparison set. The plot shows where individual recordings still depart from that relationship."
           },
           {
             "kind": "paragraph",
-            "text": "Holding the other four predictors fixed, a 0.01 increase in mean zero-crossing rate corresponds to a 92.04 Hz increase in predicted centroid (coefficient 9204.01 Hz per unit fraction). A 0.1 increase in temporal entropy corresponds to a 23.38 Hz decrease (−233.78 Hz per unit entropy). These conditional associations are not causal effects. Correlated inputs and the selected recording sample limit generalization; no negative centroid predictions occurred in this test."
+            "text": "Two coefficients make the relationship more tangible. Holding the other inputs fixed, an increase of 0.01 in mean zero-crossing rate adds about 92 Hz to the predicted centroid. An increase of 0.1 in temporal entropy subtracts about 23 Hz. These are conditional associations, not causes. The two measurements come from the same sound, and their connection is part of what makes the reconstruction possible."
+          },
+          {
+            "kind": "heading",
+            "text": "A probability is not the same as a dependable distinction"
           },
           {
             "kind": "table",
@@ -1641,15 +2511,37 @@ export const researchChapters: Record<string, ResearchChapter> = {
           },
           {
             "kind": "paragraph",
-            "text": "Logistic regression matches the majority-class baseline at 63.46% accuracy, while distinguishing some Texas recordings. Binary NB is higher by 11.54 percentage points (six recordings). Logistic Brier score is 0.241, compared with 0.238 for the prior and 0.225 for NB; lower is better. The probabilities therefore do not justify strong confidence claims."
+            "text": "Logistic regression correctly labels 33 of 52 recordings. That equals the accuracy of always choosing the larger California–Arizona group. Its confusion matrix reveals what the overall percentage hides: only 6 of the 19 Texas recordings are recognized. Binary Naive Bayes identifies 10 of those 19 and gets 39 of 52 recordings right overall—six more than logistic regression."
           },
           {
             "kind": "paragraph",
-            "text": "The logistic ACI coefficient is −0.269 per training standard deviation, giving an odds ratio exp(−0.269) = 0.764. Holding the other standardized inputs fixed, one training-SD higher ACI multiplies Texas-versus-CA/AZ odds by 0.764, about 23.6% lower odds. This is not a 23.6 percentage-point probability change or evidence that ACI causes a region label."
+            "text": "The logistic coefficient for ACI, an index of changes in acoustic intensity, is −0.269 per training standard deviation. Its odds ratio is 0.764. In plain terms, one training-standard-deviation higher ACI multiplies the odds of a Texas label by 0.764 when the other measurements are held fixed. That is about 24% lower odds, not a 24 percentage-point drop in probability, and it does not mean ACI determines location."
           },
           {
             "kind": "paragraph",
-            "text": "A paired bootstrap resamples the 34 test coordinate groups 2,000 times. The descriptive 95% interval for logistic-minus-NB accuracy is −22.8 to −1.8 percentage points. It describes variation within this reused sample and does not repair test reuse, sampling bias or unmeasured dependence."
+            "text": "The probability estimates also need caution. Their Brier score, which measures squared probability error and is better when lower, is 0.241 for logistic regression, 0.225 for Naive Bayes and 0.238 for the training-prior baseline. Logistic regression does not improve on that simple probability baseline here. Resampling whole coordinate groups gives a descriptive interval of −22.8 to −1.8 percentage points for logistic accuracy minus Naive Bayes accuracy. This reflects uncertainty within the reused sample, not confirmation on new data."
+          },
+          {
+            "kind": "heading",
+            "text": "Moving closer to the biological question"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The soundscape study asks a more direct question: how many named bird species were annotated within a minute? Seven complete recording sessions provide 420 minutes. Four acoustic indices predict the annotated counts, with each whole session left out of training in turn. The linear model reaches a pooled RMSE of 1.186 species per minute, compared with 1.605 for the training-average prediction."
+          },
+          {
+            "kind": "figure",
+            "file": "narrative/richness_scale_story.png",
+            "caption": "Real soundscape-pilot predictions. The left panel compares session averages; the right shows R² within each held-out session. Broad differences can be partly captured while minute-level detail remains unreliable.",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "That encouraging average has a boundary. R² within every held-out session is negative, meaning predictions are worse than that session’s observed mean as a descriptive reference. That mean is not available in advance to a deployed model. The linear model also produces 53 negative counts. Sound carries some information about differences among these sessions, but this fit is not a dependable minute-by-minute richness estimate."
+          },
+          {
+            "kind": "paragraph",
+            "text": "A broader search compares individual indices with all four together. It makes linear prediction worse: RMSE rises to 1.527. A Poisson model, which uses a log link to keep expected counts positive, reaches RMSE 1.395 after tuning its regularization within the training sessions. Its average absolute error is still worse than always predicting zero in this zero-heavy sample. More flexibility does not automatically yield more biological understanding."
           },
           {
             "kind": "links",
@@ -1679,39 +2571,568 @@ export const researchChapters: Record<string, ResearchChapter> = {
                 "href": "/research/part4_v1/errors_by_state.csv"
               }
             ]
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Read the annotated-richness study",
+                "href": "?chapter=Biodiversity#research"
+              },
+              {
+                "label": "Explore broader regression settings",
+                "href": "?chapter=Generalization#research"
+              }
+            ]
           }
         ]
       },
       {
         "label": "Conclusions",
-        "title": "Redundancy is evidence about measurements",
+        "title": "Where the relationship holds, and where it loosens",
         "blocks": [
           {
             "kind": "paragraph",
-            "text": "The linear result answers the question about correlated acoustic characteristics: temporal waveform measurements strongly reconstruct spectral centroid in this cohort. A compact description may preserve information that also appears in a larger acoustic feature set. Because both sides come from the same recording, this is an internal measurement relationship, not independent biological evidence."
+            "text": "The clearest result is a relationship among measurements. A small set of waveform descriptions reconstructs spectral centroid closely, suggesting that parts of the larger feature collection carry overlapping information. This helps answer which acoustic characteristics vary together. It does not turn an acoustic measurement into a census of birds."
           },
           {
             "kind": "paragraph",
-            "text": "The binary result answers the question about reliable group discrimination more cautiously. A linear probability boundary misses most Texas examples, and its overall accuracy hides that weakness. Naive Bayes provides the stronger observed binary comparison, although this conclusion remains conditional on the chosen contrast and reused test."
+            "text": "The regional question is less settled. Logistic regression finds some Texas recordings, but misses most of them. Naive Bayes performs better in the matched binary comparison. Neither result separates the effects of geography from the species, equipment and recording conditions represented in the collection. The species controls and broader validation studies show why those distinctions matter."
           },
           {
             "kind": "paragraph",
-            "text": "Future validation should reserve new independent recording groups before feature exploration, then test a frozen model once. A biodiversity regression additionally needs independently justified biological targets, adequate session-level support and careful control of recording effort. The Sapsucker Woods annotations remain a separate study; they are not added to these regional labels."
+            "text": "The annotated soundscapes bring the analysis closer to biodiversity. They also show how easily an overall score can promise more than individual predictions deliver. The model captures some differences across sessions, yet struggles with the changing number of annotated species within them. A quiet or unannotated minute is not proof that birds were absent; unidentified calls add another limit to the reference."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The next useful improvement is therefore not simply a more elaborate curve. It is a broader set of independent sessions and sites, reserved before exploring the relationship, with comparable annotation effort. That would test whether the connection travels beyond the few mornings, evenings and conditions already represented here. Until then, the recordings support a cautious account of acoustic and biological variation, rather than a reliable tool for estimating habitat richness."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The expanded numeric search achieves its lowest development RMSE with Linear OLS: 320.7 Hz, with R² 0.920. That describes the reconstruction of spectral centroid, not the percentage of correct region labels. Expanded binary logistic regression reaches 68.5% accuracy under location grouping. The model laboratory shows its recall and errors so that the overall percentage cannot hide missed Texas recordings."
+          }
+        ]
+      },
+      {
+        "label": "Model Laboratory",
+        "title": "Can a broader model earn a better prediction?",
+        "blocks": [
+          {
+            "kind": "note",
+            "title": "An expanded search, not a new final test",
+            "text": "These experiments use only the 184 development recordings. The earlier 52-recording comparison set is unchanged. Five outer validation folds assess settings chosen within three inner folds. Every reported prediction is made for a recording excluded from that model’s training data. The collection has already been explored, so these are stronger development checks, not independent confirmation."
+          },
+          {
+            "kind": "note",
+            "title": "The simpler classifier remains stronger here",
+            "text": "On identical location-grouped folds, fixed logistic regression gets 136 of 184 recordings right (73.9%), compared with 126 for the expanded search. More options do not automatically improve the selected model. None of the tested classification approaches reaches 88%."
+          },
+          {
+            "kind": "viz",
+            "name": "numericRegression"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Linear regression can be expanded without changing what it predicts. A quadratic version adds squared inputs and pairs of inputs, allowing a curved relationship with spectral centroid. Ridge regression adds a penalty that restrains large coefficients; the inner folds choose both the curve degree and penalty strength. Only the original five temporal measurements are used, so the target and its direct spectral descriptions remain excluded."
+          },
+          {
+            "kind": "note",
+            "title": "A more flexible curve can become less plausible",
+            "text": "The quadratic model produces a negative spectral-centroid prediction for a held-out recording, although a frequency centroid cannot be negative. This is a warning about extrapolation: adding curved relationships can fit unusual training patterns without improving prediction. The simpler linear model has lower error on these same folds. No negative prediction is clipped to improve the reported score."
+          },
+          {
+            "kind": "figure",
+            "file": "regression_adaboost_expansion_v1/numeric_model_comparison.png",
+            "caption": "Every point is a held-out development prediction. All three models predict spectral centroid from the same five temporal inputs; lower RMSE is better.",
+            "collapsed": false
+          },
+          {
+            "kind": "table",
+            "caption": "Numeric prediction, 184 development recordings",
+            "head": [
+              "Model",
+              "RMSE (Hz)",
+              "MAE (Hz)",
+              "R²"
+            ],
+            "rows": [
+              [
+                "Linear OLS",
+                "320.7",
+                "242.1",
+                "0.920"
+              ],
+              [
+                "Nested Ridge",
+                "324.8",
+                "246.3",
+                "0.918"
+              ],
+              [
+                "Quadratic OLS",
+                "507.1",
+                "299.1",
+                "0.799"
+              ],
+              [
+                "Training mean",
+                "1140.8",
+                "928.6",
+                "-0.015"
+              ]
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "The classification search is broader too. It compares regularization strengths and equal-versus-balanced class weighting; a transformation that reduces skewed feature distributions; PCA, which compresses correlated measurements; selection of the 10 or 25 strongest training-derived features; squared and paired temporal measurements; and penalties that can reduce or remove coefficients. All 72 configurations are prepared within the training folds."
+          },
+          {
+            "kind": "figure",
+            "file": "regression_adaboost_expansion_v1/binary_accuracy_comparison.png",
+            "caption": "Expanded and fixed models use identical outer folds. The dashed line is the requested target, not a measured score.",
+            "collapsed": false
+          },
+          {
+            "kind": "viz",
+            "name": "expandedRegression"
+          },
+          {
+            "kind": "paragraph",
+            "text": "A model that always chooses California/Arizona is already correct for 131 of 184 recordings. That 71.2% baseline is why accuracy must be read alongside Texas recall. Balanced accuracy averages the recall of the two classes, giving Texas an equal contribution. The Brier score also checks whether the predicted probabilities are useful, rather than only whether they cross 0.5."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Numeric predictions",
+                "href": "/research/regression_adaboost_expansion_v1/numeric_predictions.csv"
+              },
+              {
+                "label": "Numeric selected settings",
+                "href": "/research/regression_adaboost_expansion_v1/numeric_selected_settings.csv"
+              },
+              {
+                "label": "All classification results",
+                "href": "/research/regression_adaboost_expansion_v1/all_classification_summary.csv"
+              },
+              {
+                "label": "Paired group sensitivity",
+                "href": "/research/regression_adaboost_expansion_v1/paired_group_sensitivity.csv"
+              }
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Three candidate fits reached the initial solver iteration limit. Rechecking the affected elastic-net candidates with a higher limit removed those warnings and did not improve on the originally selected inner-validation scores. The numerical audit is saved alongside the results."
+          }
+        ]
+      },
+      {
+        "label": "Precision & Recall",
+        "title": "Finding more of the recordings we miss",
+        "lead": "A higher overall score does not always mean fewer missed Texas recordings. Here we change what the training process rewards and examine the consequences.",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "We tested eight logistic settings and sixteen AdaBoost settings, including class weighting. Each candidate was compared at 33 decision thresholds. Five outer folds kept locations separate; a second experiment kept both species and locations separate. Three inner folds chose the parameters and threshold without access to the outer labels."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The accuracy-focused logistic model correctly predicts 138 of 184 recordings (75.0%), compared with 136 (73.9%) for the earlier fixed logistic model. That is two additional correct predictions, not a confirmed breakthrough: Texas recall slips from 32.1% to 30.2%. Training logistic regression for balanced recall finds 43.4% of Texas recordings, but overall accuracy falls to 66.8%. No tested configuration reaches 88% accuracy."
+          },
+          {
+            "kind": "paragraph",
+            "text": "AdaBoost shows the same tension. Its accuracy-focused version reaches 70.7% accuracy but finds only 7.5% of Texas recordings. Rewarding balanced recall raises that recall to 47.2%, with 54.9% accuracy and 31.3% precision. When both species and locations are unfamiliar, recall can reach 62.3%, but precision is only 32.4%. More detections are useful only if the false alarms are acceptable."
+          },
+          {
+            "kind": "viz",
+            "name": "precisionRecall"
+          },
+          {
+            "kind": "figure",
+            "file": "precision_recall_v1/precision_recall.png",
+            "caption": "Precision and recall from complete held-out development predictions. All three training goals are reported, including poorer outcomes. Nearby points can overlap."
+          },
+          {
+            "kind": "table",
+            "caption": "Binary TX versus CA/AZ; precision and recall refer to Texas. These are exploratory development comparisons.",
+            "head": [
+              "Grouping",
+              "Model",
+              "Training goal",
+              "Accuracy",
+              "Precision",
+              "Recall",
+              "Balanced recall"
+            ],
+            "rows": [
+              [
+                "Locations",
+                "AdaBoost",
+                "Accuracy",
+                "70.7%",
+                "44.4%",
+                "7.5%",
+                "51.9%"
+              ],
+              [
+                "Locations",
+                "AdaBoost",
+                "Balanced recall",
+                "54.9%",
+                "31.2%",
+                "47.2%",
+                "52.6%"
+              ],
+              [
+                "Locations",
+                "AdaBoost",
+                "Macro F1",
+                "62.5%",
+                "35.2%",
+                "35.8%",
+                "54.6%"
+              ],
+              [
+                "Locations",
+                "Logistic",
+                "Accuracy",
+                "75.0%",
+                "64.0%",
+                "30.2%",
+                "61.7%"
+              ],
+              [
+                "Locations",
+                "Logistic",
+                "Balanced recall",
+                "66.8%",
+                "42.6%",
+                "43.4%",
+                "59.9%"
+              ],
+              [
+                "Locations",
+                "Logistic",
+                "Macro F1",
+                "69.0%",
+                "45.5%",
+                "37.7%",
+                "59.7%"
+              ],
+              [
+                "Species + locations",
+                "AdaBoost",
+                "Accuracy",
+                "63.0%",
+                "24.1%",
+                "13.2%",
+                "48.2%"
+              ],
+              [
+                "Species + locations",
+                "AdaBoost",
+                "Balanced recall",
+                "51.6%",
+                "32.4%",
+                "62.3%",
+                "54.8%"
+              ],
+              [
+                "Species + locations",
+                "AdaBoost",
+                "Macro F1",
+                "56.5%",
+                "29.2%",
+                "35.8%",
+                "50.4%"
+              ],
+              [
+                "Species + locations",
+                "Logistic",
+                "Accuracy",
+                "66.8%",
+                "27.8%",
+                "9.4%",
+                "49.8%"
+              ],
+              [
+                "Species + locations",
+                "Logistic",
+                "Balanced recall",
+                "61.4%",
+                "35.5%",
+                "41.5%",
+                "55.5%"
+              ],
+              [
+                "Species + locations",
+                "Logistic",
+                "Macro F1",
+                "64.7%",
+                "40.6%",
+                "49.1%",
+                "60.0%"
+              ]
+            ]
+          },
+          {
+            "kind": "note",
+            "title": "What changed, and what did not",
+            "text": "This follow-up changes the model settings and the threshold for calling a recording Texas. It keeps the target and recordings unchanged. It does not improve the numeric regression result or establish biodiversity accuracy. Failed AdaBoost training candidates are recorded and excluded using training results only."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The same development recordings have now informed several experiments. These results guide the next study, but cannot serve as a fresh confirmation. More useful data would cover the same species across all three states, several independent sites and recordists, and comparable seasons. New recordings should be deduplicated and reserved by site before tuning. Unrelated audio alone would not resolve this geographic question."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "All scores",
+                "href": "/research/precision_recall_v1/summary.csv"
+              },
+              {
+                "label": "Held-out predictions",
+                "href": "/research/precision_recall_v1/predictions.csv"
+              },
+              {
+                "label": "Selected settings and thresholds",
+                "href": "/research/precision_recall_v1/selected_settings.csv"
+              },
+              {
+                "label": "Complete source code",
+                "href": "/research/precision_recall_v1/recall_search.py"
+              },
+              {
+                "label": "Protocol",
+                "href": "/research/precision_recall_v1/protocol.json"
+              },
+              {
+                "label": "Failed training candidates",
+                "href": "/research/precision_recall_v1/failed_candidates.json"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Bird Benchmark",
+        "title": "From bird presence to species counts",
+        "lead": "A separate bird-only test of what acoustic models can support.",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Bird monitoring begins with two distinct questions: is a bird audible, and how many named species can be heard? A model may answer the first well while still struggling with the second. We test these questions on annotated forest recordings rather than treating recording state as a biological label."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Logistic regression reaches 83.4% accuracy, 87.7% precision and 80.9% recall for annotated bird presence. AdaBoost reaches 87.0% accuracy, 87.8% precision and 88.3% recall. The training-majority baseline reaches 54.4%; the provided segmentation flag reaches 85.3%."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The exploratory feature follow-up uses the same outer site folds. Feature-focused AdaBoost reaches 85.1% accuracy, 83.8% precision and 90.0% recall. Nonlinear logistic reaches 81.9% accuracy, 83.2% precision and 83.5% recall. Eight nonlinear logistic settings learn a curved feature representation inside training folds. Twelve AdaBoost settings compare spectral, segment and combined feature groups. This follow-up was designed after examining the first results, so it is not a new independent confirmation."
+          },
+          {
+            "kind": "viz",
+            "name": "birdPresence"
+          },
+          {
+            "kind": "figure",
+            "file": "hja_birds_v1/bird_benchmark.png",
+            "caption": "All 645 clips are included. Classification measures annotated bird presence; regression measures annotated species counts. The dashed 90% line is a reference, not a selection rule."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Ridge predicts annotated species counts with RMSE 0.878, MAE 0.680 and R² 0.440; Poisson has RMSE 0.948, MAE 0.765 and R² 0.348. The training-mean RMSE is 1.178. Ridge produces 6 negative count predictions; Poisson stays nonnegative."
+          },
+          {
+            "kind": "heading",
+            "text": "What did the models learn from?"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The H. J. Andrews forest benchmark supplies 645 ten-second recordings represented by 259 acoustic and segmentation features, with 19 bird-species labels. We combine those labels into bird presence and sum them for annotated richness. There are 351 positive clips and 294 with no named bird annotation. Location and all species labels are excluded from the predictors."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Five outer folds hold out whole location groups. Three inner folds choose regularization, class weighting, AdaBoost depth and learning rate, and the decision threshold. Eight logistic and six AdaBoost configurations are compared; Ridge searches six penalties and Poisson four. Every clip receives a prediction from a model that did not train on its location."
+          },
+          {
+            "kind": "figure",
+            "file": "hja_birds_v1/site_transfer.png",
+            "caption": "Accuracy at each held-out location. These locations share a single forest benchmark, so this is not a test across continents or habitat types."
+          },
+          {
+            "kind": "note",
+            "title": "Where the evidence stops",
+            "text": "This is a bird-presence benchmark, not a replacement score for the California–Arizona–Texas classifier. The features were supplied by the benchmark: upstream segmentation and codebook fitting were not rebuilt inside our folds. The result therefore evaluates downstream models on provided representations, not a fully independent end-to-end audio system. Absence of an annotation is not proof that a bird is ecologically absent."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The original paper describes 13 sites, while the downloaded feature table contains 12 distinct location codes. We use and report those 12 groups. The mirror also contains an outdated text description; our sample and label counts come from the actual file. Site-bootstrap intervals resample saved predictions and do not refit models; they describe sensitivity to these sites."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Presence scores",
+                "href": "/research/hja_birds_v1/presence_summary.csv"
+              },
+              {
+                "label": "Richness scores",
+                "href": "/research/hja_birds_v1/richness_summary.csv"
+              },
+              {
+                "label": "Presence predictions",
+                "href": "/research/hja_birds_v1/presence_predictions.csv"
+              },
+              {
+                "label": "Richness predictions",
+                "href": "/research/hja_birds_v1/richness_predictions.csv"
+              },
+              {
+                "label": "Settings and thresholds",
+                "href": "/research/hja_birds_v1/selected_settings.csv"
+              },
+              {
+                "label": "Site sensitivity",
+                "href": "/research/hja_birds_v1/site_bootstrap.csv"
+              },
+              {
+                "label": "Protocol",
+                "href": "/research/hja_birds_v1/protocol.json"
+              },
+              {
+                "label": "Complete source",
+                "href": "/research/hja_birds_v1/bird_presence.py"
+              },
+              {
+                "label": "Dataset paper",
+                "href": "https://malea.winkler.site/Publications/mlsp2013ma.pdf"
+              },
+              {
+                "label": "Mulan source",
+                "href": "https://mulan.sourceforge.net/datasets-mlc.html"
+              },
+              {
+                "label": "Feature follow-up scores",
+                "href": "/research/hja_features_v1/summary.csv"
+              },
+              {
+                "label": "Feature follow-up predictions",
+                "href": "/research/hja_features_v1/presence_predictions.csv"
+              },
+              {
+                "label": "Feature follow-up source",
+                "href": "/research/hja_features_v1/bird_feature_search.py"
+              },
+              {
+                "label": "Executed bird notebook",
+                "href": "/research/hja_birds_v1/11_Bird_presence_and_richness.ipynb"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Error Perspective",
+        "title": "What improves, and for whom?",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "The increase from 136 to 138 correct regional predictions consists of 6 corrected errors and 4 new errors. It is a net gain of two recordings, not a uniform improvement. The state-by-state comparison shows who gains and who loses. These are retrospective development diagnostics."
+          },
+          {
+            "kind": "figure",
+            "file": "regional_perspective_v1/error_perspective.png",
+            "caption": "Left: binary TX versus CA/AZ decisions broken down by actual state. Right: numeric prediction errors across four equally sized ranges of observed spectral centroid. All 184 development recordings are retained."
+          },
+          {
+            "kind": "table",
+            "caption": "The same recordings, before and after threshold/candidate tuning",
+            "head": [
+              "Actual state",
+              "Recordings",
+              "Fixed accuracy",
+              "Tuned accuracy",
+              "Errors corrected",
+              "New errors"
+            ],
+            "rows": [
+              [
+                "AZ",
+                "66",
+                "92.4%",
+                "93.9%",
+                "3",
+                "2"
+              ],
+              [
+                "CA",
+                "65",
+                "89.2%",
+                "92.3%",
+                "2",
+                "0"
+              ],
+              [
+                "TX",
+                "53",
+                "32.1%",
+                "30.2%",
+                "1",
+                "2"
+              ]
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "A high R² shows that the linear model captures much of the spread in spectral centroid. It does not mean every bird recording is predicted precisely, and it does not measure species richness. Splitting its saved errors by frequency range makes those limits visible. These ranges describe errors; they were not used to train or select the model."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Paired decisions",
+                "href": "/research/regional_perspective_v1/paired_predictions.csv"
+              },
+              {
+                "label": "Regional errors",
+                "href": "/research/regional_perspective_v1/state_errors.csv"
+              },
+              {
+                "label": "Numeric error ranges",
+                "href": "/research/regional_perspective_v1/numeric_error_ranges.csv"
+              },
+              {
+                "label": "Audit source",
+                "href": "/research/regional_perspective_v1/regional_perspective.py"
+              }
+            ]
           }
         ]
       }
     ]
   },
   "AdaBoost": {
-    "stage": "PART 4 · STUDY A · THREE-STATE BOOSTING",
+    "stage": "ADABOOST · SMALL RULES, SHARED LIMITS",
     "pages": [
       {
         "label": "Overview",
-        "title": "Can small rules add up to better regional evidence?",
+        "title": "What can several small rules hear together?",
         "blocks": [
           {
             "kind": "paragraph",
-            "text": "A decision stump is a tree with a single split. Alone it can only make a coarse distinction, such as whether one acoustic measurement crosses a threshold. AdaBoost builds stumps sequentially, increasing the emphasis on recordings the earlier rule misclassified. Bagging instead fits models on independently drawn bootstrap samples and aggregates their predictions."
+            "text": "A single decision tree follows a recording through a sequence of questions. Sometimes one question is useful but incomplete: a threshold may separate part of the sample while leaving several recordings on the wrong side. AdaBoost begins with that modest kind of rule and asks whether a series of them can make a better decision together."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The simplest rule is a decision stump, a tree with one split. After fitting the first stump, AdaBoost gives more importance to the recordings it misclassified. The next stump is fitted to that reweighted sample. The recordings themselves do not change; their influence on the next rule does. Repeating the process creates a collection of rules that attend to different difficulties in the data."
+          },
+          {
+            "kind": "paragraph",
+            "text": "This differs from bagging. Bagging fits models separately on resampled training data and combines their predictions. Boosting builds a sequence: what one rule gets wrong changes what the next rule pays attention to."
           },
           {
             "kind": "figure",
@@ -1720,12 +3141,20 @@ export const researchChapters: Record<string, ResearchChapter> = {
             "collapsed": false
           },
           {
-            "kind": "paragraph",
-            "text": "This experiment uses scikit-learn 1.9.1’s discrete multiclass SAMME implementation with K = 3 states. Starting with equal row weights, each stump minimizes a weighted classification criterion. Its error ε is the total normalized weight of the rows it gets wrong. For 0 < ε < 2/3, its vote weight is α = η[ln((1−ε)/ε) + ln(K−1)], where η is the learning rate."
+            "kind": "heading",
+            "text": "How a mistake gains weight"
           },
           {
             "kind": "paragraph",
-            "text": "Before fitting the next stump, incorrect rows are multiplied by exp(α), correct rows retain their weight, and all row weights are normalized. Larger positive α gives the stump a stronger vote. Prediction chooses the class with the largest sum of weights from stumps voting for it. A stump at or worse than the three-class random-guessing bound is rejected; perfect training classification stops the sequence. The binary half-log formula is not the implementation used here."
+            "text": "The weight of a stump’s vote depends on its weighted error: the share of the current training weight assigned to mistakes. A useful stump receives a positive vote weight, called alpha. A larger alpha means that stump contributes more strongly to the final decision. The learning rate controls how strongly each round changes the process."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Our three-state implementation uses SAMME, the multiclass form of AdaBoost. For three classes, alpha = learning rate × [ln((1 − error)/error) + ln(2)]. The natural logarithm converts the error ratio into a vote weight; the extra ln(2) accounts for the three-class problem. Before the next round, weights of misclassified rows are multiplied by exp(alpha), and all row weights are rescaled to sum to one. Correct rows retain their weight before that rescaling."
+          },
+          {
+            "kind": "paragraph",
+            "text": "A stump with weighted error at or above two-thirds is rejected, and perfect training classification stops the sequence. At prediction time, each stump votes for a state. Those votes are added with their alpha weights, and the state receiving the largest total is selected. The illustration below shows the reweighting step; the slider lets you examine how error and learning rate change it."
           },
           {
             "kind": "figure",
@@ -1736,29 +3165,29 @@ export const researchChapters: Record<string, ResearchChapter> = {
           {
             "kind": "viz",
             "name": "part4Boost"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The expanded experiments below ask whether changing the way a model represents sound, limits its complexity, or learns from difficult recordings improves its predictions. The target and the recordings stay fixed. This matters because a better score is only useful when it answers the same question under an equally demanding test."
           }
         ]
       },
       {
         "label": "Data Prep",
-        "title": "Keep the comparison on the same recordings",
+        "title": "Let difficult recordings matter without letting them leak",
         "blocks": [
           {
+            "kind": "paragraph",
+            "text": "A model learns from examples, so the meaning of an example matters. Here, one row represents one recording. The regional collection contains 236 eligible recordings: 184 for developing the models and 52 in the earlier comparison set. Recordings made at identical coordinates stay together. Pieces cut from the same recording are never treated as independent examples on opposite sides of the split."
+          },
+          {
+            "kind": "paragraph",
+            "text": "During development, the recordings are divided into five groups of folds. A model learns from four folds and predicts the fifth, rotating until each fold has been left out once. The split also tries to retain a reasonable mix of states. This gives settings a chance to fail on recordings they were not fitted to. It cannot eliminate every shared influence: nearby sites, the same recordist, or related species may still connect recordings."
+          },
+          {
             "kind": "note",
-            "title": "A reused test, disclosed",
-            "text": "The fixed 52-recording test was first evaluated on November 1, 2026. Part 4 is a post-test exploratory extension. New settings were chosen only on the 184 development recordings and frozen before this additional scoring, but that does not undo prior knowledge of the test. These are legacy-test comparisons, not fresh prospective estimates. No settings were changed after these scores were observed."
-          },
-          {
-            "kind": "paragraph",
-            "text": "The corrected cohort remains 236 recordings: 184 development (CA 65, AZ 66, TX 53) and 52 legacy test (CA 20, AZ 13, TX 19). The original five-fold StratifiedGroupKFold split used shuffle=True and seed 42, with its first fold reserved. We reuse its exact manifest; no reshuffling creates a supposedly fresh test."
-          },
-          {
-            "kind": "paragraph",
-            "text": "Recordings and exact-coordinate groups are disjoint across development and test. All windows derived from a recording stay with that recording. Inside development, five StratifiedGroupKFold folds use seed 5612 and the original three-state labels for stratification. Every transformer is fitted anew on the training side of each fold. Group separation prevents exact-location leakage but not shared species, recordists or nearby sites."
-          },
-          {
-            "kind": "paragraph",
-            "text": "For classification, the predictors are the same 50 numeric acoustic measurements as Part 3. IDs, partition, location, state, species and the derived is_texas label are excluded from inputs. Inputs are finite; a training-median imputer is retained in each pipeline for reproducibility. There are no categorical predictors to one-hot encode. State is a supervised target, not an encoded input."
+            "title": "How to read these results",
+            "text": "The 52-recording comparison set had already been examined in the earlier study. New settings were chosen using the separate development recordings, but the comparison is still exploratory. The later species controls and broader model searches use development data only. A new, independently reserved sample is needed to confirm how well these models work beyond this collection."
           },
           {
             "kind": "figure",
@@ -1805,25 +3234,42 @@ export const researchChapters: Record<string, ResearchChapter> = {
           },
           {
             "kind": "paragraph",
-            "text": "AdaBoost predicts model_state with classes CA, AZ and TX, using the original 50 numeric predictors. It does not use the binary is_texas target from the logistic experiment. Its pipeline fits a median imputer on each training fold and a depth-1 DecisionTreeClassifier ensemble. Trees need no standard scaling. Because every predictor is already numeric, no categorical encoding step is required or fabricated."
+            "text": "AdaBoost keeps the original three-state question: model_state is California, Arizona or Texas. Its inputs are the same 50 numeric acoustic measurements used by the earlier tree. No species names, coordinates, state labels or recording identifiers enter as predictors. There are no categorical input columns to encode. A training-median step handles missing values if they occur; these inputs are complete."
           },
           {
             "kind": "paragraph",
-            "text": "The baseline is the original selected Gini tree: max_depth = 3, min_samples_leaf = 5, ccp_alpha = 0, random_state = 42. Its saved 17/52 result is retained. The historical entropy comparator scored better, but selecting it now would change the baseline using test outcomes. No such reselection is made."
+            "text": "Trees split measurements at thresholds, so they do not require the standard scaling used by logistic regression. The important preparation is the separation of examples. A stump must learn from the training recordings, not from a recording or location it will later be asked to predict."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The comparison keeps the originally selected depth-three Gini tree. It requires at least five training recordings in each leaf. Although another historical tree scored better on the comparison set, replacing the selected tree with it now would let those results influence the choice. Retaining the original selection keeps the question honest: does this boosting approach improve on the tree chosen during development?"
+          },
+          {
+            "kind": "note",
+            "title": "An expanded search, not a new final test",
+            "text": "These experiments use only the 184 development recordings. The earlier 52-recording comparison set is unchanged. Five outer validation folds assess settings chosen within three inner folds. Every reported prediction is made for a recording excluded from that model’s training data. The collection has already been explored, so these are stronger development checks, not independent confirmation."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The expanded regional comparison has two versions. One holds out exact locations. The other holds out linked groups of species and locations, so neither a species nor its exact recording coordinates can appear on both sides. For the binary task, the labels remain Texas versus California/Arizona. For the three-state task, they remain Arizona, California and Texas. No rows are removed to make the score look better."
           }
         ]
       },
       {
         "label": "Code",
-        "title": "Freeze the sequence before evaluating it",
+        "title": "Choose the rounds before judging the result",
         "blocks": [
           {
             "kind": "paragraph",
-            "text": "The complete Python module uses AdaBoostClassifier with depth-1 DecisionTreeClassifier stumps. It evaluates learning rates 0.05, 0.2, 0.5 and 1.0, and candidate round counts 10, 25, 50, 100 and 200. staged_predict generates development validation curves for rounds 1–200; after an early stop the final stage is carried forward. The actual round count is saved with each score."
+            "text": "The Python notebook fits AdaBoostClassifier with depth-one decision trees. During development, it compares learning rates of 0.05, 0.2, 0.5 and 1, and ensembles of 10, 25, 50, 100 and 200 rounds. A round adds another rule unless the algorithm stops early."
           },
           {
             "kind": "paragraph",
-            "text": "Mean grouped validation macro-F1 selects the model; ties prefer fewer rounds, then a smaller learning rate. Curves display validation accuracy for interpretability, not the selection objective. The selected configuration is 25 rounds with learning rate 1.0. Test accuracy never determines rounds, learning rate, preprocessing or stopping."
+            "text": "The selected model uses 25 rounds and a learning rate of 1. Selection is based on mean validation macro-F1, which balances the contribution of the three states. The plotted curve instead shows validation accuracy because it is easy to read as the fraction classified correctly. These two measures answer slightly different questions, so the highest point on the accuracy curve need not identify the selected model."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The wider study also tests depth-two trees, changes the number of rounds and learning rate, and compares them with broader versions of the same earlier models. It uses nested validation: settings are chosen inside the training portion, then assessed on a separate outer fold. The stronger split keeps both species and exact locations out of the training data when their recordings are evaluated. None of these searches reopens the earlier 52-recording comparison set."
           },
           {
             "kind": "links",
@@ -1862,17 +3308,59 @@ export const researchChapters: Record<string, ResearchChapter> = {
                 "href": "https://scikit-learn.org/stable/modules/ensemble.html#adaboost"
               }
             ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "The broader code separates model selection from evaluation with nested grouped validation. For this search, settings maximize inner-validation accuracy; class-balanced accuracy and Texas recall are reported alongside it. This differs from the earlier macro-F1 selection rule, and the earlier results are retained. The decision threshold remains 0.5; it is not adjusted after viewing the outer predictions."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Complete expanded regression notebook",
+                "href": "/research/regression_adaboost_expansion_v1/09_Regression_expanded.ipynb"
+              },
+              {
+                "label": "Complete expanded AdaBoost notebook",
+                "href": "/research/regression_adaboost_expansion_v1/10_AdaBoost_expanded.ipynb"
+              },
+              {
+                "label": "Full nested-search Python code",
+                "href": "/research/regression_adaboost_expansion_v1/regression_adaboost_expansion.py"
+              },
+              {
+                "label": "Fixed settings on identical folds",
+                "href": "/research/regression_adaboost_expansion_v1/expansion_references.py"
+              },
+              {
+                "label": "All selected settings",
+                "href": "/research/regression_adaboost_expansion_v1/selected_settings.csv"
+              },
+              {
+                "label": "All inner candidate results",
+                "href": "/research/regression_adaboost_expansion_v1/inner_candidate_scores.csv"
+              },
+              {
+                "label": "Experiment protocol",
+                "href": "/research/regression_adaboost_expansion_v1/protocol.json"
+              }
+            ]
           }
         ]
       },
       {
         "label": "Results",
-        "title": "Four additional correct recordings, with uncertainty",
+        "title": "An improvement over one tree, not a solution to the whole problem",
         "blocks": [
           {
             "kind": "note",
-            "title": "A reused test, disclosed",
-            "text": "The fixed 52-recording test was first evaluated on November 1, 2026. Part 4 is a post-test exploratory extension. New settings were chosen only on the 184 development recordings and frozen before this additional scoring, but that does not undo prior knowledge of the test. These are legacy-test comparisons, not fresh prospective estimates. No settings were changed after these scores were observed."
+            "title": "Read the two kinds of evidence separately",
+            "text": "The original results below use the earlier 52-recording comparison set. The new Model Laboratory uses only the 184 development recordings and reports predictions from nested validation. Those percentages should not be treated as before-and-after scores on one test."
+          },
+          {
+            "kind": "note",
+            "title": "How to read these results",
+            "text": "The 52-recording comparison set had already been examined in the earlier study. New settings were chosen using the separate development recordings, but the comparison is still exploratory. The later species controls and broader model searches use development data only. A new, independently reserved sample is needed to confirm how well these models work beyond this collection."
           },
           {
             "kind": "figure",
@@ -1882,7 +3370,7 @@ export const researchChapters: Record<string, ResearchChapter> = {
           },
           {
             "kind": "paragraph",
-            "text": "The selected 25-round, learning-rate-1 ensemble has mean development macro-F1 0.4923 and mean validation accuracy 51.08%. The 200-round, learning-rate-0.2 candidate has slightly higher validation accuracy but lower macro-F1, so it is not selected. These search scores are optimistic because the same folds chose the settings."
+            "text": "The development curve does not rise steadily as rounds are added. Giving difficult examples more influence can help, but it can also draw the model toward unusual recordings or noise. The chosen ensemble has mean validation accuracy of 51.1% and macro-F1 of 0.492. The shading shows variation across the five validation folds, not a confidence interval."
           },
           {
             "kind": "table",
@@ -1894,6 +3382,12 @@ export const researchChapters: Record<string, ResearchChapter> = {
               "Difference from selected tree"
             ],
             "rows": [
+              [
+                "Training-majority prior (AZ)",
+                "13 / 52",
+                "25.00%",
+                "−7.69 percentage points"
+              ],
               [
                 "Historical selected Gini tree",
                 "17 / 52",
@@ -1916,11 +3410,33 @@ export const researchChapters: Record<string, ResearchChapter> = {
           },
           {
             "kind": "paragraph",
-            "text": "AdaBoost exceeds the selected historical tree by four correct recordings, or 7.69 percentage points. Its balanced accuracy is 40.19% and macro-F1 is 0.399. The paired coordinate-group bootstrap gives a descriptive 95% interval of −7.3 to +23.5 percentage points for the accuracy difference, which includes no improvement. The apparent advantage is not strong evidence of a general improvement."
+            "text": "On the earlier comparison set, AdaBoost gets 21 of 52 recordings right, compared with 17 for the selected tree. The difference is four recordings, or 7.69 percentage points. The confusion matrix shows that errors remain spread across the states: 8 of 20 California recordings, 5 of 13 Arizona recordings and 8 of 19 Texas recordings are correct."
           },
           {
             "kind": "paragraph",
-            "text": "The historical three-state Multinomial NB result remains 27/52 (51.92%). AdaBoost does not surpass that benchmark. The binary NB score on the Regression page uses a different target and must not appear in this three-class ranking."
+            "text": "The majority-class baseline predicts Arizona because Arizona is most common in the training data. It scores 13 of 52. Both the tree and AdaBoost exceed that baseline, although AdaBoost still labels fewer than half the examples correctly. The earlier three-state Naive Bayes result remains higher at 27 of 52."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The apparent gain over the tree is uncertain. Resampling whole coordinate groups gives a descriptive interval from −7.3 to +23.5 percentage points for the difference in accuracy. That interval includes no improvement. The resampling respects the grouping of these examples, but it cannot undo earlier inspection of the comparison set or create independent new locations."
+          },
+          {
+            "kind": "heading",
+            "text": "What happens when familiar species are removed?"
+          },
+          {
+            "kind": "figure",
+            "file": "narrative/boost_transfer_story.png",
+            "caption": "Expanded nested development validation, not the 52-recording comparison set. Both model families are tuned within training folds. Their relative performance changes when the validation rule excludes familiar species as well as locations.",
+            "collapsed": false
+          },
+          {
+            "kind": "paragraph",
+            "text": "In the broader search, the tuned tree reaches 51.1% accuracy when exact locations are held out; AdaBoost reaches 45.7%. When both species and locations are held out together, the tree falls to 38.0%, while AdaBoost reaches 44.0%. Boosting is therefore not consistently better or worse. Its position depends on what “a new recording” is allowed to share with the training collection."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The species-matched Arizona–California comparison is another useful restraint. Here, each shared species contributes equal numbers of recordings from the two states. AdaBoost averages 49.4% accuracy across three grouped splits, close to the 50% baseline. Only 54 recordings support that comparison. The result offers little evidence of a dependable distinction in that subset, but the sample is too small to establish that no regional information exists."
           },
           {
             "kind": "links",
@@ -1946,24 +3462,540 @@ export const researchChapters: Record<string, ResearchChapter> = {
                 "href": "/research/part4_v1/results.json"
               }
             ]
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Read the species controls and expanded searches",
+                "href": "?chapter=Generalization#research"
+              }
+            ]
           }
         ]
       },
       {
         "label": "Conclusions",
-        "title": "Boosting cannot remove the sampling problem",
+        "title": "Attention to mistakes has a limit",
         "blocks": [
           {
             "kind": "paragraph",
-            "text": "Combining small rules improves the observed score over the selected depth-3 tree, but fewer than half the test recordings are correctly classified. Sequential attention to difficult examples can reveal patterns; it can also amplify noise, unusual recording conditions or sampling artifacts. The validation curve shows why more rounds alone are not a solution."
+            "text": "AdaBoost shows that several simple rules can improve on the selected individual tree in one comparison. It also shows why an improvement in a score needs context. Four additional correct recordings are useful evidence, but their uncertainty and the many remaining errors do not support a strong claim of reliable regional prediction."
           },
           {
             "kind": "paragraph",
-            "text": "These results connect to the original questions about consistent group discrimination and geographic sampling. A region label summarizes a heterogeneous collection of birds, microphones, habitats and recording practices. Boosting cannot identify which of those mechanisms produced a useful split without additional evidence."
+            "text": "The wider searches bring the sampling question into view. A model may face a new exact location while still encountering familiar species, or it may face both an unfamiliar species and an unfamiliar location. Those are different challenges. Changing that boundary changes the ordering of the tree and boosting models. The boundary matters at least as much as adding more rounds."
           },
           {
             "kind": "paragraph",
-            "text": "A defensible next study would collect new independent groups, register the target and evaluation protocol first, and examine errors by species and recordist where metadata support it. Study B’s independent annotations are needed to move from acoustic differences toward biological inference. No number of regional stump votes constitutes a species-richness estimate."
+            "text": "For the biodiversity question, the lesson is narrower than the algorithm’s ambition. Reweighting can help a model attend to hard examples; it cannot tell us whether those examples are difficult because of habitat, species composition, recording equipment or noise. A state prediction remains a prediction about this collection of recordings, not an estimate of the community around the microphone."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The next study should therefore preserve the difficult cases and investigate them, while reserving new independent recordings before choosing settings. The annotated soundscape pilot provides a separate biological reference for that work. Together, these analyses make the project’s limits more visible: sound carries structure, but turning that structure into ecological evidence requires a carefully chosen target and an evaluation that resembles the place where the model would be used."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Expanded AdaBoost reaches 46.7% on the three-state development task and 66.3% on the binary task. These are different questions. The wider parameter search does not justify an 88% accuracy claim. Its value is in showing which improvements persist under a controlled comparison and which disappear when the examples become less familiar."
+          }
+        ]
+      },
+      {
+        "label": "Model Laboratory",
+        "title": "More ways to learn, one unchanged question",
+        "blocks": [
+          {
+            "kind": "note",
+            "title": "An expanded search, not a new final test",
+            "text": "These experiments use only the 184 development recordings. The earlier 52-recording comparison set is unchanged. Five outer validation folds assess settings chosen within three inner folds. Every reported prediction is made for a recording excluded from that model’s training data. The collection has already been explored, so these are stronger development checks, not independent confirmation."
+          },
+          {
+            "kind": "note",
+            "title": "A small gain in one task, a loss in another",
+            "text": "Binary AdaBoost improves from 119 to 122 correct development predictions with the expanded search, but Texas recall falls from 24.5% to 17.0%. The descriptive paired-group interval for the accuracy change is −4.3 to +7.1 percentage points, including no gain. In the three-state task, expanded AdaBoost falls from 94 to 86 correct predictions. These outcomes do not support replacing the fixed model with a more complicated one."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The expanded AdaBoost search compares 25, 75, 150 and 300 rounds; learning rates from 0.01 to 1; trees from one to four levels deep; and minimum leaf sizes of 1, 3, 5 or 10 recordings. Thirty-six combinations are sampled with a fixed random seed from the 320 possible settings. This is a planned search budget, not a claim that every possible ensemble has been tested."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Deeper trees can capture interactions that a stump misses, while larger leaves discourage rules based on only one or two recordings. More rounds and a smaller learning rate change how the ensemble builds its decision. None guarantees better predictions. The training folds choose a configuration; separate outer folds assess it."
+          },
+          {
+            "kind": "figure",
+            "file": "regression_adaboost_expansion_v1/adaboost_inner_search.png",
+            "caption": "Each point is a candidate’s mean inner-validation accuracy. Depth and leaf size also vary, so this is a view of the search rather than a controlled causal effect of round count. No outer-test scores appear here.",
+            "collapsed": false
+          },
+          {
+            "kind": "figure",
+            "file": "regression_adaboost_expansion_v1/three_state_comparison.png",
+            "caption": "Expanded AdaBoost and the earlier fixed settings are refitted on identical development folds, allowing a direct comparison of the approaches.",
+            "collapsed": false
+          },
+          {
+            "kind": "table",
+            "caption": "Three-state outer-validation results",
+            "head": [
+              "Model",
+              "Correct / 184",
+              "Accuracy",
+              "Balanced accuracy"
+            ],
+            "rows": [
+              [
+                "Expanded AdaBoost",
+                "86 / 184",
+                "46.7%",
+                "45.4%"
+              ],
+              [
+                "Fixed AdaBoost 25",
+                "94 / 184",
+                "51.1%",
+                "50.0%"
+              ],
+              [
+                "Fixed selected tree",
+                "88 / 184",
+                "47.8%",
+                "47.4%"
+              ],
+              [
+                "Training prior",
+                "63 / 184",
+                "34.2%",
+                "31.9%"
+              ]
+            ]
+          },
+          {
+            "kind": "viz",
+            "name": "expandedAdaBoost"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The explorer also includes a binary AdaBoost model trained on exactly the same labels, features and recordings as logistic regression and binary Naive Bayes. That comparison isolates the model choice more clearly. Its higher or lower accuracy cannot be compared directly with the harder three-state task."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The paired-group sensitivity table resamples saved prediction errors in whole held-out groups. It describes uncertainty conditional on these fitted predictions; it does not refit the entire search and is not a promise of future performance. Every expanded approach and fixed reference remains visible, even when a larger search performs worse."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "All held-out predictions",
+                "href": "/research/regression_adaboost_expansion_v1/all_classification_predictions.csv"
+              },
+              {
+                "label": "Errors with species, quality and duration",
+                "href": "/research/regression_adaboost_expansion_v1/error_review.csv"
+              },
+              {
+                "label": "Errors by recorded state",
+                "href": "/research/regression_adaboost_expansion_v1/errors_by_recorded_state.csv"
+              },
+              {
+                "label": "Chosen settings by fold",
+                "href": "/research/regression_adaboost_expansion_v1/selected_settings.csv"
+              },
+              {
+                "label": "Paired differences and uncertainty",
+                "href": "/research/regression_adaboost_expansion_v1/paired_group_sensitivity.csv"
+              },
+              {
+                "label": "Recorded fitting warnings",
+                "href": "/research/regression_adaboost_expansion_v1/fit_warnings.csv"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Precision & Recall",
+        "title": "Finding more of the recordings we miss",
+        "lead": "A higher overall score does not always mean fewer missed Texas recordings. Here we change what the training process rewards and examine the consequences.",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "We tested eight logistic settings and sixteen AdaBoost settings, including class weighting. Each candidate was compared at 33 decision thresholds. Five outer folds kept locations separate; a second experiment kept both species and locations separate. Three inner folds chose the parameters and threshold without access to the outer labels."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The accuracy-focused logistic model correctly predicts 138 of 184 recordings (75.0%), compared with 136 (73.9%) for the earlier fixed logistic model. That is two additional correct predictions, not a confirmed breakthrough: Texas recall slips from 32.1% to 30.2%. Training logistic regression for balanced recall finds 43.4% of Texas recordings, but overall accuracy falls to 66.8%. No tested configuration reaches 88% accuracy."
+          },
+          {
+            "kind": "paragraph",
+            "text": "AdaBoost shows the same tension. Its accuracy-focused version reaches 70.7% accuracy but finds only 7.5% of Texas recordings. Rewarding balanced recall raises that recall to 47.2%, with 54.9% accuracy and 31.3% precision. When both species and locations are unfamiliar, recall can reach 62.3%, but precision is only 32.4%. More detections are useful only if the false alarms are acceptable."
+          },
+          {
+            "kind": "viz",
+            "name": "precisionRecall"
+          },
+          {
+            "kind": "figure",
+            "file": "precision_recall_v1/precision_recall.png",
+            "caption": "Precision and recall from complete held-out development predictions. All three training goals are reported, including poorer outcomes. Nearby points can overlap."
+          },
+          {
+            "kind": "table",
+            "caption": "Binary TX versus CA/AZ; precision and recall refer to Texas. These are exploratory development comparisons.",
+            "head": [
+              "Grouping",
+              "Model",
+              "Training goal",
+              "Accuracy",
+              "Precision",
+              "Recall",
+              "Balanced recall"
+            ],
+            "rows": [
+              [
+                "Locations",
+                "AdaBoost",
+                "Accuracy",
+                "70.7%",
+                "44.4%",
+                "7.5%",
+                "51.9%"
+              ],
+              [
+                "Locations",
+                "AdaBoost",
+                "Balanced recall",
+                "54.9%",
+                "31.2%",
+                "47.2%",
+                "52.6%"
+              ],
+              [
+                "Locations",
+                "AdaBoost",
+                "Macro F1",
+                "62.5%",
+                "35.2%",
+                "35.8%",
+                "54.6%"
+              ],
+              [
+                "Locations",
+                "Logistic",
+                "Accuracy",
+                "75.0%",
+                "64.0%",
+                "30.2%",
+                "61.7%"
+              ],
+              [
+                "Locations",
+                "Logistic",
+                "Balanced recall",
+                "66.8%",
+                "42.6%",
+                "43.4%",
+                "59.9%"
+              ],
+              [
+                "Locations",
+                "Logistic",
+                "Macro F1",
+                "69.0%",
+                "45.5%",
+                "37.7%",
+                "59.7%"
+              ],
+              [
+                "Species + locations",
+                "AdaBoost",
+                "Accuracy",
+                "63.0%",
+                "24.1%",
+                "13.2%",
+                "48.2%"
+              ],
+              [
+                "Species + locations",
+                "AdaBoost",
+                "Balanced recall",
+                "51.6%",
+                "32.4%",
+                "62.3%",
+                "54.8%"
+              ],
+              [
+                "Species + locations",
+                "AdaBoost",
+                "Macro F1",
+                "56.5%",
+                "29.2%",
+                "35.8%",
+                "50.4%"
+              ],
+              [
+                "Species + locations",
+                "Logistic",
+                "Accuracy",
+                "66.8%",
+                "27.8%",
+                "9.4%",
+                "49.8%"
+              ],
+              [
+                "Species + locations",
+                "Logistic",
+                "Balanced recall",
+                "61.4%",
+                "35.5%",
+                "41.5%",
+                "55.5%"
+              ],
+              [
+                "Species + locations",
+                "Logistic",
+                "Macro F1",
+                "64.7%",
+                "40.6%",
+                "49.1%",
+                "60.0%"
+              ]
+            ]
+          },
+          {
+            "kind": "note",
+            "title": "What changed, and what did not",
+            "text": "This follow-up changes the model settings and the threshold for calling a recording Texas. It keeps the target and recordings unchanged. It does not improve the numeric regression result or establish biodiversity accuracy. Failed AdaBoost training candidates are recorded and excluded using training results only."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The same development recordings have now informed several experiments. These results guide the next study, but cannot serve as a fresh confirmation. More useful data would cover the same species across all three states, several independent sites and recordists, and comparable seasons. New recordings should be deduplicated and reserved by site before tuning. Unrelated audio alone would not resolve this geographic question."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "All scores",
+                "href": "/research/precision_recall_v1/summary.csv"
+              },
+              {
+                "label": "Held-out predictions",
+                "href": "/research/precision_recall_v1/predictions.csv"
+              },
+              {
+                "label": "Selected settings and thresholds",
+                "href": "/research/precision_recall_v1/selected_settings.csv"
+              },
+              {
+                "label": "Complete source code",
+                "href": "/research/precision_recall_v1/recall_search.py"
+              },
+              {
+                "label": "Protocol",
+                "href": "/research/precision_recall_v1/protocol.json"
+              },
+              {
+                "label": "Failed training candidates",
+                "href": "/research/precision_recall_v1/failed_candidates.json"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Bird Benchmark",
+        "title": "From bird presence to species counts",
+        "lead": "A separate bird-only test of what acoustic models can support.",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Bird monitoring begins with two distinct questions: is a bird audible, and how many named species can be heard? A model may answer the first well while still struggling with the second. We test these questions on annotated forest recordings rather than treating recording state as a biological label."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Logistic regression reaches 83.4% accuracy, 87.7% precision and 80.9% recall for annotated bird presence. AdaBoost reaches 87.0% accuracy, 87.8% precision and 88.3% recall. The training-majority baseline reaches 54.4%; the provided segmentation flag reaches 85.3%."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The exploratory feature follow-up uses the same outer site folds. Feature-focused AdaBoost reaches 85.1% accuracy, 83.8% precision and 90.0% recall. Nonlinear logistic reaches 81.9% accuracy, 83.2% precision and 83.5% recall. Eight nonlinear logistic settings learn a curved feature representation inside training folds. Twelve AdaBoost settings compare spectral, segment and combined feature groups. This follow-up was designed after examining the first results, so it is not a new independent confirmation."
+          },
+          {
+            "kind": "viz",
+            "name": "birdPresence"
+          },
+          {
+            "kind": "figure",
+            "file": "hja_birds_v1/bird_benchmark.png",
+            "caption": "All 645 clips are included. Classification measures annotated bird presence; regression measures annotated species counts. The dashed 90% line is a reference, not a selection rule."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Ridge predicts annotated species counts with RMSE 0.878, MAE 0.680 and R² 0.440; Poisson has RMSE 0.948, MAE 0.765 and R² 0.348. The training-mean RMSE is 1.178. Ridge produces 6 negative count predictions; Poisson stays nonnegative."
+          },
+          {
+            "kind": "heading",
+            "text": "What did the models learn from?"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The H. J. Andrews forest benchmark supplies 645 ten-second recordings represented by 259 acoustic and segmentation features, with 19 bird-species labels. We combine those labels into bird presence and sum them for annotated richness. There are 351 positive clips and 294 with no named bird annotation. Location and all species labels are excluded from the predictors."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Five outer folds hold out whole location groups. Three inner folds choose regularization, class weighting, AdaBoost depth and learning rate, and the decision threshold. Eight logistic and six AdaBoost configurations are compared; Ridge searches six penalties and Poisson four. Every clip receives a prediction from a model that did not train on its location."
+          },
+          {
+            "kind": "figure",
+            "file": "hja_birds_v1/site_transfer.png",
+            "caption": "Accuracy at each held-out location. These locations share a single forest benchmark, so this is not a test across continents or habitat types."
+          },
+          {
+            "kind": "note",
+            "title": "Where the evidence stops",
+            "text": "This is a bird-presence benchmark, not a replacement score for the California–Arizona–Texas classifier. The features were supplied by the benchmark: upstream segmentation and codebook fitting were not rebuilt inside our folds. The result therefore evaluates downstream models on provided representations, not a fully independent end-to-end audio system. Absence of an annotation is not proof that a bird is ecologically absent."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The original paper describes 13 sites, while the downloaded feature table contains 12 distinct location codes. We use and report those 12 groups. The mirror also contains an outdated text description; our sample and label counts come from the actual file. Site-bootstrap intervals resample saved predictions and do not refit models; they describe sensitivity to these sites."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Presence scores",
+                "href": "/research/hja_birds_v1/presence_summary.csv"
+              },
+              {
+                "label": "Richness scores",
+                "href": "/research/hja_birds_v1/richness_summary.csv"
+              },
+              {
+                "label": "Presence predictions",
+                "href": "/research/hja_birds_v1/presence_predictions.csv"
+              },
+              {
+                "label": "Richness predictions",
+                "href": "/research/hja_birds_v1/richness_predictions.csv"
+              },
+              {
+                "label": "Settings and thresholds",
+                "href": "/research/hja_birds_v1/selected_settings.csv"
+              },
+              {
+                "label": "Site sensitivity",
+                "href": "/research/hja_birds_v1/site_bootstrap.csv"
+              },
+              {
+                "label": "Protocol",
+                "href": "/research/hja_birds_v1/protocol.json"
+              },
+              {
+                "label": "Complete source",
+                "href": "/research/hja_birds_v1/bird_presence.py"
+              },
+              {
+                "label": "Dataset paper",
+                "href": "https://malea.winkler.site/Publications/mlsp2013ma.pdf"
+              },
+              {
+                "label": "Mulan source",
+                "href": "https://mulan.sourceforge.net/datasets-mlc.html"
+              },
+              {
+                "label": "Feature follow-up scores",
+                "href": "/research/hja_features_v1/summary.csv"
+              },
+              {
+                "label": "Feature follow-up predictions",
+                "href": "/research/hja_features_v1/presence_predictions.csv"
+              },
+              {
+                "label": "Feature follow-up source",
+                "href": "/research/hja_features_v1/bird_feature_search.py"
+              },
+              {
+                "label": "Executed bird notebook",
+                "href": "/research/hja_birds_v1/11_Bird_presence_and_richness.ipynb"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Error Perspective",
+        "title": "What improves, and for whom?",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "The increase from 136 to 138 correct regional predictions consists of 6 corrected errors and 4 new errors. It is a net gain of two recordings, not a uniform improvement. The state-by-state comparison shows who gains and who loses. These are retrospective development diagnostics."
+          },
+          {
+            "kind": "figure",
+            "file": "regional_perspective_v1/error_perspective.png",
+            "caption": "Left: binary TX versus CA/AZ decisions broken down by actual state. Right: numeric prediction errors across four equally sized ranges of observed spectral centroid. All 184 development recordings are retained."
+          },
+          {
+            "kind": "table",
+            "caption": "The same recordings, before and after threshold/candidate tuning",
+            "head": [
+              "Actual state",
+              "Recordings",
+              "Fixed accuracy",
+              "Tuned accuracy",
+              "Errors corrected",
+              "New errors"
+            ],
+            "rows": [
+              [
+                "AZ",
+                "66",
+                "92.4%",
+                "93.9%",
+                "3",
+                "2"
+              ],
+              [
+                "CA",
+                "65",
+                "89.2%",
+                "92.3%",
+                "2",
+                "0"
+              ],
+              [
+                "TX",
+                "53",
+                "32.1%",
+                "30.2%",
+                "1",
+                "2"
+              ]
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "A high R² shows that the linear model captures much of the spread in spectral centroid. It does not mean every bird recording is predicted precisely, and it does not measure species richness. Splitting its saved errors by frequency range makes those limits visible. These ranges describe errors; they were not used to train or select the model."
+          },
+          {
+            "kind": "links",
+            "links": [
+              {
+                "label": "Paired decisions",
+                "href": "/research/regional_perspective_v1/paired_predictions.csv"
+              },
+              {
+                "label": "Regional errors",
+                "href": "/research/regional_perspective_v1/state_errors.csv"
+              },
+              {
+                "label": "Numeric error ranges",
+                "href": "/research/regional_perspective_v1/numeric_error_ranges.csv"
+              },
+              {
+                "label": "Audit source",
+                "href": "/research/regional_perspective_v1/regional_perspective.py"
+              }
+            ]
           }
         ]
       }

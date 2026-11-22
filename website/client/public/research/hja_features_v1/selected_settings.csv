@@ -1,0 +1,11 @@
+fold,model,settings,threshold,inner_score
+0,Nonlinear logistic,RBF gamma=0.001; C=10; components=128,0.55,0.8442958689277063
+0,Feature-focused AdaBoost,spectral; depth=4; rate=0.1; rounds=150,0.5,0.8579574722970948
+1,Nonlinear logistic,RBF gamma=0.001; C=10; components=128,0.6000000000000001,0.8267319367456147
+1,Feature-focused AdaBoost,segments; depth=4; rate=0.1; rounds=150,0.45000000000000007,0.842389638258737
+2,Nonlinear logistic,RBF gamma=0.001; C=10; components=128,0.4,0.8274748273759496
+2,Feature-focused AdaBoost,spectral; depth=4; rate=0.1; rounds=150,0.45000000000000007,0.8613744703389831
+3,Nonlinear logistic,RBF gamma=0.001; C=10; components=128,0.6000000000000001,0.8290491656104775
+3,Feature-focused AdaBoost,all; depth=4; rate=0.5; rounds=150,0.5,0.8641410102625616
+4,Nonlinear logistic,RBF gamma=0.001; C=1; components=128,0.55,0.8380068385435628
+4,Feature-focused AdaBoost,spectral; depth=4; rate=0.5; rounds=150,0.45000000000000007,0.8873753206041607

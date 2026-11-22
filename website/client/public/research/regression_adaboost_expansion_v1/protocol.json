@@ -1,0 +1,159 @@
+{
+  "created_utc": "2026-11-22T01:27:28.049640+00:00",
+  "status": "Exploratory development-only extension; all184 rows have prior research history; no fresh prospective performance claim",
+  "outer": "5 grouped folds seed5612 stratified by original three-state labels",
+  "inner": "3 grouped folds, same grouping and original labels; preprocessing/feature selection fitted inside inner folds",
+  "binary_target": "TX=1; CA/AZ=0, unchanged from Part4",
+  "multiclass_target": "AZ/CA/TX unchanged",
+  "numeric_target": "spectral centroid Hz; only five temporal inputs",
+  "classification_selection": "mean inner accuracy; fixed probability threshold0.5; report macro-F1, balanced accuracy, recall, Brier and AUC alongside accuracy",
+  "numeric_selection": "minimum inner RMSE",
+  "logistic_grids": [
+    {
+      "model__C": [
+        0.001,
+        0.01,
+        0.1,
+        1,
+        10,
+        100
+      ],
+      "model__class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    {
+      "model__C": [
+        0.001,
+        0.01,
+        0.1,
+        1,
+        10,
+        100
+      ],
+      "model__class_weight": [
+        null,
+        "balanced"
+      ],
+      "scale": [
+        "PowerTransformer()"
+      ]
+    },
+    {
+      "model__C": [
+        0.001,
+        0.01,
+        0.1,
+        1,
+        10,
+        100
+      ],
+      "model__class_weight": [
+        null,
+        "balanced"
+      ],
+      "shape": [
+        "PCA(n_components=0.9, svd_solver='full')"
+      ]
+    },
+    {
+      "shape": [
+        "SelectKBest()",
+        "SelectKBest(k=25)"
+      ],
+      "model__C": [
+        0.01,
+        0.1,
+        1,
+        10
+      ],
+      "model__class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    {
+      "select": [
+        "ColumnTransformer(transformers=[('temporal', 'passthrough',\n                                 ['temporal_entropy_mean', 'rms_mean_mean',\n                                  'rms_std_mean', 'zcr_mean_mean',\n                                  'zcr_std_mean'])])"
+      ],
+      "shape": [
+        "PolynomialFeatures(include_bias=False)"
+      ],
+      "model__C": [
+        0.01,
+        0.1,
+        1,
+        10
+      ]
+    },
+    {
+      "model__solver": [
+        "saga"
+      ],
+      "model__l1_ratio": [
+        0.5,
+        1.0
+      ],
+      "model__C": [
+        0.01,
+        0.1,
+        1,
+        10
+      ],
+      "model__class_weight": [
+        null,
+        "balanced"
+      ]
+    }
+  ],
+  "logistic_candidate_count": 72,
+  "adaboost_grid": {
+    "adaboostclassifier__n_estimators": [
+      25,
+      75,
+      150,
+      300
+    ],
+    "adaboostclassifier__learning_rate": [
+      0.01,
+      0.05,
+      0.1,
+      0.3,
+      1.0
+    ],
+    "adaboostclassifier__estimator__max_depth": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "adaboostclassifier__estimator__min_samples_leaf": [
+      1,
+      3,
+      5,
+      10
+    ]
+  },
+  "adaboost_random_candidates": 36,
+  "numeric_models": [
+    "fixed OLS linear",
+    "fixed polynomial-degree2 OLS",
+    "nested Ridge:degree1/2 and alpha .001/.01/.1/1/10/100/1000",
+    "training mean"
+  ],
+  "schemes": [
+    "location grouped binary and multiclass",
+    "joint species/location grouped binary"
+  ],
+  "aspiration": "Investigate >88% accuracy; not a selection stopping rule, promised outcome or excuse to redefine labels",
+  "rules": [
+    "No legacy-test access",
+    "All searched methods reported, including worse results",
+    "No after-the-fact threshold changes, row exclusions or target changes",
+    "No accuracy label for R\u00b2",
+    "Across-fold intervals are descriptive; independent data required for confirmation"
+  ],
+  "input_sha256": "be779d073291967b2090cc5d4e9b7fcc7d0db213772d4f21c57acf48cfdede08",
+  "code_sha256": "0f780b92ad3fa046f11407dfbfdf8733a64cfa7c515f8fe3b85fe98c8d0d6ded"
+}

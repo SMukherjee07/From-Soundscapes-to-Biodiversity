@@ -1,0 +1,5 @@
+{
+  "purpose": "Fixed historical settings refitted to identical outer folds; binary AdaBoost reference uses the historical25-round settings on binary labels",
+  "code_sha256": "f5494c90e93891f703e45083c0241f6a0ca954f059a011c40122fa5fe877e4e2",
+  "intervals": "2000 paired group bootstrap resamples of saved OOF errors; conditional descriptive intervals, not refitted or prospective confidence bounds"
+}

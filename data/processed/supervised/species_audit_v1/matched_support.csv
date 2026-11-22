@@ -1,0 +1,4 @@
+contrast,species,recordings,locations,status
+AZ vs CA,21,54,41,Exploratory CV
+AZ vs TX,8,16,13,Descriptive only: too little support for stable CV
+CA vs TX,7,14,14,Descriptive only: too little support for stable CV

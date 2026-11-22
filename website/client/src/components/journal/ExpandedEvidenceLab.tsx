@@ -1,0 +1,37 @@
+import { useEffect, useId, useState } from 'react';
+import './expanded-evidence.css';
+type Row = { task:string; scheme:string; model:string; n:number; correct:number; accuracy:number; balanced_accuracy:number; macro_f1:number; tx_recall?:number; brier?:number };
+type Data = { rows:Row[]; matrices:Record<string,{labels:(number|string)[]; counts:number[][]}> };
+export function ExpandedEvidenceLab({initialTask='Binary'}:{initialTask?:string}) {
+  const id=useId();const [data,setData]=useState<Data|null>(null);const [error,setError]=useState(false);const [task,setTask]=useState(initialTask);const [scheme,setScheme]=useState('Locations');const [model,setModel]=useState(initialTask==='Binary'?'Expanded logistic':'Expanded AdaBoost');
+  useEffect(()=>{const controller=new AbortController();fetch('/research/regression_adaboost_expansion_v1/interactive.json',{signal:controller.signal}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(setData).catch(e=>{if(e.name!=='AbortError')setError(true);});return()=>controller.abort();},[]);
+  if(error)return <p>Unable to load this comparison. The complete results remain available in the linked CSV tables.</p>;
+  if(!data)return <p role="status">Loading the development comparisons…</p>;
+  const available=data.rows.filter(r=>r.task===task&&r.scheme===scheme);const row=available.find(r=>r.model===model)||available[0];
+  if(!row)return null;
+  const matrix=data.matrices[`${task} | ${scheme} | ${row.model}`];const baseline=available.find(r=>r.model==='Training prior');
+  return <section className="expanded-lab" aria-labelledby={id}>
+    <p className="expanded-lab__eyebrow">READ THE RESULT, THEN CHANGE THE QUESTION</p><h3 id={id}>How much survives a stronger test?</h3>
+    <p>Explore saved predictions from the same 184 development recordings. These controls display completed experiments; they do not retrain a model or change a decision threshold.</p>
+    <div className="expanded-lab__controls">
+      <label>Prediction task<select value={task} onChange={e=>{setTask(e.target.value);setScheme('Locations');}}><option value="Binary">Texas versus California / Arizona</option><option value="Three states">California, Arizona or Texas</option></select></label>
+      <label>What is held out?<select value={scheme} onChange={e=>setScheme(e.target.value)}><option value="Locations">Exact locations</option>{task==='Binary'&&<option value="Species + locations">Species and exact locations</option>}</select></label>
+      <label>Model<select value={row.model} onChange={e=>setModel(e.target.value)}>{available.map(r=><option key={r.model}>{r.model}</option>)}</select></label>
+    </div>
+    <div aria-live="polite" className="expanded-lab__readout"><strong>{row.correct} / {row.n} correct · {(row.accuracy*100).toFixed(1)}%</strong><span>Training-prior baseline: {baseline?(baseline.accuracy*100).toFixed(1):'—'}%</span><span>Average recall across classes: {(100*row.balanced_accuracy).toFixed(1)}%{task==='Binary'&&row.tx_recall!==undefined?` · Texas recall: ${(row.tx_recall*100).toFixed(1)}%`:''}</span></div>
+    <div className="expanded-lab__bar" aria-hidden="true"><span style={{width:`${100*row.accuracy}%`}}/><i style={{left:'88%'}}/></div><p className="expanded-lab__small">Dashed marker: the requested 88% target. With 184 recordings, exceeding it requires at least 162 correct predictions. It is a target, not an observed result.</p>
+    <div className="expanded-lab__table" tabIndex={0} role="region" aria-label="Prediction errors"><table><caption>Where the model confuses groups · actual labels down the rows</caption><thead><tr><th scope="col">Actual / predicted</th>{matrix.labels.map(l=><th scope="col" key={l}>{l===0?'CA/AZ':l===1?'TX':l}</th>)}</tr></thead><tbody>{matrix.counts.map((r,i)=><tr key={i}><th scope="row">{matrix.labels[i]===0?'CA/AZ':matrix.labels[i]===1?'TX':matrix.labels[i]}</th>{r.map((v,j)=><td key={j} className={i===j?'expanded-lab__correct':''}>{v}</td>)}</tr>)}</tbody></table></div>
+    <p>Accuracy alone can hide missed Texas recordings. Compare class recall and the matrix before deciding whether a higher percentage is useful. Binary and three-state scores describe different tasks.</p>
+  </section>;
+}
+
+type NumericData={numeric:{model:string;rmse_hz:number;mae_hz:number;r2:number}[];numericPredictions:{model:string;actual_hz:number;predicted_hz:number;recording_id:number|string}[]};
+export function NumericEvidenceLab(){
+  const id=useId();const [data,setData]=useState<NumericData|null>(null);const [failed,setFailed]=useState(false);const [name,setName]=useState('Linear OLS');
+  useEffect(()=>{const controller=new AbortController();fetch('/research/regression_adaboost_expansion_v1/interactive.json',{signal:controller.signal}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(setData).catch(e=>{if(e.name!=='AbortError')setFailed(true);});return()=>controller.abort();},[]);
+  if(failed)return <p>The interactive plot could not load. The figure and prediction CSV remain available below.</p>;
+  if(!data)return <p role="status">Loading the numeric predictions…</p>;
+  const row=data.numeric.find(r=>r.model===name)||data.numeric[0];const points=data.numericPredictions.filter(r=>r.model===row.model);
+  const lo=Math.min(0,...data.numericPredictions.flatMap(p=>[p.actual_hz,p.predicted_hz]));const hi=Math.max(...data.numericPredictions.flatMap(p=>[p.actual_hz,p.predicted_hz]));const x=(n:number)=>65+(n-lo)/(hi-lo)*470;const y=(n:number)=>285-(n-lo)/(hi-lo)*235;
+  return <section className="expanded-lab" aria-labelledby={id}><p className="expanded-lab__eyebrow">THE SAME SOUND, DIFFERENT RELATIONSHIPS</p><h3 id={id}>Does a curve improve the prediction?</h3><label>Regression model<select value={row.model} onChange={e=>setName(e.target.value)}>{data.numeric.map(r=><option key={r.model}>{r.model}</option>)}</select></label><output className="expanded-lab__readout" aria-live="polite"><strong>RMSE {row.rmse_hz.toFixed(1)} Hz · MAE {row.mae_hz.toFixed(1)} Hz · R² {row.r2.toFixed(3)}</strong><span>R² measures a numeric fit. It is not the percentage of correctly classified recordings.</span></output><svg viewBox="0 0 600 340" role="img" aria-label={`Measured versus held-out predicted spectral centroid for ${row.model}. The dashed diagonal represents perfect predictions.`} style={{width:'100%',background:'#fffdf2',borderRadius:8}}><line x1="65" x2="535" y1="285" y2="50" stroke="#a36c27" strokeDasharray="6 5"/><line x1="65" x2="535" y1="285" y2="285" stroke="#294c39"/><line x1="65" x2="65" y1="285" y2="50" stroke="#294c39"/>{[0,.5,1].map(t=><g key={t}><text x={65+470*t} y="305" textAnchor="middle" fill="#193d2d" fontSize="11">{Math.round(lo+t*(hi-lo))}</text><text x="57" y={289-235*t} textAnchor="end" fill="#193d2d" fontSize="11">{Math.round(lo+t*(hi-lo))}</text></g>)}{points.map(p=><circle key={p.recording_id} cx={x(p.actual_hz)} cy={y(p.predicted_hz)} r="3.5" fill="#34775a" opacity=".65"><title>{`Recording ${p.recording_id}: measured ${p.actual_hz.toFixed(0)} Hz; predicted ${p.predicted_hz.toFixed(0)} Hz`}</title></circle>)}<text x="300" y="331" textAnchor="middle" fill="#193d2d" fontSize="13">Measured centroid (Hz)</text><text transform="translate(17 170) rotate(-90)" textAnchor="middle" fill="#193d2d" fontSize="13">Predicted centroid (Hz)</text></svg><p>Each point is a development recording left out of the fit that predicted it. The axes stay fixed when you switch models. Points far from the diagonal reveal errors that an overall score can hide.</p></section>;
+}

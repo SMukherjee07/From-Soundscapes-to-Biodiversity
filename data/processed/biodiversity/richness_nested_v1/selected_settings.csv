@@ -1,0 +1,15 @@
+session,model,indices,alpha,inner_mae
+2017-02-25,Nested linear,aci+adi+ndsi+bioacoustic_index,,0.8676242503203918
+2017-02-25,Nested Poisson,bioacoustic_index,0.01,0.7986666885295151
+2017-03-25,Nested linear,bioacoustic_index,,0.8318561157722834
+2017-03-25,Nested Poisson,bioacoustic_index,0.1,0.7490808895526335
+2017-04-08,Nested linear,bioacoustic_index,,0.8671695572278608
+2017-04-08,Nested Poisson,bioacoustic_index,0.01,0.7877043533026592
+2017-05-20,Nested linear,bioacoustic_index,,0.9604986826935665
+2017-05-20,Nested Poisson,bioacoustic_index,0.01,0.8544366192679688
+2017-06-17,Nested linear,adi,,0.5700220177158525
+2017-06-17,Nested Poisson,bioacoustic_index,1.0,0.5648363618609581
+2017-07-01,Nested linear,aci+adi+ndsi+bioacoustic_index,,0.9734177900613533
+2017-07-01,Nested Poisson,aci+adi+ndsi+bioacoustic_index,0.01,0.813791736378986
+2017-08-26,Nested linear,bioacoustic_index,,0.6799387586866162
+2017-08-26,Nested Poisson,bioacoustic_index,1.0,0.8787504710913839

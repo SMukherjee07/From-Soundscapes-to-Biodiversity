@@ -1,0 +1,4 @@
+state,n,species,locations,median_duration_seconds,q1_duration,q3_duration,missing_quality,missing_hour,median_reported_hour
+AZ,66,42,34,31.776000000000003,14.458671875,59.25877551020408,0,2,9.5
+CA,65,45,56,24.36,16.128,58.29079365079365,0,1,10.0
+TX,53,53,46,18.484104308390023,10.396734693877551,44.832,0,2,10.0

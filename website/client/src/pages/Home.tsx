@@ -1,3 +1,4 @@
+import "@/components/journal/research-extension.css";
 import { ResearchChapters } from '@/components/journal/ResearchChapters';
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
@@ -149,7 +150,7 @@ const analysisCopy: Record<string, { eyebrow: string; title: string; text: strin
     metric: "analysis chapter",
   },
   Generalization: {eyebrow: "ROBUSTNESS · STUDY A", title: "What survives a change of conditions?", text: "Feature families, quality sensitivity and regularization reveal the limits of regional discrimination.", metric: "development evidence"},
-  Biodiversity: {eyebrow: "BIOLOGICAL REFERENCE · STUDY B", title: "What was audibly present?", text: "Expert annotations connect acoustic measurements to species composition and richness. Biological scoring is underway.", metric: "7-recording pilot"},
+  Biodiversity: {eyebrow: "BIOLOGICAL REFERENCE · STUDY B", title: "What was audibly present?", text: "Expert annotations support a seven-session richness pilot; pooled gains coexist with weak within-session prediction.", metric: "7-recording pilot"},
   Sources: {eyebrow: "REPRODUCIBLE RESEARCH", title: "An open field record.", text: "Inspect the code, data provenance, source credits and limits behind each result.", metric: "traceable evidence"},
   Regression: {
     eyebrow: "PART 4 · REGRESSION",
@@ -207,7 +208,7 @@ function BirdFlight() {
 export default function Home() {
   const reduceMotion = useReducedMotion();
   const [activeTab, setActiveTab] = useState(() => { const c=new URLSearchParams(location.search).get("chapter"); return c && navItems.includes(c) ? c : "Introduction"; });
-  const destination=(id:string)=>["research","field-guide","field-notes","methods","immersive"].includes(id)?id:"top";
+  const destination=(id:string)=>["top","research","field-guide","field-notes","methods","immersive"].includes(id)?id:"research";
   const [view,setView]=useState(()=>destination(location.hash.slice(1)));
   const [activeRegion, setActiveRegion] = useState<HabitatKey>("california");
   const [soundOn, setSoundOn] = useState(false);
@@ -370,9 +371,10 @@ export default function Home() {
       <section className="signal-section" id="research">
         <div className="signal-section__background" />
         <div className="section-label section-label--light"><span>02</span> RESEARCH OBSERVATORY</div>
-        <div className="research-status"><p><strong>Research checkpoint · Part 3</strong><br/>236 corrected regional recordings · 184 development / 52 held-out. Final test unevaluated. Biodiversity: annotated pilot.</p><a href="?chapter=Sources&leaf=sources-1#research">Code & evidence ↗</a></div>
+        <div className="research-status"><p><strong>Research checkpoint · Part 4 + evidence extension</strong><br/>236 regional recordings · legacy test already evaluated · new analyses use development only. Biological pilot: 420 minutes in seven sessions.</p><a href="?chapter=Sources&leaf=sources-1#research">Code & evidence ↗</a></div>
+          <aside className="research-extension" aria-labelledby="extension-title"><span className="research-extension__tag">NEW IN THE RESEARCH JOURNAL</span><h3 id="extension-title">What survives a stronger test?</h3><p>Species controls, expanded model searches and an annotated richness pilot bring the ten research questions into focus. Explore the evidence—and where it stops supporting a claim.</p><nav aria-label="New research evidence"><a href="?chapter=Generalization&amp;leaf=generalization-5#research">Species controls & expanded models ↗</a><a href="?chapter=Biodiversity&amp;leaf=biodiversity-4#research">Annotated richness pilot ↗</a><a href="?chapter=Conclusions&amp;leaf=conclusions-3#research">Answers to all ten questions ↗</a></nav></aside>
 
-        <div className="journal-questions"><small>THE RESEARCH QUESTION / EVIDENCE BEFORE INFERENCE</small><h3>When does acoustic variation become ecological information?</h3><p><b>Describe:</b> Which acoustic measurements vary across the acquired recordings, species and states?</p><p><b>Test:</b> How much structure persists when source recordings are kept separate and recording conditions are controlled?</p><p><b>Validate:</b> Can those measurements predict independently observed biodiversity in real soundscapes?</p><p>The repository currently supports exploratory PCA and clustering. Predictive ecological validation remains future work.</p></div><div className="journal-compass"><button disabled={activeTab === navItems[0]} onClick={() => { setActiveTab(navItems[Math.max(0,navItems.indexOf(activeTab)-1)]); scrollTo("research"); }}>← Previous chapter</button><span>CHAPTER / {String(navItems.indexOf(activeTab)+1).padStart(2,"0")} OF {navItems.length}</span><button disabled={activeTab === navItems[navItems.length-1]} onClick={() => { setActiveTab(navItems[Math.min(navItems.length-1,navItems.indexOf(activeTab)+1)]); scrollTo("research"); }}>Next chapter →</button></div><div className="signal-layout">
+        <div className="journal-questions"><small>THE RESEARCH QUESTION / EVIDENCE BEFORE INFERENCE</small><h3>When does acoustic variation become ecological information?</h3><p><b>Describe:</b> Which acoustic measurements vary across the acquired recordings, species and states?</p><p><b>Test:</b> How much structure persists when source recordings are kept separate and recording conditions are controlled?</p><p><b>Validate:</b> Can those measurements predict independently observed biodiversity in real soundscapes?</p><p>Regional models, species controls and a seven-session annotated-richness pilot now test these questions. Reliable transfer to new sites remains unestablished.</p></div><div className="journal-compass"><button disabled={activeTab === navItems[0]} onClick={() => { setActiveTab(navItems[Math.max(0,navItems.indexOf(activeTab)-1)]); scrollTo("research"); }}>← Previous chapter</button><span>CHAPTER / {String(navItems.indexOf(activeTab)+1).padStart(2,"0")} OF {navItems.length}</span><button disabled={activeTab === navItems[navItems.length-1]} onClick={() => { setActiveTab(navItems[Math.min(navItems.length-1,navItems.indexOf(activeTab)+1)]); scrollTo("research"); }}>Next chapter →</button></div><div className="signal-layout">
 
           <div className="analysis-tabs" aria-label="Research chapters">
             <p>JOURNAL CONTENTS</p>

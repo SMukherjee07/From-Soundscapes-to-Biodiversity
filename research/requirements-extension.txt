@@ -1,0 +1,7 @@
+numpy==2.4.6
+pandas==2.2.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+scikit-maad==1.5.1
+soundfile==0.14.0
+scipy==1.17.1

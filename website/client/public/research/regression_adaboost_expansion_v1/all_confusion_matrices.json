@@ -1,0 +1,290 @@
+{
+  "Binary | Locations | Binary NB": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        98,
+        33
+      ],
+      [
+        31,
+        22
+      ]
+    ]
+  },
+  "Binary | Locations | Expanded AdaBoost": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        113,
+        18
+      ],
+      [
+        44,
+        9
+      ]
+    ]
+  },
+  "Binary | Locations | Expanded logistic": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        117,
+        14
+      ],
+      [
+        44,
+        9
+      ]
+    ]
+  },
+  "Binary | Locations | Fixed AdaBoost 25": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        106,
+        25
+      ],
+      [
+        40,
+        13
+      ]
+    ]
+  },
+  "Binary | Locations | Fixed logistic C=0.1": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        119,
+        12
+      ],
+      [
+        36,
+        17
+      ]
+    ]
+  },
+  "Binary | Locations | Training prior": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        131,
+        0
+      ],
+      [
+        53,
+        0
+      ]
+    ]
+  },
+  "Binary | Species + locations | Binary NB": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        93,
+        38
+      ],
+      [
+        31,
+        22
+      ]
+    ]
+  },
+  "Binary | Species + locations | Expanded AdaBoost": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        107,
+        24
+      ],
+      [
+        46,
+        7
+      ]
+    ]
+  },
+  "Binary | Species + locations | Expanded logistic": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        120,
+        11
+      ],
+      [
+        48,
+        5
+      ]
+    ]
+  },
+  "Binary | Species + locations | Fixed AdaBoost 25": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        105,
+        26
+      ],
+      [
+        35,
+        18
+      ]
+    ]
+  },
+  "Binary | Species + locations | Fixed logistic C=0.1": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        112,
+        19
+      ],
+      [
+        38,
+        15
+      ]
+    ]
+  },
+  "Binary | Species + locations | Training prior": {
+    "labels": [
+      0,
+      1
+    ],
+    "counts": [
+      [
+        131,
+        0
+      ],
+      [
+        53,
+        0
+      ]
+    ]
+  },
+  "Three states | Locations | Expanded AdaBoost": {
+    "labels": [
+      "AZ",
+      "CA",
+      "TX"
+    ],
+    "counts": [
+      [
+        36,
+        18,
+        12
+      ],
+      [
+        22,
+        36,
+        7
+      ],
+      [
+        22,
+        17,
+        14
+      ]
+    ]
+  },
+  "Three states | Locations | Fixed AdaBoost 25": {
+    "labels": [
+      "AZ",
+      "CA",
+      "TX"
+    ],
+    "counts": [
+      [
+        42,
+        10,
+        14
+      ],
+      [
+        23,
+        34,
+        8
+      ],
+      [
+        19,
+        16,
+        18
+      ]
+    ]
+  },
+  "Three states | Locations | Fixed selected tree": {
+    "labels": [
+      "AZ",
+      "CA",
+      "TX"
+    ],
+    "counts": [
+      [
+        32,
+        13,
+        21
+      ],
+      [
+        19,
+        34,
+        12
+      ],
+      [
+        16,
+        15,
+        22
+      ]
+    ]
+  },
+  "Three states | Locations | Training prior": {
+    "labels": [
+      "AZ",
+      "CA",
+      "TX"
+    ],
+    "counts": [
+      [
+        50,
+        16,
+        0
+      ],
+      [
+        52,
+        13,
+        0
+      ],
+      [
+        43,
+        10,
+        0
+      ]
+    ]
+  }
+}

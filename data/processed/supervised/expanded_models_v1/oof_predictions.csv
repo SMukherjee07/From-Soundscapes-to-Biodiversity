@@ -1,0 +1,1841 @@
+scheme,fold,model,recording_id,actual,predicted
+Location grouped,0,Multinomial NB,1080401,AZ,AZ
+Location grouped,0,Multinomial NB,130831,TX,TX
+Location grouped,0,Multinomial NB,132208,AZ,AZ
+Location grouped,0,Multinomial NB,132209,AZ,AZ
+Location grouped,0,Multinomial NB,132328,AZ,AZ
+Location grouped,0,Multinomial NB,132452,AZ,AZ
+Location grouped,0,Multinomial NB,132684,AZ,AZ
+Location grouped,0,Multinomial NB,132844,AZ,AZ
+Location grouped,0,Multinomial NB,132890,AZ,TX
+Location grouped,0,Multinomial NB,132946,CA,CA
+Location grouped,0,Multinomial NB,132967,AZ,AZ
+Location grouped,0,Multinomial NB,132968,AZ,CA
+Location grouped,0,Multinomial NB,133346,AZ,AZ
+Location grouped,0,Multinomial NB,133556,AZ,AZ
+Location grouped,0,Multinomial NB,145955,AZ,AZ
+Location grouped,0,Multinomial NB,145957,AZ,AZ
+Location grouped,0,Multinomial NB,150244,CA,CA
+Location grouped,0,Multinomial NB,167459,CA,TX
+Location grouped,0,Multinomial NB,17795,CA,TX
+Location grouped,0,Multinomial NB,200277,TX,AZ
+Location grouped,0,Multinomial NB,233658,TX,AZ
+Location grouped,0,Multinomial NB,277744,TX,AZ
+Location grouped,0,Multinomial NB,278460,TX,AZ
+Location grouped,0,Multinomial NB,288791,TX,TX
+Location grouped,0,Multinomial NB,318524,TX,TX
+Location grouped,0,Multinomial NB,321717,AZ,TX
+Location grouped,0,Multinomial NB,321736,AZ,AZ
+Location grouped,0,Multinomial NB,34952,TX,CA
+Location grouped,0,Multinomial NB,363448,CA,CA
+Location grouped,0,Multinomial NB,377125,CA,CA
+Location grouped,0,Multinomial NB,452611,TX,AZ
+Location grouped,0,Multinomial NB,527676,CA,CA
+Location grouped,0,Multinomial NB,585340,CA,AZ
+Location grouped,0,Multinomial NB,652385,CA,TX
+Location grouped,0,Multinomial NB,666132,CA,AZ
+Location grouped,0,Multinomial NB,669065,CA,AZ
+Location grouped,0,Multinomial NB,779907,CA,AZ
+Location grouped,0,Multinomial NB,845953,TX,CA
+Location grouped,0,Multinomial NB,877615,CA,CA
+Location grouped,0,Logistic,1080401,AZ,AZ
+Location grouped,0,Logistic,130831,TX,TX
+Location grouped,0,Logistic,132208,AZ,AZ
+Location grouped,0,Logistic,132209,AZ,AZ
+Location grouped,0,Logistic,132328,AZ,CA
+Location grouped,0,Logistic,132452,AZ,AZ
+Location grouped,0,Logistic,132684,AZ,CA
+Location grouped,0,Logistic,132844,AZ,AZ
+Location grouped,0,Logistic,132890,AZ,CA
+Location grouped,0,Logistic,132946,CA,CA
+Location grouped,0,Logistic,132967,AZ,CA
+Location grouped,0,Logistic,132968,AZ,CA
+Location grouped,0,Logistic,133346,AZ,AZ
+Location grouped,0,Logistic,133556,AZ,AZ
+Location grouped,0,Logistic,145955,AZ,AZ
+Location grouped,0,Logistic,145957,AZ,AZ
+Location grouped,0,Logistic,150244,CA,CA
+Location grouped,0,Logistic,167459,CA,CA
+Location grouped,0,Logistic,17795,CA,CA
+Location grouped,0,Logistic,200277,TX,AZ
+Location grouped,0,Logistic,233658,TX,CA
+Location grouped,0,Logistic,277744,TX,AZ
+Location grouped,0,Logistic,278460,TX,AZ
+Location grouped,0,Logistic,288791,TX,CA
+Location grouped,0,Logistic,318524,TX,TX
+Location grouped,0,Logistic,321717,AZ,CA
+Location grouped,0,Logistic,321736,AZ,AZ
+Location grouped,0,Logistic,34952,TX,TX
+Location grouped,0,Logistic,363448,CA,AZ
+Location grouped,0,Logistic,377125,CA,CA
+Location grouped,0,Logistic,452611,TX,AZ
+Location grouped,0,Logistic,527676,CA,CA
+Location grouped,0,Logistic,585340,CA,CA
+Location grouped,0,Logistic,652385,CA,TX
+Location grouped,0,Logistic,666132,CA,CA
+Location grouped,0,Logistic,669065,CA,AZ
+Location grouped,0,Logistic,779907,CA,AZ
+Location grouped,0,Logistic,845953,TX,CA
+Location grouped,0,Logistic,877615,CA,CA
+Location grouped,0,Decision tree,1080401,AZ,AZ
+Location grouped,0,Decision tree,130831,TX,TX
+Location grouped,0,Decision tree,132208,AZ,AZ
+Location grouped,0,Decision tree,132209,AZ,AZ
+Location grouped,0,Decision tree,132328,AZ,TX
+Location grouped,0,Decision tree,132452,AZ,AZ
+Location grouped,0,Decision tree,132684,AZ,AZ
+Location grouped,0,Decision tree,132844,AZ,TX
+Location grouped,0,Decision tree,132890,AZ,CA
+Location grouped,0,Decision tree,132946,CA,CA
+Location grouped,0,Decision tree,132967,AZ,TX
+Location grouped,0,Decision tree,132968,AZ,TX
+Location grouped,0,Decision tree,133346,AZ,AZ
+Location grouped,0,Decision tree,133556,AZ,AZ
+Location grouped,0,Decision tree,145955,AZ,AZ
+Location grouped,0,Decision tree,145957,AZ,AZ
+Location grouped,0,Decision tree,150244,CA,CA
+Location grouped,0,Decision tree,167459,CA,CA
+Location grouped,0,Decision tree,17795,CA,CA
+Location grouped,0,Decision tree,200277,TX,TX
+Location grouped,0,Decision tree,233658,TX,AZ
+Location grouped,0,Decision tree,277744,TX,TX
+Location grouped,0,Decision tree,278460,TX,AZ
+Location grouped,0,Decision tree,288791,TX,TX
+Location grouped,0,Decision tree,318524,TX,TX
+Location grouped,0,Decision tree,321717,AZ,AZ
+Location grouped,0,Decision tree,321736,AZ,AZ
+Location grouped,0,Decision tree,34952,TX,TX
+Location grouped,0,Decision tree,363448,CA,CA
+Location grouped,0,Decision tree,377125,CA,CA
+Location grouped,0,Decision tree,452611,TX,AZ
+Location grouped,0,Decision tree,527676,CA,CA
+Location grouped,0,Decision tree,585340,CA,TX
+Location grouped,0,Decision tree,652385,CA,CA
+Location grouped,0,Decision tree,666132,CA,AZ
+Location grouped,0,Decision tree,669065,CA,AZ
+Location grouped,0,Decision tree,779907,CA,CA
+Location grouped,0,Decision tree,845953,TX,TX
+Location grouped,0,Decision tree,877615,CA,CA
+Location grouped,0,AdaBoost,1080401,AZ,CA
+Location grouped,0,AdaBoost,130831,TX,CA
+Location grouped,0,AdaBoost,132208,AZ,AZ
+Location grouped,0,AdaBoost,132209,AZ,AZ
+Location grouped,0,AdaBoost,132328,AZ,AZ
+Location grouped,0,AdaBoost,132452,AZ,TX
+Location grouped,0,AdaBoost,132684,AZ,AZ
+Location grouped,0,AdaBoost,132844,AZ,TX
+Location grouped,0,AdaBoost,132890,AZ,CA
+Location grouped,0,AdaBoost,132946,CA,CA
+Location grouped,0,AdaBoost,132967,AZ,AZ
+Location grouped,0,AdaBoost,132968,AZ,CA
+Location grouped,0,AdaBoost,133346,AZ,AZ
+Location grouped,0,AdaBoost,133556,AZ,AZ
+Location grouped,0,AdaBoost,145955,AZ,AZ
+Location grouped,0,AdaBoost,145957,AZ,AZ
+Location grouped,0,AdaBoost,150244,CA,CA
+Location grouped,0,AdaBoost,167459,CA,CA
+Location grouped,0,AdaBoost,17795,CA,AZ
+Location grouped,0,AdaBoost,200277,TX,CA
+Location grouped,0,AdaBoost,233658,TX,CA
+Location grouped,0,AdaBoost,277744,TX,TX
+Location grouped,0,AdaBoost,278460,TX,AZ
+Location grouped,0,AdaBoost,288791,TX,TX
+Location grouped,0,AdaBoost,318524,TX,TX
+Location grouped,0,AdaBoost,321717,AZ,CA
+Location grouped,0,AdaBoost,321736,AZ,AZ
+Location grouped,0,AdaBoost,34952,TX,TX
+Location grouped,0,AdaBoost,363448,CA,CA
+Location grouped,0,AdaBoost,377125,CA,CA
+Location grouped,0,AdaBoost,452611,TX,AZ
+Location grouped,0,AdaBoost,527676,CA,AZ
+Location grouped,0,AdaBoost,585340,CA,AZ
+Location grouped,0,AdaBoost,652385,CA,TX
+Location grouped,0,AdaBoost,666132,CA,AZ
+Location grouped,0,AdaBoost,669065,CA,AZ
+Location grouped,0,AdaBoost,779907,CA,AZ
+Location grouped,0,AdaBoost,845953,TX,TX
+Location grouped,0,AdaBoost,877615,CA,CA
+Location grouped,0,Prior,1080401,AZ,CA
+Location grouped,0,Prior,130831,TX,CA
+Location grouped,0,Prior,132208,AZ,CA
+Location grouped,0,Prior,132209,AZ,CA
+Location grouped,0,Prior,132328,AZ,CA
+Location grouped,0,Prior,132452,AZ,CA
+Location grouped,0,Prior,132684,AZ,CA
+Location grouped,0,Prior,132844,AZ,CA
+Location grouped,0,Prior,132890,AZ,CA
+Location grouped,0,Prior,132946,CA,CA
+Location grouped,0,Prior,132967,AZ,CA
+Location grouped,0,Prior,132968,AZ,CA
+Location grouped,0,Prior,133346,AZ,CA
+Location grouped,0,Prior,133556,AZ,CA
+Location grouped,0,Prior,145955,AZ,CA
+Location grouped,0,Prior,145957,AZ,CA
+Location grouped,0,Prior,150244,CA,CA
+Location grouped,0,Prior,167459,CA,CA
+Location grouped,0,Prior,17795,CA,CA
+Location grouped,0,Prior,200277,TX,CA
+Location grouped,0,Prior,233658,TX,CA
+Location grouped,0,Prior,277744,TX,CA
+Location grouped,0,Prior,278460,TX,CA
+Location grouped,0,Prior,288791,TX,CA
+Location grouped,0,Prior,318524,TX,CA
+Location grouped,0,Prior,321717,AZ,CA
+Location grouped,0,Prior,321736,AZ,CA
+Location grouped,0,Prior,34952,TX,CA
+Location grouped,0,Prior,363448,CA,CA
+Location grouped,0,Prior,377125,CA,CA
+Location grouped,0,Prior,452611,TX,CA
+Location grouped,0,Prior,527676,CA,CA
+Location grouped,0,Prior,585340,CA,CA
+Location grouped,0,Prior,652385,CA,CA
+Location grouped,0,Prior,666132,CA,CA
+Location grouped,0,Prior,669065,CA,CA
+Location grouped,0,Prior,779907,CA,CA
+Location grouped,0,Prior,845953,TX,CA
+Location grouped,0,Prior,877615,CA,CA
+Location grouped,1,Multinomial NB,1106496,TX,AZ
+Location grouped,1,Multinomial NB,1152009,CA,TX
+Location grouped,1,Multinomial NB,120845,AZ,AZ
+Location grouped,1,Multinomial NB,121403,AZ,CA
+Location grouped,1,Multinomial NB,141468,TX,AZ
+Location grouped,1,Multinomial NB,154976,TX,AZ
+Location grouped,1,Multinomial NB,154983,TX,AZ
+Location grouped,1,Multinomial NB,163344,CA,CA
+Location grouped,1,Multinomial NB,163349,CA,CA
+Location grouped,1,Multinomial NB,218535,AZ,TX
+Location grouped,1,Multinomial NB,230019,TX,AZ
+Location grouped,1,Multinomial NB,232953,CA,TX
+Location grouped,1,Multinomial NB,282613,CA,TX
+Location grouped,1,Multinomial NB,299108,TX,TX
+Location grouped,1,Multinomial NB,317033,CA,CA
+Location grouped,1,Multinomial NB,321958,AZ,CA
+Location grouped,1,Multinomial NB,324293,AZ,AZ
+Location grouped,1,Multinomial NB,416763,TX,TX
+Location grouped,1,Multinomial NB,445707,CA,CA
+Location grouped,1,Multinomial NB,450846,CA,CA
+Location grouped,1,Multinomial NB,465656,CA,CA
+Location grouped,1,Multinomial NB,534824,TX,AZ
+Location grouped,1,Multinomial NB,541633,CA,AZ
+Location grouped,1,Multinomial NB,583809,AZ,AZ
+Location grouped,1,Multinomial NB,619062,CA,CA
+Location grouped,1,Multinomial NB,623628,AZ,AZ
+Location grouped,1,Multinomial NB,623629,AZ,CA
+Location grouped,1,Multinomial NB,624546,AZ,AZ
+Location grouped,1,Multinomial NB,660470,CA,AZ
+Location grouped,1,Multinomial NB,700909,AZ,CA
+Location grouped,1,Multinomial NB,705767,TX,CA
+Location grouped,1,Multinomial NB,710475,AZ,AZ
+Location grouped,1,Multinomial NB,720644,CA,CA
+Location grouped,1,Multinomial NB,731959,TX,AZ
+Location grouped,1,Multinomial NB,75505,AZ,CA
+Location grouped,1,Multinomial NB,941132,AZ,AZ
+Location grouped,1,Logistic,1106496,TX,CA
+Location grouped,1,Logistic,1152009,CA,AZ
+Location grouped,1,Logistic,120845,AZ,AZ
+Location grouped,1,Logistic,121403,AZ,CA
+Location grouped,1,Logistic,141468,TX,AZ
+Location grouped,1,Logistic,154976,TX,AZ
+Location grouped,1,Logistic,154983,TX,AZ
+Location grouped,1,Logistic,163344,CA,TX
+Location grouped,1,Logistic,163349,CA,CA
+Location grouped,1,Logistic,218535,AZ,AZ
+Location grouped,1,Logistic,230019,TX,TX
+Location grouped,1,Logistic,232953,CA,CA
+Location grouped,1,Logistic,282613,CA,AZ
+Location grouped,1,Logistic,299108,TX,TX
+Location grouped,1,Logistic,317033,CA,CA
+Location grouped,1,Logistic,321958,AZ,CA
+Location grouped,1,Logistic,324293,AZ,AZ
+Location grouped,1,Logistic,416763,TX,TX
+Location grouped,1,Logistic,445707,CA,CA
+Location grouped,1,Logistic,450846,CA,TX
+Location grouped,1,Logistic,465656,CA,CA
+Location grouped,1,Logistic,534824,TX,CA
+Location grouped,1,Logistic,541633,CA,CA
+Location grouped,1,Logistic,583809,AZ,TX
+Location grouped,1,Logistic,619062,CA,CA
+Location grouped,1,Logistic,623628,AZ,AZ
+Location grouped,1,Logistic,623629,AZ,CA
+Location grouped,1,Logistic,624546,AZ,AZ
+Location grouped,1,Logistic,660470,CA,AZ
+Location grouped,1,Logistic,700909,AZ,CA
+Location grouped,1,Logistic,705767,TX,CA
+Location grouped,1,Logistic,710475,AZ,AZ
+Location grouped,1,Logistic,720644,CA,TX
+Location grouped,1,Logistic,731959,TX,AZ
+Location grouped,1,Logistic,75505,AZ,CA
+Location grouped,1,Logistic,941132,AZ,CA
+Location grouped,1,Decision tree,1106496,TX,AZ
+Location grouped,1,Decision tree,1152009,CA,TX
+Location grouped,1,Decision tree,120845,AZ,AZ
+Location grouped,1,Decision tree,121403,AZ,CA
+Location grouped,1,Decision tree,141468,TX,CA
+Location grouped,1,Decision tree,154976,TX,TX
+Location grouped,1,Decision tree,154983,TX,AZ
+Location grouped,1,Decision tree,163344,CA,TX
+Location grouped,1,Decision tree,163349,CA,TX
+Location grouped,1,Decision tree,218535,AZ,CA
+Location grouped,1,Decision tree,230019,TX,AZ
+Location grouped,1,Decision tree,232953,CA,CA
+Location grouped,1,Decision tree,282613,CA,CA
+Location grouped,1,Decision tree,299108,TX,TX
+Location grouped,1,Decision tree,317033,CA,TX
+Location grouped,1,Decision tree,321958,AZ,TX
+Location grouped,1,Decision tree,324293,AZ,AZ
+Location grouped,1,Decision tree,416763,TX,TX
+Location grouped,1,Decision tree,445707,CA,CA
+Location grouped,1,Decision tree,450846,CA,CA
+Location grouped,1,Decision tree,465656,CA,TX
+Location grouped,1,Decision tree,534824,TX,AZ
+Location grouped,1,Decision tree,541633,CA,AZ
+Location grouped,1,Decision tree,583809,AZ,AZ
+Location grouped,1,Decision tree,619062,CA,AZ
+Location grouped,1,Decision tree,623628,AZ,AZ
+Location grouped,1,Decision tree,623629,AZ,CA
+Location grouped,1,Decision tree,624546,AZ,AZ
+Location grouped,1,Decision tree,660470,CA,AZ
+Location grouped,1,Decision tree,700909,AZ,CA
+Location grouped,1,Decision tree,705767,TX,TX
+Location grouped,1,Decision tree,710475,AZ,AZ
+Location grouped,1,Decision tree,720644,CA,TX
+Location grouped,1,Decision tree,731959,TX,CA
+Location grouped,1,Decision tree,75505,AZ,CA
+Location grouped,1,Decision tree,941132,AZ,CA
+Location grouped,1,AdaBoost,1106496,TX,AZ
+Location grouped,1,AdaBoost,1152009,CA,TX
+Location grouped,1,AdaBoost,120845,AZ,AZ
+Location grouped,1,AdaBoost,121403,AZ,CA
+Location grouped,1,AdaBoost,141468,TX,AZ
+Location grouped,1,AdaBoost,154976,TX,AZ
+Location grouped,1,AdaBoost,154983,TX,AZ
+Location grouped,1,AdaBoost,163344,CA,CA
+Location grouped,1,AdaBoost,163349,CA,CA
+Location grouped,1,AdaBoost,218535,AZ,AZ
+Location grouped,1,AdaBoost,230019,TX,TX
+Location grouped,1,AdaBoost,232953,CA,TX
+Location grouped,1,AdaBoost,282613,CA,TX
+Location grouped,1,AdaBoost,299108,TX,TX
+Location grouped,1,AdaBoost,317033,CA,CA
+Location grouped,1,AdaBoost,321958,AZ,AZ
+Location grouped,1,AdaBoost,324293,AZ,TX
+Location grouped,1,AdaBoost,416763,TX,TX
+Location grouped,1,AdaBoost,445707,CA,CA
+Location grouped,1,AdaBoost,450846,CA,CA
+Location grouped,1,AdaBoost,465656,CA,CA
+Location grouped,1,AdaBoost,534824,TX,CA
+Location grouped,1,AdaBoost,541633,CA,TX
+Location grouped,1,AdaBoost,583809,AZ,TX
+Location grouped,1,AdaBoost,619062,CA,CA
+Location grouped,1,AdaBoost,623628,AZ,AZ
+Location grouped,1,AdaBoost,623629,AZ,CA
+Location grouped,1,AdaBoost,624546,AZ,CA
+Location grouped,1,AdaBoost,660470,CA,AZ
+Location grouped,1,AdaBoost,700909,AZ,CA
+Location grouped,1,AdaBoost,705767,TX,CA
+Location grouped,1,AdaBoost,710475,AZ,AZ
+Location grouped,1,AdaBoost,720644,CA,CA
+Location grouped,1,AdaBoost,731959,TX,AZ
+Location grouped,1,AdaBoost,75505,AZ,CA
+Location grouped,1,AdaBoost,941132,AZ,AZ
+Location grouped,1,Prior,1106496,TX,AZ
+Location grouped,1,Prior,1152009,CA,AZ
+Location grouped,1,Prior,120845,AZ,AZ
+Location grouped,1,Prior,121403,AZ,AZ
+Location grouped,1,Prior,141468,TX,AZ
+Location grouped,1,Prior,154976,TX,AZ
+Location grouped,1,Prior,154983,TX,AZ
+Location grouped,1,Prior,163344,CA,AZ
+Location grouped,1,Prior,163349,CA,AZ
+Location grouped,1,Prior,218535,AZ,AZ
+Location grouped,1,Prior,230019,TX,AZ
+Location grouped,1,Prior,232953,CA,AZ
+Location grouped,1,Prior,282613,CA,AZ
+Location grouped,1,Prior,299108,TX,AZ
+Location grouped,1,Prior,317033,CA,AZ
+Location grouped,1,Prior,321958,AZ,AZ
+Location grouped,1,Prior,324293,AZ,AZ
+Location grouped,1,Prior,416763,TX,AZ
+Location grouped,1,Prior,445707,CA,AZ
+Location grouped,1,Prior,450846,CA,AZ
+Location grouped,1,Prior,465656,CA,AZ
+Location grouped,1,Prior,534824,TX,AZ
+Location grouped,1,Prior,541633,CA,AZ
+Location grouped,1,Prior,583809,AZ,AZ
+Location grouped,1,Prior,619062,CA,AZ
+Location grouped,1,Prior,623628,AZ,AZ
+Location grouped,1,Prior,623629,AZ,AZ
+Location grouped,1,Prior,624546,AZ,AZ
+Location grouped,1,Prior,660470,CA,AZ
+Location grouped,1,Prior,700909,AZ,AZ
+Location grouped,1,Prior,705767,TX,AZ
+Location grouped,1,Prior,710475,AZ,AZ
+Location grouped,1,Prior,720644,CA,AZ
+Location grouped,1,Prior,731959,TX,AZ
+Location grouped,1,Prior,75505,AZ,AZ
+Location grouped,1,Prior,941132,AZ,AZ
+Location grouped,2,Multinomial NB,1089596,CA,CA
+Location grouped,2,Multinomial NB,109164,TX,CA
+Location grouped,2,Multinomial NB,109171,TX,CA
+Location grouped,2,Multinomial NB,123582,TX,AZ
+Location grouped,2,Multinomial NB,132942,AZ,AZ
+Location grouped,2,Multinomial NB,132948,AZ,AZ
+Location grouped,2,Multinomial NB,154199,AZ,AZ
+Location grouped,2,Multinomial NB,175369,AZ,AZ
+Location grouped,2,Multinomial NB,195342,CA,CA
+Location grouped,2,Multinomial NB,222338,TX,TX
+Location grouped,2,Multinomial NB,230023,TX,TX
+Location grouped,2,Multinomial NB,231963,TX,AZ
+Location grouped,2,Multinomial NB,251890,AZ,CA
+Location grouped,2,Multinomial NB,265347,AZ,TX
+Location grouped,2,Multinomial NB,323984,CA,TX
+Location grouped,2,Multinomial NB,34088,TX,AZ
+Location grouped,2,Multinomial NB,384977,CA,CA
+Location grouped,2,Multinomial NB,48224,AZ,AZ
+Location grouped,2,Multinomial NB,503346,CA,AZ
+Location grouped,2,Multinomial NB,547258,CA,AZ
+Location grouped,2,Multinomial NB,551487,AZ,TX
+Location grouped,2,Multinomial NB,552939,CA,AZ
+Location grouped,2,Multinomial NB,565888,TX,CA
+Location grouped,2,Multinomial NB,574647,CA,CA
+Location grouped,2,Multinomial NB,611001,AZ,AZ
+Location grouped,2,Multinomial NB,611977,AZ,CA
+Location grouped,2,Multinomial NB,611978,AZ,CA
+Location grouped,2,Multinomial NB,614743,TX,CA
+Location grouped,2,Multinomial NB,632234,AZ,AZ
+Location grouped,2,Multinomial NB,691650,CA,AZ
+Location grouped,2,Multinomial NB,70990,TX,CA
+Location grouped,2,Multinomial NB,799409,CA,AZ
+Location grouped,2,Multinomial NB,900944,TX,CA
+Location grouped,2,Multinomial NB,964245,CA,CA
+Location grouped,2,Multinomial NB,964250,CA,CA
+Location grouped,2,Multinomial NB,964290,CA,CA
+Location grouped,2,Logistic,1089596,CA,CA
+Location grouped,2,Logistic,109164,TX,AZ
+Location grouped,2,Logistic,109171,TX,AZ
+Location grouped,2,Logistic,123582,TX,AZ
+Location grouped,2,Logistic,132942,AZ,CA
+Location grouped,2,Logistic,132948,AZ,CA
+Location grouped,2,Logistic,154199,AZ,AZ
+Location grouped,2,Logistic,175369,AZ,AZ
+Location grouped,2,Logistic,195342,CA,CA
+Location grouped,2,Logistic,222338,TX,TX
+Location grouped,2,Logistic,230023,TX,TX
+Location grouped,2,Logistic,231963,TX,AZ
+Location grouped,2,Logistic,251890,AZ,TX
+Location grouped,2,Logistic,265347,AZ,TX
+Location grouped,2,Logistic,323984,CA,TX
+Location grouped,2,Logistic,34088,TX,TX
+Location grouped,2,Logistic,384977,CA,AZ
+Location grouped,2,Logistic,48224,AZ,AZ
+Location grouped,2,Logistic,503346,CA,AZ
+Location grouped,2,Logistic,547258,CA,AZ
+Location grouped,2,Logistic,551487,AZ,AZ
+Location grouped,2,Logistic,552939,CA,CA
+Location grouped,2,Logistic,565888,TX,CA
+Location grouped,2,Logistic,574647,CA,TX
+Location grouped,2,Logistic,611001,AZ,AZ
+Location grouped,2,Logistic,611977,AZ,AZ
+Location grouped,2,Logistic,611978,AZ,CA
+Location grouped,2,Logistic,614743,TX,CA
+Location grouped,2,Logistic,632234,AZ,CA
+Location grouped,2,Logistic,691650,CA,TX
+Location grouped,2,Logistic,70990,TX,CA
+Location grouped,2,Logistic,799409,CA,CA
+Location grouped,2,Logistic,900944,TX,AZ
+Location grouped,2,Logistic,964245,CA,TX
+Location grouped,2,Logistic,964250,CA,TX
+Location grouped,2,Logistic,964290,CA,CA
+Location grouped,2,Decision tree,1089596,CA,TX
+Location grouped,2,Decision tree,109164,TX,CA
+Location grouped,2,Decision tree,109171,TX,AZ
+Location grouped,2,Decision tree,123582,TX,AZ
+Location grouped,2,Decision tree,132942,AZ,AZ
+Location grouped,2,Decision tree,132948,AZ,AZ
+Location grouped,2,Decision tree,154199,AZ,AZ
+Location grouped,2,Decision tree,175369,AZ,AZ
+Location grouped,2,Decision tree,195342,CA,AZ
+Location grouped,2,Decision tree,222338,TX,TX
+Location grouped,2,Decision tree,230023,TX,AZ
+Location grouped,2,Decision tree,231963,TX,CA
+Location grouped,2,Decision tree,251890,AZ,TX
+Location grouped,2,Decision tree,265347,AZ,CA
+Location grouped,2,Decision tree,323984,CA,AZ
+Location grouped,2,Decision tree,34088,TX,CA
+Location grouped,2,Decision tree,384977,CA,AZ
+Location grouped,2,Decision tree,48224,AZ,AZ
+Location grouped,2,Decision tree,503346,CA,AZ
+Location grouped,2,Decision tree,547258,CA,CA
+Location grouped,2,Decision tree,551487,AZ,AZ
+Location grouped,2,Decision tree,552939,CA,AZ
+Location grouped,2,Decision tree,565888,TX,CA
+Location grouped,2,Decision tree,574647,CA,CA
+Location grouped,2,Decision tree,611001,AZ,AZ
+Location grouped,2,Decision tree,611977,AZ,AZ
+Location grouped,2,Decision tree,611978,AZ,CA
+Location grouped,2,Decision tree,614743,TX,CA
+Location grouped,2,Decision tree,632234,AZ,CA
+Location grouped,2,Decision tree,691650,CA,CA
+Location grouped,2,Decision tree,70990,TX,AZ
+Location grouped,2,Decision tree,799409,CA,CA
+Location grouped,2,Decision tree,900944,TX,CA
+Location grouped,2,Decision tree,964245,CA,CA
+Location grouped,2,Decision tree,964250,CA,CA
+Location grouped,2,Decision tree,964290,CA,CA
+Location grouped,2,AdaBoost,1089596,CA,CA
+Location grouped,2,AdaBoost,109164,TX,CA
+Location grouped,2,AdaBoost,109171,TX,AZ
+Location grouped,2,AdaBoost,123582,TX,CA
+Location grouped,2,AdaBoost,132942,AZ,AZ
+Location grouped,2,AdaBoost,132948,AZ,AZ
+Location grouped,2,AdaBoost,154199,AZ,AZ
+Location grouped,2,AdaBoost,175369,AZ,AZ
+Location grouped,2,AdaBoost,195342,CA,CA
+Location grouped,2,AdaBoost,222338,TX,AZ
+Location grouped,2,AdaBoost,230023,TX,AZ
+Location grouped,2,AdaBoost,231963,TX,AZ
+Location grouped,2,AdaBoost,251890,AZ,TX
+Location grouped,2,AdaBoost,265347,AZ,TX
+Location grouped,2,AdaBoost,323984,CA,AZ
+Location grouped,2,AdaBoost,34088,TX,AZ
+Location grouped,2,AdaBoost,384977,CA,AZ
+Location grouped,2,AdaBoost,48224,AZ,AZ
+Location grouped,2,AdaBoost,503346,CA,AZ
+Location grouped,2,AdaBoost,547258,CA,AZ
+Location grouped,2,AdaBoost,551487,AZ,AZ
+Location grouped,2,AdaBoost,552939,CA,AZ
+Location grouped,2,AdaBoost,565888,TX,CA
+Location grouped,2,AdaBoost,574647,CA,CA
+Location grouped,2,AdaBoost,611001,AZ,AZ
+Location grouped,2,AdaBoost,611977,AZ,AZ
+Location grouped,2,AdaBoost,611978,AZ,CA
+Location grouped,2,AdaBoost,614743,TX,CA
+Location grouped,2,AdaBoost,632234,AZ,TX
+Location grouped,2,AdaBoost,691650,CA,AZ
+Location grouped,2,AdaBoost,70990,TX,AZ
+Location grouped,2,AdaBoost,799409,CA,CA
+Location grouped,2,AdaBoost,900944,TX,CA
+Location grouped,2,AdaBoost,964245,CA,CA
+Location grouped,2,AdaBoost,964250,CA,CA
+Location grouped,2,AdaBoost,964290,CA,CA
+Location grouped,2,Prior,1089596,CA,AZ
+Location grouped,2,Prior,109164,TX,AZ
+Location grouped,2,Prior,109171,TX,AZ
+Location grouped,2,Prior,123582,TX,AZ
+Location grouped,2,Prior,132942,AZ,AZ
+Location grouped,2,Prior,132948,AZ,AZ
+Location grouped,2,Prior,154199,AZ,AZ
+Location grouped,2,Prior,175369,AZ,AZ
+Location grouped,2,Prior,195342,CA,AZ
+Location grouped,2,Prior,222338,TX,AZ
+Location grouped,2,Prior,230023,TX,AZ
+Location grouped,2,Prior,231963,TX,AZ
+Location grouped,2,Prior,251890,AZ,AZ
+Location grouped,2,Prior,265347,AZ,AZ
+Location grouped,2,Prior,323984,CA,AZ
+Location grouped,2,Prior,34088,TX,AZ
+Location grouped,2,Prior,384977,CA,AZ
+Location grouped,2,Prior,48224,AZ,AZ
+Location grouped,2,Prior,503346,CA,AZ
+Location grouped,2,Prior,547258,CA,AZ
+Location grouped,2,Prior,551487,AZ,AZ
+Location grouped,2,Prior,552939,CA,AZ
+Location grouped,2,Prior,565888,TX,AZ
+Location grouped,2,Prior,574647,CA,AZ
+Location grouped,2,Prior,611001,AZ,AZ
+Location grouped,2,Prior,611977,AZ,AZ
+Location grouped,2,Prior,611978,AZ,AZ
+Location grouped,2,Prior,614743,TX,AZ
+Location grouped,2,Prior,632234,AZ,AZ
+Location grouped,2,Prior,691650,CA,AZ
+Location grouped,2,Prior,70990,TX,AZ
+Location grouped,2,Prior,799409,CA,AZ
+Location grouped,2,Prior,900944,TX,AZ
+Location grouped,2,Prior,964245,CA,AZ
+Location grouped,2,Prior,964250,CA,AZ
+Location grouped,2,Prior,964290,CA,AZ
+Location grouped,3,Multinomial NB,114789,AZ,AZ
+Location grouped,3,Multinomial NB,123297,TX,TX
+Location grouped,3,Multinomial NB,134480,CA,AZ
+Location grouped,3,Multinomial NB,135420,CA,CA
+Location grouped,3,Multinomial NB,135438,CA,CA
+Location grouped,3,Multinomial NB,1382,TX,CA
+Location grouped,3,Multinomial NB,140011,AZ,AZ
+Location grouped,3,Multinomial NB,163986,CA,AZ
+Location grouped,3,Multinomial NB,193254,AZ,AZ
+Location grouped,3,Multinomial NB,193255,AZ,AZ
+Location grouped,3,Multinomial NB,210719,TX,TX
+Location grouped,3,Multinomial NB,256444,CA,AZ
+Location grouped,3,Multinomial NB,265124,CA,AZ
+Location grouped,3,Multinomial NB,286971,CA,AZ
+Location grouped,3,Multinomial NB,297543,TX,TX
+Location grouped,3,Multinomial NB,297547,TX,AZ
+Location grouped,3,Multinomial NB,297550,TX,TX
+Location grouped,3,Multinomial NB,34329,AZ,TX
+Location grouped,3,Multinomial NB,345878,CA,CA
+Location grouped,3,Multinomial NB,428179,TX,TX
+Location grouped,3,Multinomial NB,452506,AZ,TX
+Location grouped,3,Multinomial NB,452515,AZ,TX
+Location grouped,3,Multinomial NB,452706,TX,CA
+Location grouped,3,Multinomial NB,453026,TX,TX
+Location grouped,3,Multinomial NB,453180,AZ,TX
+Location grouped,3,Multinomial NB,458919,CA,TX
+Location grouped,3,Multinomial NB,461828,CA,CA
+Location grouped,3,Multinomial NB,511453,AZ,CA
+Location grouped,3,Multinomial NB,511471,AZ,TX
+Location grouped,3,Multinomial NB,533394,CA,CA
+Location grouped,3,Multinomial NB,562113,AZ,CA
+Location grouped,3,Multinomial NB,578134,CA,CA
+Location grouped,3,Multinomial NB,57994,TX,AZ
+Location grouped,3,Multinomial NB,585126,CA,CA
+Location grouped,3,Multinomial NB,705765,TX,CA
+Location grouped,3,Multinomial NB,772323,AZ,TX
+Location grouped,3,Multinomial NB,87027,AZ,AZ
+Location grouped,3,Logistic,114789,AZ,AZ
+Location grouped,3,Logistic,123297,TX,TX
+Location grouped,3,Logistic,134480,CA,AZ
+Location grouped,3,Logistic,135420,CA,CA
+Location grouped,3,Logistic,135438,CA,CA
+Location grouped,3,Logistic,1382,TX,CA
+Location grouped,3,Logistic,140011,AZ,AZ
+Location grouped,3,Logistic,163986,CA,CA
+Location grouped,3,Logistic,193254,AZ,AZ
+Location grouped,3,Logistic,193255,AZ,AZ
+Location grouped,3,Logistic,210719,TX,CA
+Location grouped,3,Logistic,256444,CA,AZ
+Location grouped,3,Logistic,265124,CA,AZ
+Location grouped,3,Logistic,286971,CA,AZ
+Location grouped,3,Logistic,297543,TX,TX
+Location grouped,3,Logistic,297547,TX,AZ
+Location grouped,3,Logistic,297550,TX,TX
+Location grouped,3,Logistic,34329,AZ,TX
+Location grouped,3,Logistic,345878,CA,AZ
+Location grouped,3,Logistic,428179,TX,TX
+Location grouped,3,Logistic,452506,AZ,TX
+Location grouped,3,Logistic,452515,AZ,CA
+Location grouped,3,Logistic,452706,TX,AZ
+Location grouped,3,Logistic,453026,TX,CA
+Location grouped,3,Logistic,453180,AZ,CA
+Location grouped,3,Logistic,458919,CA,CA
+Location grouped,3,Logistic,461828,CA,CA
+Location grouped,3,Logistic,511453,AZ,TX
+Location grouped,3,Logistic,511471,AZ,CA
+Location grouped,3,Logistic,533394,CA,CA
+Location grouped,3,Logistic,562113,AZ,CA
+Location grouped,3,Logistic,578134,CA,AZ
+Location grouped,3,Logistic,57994,TX,AZ
+Location grouped,3,Logistic,585126,CA,CA
+Location grouped,3,Logistic,705765,TX,CA
+Location grouped,3,Logistic,772323,AZ,TX
+Location grouped,3,Logistic,87027,AZ,AZ
+Location grouped,3,Decision tree,114789,AZ,AZ
+Location grouped,3,Decision tree,123297,TX,TX
+Location grouped,3,Decision tree,134480,CA,CA
+Location grouped,3,Decision tree,135420,CA,CA
+Location grouped,3,Decision tree,135438,CA,CA
+Location grouped,3,Decision tree,1382,TX,TX
+Location grouped,3,Decision tree,140011,AZ,AZ
+Location grouped,3,Decision tree,163986,CA,CA
+Location grouped,3,Decision tree,193254,AZ,AZ
+Location grouped,3,Decision tree,193255,AZ,AZ
+Location grouped,3,Decision tree,210719,TX,TX
+Location grouped,3,Decision tree,256444,CA,CA
+Location grouped,3,Decision tree,265124,CA,CA
+Location grouped,3,Decision tree,286971,CA,CA
+Location grouped,3,Decision tree,297543,TX,TX
+Location grouped,3,Decision tree,297547,TX,AZ
+Location grouped,3,Decision tree,297550,TX,TX
+Location grouped,3,Decision tree,34329,AZ,TX
+Location grouped,3,Decision tree,345878,CA,CA
+Location grouped,3,Decision tree,428179,TX,TX
+Location grouped,3,Decision tree,452506,AZ,CA
+Location grouped,3,Decision tree,452515,AZ,CA
+Location grouped,3,Decision tree,452706,TX,AZ
+Location grouped,3,Decision tree,453026,TX,CA
+Location grouped,3,Decision tree,453180,AZ,CA
+Location grouped,3,Decision tree,458919,CA,TX
+Location grouped,3,Decision tree,461828,CA,TX
+Location grouped,3,Decision tree,511453,AZ,CA
+Location grouped,3,Decision tree,511471,AZ,CA
+Location grouped,3,Decision tree,533394,CA,TX
+Location grouped,3,Decision tree,562113,AZ,CA
+Location grouped,3,Decision tree,578134,CA,AZ
+Location grouped,3,Decision tree,57994,TX,CA
+Location grouped,3,Decision tree,585126,CA,CA
+Location grouped,3,Decision tree,705765,TX,CA
+Location grouped,3,Decision tree,772323,AZ,CA
+Location grouped,3,Decision tree,87027,AZ,CA
+Location grouped,3,AdaBoost,114789,AZ,AZ
+Location grouped,3,AdaBoost,123297,TX,AZ
+Location grouped,3,AdaBoost,134480,CA,AZ
+Location grouped,3,AdaBoost,135420,CA,CA
+Location grouped,3,AdaBoost,135438,CA,CA
+Location grouped,3,AdaBoost,1382,TX,CA
+Location grouped,3,AdaBoost,140011,AZ,AZ
+Location grouped,3,AdaBoost,163986,CA,CA
+Location grouped,3,AdaBoost,193254,AZ,AZ
+Location grouped,3,AdaBoost,193255,AZ,AZ
+Location grouped,3,AdaBoost,210719,TX,AZ
+Location grouped,3,AdaBoost,256444,CA,AZ
+Location grouped,3,AdaBoost,265124,CA,CA
+Location grouped,3,AdaBoost,286971,CA,AZ
+Location grouped,3,AdaBoost,297543,TX,AZ
+Location grouped,3,AdaBoost,297547,TX,TX
+Location grouped,3,AdaBoost,297550,TX,TX
+Location grouped,3,AdaBoost,34329,AZ,AZ
+Location grouped,3,AdaBoost,345878,CA,AZ
+Location grouped,3,AdaBoost,428179,TX,TX
+Location grouped,3,AdaBoost,452506,AZ,CA
+Location grouped,3,AdaBoost,452515,AZ,CA
+Location grouped,3,AdaBoost,452706,TX,CA
+Location grouped,3,AdaBoost,453026,TX,TX
+Location grouped,3,AdaBoost,453180,AZ,CA
+Location grouped,3,AdaBoost,458919,CA,AZ
+Location grouped,3,AdaBoost,461828,CA,CA
+Location grouped,3,AdaBoost,511453,AZ,CA
+Location grouped,3,AdaBoost,511471,AZ,TX
+Location grouped,3,AdaBoost,533394,CA,CA
+Location grouped,3,AdaBoost,562113,AZ,CA
+Location grouped,3,AdaBoost,578134,CA,CA
+Location grouped,3,AdaBoost,57994,TX,AZ
+Location grouped,3,AdaBoost,585126,CA,AZ
+Location grouped,3,AdaBoost,705765,TX,CA
+Location grouped,3,AdaBoost,772323,AZ,TX
+Location grouped,3,AdaBoost,87027,AZ,CA
+Location grouped,3,Prior,114789,AZ,AZ
+Location grouped,3,Prior,123297,TX,AZ
+Location grouped,3,Prior,134480,CA,AZ
+Location grouped,3,Prior,135420,CA,AZ
+Location grouped,3,Prior,135438,CA,AZ
+Location grouped,3,Prior,1382,TX,AZ
+Location grouped,3,Prior,140011,AZ,AZ
+Location grouped,3,Prior,163986,CA,AZ
+Location grouped,3,Prior,193254,AZ,AZ
+Location grouped,3,Prior,193255,AZ,AZ
+Location grouped,3,Prior,210719,TX,AZ
+Location grouped,3,Prior,256444,CA,AZ
+Location grouped,3,Prior,265124,CA,AZ
+Location grouped,3,Prior,286971,CA,AZ
+Location grouped,3,Prior,297543,TX,AZ
+Location grouped,3,Prior,297547,TX,AZ
+Location grouped,3,Prior,297550,TX,AZ
+Location grouped,3,Prior,34329,AZ,AZ
+Location grouped,3,Prior,345878,CA,AZ
+Location grouped,3,Prior,428179,TX,AZ
+Location grouped,3,Prior,452506,AZ,AZ
+Location grouped,3,Prior,452515,AZ,AZ
+Location grouped,3,Prior,452706,TX,AZ
+Location grouped,3,Prior,453026,TX,AZ
+Location grouped,3,Prior,453180,AZ,AZ
+Location grouped,3,Prior,458919,CA,AZ
+Location grouped,3,Prior,461828,CA,AZ
+Location grouped,3,Prior,511453,AZ,AZ
+Location grouped,3,Prior,511471,AZ,AZ
+Location grouped,3,Prior,533394,CA,AZ
+Location grouped,3,Prior,562113,AZ,AZ
+Location grouped,3,Prior,578134,CA,AZ
+Location grouped,3,Prior,57994,TX,AZ
+Location grouped,3,Prior,585126,CA,AZ
+Location grouped,3,Prior,705765,TX,AZ
+Location grouped,3,Prior,772323,AZ,AZ
+Location grouped,3,Prior,87027,AZ,AZ
+Location grouped,4,Multinomial NB,1080405,AZ,AZ
+Location grouped,4,Multinomial NB,130846,TX,CA
+Location grouped,4,Multinomial NB,144038,CA,CA
+Location grouped,4,Multinomial NB,147270,TX,CA
+Location grouped,4,Multinomial NB,147312,TX,AZ
+Location grouped,4,Multinomial NB,196870,AZ,AZ
+Location grouped,4,Multinomial NB,196879,AZ,AZ
+Location grouped,4,Multinomial NB,212892,CA,CA
+Location grouped,4,Multinomial NB,218539,AZ,CA
+Location grouped,4,Multinomial NB,227104,AZ,CA
+Location grouped,4,Multinomial NB,254988,AZ,CA
+Location grouped,4,Multinomial NB,297470,CA,AZ
+Location grouped,4,Multinomial NB,312735,TX,TX
+Location grouped,4,Multinomial NB,357823,CA,CA
+Location grouped,4,Multinomial NB,361084,CA,CA
+Location grouped,4,Multinomial NB,362097,CA,CA
+Location grouped,4,Multinomial NB,380363,CA,CA
+Location grouped,4,Multinomial NB,392829,TX,CA
+Location grouped,4,Multinomial NB,395208,CA,CA
+Location grouped,4,Multinomial NB,404749,TX,CA
+Location grouped,4,Multinomial NB,408852,AZ,AZ
+Location grouped,4,Multinomial NB,449497,CA,TX
+Location grouped,4,Multinomial NB,452094,CA,TX
+Location grouped,4,Multinomial NB,452502,AZ,CA
+Location grouped,4,Multinomial NB,452826,TX,CA
+Location grouped,4,Multinomial NB,452998,TX,CA
+Location grouped,4,Multinomial NB,453003,TX,TX
+Location grouped,4,Multinomial NB,453004,TX,TX
+Location grouped,4,Multinomial NB,567440,AZ,CA
+Location grouped,4,Multinomial NB,608776,AZ,TX
+Location grouped,4,Multinomial NB,608781,AZ,TX
+Location grouped,4,Multinomial NB,691005,CA,TX
+Location grouped,4,Multinomial NB,750809,TX,CA
+Location grouped,4,Multinomial NB,807038,CA,CA
+Location grouped,4,Multinomial NB,952203,CA,TX
+Location grouped,4,Multinomial NB,974054,AZ,AZ
+Location grouped,4,Logistic,1080405,AZ,AZ
+Location grouped,4,Logistic,130846,TX,TX
+Location grouped,4,Logistic,144038,CA,TX
+Location grouped,4,Logistic,147270,TX,CA
+Location grouped,4,Logistic,147312,TX,TX
+Location grouped,4,Logistic,196870,AZ,AZ
+Location grouped,4,Logistic,196879,AZ,AZ
+Location grouped,4,Logistic,212892,CA,CA
+Location grouped,4,Logistic,218539,AZ,AZ
+Location grouped,4,Logistic,227104,AZ,TX
+Location grouped,4,Logistic,254988,AZ,CA
+Location grouped,4,Logistic,297470,CA,AZ
+Location grouped,4,Logistic,312735,TX,TX
+Location grouped,4,Logistic,357823,CA,CA
+Location grouped,4,Logistic,361084,CA,CA
+Location grouped,4,Logistic,362097,CA,CA
+Location grouped,4,Logistic,380363,CA,CA
+Location grouped,4,Logistic,392829,TX,CA
+Location grouped,4,Logistic,395208,CA,CA
+Location grouped,4,Logistic,404749,TX,TX
+Location grouped,4,Logistic,408852,AZ,CA
+Location grouped,4,Logistic,449497,CA,AZ
+Location grouped,4,Logistic,452094,CA,TX
+Location grouped,4,Logistic,452502,AZ,CA
+Location grouped,4,Logistic,452826,TX,CA
+Location grouped,4,Logistic,452998,TX,CA
+Location grouped,4,Logistic,453003,TX,CA
+Location grouped,4,Logistic,453004,TX,TX
+Location grouped,4,Logistic,567440,AZ,AZ
+Location grouped,4,Logistic,608776,AZ,CA
+Location grouped,4,Logistic,608781,AZ,CA
+Location grouped,4,Logistic,691005,CA,AZ
+Location grouped,4,Logistic,750809,TX,CA
+Location grouped,4,Logistic,807038,CA,CA
+Location grouped,4,Logistic,952203,CA,TX
+Location grouped,4,Logistic,974054,AZ,AZ
+Location grouped,4,Decision tree,1080405,AZ,TX
+Location grouped,4,Decision tree,130846,TX,CA
+Location grouped,4,Decision tree,144038,CA,CA
+Location grouped,4,Decision tree,147270,TX,TX
+Location grouped,4,Decision tree,147312,TX,AZ
+Location grouped,4,Decision tree,196870,AZ,AZ
+Location grouped,4,Decision tree,196879,AZ,AZ
+Location grouped,4,Decision tree,212892,CA,TX
+Location grouped,4,Decision tree,218539,AZ,CA
+Location grouped,4,Decision tree,227104,AZ,TX
+Location grouped,4,Decision tree,254988,AZ,AZ
+Location grouped,4,Decision tree,297470,CA,AZ
+Location grouped,4,Decision tree,312735,TX,CA
+Location grouped,4,Decision tree,357823,CA,CA
+Location grouped,4,Decision tree,361084,CA,CA
+Location grouped,4,Decision tree,362097,CA,TX
+Location grouped,4,Decision tree,380363,CA,CA
+Location grouped,4,Decision tree,392829,TX,TX
+Location grouped,4,Decision tree,395208,CA,CA
+Location grouped,4,Decision tree,404749,TX,CA
+Location grouped,4,Decision tree,408852,AZ,AZ
+Location grouped,4,Decision tree,449497,CA,AZ
+Location grouped,4,Decision tree,452094,CA,TX
+Location grouped,4,Decision tree,452502,AZ,CA
+Location grouped,4,Decision tree,452826,TX,CA
+Location grouped,4,Decision tree,452998,TX,CA
+Location grouped,4,Decision tree,453003,TX,TX
+Location grouped,4,Decision tree,453004,TX,TX
+Location grouped,4,Decision tree,567440,AZ,CA
+Location grouped,4,Decision tree,608776,AZ,AZ
+Location grouped,4,Decision tree,608781,AZ,TX
+Location grouped,4,Decision tree,691005,CA,AZ
+Location grouped,4,Decision tree,750809,TX,TX
+Location grouped,4,Decision tree,807038,CA,CA
+Location grouped,4,Decision tree,952203,CA,AZ
+Location grouped,4,Decision tree,974054,AZ,AZ
+Location grouped,4,AdaBoost,1080405,AZ,AZ
+Location grouped,4,AdaBoost,130846,TX,CA
+Location grouped,4,AdaBoost,144038,CA,TX
+Location grouped,4,AdaBoost,147270,TX,CA
+Location grouped,4,AdaBoost,147312,TX,TX
+Location grouped,4,AdaBoost,196870,AZ,AZ
+Location grouped,4,AdaBoost,196879,AZ,CA
+Location grouped,4,AdaBoost,212892,CA,CA
+Location grouped,4,AdaBoost,218539,AZ,CA
+Location grouped,4,AdaBoost,227104,AZ,TX
+Location grouped,4,AdaBoost,254988,AZ,AZ
+Location grouped,4,AdaBoost,297470,CA,AZ
+Location grouped,4,AdaBoost,312735,TX,AZ
+Location grouped,4,AdaBoost,357823,CA,CA
+Location grouped,4,AdaBoost,361084,CA,CA
+Location grouped,4,AdaBoost,362097,CA,AZ
+Location grouped,4,AdaBoost,380363,CA,CA
+Location grouped,4,AdaBoost,392829,TX,CA
+Location grouped,4,AdaBoost,395208,CA,CA
+Location grouped,4,AdaBoost,404749,TX,CA
+Location grouped,4,AdaBoost,408852,AZ,CA
+Location grouped,4,AdaBoost,449497,CA,AZ
+Location grouped,4,AdaBoost,452094,CA,AZ
+Location grouped,4,AdaBoost,452502,AZ,CA
+Location grouped,4,AdaBoost,452826,TX,TX
+Location grouped,4,AdaBoost,452998,TX,CA
+Location grouped,4,AdaBoost,453003,TX,TX
+Location grouped,4,AdaBoost,453004,TX,TX
+Location grouped,4,AdaBoost,567440,AZ,CA
+Location grouped,4,AdaBoost,608776,AZ,TX
+Location grouped,4,AdaBoost,608781,AZ,TX
+Location grouped,4,AdaBoost,691005,CA,CA
+Location grouped,4,AdaBoost,750809,TX,AZ
+Location grouped,4,AdaBoost,807038,CA,CA
+Location grouped,4,AdaBoost,952203,CA,TX
+Location grouped,4,AdaBoost,974054,AZ,AZ
+Location grouped,4,Prior,1080405,AZ,AZ
+Location grouped,4,Prior,130846,TX,AZ
+Location grouped,4,Prior,144038,CA,AZ
+Location grouped,4,Prior,147270,TX,AZ
+Location grouped,4,Prior,147312,TX,AZ
+Location grouped,4,Prior,196870,AZ,AZ
+Location grouped,4,Prior,196879,AZ,AZ
+Location grouped,4,Prior,212892,CA,AZ
+Location grouped,4,Prior,218539,AZ,AZ
+Location grouped,4,Prior,227104,AZ,AZ
+Location grouped,4,Prior,254988,AZ,AZ
+Location grouped,4,Prior,297470,CA,AZ
+Location grouped,4,Prior,312735,TX,AZ
+Location grouped,4,Prior,357823,CA,AZ
+Location grouped,4,Prior,361084,CA,AZ
+Location grouped,4,Prior,362097,CA,AZ
+Location grouped,4,Prior,380363,CA,AZ
+Location grouped,4,Prior,392829,TX,AZ
+Location grouped,4,Prior,395208,CA,AZ
+Location grouped,4,Prior,404749,TX,AZ
+Location grouped,4,Prior,408852,AZ,AZ
+Location grouped,4,Prior,449497,CA,AZ
+Location grouped,4,Prior,452094,CA,AZ
+Location grouped,4,Prior,452502,AZ,AZ
+Location grouped,4,Prior,452826,TX,AZ
+Location grouped,4,Prior,452998,TX,AZ
+Location grouped,4,Prior,453003,TX,AZ
+Location grouped,4,Prior,453004,TX,AZ
+Location grouped,4,Prior,567440,AZ,AZ
+Location grouped,4,Prior,608776,AZ,AZ
+Location grouped,4,Prior,608781,AZ,AZ
+Location grouped,4,Prior,691005,CA,AZ
+Location grouped,4,Prior,750809,TX,AZ
+Location grouped,4,Prior,807038,CA,AZ
+Location grouped,4,Prior,952203,CA,AZ
+Location grouped,4,Prior,974054,AZ,AZ
+Unseen species + locations,0,Multinomial NB,1080401,AZ,AZ
+Unseen species + locations,0,Multinomial NB,123297,TX,TX
+Unseen species + locations,0,Multinomial NB,132208,AZ,AZ
+Unseen species + locations,0,Multinomial NB,132209,AZ,TX
+Unseen species + locations,0,Multinomial NB,132328,AZ,AZ
+Unseen species + locations,0,Multinomial NB,132452,AZ,TX
+Unseen species + locations,0,Multinomial NB,132684,AZ,AZ
+Unseen species + locations,0,Multinomial NB,132844,AZ,TX
+Unseen species + locations,0,Multinomial NB,132890,AZ,TX
+Unseen species + locations,0,Multinomial NB,132967,AZ,AZ
+Unseen species + locations,0,Multinomial NB,132968,AZ,CA
+Unseen species + locations,0,Multinomial NB,133346,AZ,TX
+Unseen species + locations,0,Multinomial NB,133556,AZ,AZ
+Unseen species + locations,0,Multinomial NB,145955,AZ,AZ
+Unseen species + locations,0,Multinomial NB,145957,AZ,AZ
+Unseen species + locations,0,Multinomial NB,193254,AZ,AZ
+Unseen species + locations,0,Multinomial NB,193255,AZ,AZ
+Unseen species + locations,0,Multinomial NB,297543,TX,TX
+Unseen species + locations,0,Multinomial NB,297547,TX,AZ
+Unseen species + locations,0,Multinomial NB,297550,TX,TX
+Unseen species + locations,0,Multinomial NB,321717,AZ,TX
+Unseen species + locations,0,Multinomial NB,321736,AZ,AZ
+Unseen species + locations,0,Multinomial NB,34952,TX,CA
+Unseen species + locations,0,Multinomial NB,357823,CA,CA
+Unseen species + locations,0,Multinomial NB,377125,CA,CA
+Unseen species + locations,0,Multinomial NB,48224,AZ,TX
+Unseen species + locations,0,Multinomial NB,541633,CA,TX
+Unseen species + locations,0,Multinomial NB,547258,CA,AZ
+Unseen species + locations,0,Multinomial NB,552939,CA,TX
+Unseen species + locations,0,Multinomial NB,57994,TX,AZ
+Unseen species + locations,0,Multinomial NB,585126,CA,TX
+Unseen species + locations,0,Multinomial NB,619062,CA,AZ
+Unseen species + locations,0,Multinomial NB,652385,CA,TX
+Unseen species + locations,0,Multinomial NB,669065,CA,AZ
+Unseen species + locations,0,Multinomial NB,691005,CA,TX
+Unseen species + locations,0,Multinomial NB,691650,CA,AZ
+Unseen species + locations,0,Multinomial NB,705765,TX,CA
+Unseen species + locations,0,Multinomial NB,731959,TX,AZ
+Unseen species + locations,0,Multinomial NB,772323,AZ,AZ
+Unseen species + locations,0,Multinomial NB,845953,TX,CA
+Unseen species + locations,0,Multinomial NB,877615,CA,CA
+Unseen species + locations,0,Multinomial NB,900944,TX,AZ
+Unseen species + locations,0,Multinomial NB,952203,CA,AZ
+Unseen species + locations,0,Logistic,1080401,AZ,AZ
+Unseen species + locations,0,Logistic,123297,TX,TX
+Unseen species + locations,0,Logistic,132208,AZ,TX
+Unseen species + locations,0,Logistic,132209,AZ,AZ
+Unseen species + locations,0,Logistic,132328,AZ,AZ
+Unseen species + locations,0,Logistic,132452,AZ,TX
+Unseen species + locations,0,Logistic,132684,AZ,CA
+Unseen species + locations,0,Logistic,132844,AZ,TX
+Unseen species + locations,0,Logistic,132890,AZ,CA
+Unseen species + locations,0,Logistic,132967,AZ,CA
+Unseen species + locations,0,Logistic,132968,AZ,CA
+Unseen species + locations,0,Logistic,133346,AZ,AZ
+Unseen species + locations,0,Logistic,133556,AZ,AZ
+Unseen species + locations,0,Logistic,145955,AZ,AZ
+Unseen species + locations,0,Logistic,145957,AZ,AZ
+Unseen species + locations,0,Logistic,193254,AZ,AZ
+Unseen species + locations,0,Logistic,193255,AZ,AZ
+Unseen species + locations,0,Logistic,297543,TX,TX
+Unseen species + locations,0,Logistic,297547,TX,TX
+Unseen species + locations,0,Logistic,297550,TX,TX
+Unseen species + locations,0,Logistic,321717,AZ,CA
+Unseen species + locations,0,Logistic,321736,AZ,AZ
+Unseen species + locations,0,Logistic,34952,TX,TX
+Unseen species + locations,0,Logistic,357823,CA,CA
+Unseen species + locations,0,Logistic,377125,CA,CA
+Unseen species + locations,0,Logistic,48224,AZ,TX
+Unseen species + locations,0,Logistic,541633,CA,AZ
+Unseen species + locations,0,Logistic,547258,CA,AZ
+Unseen species + locations,0,Logistic,552939,CA,TX
+Unseen species + locations,0,Logistic,57994,TX,CA
+Unseen species + locations,0,Logistic,585126,CA,TX
+Unseen species + locations,0,Logistic,619062,CA,CA
+Unseen species + locations,0,Logistic,652385,CA,TX
+Unseen species + locations,0,Logistic,669065,CA,AZ
+Unseen species + locations,0,Logistic,691005,CA,TX
+Unseen species + locations,0,Logistic,691650,CA,TX
+Unseen species + locations,0,Logistic,705765,TX,CA
+Unseen species + locations,0,Logistic,731959,TX,AZ
+Unseen species + locations,0,Logistic,772323,AZ,TX
+Unseen species + locations,0,Logistic,845953,TX,TX
+Unseen species + locations,0,Logistic,877615,CA,CA
+Unseen species + locations,0,Logistic,900944,TX,CA
+Unseen species + locations,0,Logistic,952203,CA,TX
+Unseen species + locations,0,Decision tree,1080401,AZ,TX
+Unseen species + locations,0,Decision tree,123297,TX,AZ
+Unseen species + locations,0,Decision tree,132208,AZ,AZ
+Unseen species + locations,0,Decision tree,132209,AZ,AZ
+Unseen species + locations,0,Decision tree,132328,AZ,AZ
+Unseen species + locations,0,Decision tree,132452,AZ,AZ
+Unseen species + locations,0,Decision tree,132684,AZ,CA
+Unseen species + locations,0,Decision tree,132844,AZ,AZ
+Unseen species + locations,0,Decision tree,132890,AZ,AZ
+Unseen species + locations,0,Decision tree,132967,AZ,AZ
+Unseen species + locations,0,Decision tree,132968,AZ,AZ
+Unseen species + locations,0,Decision tree,133346,AZ,AZ
+Unseen species + locations,0,Decision tree,133556,AZ,AZ
+Unseen species + locations,0,Decision tree,145955,AZ,AZ
+Unseen species + locations,0,Decision tree,145957,AZ,AZ
+Unseen species + locations,0,Decision tree,193254,AZ,AZ
+Unseen species + locations,0,Decision tree,193255,AZ,AZ
+Unseen species + locations,0,Decision tree,297543,TX,AZ
+Unseen species + locations,0,Decision tree,297547,TX,AZ
+Unseen species + locations,0,Decision tree,297550,TX,TX
+Unseen species + locations,0,Decision tree,321717,AZ,AZ
+Unseen species + locations,0,Decision tree,321736,AZ,AZ
+Unseen species + locations,0,Decision tree,34952,TX,AZ
+Unseen species + locations,0,Decision tree,357823,CA,CA
+Unseen species + locations,0,Decision tree,377125,CA,TX
+Unseen species + locations,0,Decision tree,48224,AZ,AZ
+Unseen species + locations,0,Decision tree,541633,CA,AZ
+Unseen species + locations,0,Decision tree,547258,CA,AZ
+Unseen species + locations,0,Decision tree,552939,CA,AZ
+Unseen species + locations,0,Decision tree,57994,TX,TX
+Unseen species + locations,0,Decision tree,585126,CA,TX
+Unseen species + locations,0,Decision tree,619062,CA,TX
+Unseen species + locations,0,Decision tree,652385,CA,AZ
+Unseen species + locations,0,Decision tree,669065,CA,AZ
+Unseen species + locations,0,Decision tree,691005,CA,AZ
+Unseen species + locations,0,Decision tree,691650,CA,AZ
+Unseen species + locations,0,Decision tree,705765,TX,CA
+Unseen species + locations,0,Decision tree,731959,TX,AZ
+Unseen species + locations,0,Decision tree,772323,AZ,AZ
+Unseen species + locations,0,Decision tree,845953,TX,TX
+Unseen species + locations,0,Decision tree,877615,CA,CA
+Unseen species + locations,0,Decision tree,900944,TX,CA
+Unseen species + locations,0,Decision tree,952203,CA,AZ
+Unseen species + locations,0,AdaBoost,1080401,AZ,TX
+Unseen species + locations,0,AdaBoost,123297,TX,TX
+Unseen species + locations,0,AdaBoost,132208,AZ,AZ
+Unseen species + locations,0,AdaBoost,132209,AZ,AZ
+Unseen species + locations,0,AdaBoost,132328,AZ,AZ
+Unseen species + locations,0,AdaBoost,132452,AZ,TX
+Unseen species + locations,0,AdaBoost,132684,AZ,CA
+Unseen species + locations,0,AdaBoost,132844,AZ,TX
+Unseen species + locations,0,AdaBoost,132890,AZ,TX
+Unseen species + locations,0,AdaBoost,132967,AZ,AZ
+Unseen species + locations,0,AdaBoost,132968,AZ,AZ
+Unseen species + locations,0,AdaBoost,133346,AZ,AZ
+Unseen species + locations,0,AdaBoost,133556,AZ,AZ
+Unseen species + locations,0,AdaBoost,145955,AZ,AZ
+Unseen species + locations,0,AdaBoost,145957,AZ,AZ
+Unseen species + locations,0,AdaBoost,193254,AZ,AZ
+Unseen species + locations,0,AdaBoost,193255,AZ,AZ
+Unseen species + locations,0,AdaBoost,297543,TX,TX
+Unseen species + locations,0,AdaBoost,297547,TX,AZ
+Unseen species + locations,0,AdaBoost,297550,TX,TX
+Unseen species + locations,0,AdaBoost,321717,AZ,TX
+Unseen species + locations,0,AdaBoost,321736,AZ,AZ
+Unseen species + locations,0,AdaBoost,34952,TX,TX
+Unseen species + locations,0,AdaBoost,357823,CA,CA
+Unseen species + locations,0,AdaBoost,377125,CA,CA
+Unseen species + locations,0,AdaBoost,48224,AZ,TX
+Unseen species + locations,0,AdaBoost,541633,CA,AZ
+Unseen species + locations,0,AdaBoost,547258,CA,AZ
+Unseen species + locations,0,AdaBoost,552939,CA,AZ
+Unseen species + locations,0,AdaBoost,57994,TX,TX
+Unseen species + locations,0,AdaBoost,585126,CA,TX
+Unseen species + locations,0,AdaBoost,619062,CA,CA
+Unseen species + locations,0,AdaBoost,652385,CA,TX
+Unseen species + locations,0,AdaBoost,669065,CA,AZ
+Unseen species + locations,0,AdaBoost,691005,CA,AZ
+Unseen species + locations,0,AdaBoost,691650,CA,AZ
+Unseen species + locations,0,AdaBoost,705765,TX,CA
+Unseen species + locations,0,AdaBoost,731959,TX,AZ
+Unseen species + locations,0,AdaBoost,772323,AZ,AZ
+Unseen species + locations,0,AdaBoost,845953,TX,TX
+Unseen species + locations,0,AdaBoost,877615,CA,CA
+Unseen species + locations,0,AdaBoost,900944,TX,CA
+Unseen species + locations,0,AdaBoost,952203,CA,TX
+Unseen species + locations,0,Prior,1080401,AZ,CA
+Unseen species + locations,0,Prior,123297,TX,CA
+Unseen species + locations,0,Prior,132208,AZ,CA
+Unseen species + locations,0,Prior,132209,AZ,CA
+Unseen species + locations,0,Prior,132328,AZ,CA
+Unseen species + locations,0,Prior,132452,AZ,CA
+Unseen species + locations,0,Prior,132684,AZ,CA
+Unseen species + locations,0,Prior,132844,AZ,CA
+Unseen species + locations,0,Prior,132890,AZ,CA
+Unseen species + locations,0,Prior,132967,AZ,CA
+Unseen species + locations,0,Prior,132968,AZ,CA
+Unseen species + locations,0,Prior,133346,AZ,CA
+Unseen species + locations,0,Prior,133556,AZ,CA
+Unseen species + locations,0,Prior,145955,AZ,CA
+Unseen species + locations,0,Prior,145957,AZ,CA
+Unseen species + locations,0,Prior,193254,AZ,CA
+Unseen species + locations,0,Prior,193255,AZ,CA
+Unseen species + locations,0,Prior,297543,TX,CA
+Unseen species + locations,0,Prior,297547,TX,CA
+Unseen species + locations,0,Prior,297550,TX,CA
+Unseen species + locations,0,Prior,321717,AZ,CA
+Unseen species + locations,0,Prior,321736,AZ,CA
+Unseen species + locations,0,Prior,34952,TX,CA
+Unseen species + locations,0,Prior,357823,CA,CA
+Unseen species + locations,0,Prior,377125,CA,CA
+Unseen species + locations,0,Prior,48224,AZ,CA
+Unseen species + locations,0,Prior,541633,CA,CA
+Unseen species + locations,0,Prior,547258,CA,CA
+Unseen species + locations,0,Prior,552939,CA,CA
+Unseen species + locations,0,Prior,57994,TX,CA
+Unseen species + locations,0,Prior,585126,CA,CA
+Unseen species + locations,0,Prior,619062,CA,CA
+Unseen species + locations,0,Prior,652385,CA,CA
+Unseen species + locations,0,Prior,669065,CA,CA
+Unseen species + locations,0,Prior,691005,CA,CA
+Unseen species + locations,0,Prior,691650,CA,CA
+Unseen species + locations,0,Prior,705765,TX,CA
+Unseen species + locations,0,Prior,731959,TX,CA
+Unseen species + locations,0,Prior,772323,AZ,CA
+Unseen species + locations,0,Prior,845953,TX,CA
+Unseen species + locations,0,Prior,877615,CA,CA
+Unseen species + locations,0,Prior,900944,TX,CA
+Unseen species + locations,0,Prior,952203,CA,CA
+Unseen species + locations,1,Multinomial NB,114789,AZ,AZ
+Unseen species + locations,1,Multinomial NB,121403,AZ,CA
+Unseen species + locations,1,Multinomial NB,141468,TX,AZ
+Unseen species + locations,1,Multinomial NB,163986,CA,CA
+Unseen species + locations,1,Multinomial NB,17795,CA,CA
+Unseen species + locations,1,Multinomial NB,210719,TX,AZ
+Unseen species + locations,1,Multinomial NB,277744,TX,AZ
+Unseen species + locations,1,Multinomial NB,286971,CA,AZ
+Unseen species + locations,1,Multinomial NB,297470,CA,AZ
+Unseen species + locations,1,Multinomial NB,299108,TX,CA
+Unseen species + locations,1,Multinomial NB,312735,TX,CA
+Unseen species + locations,1,Multinomial NB,323984,CA,AZ
+Unseen species + locations,1,Multinomial NB,324293,AZ,AZ
+Unseen species + locations,1,Multinomial NB,34088,TX,AZ
+Unseen species + locations,1,Multinomial NB,345878,CA,CA
+Unseen species + locations,1,Multinomial NB,362097,CA,CA
+Unseen species + locations,1,Multinomial NB,384977,CA,CA
+Unseen species + locations,1,Multinomial NB,408852,AZ,AZ
+Unseen species + locations,1,Multinomial NB,452706,TX,CA
+Unseen species + locations,1,Multinomial NB,452826,TX,CA
+Unseen species + locations,1,Multinomial NB,453026,TX,TX
+Unseen species + locations,1,Multinomial NB,461828,CA,CA
+Unseen species + locations,1,Multinomial NB,465656,CA,CA
+Unseen species + locations,1,Multinomial NB,533394,CA,CA
+Unseen species + locations,1,Multinomial NB,534824,TX,AZ
+Unseen species + locations,1,Multinomial NB,583809,AZ,AZ
+Unseen species + locations,1,Multinomial NB,611001,AZ,AZ
+Unseen species + locations,1,Multinomial NB,611977,AZ,CA
+Unseen species + locations,1,Multinomial NB,611978,AZ,CA
+Unseen species + locations,1,Multinomial NB,623628,AZ,AZ
+Unseen species + locations,1,Multinomial NB,623629,AZ,CA
+Unseen species + locations,1,Multinomial NB,624546,AZ,AZ
+Unseen species + locations,1,Multinomial NB,632234,AZ,AZ
+Unseen species + locations,1,Multinomial NB,666132,CA,AZ
+Unseen species + locations,1,Multinomial NB,700909,AZ,CA
+Unseen species + locations,1,Multinomial NB,710475,AZ,AZ
+Unseen species + locations,1,Multinomial NB,779907,CA,CA
+Unseen species + locations,1,Multinomial NB,941132,AZ,AZ
+Unseen species + locations,1,Logistic,114789,AZ,AZ
+Unseen species + locations,1,Logistic,121403,AZ,CA
+Unseen species + locations,1,Logistic,141468,TX,AZ
+Unseen species + locations,1,Logistic,163986,CA,CA
+Unseen species + locations,1,Logistic,17795,CA,TX
+Unseen species + locations,1,Logistic,210719,TX,TX
+Unseen species + locations,1,Logistic,277744,TX,CA
+Unseen species + locations,1,Logistic,286971,CA,AZ
+Unseen species + locations,1,Logistic,297470,CA,AZ
+Unseen species + locations,1,Logistic,299108,TX,AZ
+Unseen species + locations,1,Logistic,312735,TX,TX
+Unseen species + locations,1,Logistic,323984,CA,TX
+Unseen species + locations,1,Logistic,324293,AZ,AZ
+Unseen species + locations,1,Logistic,34088,TX,TX
+Unseen species + locations,1,Logistic,345878,CA,CA
+Unseen species + locations,1,Logistic,362097,CA,CA
+Unseen species + locations,1,Logistic,384977,CA,CA
+Unseen species + locations,1,Logistic,408852,AZ,CA
+Unseen species + locations,1,Logistic,452706,TX,CA
+Unseen species + locations,1,Logistic,452826,TX,TX
+Unseen species + locations,1,Logistic,453026,TX,TX
+Unseen species + locations,1,Logistic,461828,CA,TX
+Unseen species + locations,1,Logistic,465656,CA,CA
+Unseen species + locations,1,Logistic,533394,CA,AZ
+Unseen species + locations,1,Logistic,534824,TX,CA
+Unseen species + locations,1,Logistic,583809,AZ,TX
+Unseen species + locations,1,Logistic,611001,AZ,AZ
+Unseen species + locations,1,Logistic,611977,AZ,CA
+Unseen species + locations,1,Logistic,611978,AZ,CA
+Unseen species + locations,1,Logistic,623628,AZ,AZ
+Unseen species + locations,1,Logistic,623629,AZ,CA
+Unseen species + locations,1,Logistic,624546,AZ,AZ
+Unseen species + locations,1,Logistic,632234,AZ,AZ
+Unseen species + locations,1,Logistic,666132,CA,AZ
+Unseen species + locations,1,Logistic,700909,AZ,CA
+Unseen species + locations,1,Logistic,710475,AZ,AZ
+Unseen species + locations,1,Logistic,779907,CA,AZ
+Unseen species + locations,1,Logistic,941132,AZ,CA
+Unseen species + locations,1,Decision tree,114789,AZ,AZ
+Unseen species + locations,1,Decision tree,121403,AZ,TX
+Unseen species + locations,1,Decision tree,141468,TX,AZ
+Unseen species + locations,1,Decision tree,163986,CA,CA
+Unseen species + locations,1,Decision tree,17795,CA,CA
+Unseen species + locations,1,Decision tree,210719,TX,TX
+Unseen species + locations,1,Decision tree,277744,TX,AZ
+Unseen species + locations,1,Decision tree,286971,CA,AZ
+Unseen species + locations,1,Decision tree,297470,CA,AZ
+Unseen species + locations,1,Decision tree,299108,TX,AZ
+Unseen species + locations,1,Decision tree,312735,TX,TX
+Unseen species + locations,1,Decision tree,323984,CA,AZ
+Unseen species + locations,1,Decision tree,324293,AZ,TX
+Unseen species + locations,1,Decision tree,34088,TX,AZ
+Unseen species + locations,1,Decision tree,345878,CA,CA
+Unseen species + locations,1,Decision tree,362097,CA,TX
+Unseen species + locations,1,Decision tree,384977,CA,AZ
+Unseen species + locations,1,Decision tree,408852,AZ,AZ
+Unseen species + locations,1,Decision tree,452706,TX,CA
+Unseen species + locations,1,Decision tree,452826,TX,CA
+Unseen species + locations,1,Decision tree,453026,TX,TX
+Unseen species + locations,1,Decision tree,461828,CA,TX
+Unseen species + locations,1,Decision tree,465656,CA,CA
+Unseen species + locations,1,Decision tree,533394,CA,AZ
+Unseen species + locations,1,Decision tree,534824,TX,AZ
+Unseen species + locations,1,Decision tree,583809,AZ,TX
+Unseen species + locations,1,Decision tree,611001,AZ,AZ
+Unseen species + locations,1,Decision tree,611977,AZ,CA
+Unseen species + locations,1,Decision tree,611978,AZ,CA
+Unseen species + locations,1,Decision tree,623628,AZ,TX
+Unseen species + locations,1,Decision tree,623629,AZ,CA
+Unseen species + locations,1,Decision tree,624546,AZ,AZ
+Unseen species + locations,1,Decision tree,632234,AZ,TX
+Unseen species + locations,1,Decision tree,666132,CA,AZ
+Unseen species + locations,1,Decision tree,700909,AZ,CA
+Unseen species + locations,1,Decision tree,710475,AZ,AZ
+Unseen species + locations,1,Decision tree,779907,CA,CA
+Unseen species + locations,1,Decision tree,941132,AZ,TX
+Unseen species + locations,1,AdaBoost,114789,AZ,AZ
+Unseen species + locations,1,AdaBoost,121403,AZ,CA
+Unseen species + locations,1,AdaBoost,141468,TX,TX
+Unseen species + locations,1,AdaBoost,163986,CA,CA
+Unseen species + locations,1,AdaBoost,17795,CA,CA
+Unseen species + locations,1,AdaBoost,210719,TX,AZ
+Unseen species + locations,1,AdaBoost,277744,TX,AZ
+Unseen species + locations,1,AdaBoost,286971,CA,AZ
+Unseen species + locations,1,AdaBoost,297470,CA,AZ
+Unseen species + locations,1,AdaBoost,299108,TX,AZ
+Unseen species + locations,1,AdaBoost,312735,TX,TX
+Unseen species + locations,1,AdaBoost,323984,CA,AZ
+Unseen species + locations,1,AdaBoost,324293,AZ,AZ
+Unseen species + locations,1,AdaBoost,34088,TX,TX
+Unseen species + locations,1,AdaBoost,345878,CA,CA
+Unseen species + locations,1,AdaBoost,362097,CA,CA
+Unseen species + locations,1,AdaBoost,384977,CA,AZ
+Unseen species + locations,1,AdaBoost,408852,AZ,AZ
+Unseen species + locations,1,AdaBoost,452706,TX,CA
+Unseen species + locations,1,AdaBoost,452826,TX,TX
+Unseen species + locations,1,AdaBoost,453026,TX,CA
+Unseen species + locations,1,AdaBoost,461828,CA,CA
+Unseen species + locations,1,AdaBoost,465656,CA,CA
+Unseen species + locations,1,AdaBoost,533394,CA,CA
+Unseen species + locations,1,AdaBoost,534824,TX,AZ
+Unseen species + locations,1,AdaBoost,583809,AZ,TX
+Unseen species + locations,1,AdaBoost,611001,AZ,AZ
+Unseen species + locations,1,AdaBoost,611977,AZ,TX
+Unseen species + locations,1,AdaBoost,611978,AZ,CA
+Unseen species + locations,1,AdaBoost,623628,AZ,AZ
+Unseen species + locations,1,AdaBoost,623629,AZ,CA
+Unseen species + locations,1,AdaBoost,624546,AZ,TX
+Unseen species + locations,1,AdaBoost,632234,AZ,AZ
+Unseen species + locations,1,AdaBoost,666132,CA,AZ
+Unseen species + locations,1,AdaBoost,700909,AZ,CA
+Unseen species + locations,1,AdaBoost,710475,AZ,AZ
+Unseen species + locations,1,AdaBoost,779907,CA,CA
+Unseen species + locations,1,AdaBoost,941132,AZ,AZ
+Unseen species + locations,1,Prior,114789,AZ,CA
+Unseen species + locations,1,Prior,121403,AZ,CA
+Unseen species + locations,1,Prior,141468,TX,CA
+Unseen species + locations,1,Prior,163986,CA,CA
+Unseen species + locations,1,Prior,17795,CA,CA
+Unseen species + locations,1,Prior,210719,TX,CA
+Unseen species + locations,1,Prior,277744,TX,CA
+Unseen species + locations,1,Prior,286971,CA,CA
+Unseen species + locations,1,Prior,297470,CA,CA
+Unseen species + locations,1,Prior,299108,TX,CA
+Unseen species + locations,1,Prior,312735,TX,CA
+Unseen species + locations,1,Prior,323984,CA,CA
+Unseen species + locations,1,Prior,324293,AZ,CA
+Unseen species + locations,1,Prior,34088,TX,CA
+Unseen species + locations,1,Prior,345878,CA,CA
+Unseen species + locations,1,Prior,362097,CA,CA
+Unseen species + locations,1,Prior,384977,CA,CA
+Unseen species + locations,1,Prior,408852,AZ,CA
+Unseen species + locations,1,Prior,452706,TX,CA
+Unseen species + locations,1,Prior,452826,TX,CA
+Unseen species + locations,1,Prior,453026,TX,CA
+Unseen species + locations,1,Prior,461828,CA,CA
+Unseen species + locations,1,Prior,465656,CA,CA
+Unseen species + locations,1,Prior,533394,CA,CA
+Unseen species + locations,1,Prior,534824,TX,CA
+Unseen species + locations,1,Prior,583809,AZ,CA
+Unseen species + locations,1,Prior,611001,AZ,CA
+Unseen species + locations,1,Prior,611977,AZ,CA
+Unseen species + locations,1,Prior,611978,AZ,CA
+Unseen species + locations,1,Prior,623628,AZ,CA
+Unseen species + locations,1,Prior,623629,AZ,CA
+Unseen species + locations,1,Prior,624546,AZ,CA
+Unseen species + locations,1,Prior,632234,AZ,CA
+Unseen species + locations,1,Prior,666132,CA,CA
+Unseen species + locations,1,Prior,700909,AZ,CA
+Unseen species + locations,1,Prior,710475,AZ,CA
+Unseen species + locations,1,Prior,779907,CA,CA
+Unseen species + locations,1,Prior,941132,AZ,CA
+Unseen species + locations,2,Multinomial NB,130846,TX,CA
+Unseen species + locations,2,Multinomial NB,134480,CA,CA
+Unseen species + locations,2,Multinomial NB,135420,CA,CA
+Unseen species + locations,2,Multinomial NB,135438,CA,CA
+Unseen species + locations,2,Multinomial NB,163344,CA,CA
+Unseen species + locations,2,Multinomial NB,163349,CA,CA
+Unseen species + locations,2,Multinomial NB,175369,AZ,AZ
+Unseen species + locations,2,Multinomial NB,218535,AZ,CA
+Unseen species + locations,2,Multinomial NB,218539,AZ,CA
+Unseen species + locations,2,Multinomial NB,227104,AZ,TX
+Unseen species + locations,2,Multinomial NB,230019,TX,CA
+Unseen species + locations,2,Multinomial NB,251890,AZ,TX
+Unseen species + locations,2,Multinomial NB,256444,CA,AZ
+Unseen species + locations,2,Multinomial NB,265124,CA,CA
+Unseen species + locations,2,Multinomial NB,265347,AZ,TX
+Unseen species + locations,2,Multinomial NB,318524,TX,TX
+Unseen species + locations,2,Multinomial NB,34329,AZ,TX
+Unseen species + locations,2,Multinomial NB,392829,TX,CA
+Unseen species + locations,2,Multinomial NB,416763,TX,TX
+Unseen species + locations,2,Multinomial NB,428179,TX,TX
+Unseen species + locations,2,Multinomial NB,450846,CA,CA
+Unseen species + locations,2,Multinomial NB,452502,AZ,CA
+Unseen species + locations,2,Multinomial NB,452998,TX,CA
+Unseen species + locations,2,Multinomial NB,453003,TX,TX
+Unseen species + locations,2,Multinomial NB,453004,TX,TX
+Unseen species + locations,2,Multinomial NB,567440,AZ,CA
+Unseen species + locations,2,Multinomial NB,574647,CA,CA
+Unseen species + locations,2,Multinomial NB,608776,AZ,AZ
+Unseen species + locations,2,Multinomial NB,608781,AZ,TX
+Unseen species + locations,2,Multinomial NB,660470,CA,TX
+Unseen species + locations,2,Multinomial NB,70990,TX,AZ
+Unseen species + locations,2,Multinomial NB,750809,TX,CA
+Unseen species + locations,2,Multinomial NB,87027,AZ,AZ
+Unseen species + locations,2,Multinomial NB,964245,CA,CA
+Unseen species + locations,2,Multinomial NB,964250,CA,CA
+Unseen species + locations,2,Multinomial NB,964290,CA,CA
+Unseen species + locations,2,Logistic,130846,TX,CA
+Unseen species + locations,2,Logistic,134480,CA,TX
+Unseen species + locations,2,Logistic,135420,CA,TX
+Unseen species + locations,2,Logistic,135438,CA,CA
+Unseen species + locations,2,Logistic,163344,CA,TX
+Unseen species + locations,2,Logistic,163349,CA,CA
+Unseen species + locations,2,Logistic,175369,AZ,TX
+Unseen species + locations,2,Logistic,218535,AZ,CA
+Unseen species + locations,2,Logistic,218539,AZ,TX
+Unseen species + locations,2,Logistic,227104,AZ,TX
+Unseen species + locations,2,Logistic,230019,TX,TX
+Unseen species + locations,2,Logistic,251890,AZ,TX
+Unseen species + locations,2,Logistic,256444,CA,TX
+Unseen species + locations,2,Logistic,265124,CA,CA
+Unseen species + locations,2,Logistic,265347,AZ,TX
+Unseen species + locations,2,Logistic,318524,TX,TX
+Unseen species + locations,2,Logistic,34329,AZ,TX
+Unseen species + locations,2,Logistic,392829,TX,TX
+Unseen species + locations,2,Logistic,416763,TX,TX
+Unseen species + locations,2,Logistic,428179,TX,TX
+Unseen species + locations,2,Logistic,450846,CA,TX
+Unseen species + locations,2,Logistic,452502,AZ,TX
+Unseen species + locations,2,Logistic,452998,TX,CA
+Unseen species + locations,2,Logistic,453003,TX,CA
+Unseen species + locations,2,Logistic,453004,TX,TX
+Unseen species + locations,2,Logistic,567440,AZ,AZ
+Unseen species + locations,2,Logistic,574647,CA,TX
+Unseen species + locations,2,Logistic,608776,AZ,TX
+Unseen species + locations,2,Logistic,608781,AZ,CA
+Unseen species + locations,2,Logistic,660470,CA,TX
+Unseen species + locations,2,Logistic,70990,TX,TX
+Unseen species + locations,2,Logistic,750809,TX,CA
+Unseen species + locations,2,Logistic,87027,AZ,AZ
+Unseen species + locations,2,Logistic,964245,CA,TX
+Unseen species + locations,2,Logistic,964250,CA,TX
+Unseen species + locations,2,Logistic,964290,CA,TX
+Unseen species + locations,2,Decision tree,130846,TX,CA
+Unseen species + locations,2,Decision tree,134480,CA,TX
+Unseen species + locations,2,Decision tree,135420,CA,CA
+Unseen species + locations,2,Decision tree,135438,CA,CA
+Unseen species + locations,2,Decision tree,163344,CA,TX
+Unseen species + locations,2,Decision tree,163349,CA,TX
+Unseen species + locations,2,Decision tree,175369,AZ,TX
+Unseen species + locations,2,Decision tree,218535,AZ,TX
+Unseen species + locations,2,Decision tree,218539,AZ,TX
+Unseen species + locations,2,Decision tree,227104,AZ,TX
+Unseen species + locations,2,Decision tree,230019,TX,TX
+Unseen species + locations,2,Decision tree,251890,AZ,TX
+Unseen species + locations,2,Decision tree,256444,CA,AZ
+Unseen species + locations,2,Decision tree,265124,CA,TX
+Unseen species + locations,2,Decision tree,265347,AZ,TX
+Unseen species + locations,2,Decision tree,318524,TX,CA
+Unseen species + locations,2,Decision tree,34329,AZ,TX
+Unseen species + locations,2,Decision tree,392829,TX,TX
+Unseen species + locations,2,Decision tree,416763,TX,CA
+Unseen species + locations,2,Decision tree,428179,TX,AZ
+Unseen species + locations,2,Decision tree,450846,CA,CA
+Unseen species + locations,2,Decision tree,452502,AZ,TX
+Unseen species + locations,2,Decision tree,452998,TX,CA
+Unseen species + locations,2,Decision tree,453003,TX,AZ
+Unseen species + locations,2,Decision tree,453004,TX,TX
+Unseen species + locations,2,Decision tree,567440,AZ,CA
+Unseen species + locations,2,Decision tree,574647,CA,CA
+Unseen species + locations,2,Decision tree,608776,AZ,CA
+Unseen species + locations,2,Decision tree,608781,AZ,CA
+Unseen species + locations,2,Decision tree,660470,CA,AZ
+Unseen species + locations,2,Decision tree,70990,TX,TX
+Unseen species + locations,2,Decision tree,750809,TX,CA
+Unseen species + locations,2,Decision tree,87027,AZ,AZ
+Unseen species + locations,2,Decision tree,964245,CA,CA
+Unseen species + locations,2,Decision tree,964250,CA,CA
+Unseen species + locations,2,Decision tree,964290,CA,TX
+Unseen species + locations,2,AdaBoost,130846,TX,CA
+Unseen species + locations,2,AdaBoost,134480,CA,AZ
+Unseen species + locations,2,AdaBoost,135420,CA,CA
+Unseen species + locations,2,AdaBoost,135438,CA,CA
+Unseen species + locations,2,AdaBoost,163344,CA,CA
+Unseen species + locations,2,AdaBoost,163349,CA,CA
+Unseen species + locations,2,AdaBoost,175369,AZ,AZ
+Unseen species + locations,2,AdaBoost,218535,AZ,TX
+Unseen species + locations,2,AdaBoost,218539,AZ,CA
+Unseen species + locations,2,AdaBoost,227104,AZ,TX
+Unseen species + locations,2,AdaBoost,230019,TX,TX
+Unseen species + locations,2,AdaBoost,251890,AZ,TX
+Unseen species + locations,2,AdaBoost,256444,CA,AZ
+Unseen species + locations,2,AdaBoost,265124,CA,AZ
+Unseen species + locations,2,AdaBoost,265347,AZ,TX
+Unseen species + locations,2,AdaBoost,318524,TX,TX
+Unseen species + locations,2,AdaBoost,34329,AZ,AZ
+Unseen species + locations,2,AdaBoost,392829,TX,CA
+Unseen species + locations,2,AdaBoost,416763,TX,TX
+Unseen species + locations,2,AdaBoost,428179,TX,TX
+Unseen species + locations,2,AdaBoost,450846,CA,CA
+Unseen species + locations,2,AdaBoost,452502,AZ,CA
+Unseen species + locations,2,AdaBoost,452998,TX,CA
+Unseen species + locations,2,AdaBoost,453003,TX,TX
+Unseen species + locations,2,AdaBoost,453004,TX,TX
+Unseen species + locations,2,AdaBoost,567440,AZ,CA
+Unseen species + locations,2,AdaBoost,574647,CA,CA
+Unseen species + locations,2,AdaBoost,608776,AZ,CA
+Unseen species + locations,2,AdaBoost,608781,AZ,CA
+Unseen species + locations,2,AdaBoost,660470,CA,TX
+Unseen species + locations,2,AdaBoost,70990,TX,AZ
+Unseen species + locations,2,AdaBoost,750809,TX,TX
+Unseen species + locations,2,AdaBoost,87027,AZ,CA
+Unseen species + locations,2,AdaBoost,964245,CA,CA
+Unseen species + locations,2,AdaBoost,964250,CA,CA
+Unseen species + locations,2,AdaBoost,964290,CA,CA
+Unseen species + locations,2,Prior,130846,TX,AZ
+Unseen species + locations,2,Prior,134480,CA,AZ
+Unseen species + locations,2,Prior,135420,CA,AZ
+Unseen species + locations,2,Prior,135438,CA,AZ
+Unseen species + locations,2,Prior,163344,CA,AZ
+Unseen species + locations,2,Prior,163349,CA,AZ
+Unseen species + locations,2,Prior,175369,AZ,AZ
+Unseen species + locations,2,Prior,218535,AZ,AZ
+Unseen species + locations,2,Prior,218539,AZ,AZ
+Unseen species + locations,2,Prior,227104,AZ,AZ
+Unseen species + locations,2,Prior,230019,TX,AZ
+Unseen species + locations,2,Prior,251890,AZ,AZ
+Unseen species + locations,2,Prior,256444,CA,AZ
+Unseen species + locations,2,Prior,265124,CA,AZ
+Unseen species + locations,2,Prior,265347,AZ,AZ
+Unseen species + locations,2,Prior,318524,TX,AZ
+Unseen species + locations,2,Prior,34329,AZ,AZ
+Unseen species + locations,2,Prior,392829,TX,AZ
+Unseen species + locations,2,Prior,416763,TX,AZ
+Unseen species + locations,2,Prior,428179,TX,AZ
+Unseen species + locations,2,Prior,450846,CA,AZ
+Unseen species + locations,2,Prior,452502,AZ,AZ
+Unseen species + locations,2,Prior,452998,TX,AZ
+Unseen species + locations,2,Prior,453003,TX,AZ
+Unseen species + locations,2,Prior,453004,TX,AZ
+Unseen species + locations,2,Prior,567440,AZ,AZ
+Unseen species + locations,2,Prior,574647,CA,AZ
+Unseen species + locations,2,Prior,608776,AZ,AZ
+Unseen species + locations,2,Prior,608781,AZ,AZ
+Unseen species + locations,2,Prior,660470,CA,AZ
+Unseen species + locations,2,Prior,70990,TX,AZ
+Unseen species + locations,2,Prior,750809,TX,AZ
+Unseen species + locations,2,Prior,87027,AZ,AZ
+Unseen species + locations,2,Prior,964245,CA,AZ
+Unseen species + locations,2,Prior,964250,CA,AZ
+Unseen species + locations,2,Prior,964290,CA,AZ
+Unseen species + locations,3,Multinomial NB,1089596,CA,TX
+Unseen species + locations,3,Multinomial NB,109164,TX,CA
+Unseen species + locations,3,Multinomial NB,109171,TX,AZ
+Unseen species + locations,3,Multinomial NB,1106496,TX,TX
+Unseen species + locations,3,Multinomial NB,120845,AZ,AZ
+Unseen species + locations,3,Multinomial NB,123582,TX,AZ
+Unseen species + locations,3,Multinomial NB,1382,TX,CA
+Unseen species + locations,3,Multinomial NB,140011,AZ,AZ
+Unseen species + locations,3,Multinomial NB,147270,TX,CA
+Unseen species + locations,3,Multinomial NB,150244,CA,CA
+Unseen species + locations,3,Multinomial NB,154199,AZ,CA
+Unseen species + locations,3,Multinomial NB,154976,TX,AZ
+Unseen species + locations,3,Multinomial NB,154983,TX,AZ
+Unseen species + locations,3,Multinomial NB,195342,CA,CA
+Unseen species + locations,3,Multinomial NB,212892,CA,CA
+Unseen species + locations,3,Multinomial NB,233658,TX,AZ
+Unseen species + locations,3,Multinomial NB,254988,AZ,CA
+Unseen species + locations,3,Multinomial NB,317033,CA,CA
+Unseen species + locations,3,Multinomial NB,321958,AZ,CA
+Unseen species + locations,3,Multinomial NB,363448,CA,CA
+Unseen species + locations,3,Multinomial NB,404749,TX,CA
+Unseen species + locations,3,Multinomial NB,445707,CA,CA
+Unseen species + locations,3,Multinomial NB,452094,CA,TX
+Unseen species + locations,3,Multinomial NB,452611,TX,AZ
+Unseen species + locations,3,Multinomial NB,458919,CA,AZ
+Unseen species + locations,3,Multinomial NB,503346,CA,AZ
+Unseen species + locations,3,Multinomial NB,511453,AZ,CA
+Unseen species + locations,3,Multinomial NB,511471,AZ,TX
+Unseen species + locations,3,Multinomial NB,527676,CA,CA
+Unseen species + locations,3,Multinomial NB,551487,AZ,CA
+Unseen species + locations,3,Multinomial NB,562113,AZ,CA
+Unseen species + locations,3,Multinomial NB,578134,CA,AZ
+Unseen species + locations,3,Multinomial NB,720644,CA,CA
+Unseen species + locations,3,Multinomial NB,974054,AZ,AZ
+Unseen species + locations,3,Logistic,1089596,CA,CA
+Unseen species + locations,3,Logistic,109164,TX,AZ
+Unseen species + locations,3,Logistic,109171,TX,CA
+Unseen species + locations,3,Logistic,1106496,TX,TX
+Unseen species + locations,3,Logistic,120845,AZ,AZ
+Unseen species + locations,3,Logistic,123582,TX,AZ
+Unseen species + locations,3,Logistic,1382,TX,TX
+Unseen species + locations,3,Logistic,140011,AZ,AZ
+Unseen species + locations,3,Logistic,147270,TX,CA
+Unseen species + locations,3,Logistic,150244,CA,AZ
+Unseen species + locations,3,Logistic,154199,AZ,AZ
+Unseen species + locations,3,Logistic,154976,TX,AZ
+Unseen species + locations,3,Logistic,154983,TX,AZ
+Unseen species + locations,3,Logistic,195342,CA,CA
+Unseen species + locations,3,Logistic,212892,CA,TX
+Unseen species + locations,3,Logistic,233658,TX,AZ
+Unseen species + locations,3,Logistic,254988,AZ,CA
+Unseen species + locations,3,Logistic,317033,CA,CA
+Unseen species + locations,3,Logistic,321958,AZ,AZ
+Unseen species + locations,3,Logistic,363448,CA,CA
+Unseen species + locations,3,Logistic,404749,TX,TX
+Unseen species + locations,3,Logistic,445707,CA,TX
+Unseen species + locations,3,Logistic,452094,CA,AZ
+Unseen species + locations,3,Logistic,452611,TX,AZ
+Unseen species + locations,3,Logistic,458919,CA,AZ
+Unseen species + locations,3,Logistic,503346,CA,AZ
+Unseen species + locations,3,Logistic,511453,AZ,CA
+Unseen species + locations,3,Logistic,511471,AZ,TX
+Unseen species + locations,3,Logistic,527676,CA,AZ
+Unseen species + locations,3,Logistic,551487,AZ,AZ
+Unseen species + locations,3,Logistic,562113,AZ,CA
+Unseen species + locations,3,Logistic,578134,CA,AZ
+Unseen species + locations,3,Logistic,720644,CA,AZ
+Unseen species + locations,3,Logistic,974054,AZ,AZ
+Unseen species + locations,3,Decision tree,1089596,CA,CA
+Unseen species + locations,3,Decision tree,109164,TX,AZ
+Unseen species + locations,3,Decision tree,109171,TX,AZ
+Unseen species + locations,3,Decision tree,1106496,TX,AZ
+Unseen species + locations,3,Decision tree,120845,AZ,AZ
+Unseen species + locations,3,Decision tree,123582,TX,CA
+Unseen species + locations,3,Decision tree,1382,TX,TX
+Unseen species + locations,3,Decision tree,140011,AZ,AZ
+Unseen species + locations,3,Decision tree,147270,TX,CA
+Unseen species + locations,3,Decision tree,150244,CA,TX
+Unseen species + locations,3,Decision tree,154199,AZ,CA
+Unseen species + locations,3,Decision tree,154976,TX,AZ
+Unseen species + locations,3,Decision tree,154983,TX,AZ
+Unseen species + locations,3,Decision tree,195342,CA,CA
+Unseen species + locations,3,Decision tree,212892,CA,TX
+Unseen species + locations,3,Decision tree,233658,TX,CA
+Unseen species + locations,3,Decision tree,254988,AZ,CA
+Unseen species + locations,3,Decision tree,317033,CA,AZ
+Unseen species + locations,3,Decision tree,321958,AZ,CA
+Unseen species + locations,3,Decision tree,363448,CA,CA
+Unseen species + locations,3,Decision tree,404749,TX,CA
+Unseen species + locations,3,Decision tree,445707,CA,TX
+Unseen species + locations,3,Decision tree,452094,CA,AZ
+Unseen species + locations,3,Decision tree,452611,TX,CA
+Unseen species + locations,3,Decision tree,458919,CA,AZ
+Unseen species + locations,3,Decision tree,503346,CA,AZ
+Unseen species + locations,3,Decision tree,511453,AZ,CA
+Unseen species + locations,3,Decision tree,511471,AZ,AZ
+Unseen species + locations,3,Decision tree,527676,CA,TX
+Unseen species + locations,3,Decision tree,551487,AZ,AZ
+Unseen species + locations,3,Decision tree,562113,AZ,TX
+Unseen species + locations,3,Decision tree,578134,CA,AZ
+Unseen species + locations,3,Decision tree,720644,CA,CA
+Unseen species + locations,3,Decision tree,974054,AZ,AZ
+Unseen species + locations,3,AdaBoost,1089596,CA,CA
+Unseen species + locations,3,AdaBoost,109164,TX,AZ
+Unseen species + locations,3,AdaBoost,109171,TX,AZ
+Unseen species + locations,3,AdaBoost,1106496,TX,AZ
+Unseen species + locations,3,AdaBoost,120845,AZ,AZ
+Unseen species + locations,3,AdaBoost,123582,TX,CA
+Unseen species + locations,3,AdaBoost,1382,TX,CA
+Unseen species + locations,3,AdaBoost,140011,AZ,AZ
+Unseen species + locations,3,AdaBoost,147270,TX,CA
+Unseen species + locations,3,AdaBoost,150244,CA,AZ
+Unseen species + locations,3,AdaBoost,154199,AZ,CA
+Unseen species + locations,3,AdaBoost,154976,TX,AZ
+Unseen species + locations,3,AdaBoost,154983,TX,AZ
+Unseen species + locations,3,AdaBoost,195342,CA,TX
+Unseen species + locations,3,AdaBoost,212892,CA,TX
+Unseen species + locations,3,AdaBoost,233658,TX,AZ
+Unseen species + locations,3,AdaBoost,254988,AZ,CA
+Unseen species + locations,3,AdaBoost,317033,CA,TX
+Unseen species + locations,3,AdaBoost,321958,AZ,TX
+Unseen species + locations,3,AdaBoost,363448,CA,CA
+Unseen species + locations,3,AdaBoost,404749,TX,CA
+Unseen species + locations,3,AdaBoost,445707,CA,TX
+Unseen species + locations,3,AdaBoost,452094,CA,AZ
+Unseen species + locations,3,AdaBoost,452611,TX,AZ
+Unseen species + locations,3,AdaBoost,458919,CA,AZ
+Unseen species + locations,3,AdaBoost,503346,CA,AZ
+Unseen species + locations,3,AdaBoost,511453,AZ,TX
+Unseen species + locations,3,AdaBoost,511471,AZ,TX
+Unseen species + locations,3,AdaBoost,527676,CA,AZ
+Unseen species + locations,3,AdaBoost,551487,AZ,AZ
+Unseen species + locations,3,AdaBoost,562113,AZ,AZ
+Unseen species + locations,3,AdaBoost,578134,CA,AZ
+Unseen species + locations,3,AdaBoost,720644,CA,CA
+Unseen species + locations,3,AdaBoost,974054,AZ,AZ
+Unseen species + locations,3,Prior,1089596,CA,AZ
+Unseen species + locations,3,Prior,109164,TX,AZ
+Unseen species + locations,3,Prior,109171,TX,AZ
+Unseen species + locations,3,Prior,1106496,TX,AZ
+Unseen species + locations,3,Prior,120845,AZ,AZ
+Unseen species + locations,3,Prior,123582,TX,AZ
+Unseen species + locations,3,Prior,1382,TX,AZ
+Unseen species + locations,3,Prior,140011,AZ,AZ
+Unseen species + locations,3,Prior,147270,TX,AZ
+Unseen species + locations,3,Prior,150244,CA,AZ
+Unseen species + locations,3,Prior,154199,AZ,AZ
+Unseen species + locations,3,Prior,154976,TX,AZ
+Unseen species + locations,3,Prior,154983,TX,AZ
+Unseen species + locations,3,Prior,195342,CA,AZ
+Unseen species + locations,3,Prior,212892,CA,AZ
+Unseen species + locations,3,Prior,233658,TX,AZ
+Unseen species + locations,3,Prior,254988,AZ,AZ
+Unseen species + locations,3,Prior,317033,CA,AZ
+Unseen species + locations,3,Prior,321958,AZ,AZ
+Unseen species + locations,3,Prior,363448,CA,AZ
+Unseen species + locations,3,Prior,404749,TX,AZ
+Unseen species + locations,3,Prior,445707,CA,AZ
+Unseen species + locations,3,Prior,452094,CA,AZ
+Unseen species + locations,3,Prior,452611,TX,AZ
+Unseen species + locations,3,Prior,458919,CA,AZ
+Unseen species + locations,3,Prior,503346,CA,AZ
+Unseen species + locations,3,Prior,511453,AZ,AZ
+Unseen species + locations,3,Prior,511471,AZ,AZ
+Unseen species + locations,3,Prior,527676,CA,AZ
+Unseen species + locations,3,Prior,551487,AZ,AZ
+Unseen species + locations,3,Prior,562113,AZ,AZ
+Unseen species + locations,3,Prior,578134,CA,AZ
+Unseen species + locations,3,Prior,720644,CA,AZ
+Unseen species + locations,3,Prior,974054,AZ,AZ
+Unseen species + locations,4,Multinomial NB,1080405,AZ,AZ
+Unseen species + locations,4,Multinomial NB,1152009,CA,TX
+Unseen species + locations,4,Multinomial NB,130831,TX,TX
+Unseen species + locations,4,Multinomial NB,132942,AZ,AZ
+Unseen species + locations,4,Multinomial NB,132946,CA,CA
+Unseen species + locations,4,Multinomial NB,132948,AZ,AZ
+Unseen species + locations,4,Multinomial NB,144038,CA,TX
+Unseen species + locations,4,Multinomial NB,147312,TX,AZ
+Unseen species + locations,4,Multinomial NB,167459,CA,CA
+Unseen species + locations,4,Multinomial NB,196870,AZ,AZ
+Unseen species + locations,4,Multinomial NB,196879,AZ,TX
+Unseen species + locations,4,Multinomial NB,200277,TX,AZ
+Unseen species + locations,4,Multinomial NB,222338,TX,CA
+Unseen species + locations,4,Multinomial NB,230023,TX,TX
+Unseen species + locations,4,Multinomial NB,231963,TX,TX
+Unseen species + locations,4,Multinomial NB,232953,CA,AZ
+Unseen species + locations,4,Multinomial NB,278460,TX,AZ
+Unseen species + locations,4,Multinomial NB,282613,CA,TX
+Unseen species + locations,4,Multinomial NB,288791,TX,CA
+Unseen species + locations,4,Multinomial NB,361084,CA,CA
+Unseen species + locations,4,Multinomial NB,380363,CA,CA
+Unseen species + locations,4,Multinomial NB,395208,CA,CA
+Unseen species + locations,4,Multinomial NB,449497,CA,AZ
+Unseen species + locations,4,Multinomial NB,452506,AZ,TX
+Unseen species + locations,4,Multinomial NB,452515,AZ,TX
+Unseen species + locations,4,Multinomial NB,453180,AZ,AZ
+Unseen species + locations,4,Multinomial NB,565888,TX,CA
+Unseen species + locations,4,Multinomial NB,585340,CA,TX
+Unseen species + locations,4,Multinomial NB,614743,TX,CA
+Unseen species + locations,4,Multinomial NB,705767,TX,CA
+Unseen species + locations,4,Multinomial NB,75505,AZ,CA
+Unseen species + locations,4,Multinomial NB,799409,CA,AZ
+Unseen species + locations,4,Multinomial NB,807038,CA,CA
+Unseen species + locations,4,Logistic,1080405,AZ,AZ
+Unseen species + locations,4,Logistic,1152009,CA,TX
+Unseen species + locations,4,Logistic,130831,TX,TX
+Unseen species + locations,4,Logistic,132942,AZ,AZ
+Unseen species + locations,4,Logistic,132946,CA,CA
+Unseen species + locations,4,Logistic,132948,AZ,AZ
+Unseen species + locations,4,Logistic,144038,CA,CA
+Unseen species + locations,4,Logistic,147312,TX,AZ
+Unseen species + locations,4,Logistic,167459,CA,CA
+Unseen species + locations,4,Logistic,196870,AZ,AZ
+Unseen species + locations,4,Logistic,196879,AZ,AZ
+Unseen species + locations,4,Logistic,200277,TX,AZ
+Unseen species + locations,4,Logistic,222338,TX,AZ
+Unseen species + locations,4,Logistic,230023,TX,CA
+Unseen species + locations,4,Logistic,231963,TX,AZ
+Unseen species + locations,4,Logistic,232953,CA,AZ
+Unseen species + locations,4,Logistic,278460,TX,AZ
+Unseen species + locations,4,Logistic,282613,CA,CA
+Unseen species + locations,4,Logistic,288791,TX,AZ
+Unseen species + locations,4,Logistic,361084,CA,CA
+Unseen species + locations,4,Logistic,380363,CA,CA
+Unseen species + locations,4,Logistic,395208,CA,TX
+Unseen species + locations,4,Logistic,449497,CA,AZ
+Unseen species + locations,4,Logistic,452506,AZ,TX
+Unseen species + locations,4,Logistic,452515,AZ,TX
+Unseen species + locations,4,Logistic,453180,AZ,AZ
+Unseen species + locations,4,Logistic,565888,TX,CA
+Unseen species + locations,4,Logistic,585340,CA,CA
+Unseen species + locations,4,Logistic,614743,TX,CA
+Unseen species + locations,4,Logistic,705767,TX,CA
+Unseen species + locations,4,Logistic,75505,AZ,AZ
+Unseen species + locations,4,Logistic,799409,CA,AZ
+Unseen species + locations,4,Logistic,807038,CA,CA
+Unseen species + locations,4,Decision tree,1080405,AZ,TX
+Unseen species + locations,4,Decision tree,1152009,CA,TX
+Unseen species + locations,4,Decision tree,130831,TX,TX
+Unseen species + locations,4,Decision tree,132942,AZ,AZ
+Unseen species + locations,4,Decision tree,132946,CA,CA
+Unseen species + locations,4,Decision tree,132948,AZ,AZ
+Unseen species + locations,4,Decision tree,144038,CA,TX
+Unseen species + locations,4,Decision tree,147312,TX,AZ
+Unseen species + locations,4,Decision tree,167459,CA,TX
+Unseen species + locations,4,Decision tree,196870,AZ,AZ
+Unseen species + locations,4,Decision tree,196879,AZ,CA
+Unseen species + locations,4,Decision tree,200277,TX,AZ
+Unseen species + locations,4,Decision tree,222338,TX,TX
+Unseen species + locations,4,Decision tree,230023,TX,TX
+Unseen species + locations,4,Decision tree,231963,TX,TX
+Unseen species + locations,4,Decision tree,232953,CA,AZ
+Unseen species + locations,4,Decision tree,278460,TX,AZ
+Unseen species + locations,4,Decision tree,282613,CA,AZ
+Unseen species + locations,4,Decision tree,288791,TX,AZ
+Unseen species + locations,4,Decision tree,361084,CA,TX
+Unseen species + locations,4,Decision tree,380363,CA,CA
+Unseen species + locations,4,Decision tree,395208,CA,CA
+Unseen species + locations,4,Decision tree,449497,CA,CA
+Unseen species + locations,4,Decision tree,452506,AZ,CA
+Unseen species + locations,4,Decision tree,452515,AZ,CA
+Unseen species + locations,4,Decision tree,453180,AZ,AZ
+Unseen species + locations,4,Decision tree,565888,TX,CA
+Unseen species + locations,4,Decision tree,585340,CA,AZ
+Unseen species + locations,4,Decision tree,614743,TX,CA
+Unseen species + locations,4,Decision tree,705767,TX,CA
+Unseen species + locations,4,Decision tree,75505,AZ,AZ
+Unseen species + locations,4,Decision tree,799409,CA,AZ
+Unseen species + locations,4,Decision tree,807038,CA,TX
+Unseen species + locations,4,AdaBoost,1080405,AZ,AZ
+Unseen species + locations,4,AdaBoost,1152009,CA,TX
+Unseen species + locations,4,AdaBoost,130831,TX,TX
+Unseen species + locations,4,AdaBoost,132942,AZ,AZ
+Unseen species + locations,4,AdaBoost,132946,CA,CA
+Unseen species + locations,4,AdaBoost,132948,AZ,AZ
+Unseen species + locations,4,AdaBoost,144038,CA,TX
+Unseen species + locations,4,AdaBoost,147312,TX,AZ
+Unseen species + locations,4,AdaBoost,167459,CA,TX
+Unseen species + locations,4,AdaBoost,196870,AZ,AZ
+Unseen species + locations,4,AdaBoost,196879,AZ,AZ
+Unseen species + locations,4,AdaBoost,200277,TX,AZ
+Unseen species + locations,4,AdaBoost,222338,TX,AZ
+Unseen species + locations,4,AdaBoost,230023,TX,TX
+Unseen species + locations,4,AdaBoost,231963,TX,AZ
+Unseen species + locations,4,AdaBoost,232953,CA,AZ
+Unseen species + locations,4,AdaBoost,278460,TX,AZ
+Unseen species + locations,4,AdaBoost,282613,CA,AZ
+Unseen species + locations,4,AdaBoost,288791,TX,AZ
+Unseen species + locations,4,AdaBoost,361084,CA,CA
+Unseen species + locations,4,AdaBoost,380363,CA,CA
+Unseen species + locations,4,AdaBoost,395208,CA,CA
+Unseen species + locations,4,AdaBoost,449497,CA,AZ
+Unseen species + locations,4,AdaBoost,452506,AZ,AZ
+Unseen species + locations,4,AdaBoost,452515,AZ,TX
+Unseen species + locations,4,AdaBoost,453180,AZ,CA
+Unseen species + locations,4,AdaBoost,565888,TX,CA
+Unseen species + locations,4,AdaBoost,585340,CA,AZ
+Unseen species + locations,4,AdaBoost,614743,TX,CA
+Unseen species + locations,4,AdaBoost,705767,TX,CA
+Unseen species + locations,4,AdaBoost,75505,AZ,CA
+Unseen species + locations,4,AdaBoost,799409,CA,AZ
+Unseen species + locations,4,AdaBoost,807038,CA,TX
+Unseen species + locations,4,Prior,1080405,AZ,AZ
+Unseen species + locations,4,Prior,1152009,CA,AZ
+Unseen species + locations,4,Prior,130831,TX,AZ
+Unseen species + locations,4,Prior,132942,AZ,AZ
+Unseen species + locations,4,Prior,132946,CA,AZ
+Unseen species + locations,4,Prior,132948,AZ,AZ
+Unseen species + locations,4,Prior,144038,CA,AZ
+Unseen species + locations,4,Prior,147312,TX,AZ
+Unseen species + locations,4,Prior,167459,CA,AZ
+Unseen species + locations,4,Prior,196870,AZ,AZ
+Unseen species + locations,4,Prior,196879,AZ,AZ
+Unseen species + locations,4,Prior,200277,TX,AZ
+Unseen species + locations,4,Prior,222338,TX,AZ
+Unseen species + locations,4,Prior,230023,TX,AZ
+Unseen species + locations,4,Prior,231963,TX,AZ
+Unseen species + locations,4,Prior,232953,CA,AZ
+Unseen species + locations,4,Prior,278460,TX,AZ
+Unseen species + locations,4,Prior,282613,CA,AZ
+Unseen species + locations,4,Prior,288791,TX,AZ
+Unseen species + locations,4,Prior,361084,CA,AZ
+Unseen species + locations,4,Prior,380363,CA,AZ
+Unseen species + locations,4,Prior,395208,CA,AZ
+Unseen species + locations,4,Prior,449497,CA,AZ
+Unseen species + locations,4,Prior,452506,AZ,AZ
+Unseen species + locations,4,Prior,452515,AZ,AZ
+Unseen species + locations,4,Prior,453180,AZ,AZ
+Unseen species + locations,4,Prior,565888,TX,AZ
+Unseen species + locations,4,Prior,585340,CA,AZ
+Unseen species + locations,4,Prior,614743,TX,AZ
+Unseen species + locations,4,Prior,705767,TX,AZ
+Unseen species + locations,4,Prior,75505,AZ,AZ
+Unseen species + locations,4,Prior,799409,CA,AZ
+Unseen species + locations,4,Prior,807038,CA,AZ

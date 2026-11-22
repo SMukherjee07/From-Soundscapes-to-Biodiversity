@@ -1,0 +1,67 @@
+{
+  "n": 184,
+  "corrected_errors": 6,
+  "new_errors": 4,
+  "net_gain": 2,
+  "state_errors": [
+    {
+      "state": "AZ",
+      "n": 66,
+      "fixed_accuracy": 0.9242424242424242,
+      "tuned_accuracy": 0.9393939393939394,
+      "gains": 3,
+      "losses": 2
+    },
+    {
+      "state": "CA",
+      "n": 65,
+      "fixed_accuracy": 0.8923076923076924,
+      "tuned_accuracy": 0.9230769230769231,
+      "gains": 2,
+      "losses": 0
+    },
+    {
+      "state": "TX",
+      "n": 53,
+      "fixed_accuracy": 0.32075471698113206,
+      "tuned_accuracy": 0.3018867924528302,
+      "gains": 1,
+      "losses": 2
+    }
+  ],
+  "numeric_error_ranges": [
+    {
+      "range": "Lowest quarter",
+      "n": 46,
+      "min_hz": 859.982774398832,
+      "max_hz": 2095.779145142729,
+      "mae_hz": 284.7726687654539,
+      "median_relative_error_pct": 14.522276584931102
+    },
+    {
+      "range": "Lower middle",
+      "n": 46,
+      "min_hz": 2097.4561070539576,
+      "max_hz": 2953.190535596053,
+      "mae_hz": 194.2408530018617,
+      "median_relative_error_pct": 5.905999113261509
+    },
+    {
+      "range": "Upper middle",
+      "n": 46,
+      "min_hz": 2956.52473951699,
+      "max_hz": 3761.778502122261,
+      "mae_hz": 240.63405842231353,
+      "median_relative_error_pct": 7.016405091972647
+    },
+    {
+      "range": "Highest quarter",
+      "n": 46,
+      "min_hz": 3766.7362456838473,
+      "max_hz": 6361.937415039506,
+      "mae_hz": 248.72244093761228,
+      "median_relative_error_pct": 3.4956221833738828
+    }
+  ],
+  "purpose": "Retrospective diagnostic using all saved predictions; no row exclusion, retraining, new test claim, or threshold optimization. Numeric range bins use observed targets for descriptive error analysis only."
+}

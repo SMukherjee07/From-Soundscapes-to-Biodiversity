@@ -1,0 +1,5686 @@
+{
+  "rows": [
+    {
+      "task": "Binary",
+      "scheme": "Locations",
+      "model": "Binary NB",
+      "n": 184,
+      "correct": 120,
+      "accuracy": 0.652173913,
+      "balanced_accuracy": 0.5815929713,
+      "macro_f1": 0.5806267806,
+      "tx_recall": 0.4150943396,
+      "brier": 0.2988025766,
+      "auc": 0.5693504249
+    },
+    {
+      "task": "Binary",
+      "scheme": "Locations",
+      "model": "Expanded AdaBoost",
+      "n": 184,
+      "correct": 122,
+      "accuracy": 0.6630434783,
+      "balanced_accuracy": 0.5162033703,
+      "macro_f1": 0.5048611111,
+      "tx_recall": 0.1698113208,
+      "brier": 0.2109357833,
+      "auc": 0.6044937347
+    },
+    {
+      "task": "Binary",
+      "scheme": "Locations",
+      "model": "Expanded logistic",
+      "n": 184,
+      "correct": 126,
+      "accuracy": 0.6847826087,
+      "balanced_accuracy": 0.5314705459,
+      "macro_f1": 0.5191059841,
+      "tx_recall": 0.1698113208,
+      "brier": 0.2226203551,
+      "auc": 0.5581160881
+    },
+    {
+      "task": "Binary",
+      "scheme": "Locations",
+      "model": "Fixed AdaBoost 25",
+      "n": 184,
+      "correct": 119,
+      "accuracy": 0.6467391304,
+      "balanced_accuracy": 0.5272216621,
+      "macro_f1": 0.525528623,
+      "tx_recall": 0.2452830189,
+      "brier": 0.226049654,
+      "auc": 0.5557395938
+    },
+    {
+      "task": "Binary",
+      "scheme": "Locations",
+      "model": "Fixed logistic C=0.1",
+      "n": 184,
+      "correct": 136,
+      "accuracy": 0.7391304348,
+      "balanced_accuracy": 0.6145758318,
+      "macro_f1": 0.6234009893,
+      "tx_recall": 0.320754717,
+      "brier": 0.1991444763,
+      "auc": 0.6106870229
+    },
+    {
+      "task": "Binary",
+      "scheme": "Locations",
+      "model": "Training prior",
+      "n": 184,
+      "correct": 131,
+      "accuracy": 0.7119565217,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.4158730159,
+      "tx_recall": 0.0,
+      "brier": 0.2052903596,
+      "auc": 0.4750108022
+    },
+    {
+      "task": "Binary",
+      "scheme": "Species + locations",
+      "model": "Binary NB",
+      "n": 184,
+      "correct": 115,
+      "accuracy": 0.625,
+      "balanced_accuracy": 0.5625090019,
+      "macro_f1": 0.5593961478,
+      "tx_recall": 0.4150943396,
+      "brier": 0.3253720881,
+      "auc": 0.5421287628
+    },
+    {
+      "task": "Binary",
+      "scheme": "Species + locations",
+      "model": "Expanded AdaBoost",
+      "n": 184,
+      "correct": 114,
+      "accuracy": 0.6195652174,
+      "balanced_accuracy": 0.4744346824,
+      "macro_f1": 0.4600938967,
+      "tx_recall": 0.1320754717,
+      "brier": 0.2394139415,
+      "auc": 0.5019444044
+    },
+    {
+      "task": "Binary",
+      "scheme": "Species + locations",
+      "model": "Expanded logistic",
+      "n": 184,
+      "correct": 125,
+      "accuracy": 0.6793478261,
+      "balanced_accuracy": 0.5051850785,
+      "macro_f1": 0.4738015608,
+      "tx_recall": 0.0943396226,
+      "brier": 0.2330646536,
+      "auc": 0.5419847328
+    },
+    {
+      "task": "Binary",
+      "scheme": "Species + locations",
+      "model": "Fixed AdaBoost 25",
+      "n": 184,
+      "correct": 123,
+      "accuracy": 0.6684782609,
+      "balanced_accuracy": 0.5705746795,
+      "macro_f1": 0.5730208848,
+      "tx_recall": 0.3396226415,
+      "brier": 0.2271576455,
+      "auc": 0.6089586634
+    },
+    {
+      "task": "Binary",
+      "scheme": "Species + locations",
+      "model": "Fixed logistic C=0.1",
+      "n": 184,
+      "correct": 127,
+      "accuracy": 0.6902173913,
+      "balanced_accuracy": 0.56899035,
+      "macro_f1": 0.5709903056,
+      "tx_recall": 0.2830188679,
+      "brier": 0.2163845402,
+      "auc": 0.6217773297
+    },
+    {
+      "task": "Binary",
+      "scheme": "Species + locations",
+      "model": "Training prior",
+      "n": 184,
+      "correct": 131,
+      "accuracy": 0.7119565217,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.4158730159,
+      "tx_recall": 0.0,
+      "brier": 0.2059839482,
+      "auc": 0.4475010802
+    },
+    {
+      "task": "Three states",
+      "scheme": "Locations",
+      "model": "Expanded AdaBoost",
+      "n": 184,
+      "correct": 86,
+      "accuracy": 0.4673913043,
+      "balanced_accuracy": 0.4544838809,
+      "macro_f1": 0.4493812817,
+      "tx_recall": null,
+      "brier": null,
+      "auc": null
+    },
+    {
+      "task": "Three states",
+      "scheme": "Locations",
+      "model": "Fixed AdaBoost 25",
+      "n": 184,
+      "correct": 94,
+      "accuracy": 0.5108695652,
+      "balanced_accuracy": 0.4996877336,
+      "macro_f1": 0.4970322581,
+      "tx_recall": null,
+      "brier": null,
+      "auc": null
+    },
+    {
+      "task": "Three states",
+      "scheme": "Locations",
+      "model": "Fixed selected tree",
+      "n": 184,
+      "correct": 88,
+      "accuracy": 0.4782608696,
+      "balanced_accuracy": 0.4743399158,
+      "macro_f1": 0.4746811619,
+      "tx_recall": null,
+      "brier": null,
+      "auc": null
+    },
+    {
+      "task": "Three states",
+      "scheme": "Locations",
+      "model": "Training prior",
+      "n": 184,
+      "correct": 63,
+      "accuracy": 0.3423913043,
+      "balanced_accuracy": 0.3191919192,
+      "macro_f1": 0.2413112164,
+      "tx_recall": null,
+      "brier": null,
+      "auc": null
+    }
+  ],
+  "matrices": {
+    "Binary | Locations | Binary NB": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          98,
+          33
+        ],
+        [
+          31,
+          22
+        ]
+      ]
+    },
+    "Binary | Locations | Expanded AdaBoost": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          113,
+          18
+        ],
+        [
+          44,
+          9
+        ]
+      ]
+    },
+    "Binary | Locations | Expanded logistic": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          117,
+          14
+        ],
+        [
+          44,
+          9
+        ]
+      ]
+    },
+    "Binary | Locations | Fixed AdaBoost 25": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          106,
+          25
+        ],
+        [
+          40,
+          13
+        ]
+      ]
+    },
+    "Binary | Locations | Fixed logistic C=0.1": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          119,
+          12
+        ],
+        [
+          36,
+          17
+        ]
+      ]
+    },
+    "Binary | Locations | Training prior": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          131,
+          0
+        ],
+        [
+          53,
+          0
+        ]
+      ]
+    },
+    "Binary | Species + locations | Binary NB": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          93,
+          38
+        ],
+        [
+          31,
+          22
+        ]
+      ]
+    },
+    "Binary | Species + locations | Expanded AdaBoost": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          107,
+          24
+        ],
+        [
+          46,
+          7
+        ]
+      ]
+    },
+    "Binary | Species + locations | Expanded logistic": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          120,
+          11
+        ],
+        [
+          48,
+          5
+        ]
+      ]
+    },
+    "Binary | Species + locations | Fixed AdaBoost 25": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          105,
+          26
+        ],
+        [
+          35,
+          18
+        ]
+      ]
+    },
+    "Binary | Species + locations | Fixed logistic C=0.1": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          112,
+          19
+        ],
+        [
+          38,
+          15
+        ]
+      ]
+    },
+    "Binary | Species + locations | Training prior": {
+      "labels": [
+        0,
+        1
+      ],
+      "counts": [
+        [
+          131,
+          0
+        ],
+        [
+          53,
+          0
+        ]
+      ]
+    },
+    "Three states | Locations | Expanded AdaBoost": {
+      "labels": [
+        "AZ",
+        "CA",
+        "TX"
+      ],
+      "counts": [
+        [
+          36,
+          18,
+          12
+        ],
+        [
+          22,
+          36,
+          7
+        ],
+        [
+          22,
+          17,
+          14
+        ]
+      ]
+    },
+    "Three states | Locations | Fixed AdaBoost 25": {
+      "labels": [
+        "AZ",
+        "CA",
+        "TX"
+      ],
+      "counts": [
+        [
+          42,
+          10,
+          14
+        ],
+        [
+          23,
+          34,
+          8
+        ],
+        [
+          19,
+          16,
+          18
+        ]
+      ]
+    },
+    "Three states | Locations | Fixed selected tree": {
+      "labels": [
+        "AZ",
+        "CA",
+        "TX"
+      ],
+      "counts": [
+        [
+          32,
+          13,
+          21
+        ],
+        [
+          19,
+          34,
+          12
+        ],
+        [
+          16,
+          15,
+          22
+        ]
+      ]
+    },
+    "Three states | Locations | Training prior": {
+      "labels": [
+        "AZ",
+        "CA",
+        "TX"
+      ],
+      "counts": [
+        [
+          50,
+          16,
+          0
+        ],
+        [
+          52,
+          13,
+          0
+        ],
+        [
+          43,
+          10,
+          0
+        ]
+      ]
+    }
+  },
+  "numeric": [
+    {
+      "model": "Linear OLS",
+      "n": 184,
+      "rmse_hz": 320.6740869132,
+      "mae_hz": 242.0925052818,
+      "r2": 0.9197799177
+    },
+    {
+      "model": "Nested Ridge",
+      "n": 184,
+      "rmse_hz": 324.7735909829,
+      "mae_hz": 246.2763863469,
+      "r2": 0.9177157369
+    },
+    {
+      "model": "Quadratic OLS",
+      "n": 184,
+      "rmse_hz": 507.053819848,
+      "mae_hz": 299.1289786614,
+      "r2": 0.7994311487
+    },
+    {
+      "model": "Training mean",
+      "n": 184,
+      "rmse_hz": 1140.8271759824,
+      "mae_hz": 928.6449891843,
+      "r2": -0.0153016355
+    }
+  ],
+  "numericPredictions": [
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 1080401,
+      "actual_hz": 3497.8650542693,
+      "predicted_hz": 4036.8871501605
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 130831,
+      "actual_hz": 4395.4354134458,
+      "predicted_hz": 4505.9156209436
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 132208,
+      "actual_hz": 5255.0697405869,
+      "predicted_hz": 5169.8591746693
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 132209,
+      "actual_hz": 4962.496516655,
+      "predicted_hz": 4819.4990957007
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 132328,
+      "actual_hz": 2890.6591527617,
+      "predicted_hz": 2842.386626413
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 132452,
+      "actual_hz": 5996.7130276526,
+      "predicted_hz": 5732.1914663371
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 132684,
+      "actual_hz": 2725.2476051794,
+      "predicted_hz": 2460.240123204
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 132844,
+      "actual_hz": 4121.7749529697,
+      "predicted_hz": 4421.8101779623
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 132890,
+      "actual_hz": 4144.5173860383,
+      "predicted_hz": 3606.7139123729
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 132946,
+      "actual_hz": 1948.5095804847,
+      "predicted_hz": 1972.4646220093
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 132967,
+      "actual_hz": 2783.3112323333,
+      "predicted_hz": 2497.6949341193
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 132968,
+      "actual_hz": 2921.0506878387,
+      "predicted_hz": 2590.231851793
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 133346,
+      "actual_hz": 3766.7362456838,
+      "predicted_hz": 3905.5659939062
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 133556,
+      "actual_hz": 3461.0362275144,
+      "predicted_hz": 2856.1753895692
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 145955,
+      "actual_hz": 2972.7160906279,
+      "predicted_hz": 2920.444346306
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 145957,
+      "actual_hz": 3163.3880915109,
+      "predicted_hz": 2847.3575485337
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 150244,
+      "actual_hz": 1952.2675676203,
+      "predicted_hz": 2326.5393782072
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 167459,
+      "actual_hz": 859.9827743988,
+      "predicted_hz": 1212.5647038694
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 17795,
+      "actual_hz": 2330.2318622877,
+      "predicted_hz": 2711.1512283184
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 200277,
+      "actual_hz": 5873.3595521739,
+      "predicted_hz": 5880.8565431485
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 233658,
+      "actual_hz": 2936.5796193118,
+      "predicted_hz": 2803.480816709
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 277744,
+      "actual_hz": 3344.9634653802,
+      "predicted_hz": 3089.9671498737
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 278460,
+      "actual_hz": 4695.0876697699,
+      "predicted_hz": 5292.5180671879
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 288791,
+      "actual_hz": 3672.3338713335,
+      "predicted_hz": 3798.1032017028
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 318524,
+      "actual_hz": 4220.4076731008,
+      "predicted_hz": 4221.7928368766
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 321717,
+      "actual_hz": 3883.3588836514,
+      "predicted_hz": 3541.5229414504
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 321736,
+      "actual_hz": 3534.3353169738,
+      "predicted_hz": 3736.0253920325
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 34952,
+      "actual_hz": 3219.8163254455,
+      "predicted_hz": 3484.3113130026
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 363448,
+      "actual_hz": 1554.7357949758,
+      "predicted_hz": 1854.0988002765
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 377125,
+      "actual_hz": 2071.3764273335,
+      "predicted_hz": 1900.6329340765
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 452611,
+      "actual_hz": 4580.2235291478,
+      "predicted_hz": 4583.0401642183
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 527676,
+      "actual_hz": 1443.0075524003,
+      "predicted_hz": 1854.4089295401
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 585340,
+      "actual_hz": 3586.9572732381,
+      "predicted_hz": 3246.6931243722
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 652385,
+      "actual_hz": 5664.4842967037,
+      "predicted_hz": 5776.2288095008
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 666132,
+      "actual_hz": 4190.9016124834,
+      "predicted_hz": 3676.3884628844
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 669065,
+      "actual_hz": 3032.5074801993,
+      "predicted_hz": 2828.0885378738
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 779907,
+      "actual_hz": 1616.5029611267,
+      "predicted_hz": 2037.4995075677
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 845953,
+      "actual_hz": 2747.4028553227,
+      "predicted_hz": 2414.8345828317
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 0,
+      "recording_id": 877615,
+      "actual_hz": 1152.1580442894,
+      "predicted_hz": 1593.5485310192
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 1080401,
+      "actual_hz": 3497.8650542693,
+      "predicted_hz": 4341.906140681
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 130831,
+      "actual_hz": 4395.4354134458,
+      "predicted_hz": 4505.8780094961
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 132208,
+      "actual_hz": 5255.0697405869,
+      "predicted_hz": 5137.7988898362
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 132209,
+      "actual_hz": 4962.496516655,
+      "predicted_hz": 4835.8421072108
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 132328,
+      "actual_hz": 2890.6591527617,
+      "predicted_hz": 2782.7892540817
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 132452,
+      "actual_hz": 5996.7130276526,
+      "predicted_hz": 5507.8184580581
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 132684,
+      "actual_hz": 2725.2476051794,
+      "predicted_hz": 2458.2059484992
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 132844,
+      "actual_hz": 4121.7749529697,
+      "predicted_hz": 4431.6385552001
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 132890,
+      "actual_hz": 4144.5173860383,
+      "predicted_hz": 3432.0258618874
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 132946,
+      "actual_hz": 1948.5095804847,
+      "predicted_hz": 1939.8457959944
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 132967,
+      "actual_hz": 2783.3112323333,
+      "predicted_hz": 2467.9838850702
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 132968,
+      "actual_hz": 2921.0506878387,
+      "predicted_hz": 2585.5044322017
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 133346,
+      "actual_hz": 3766.7362456838,
+      "predicted_hz": 3993.6816188721
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 133556,
+      "actual_hz": 3461.0362275144,
+      "predicted_hz": 2903.0152474323
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 145955,
+      "actual_hz": 2972.7160906279,
+      "predicted_hz": 2915.7139528801
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 145957,
+      "actual_hz": 3163.3880915109,
+      "predicted_hz": 2893.1958367244
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 150244,
+      "actual_hz": 1952.2675676203,
+      "predicted_hz": 2287.2660295517
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 167459,
+      "actual_hz": 859.9827743988,
+      "predicted_hz": 963.7620907885
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 17795,
+      "actual_hz": 2330.2318622877,
+      "predicted_hz": 2705.0207304117
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 200277,
+      "actual_hz": 5873.3595521739,
+      "predicted_hz": 5662.4896552686
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 233658,
+      "actual_hz": 2936.5796193118,
+      "predicted_hz": 2836.7191254618
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 277744,
+      "actual_hz": 3344.9634653802,
+      "predicted_hz": 3111.7039975658
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 278460,
+      "actual_hz": 4695.0876697699,
+      "predicted_hz": 5362.7232350739
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 288791,
+      "actual_hz": 3672.3338713335,
+      "predicted_hz": 3895.7870107022
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 318524,
+      "actual_hz": 4220.4076731008,
+      "predicted_hz": 4254.6331887809
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 321717,
+      "actual_hz": 3883.3588836514,
+      "predicted_hz": 3356.2213855924
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 321736,
+      "actual_hz": 3534.3353169738,
+      "predicted_hz": 3791.0043275929
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 34952,
+      "actual_hz": 3219.8163254455,
+      "predicted_hz": 3536.0691761836
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 363448,
+      "actual_hz": 1554.7357949758,
+      "predicted_hz": 1775.7147802237
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 377125,
+      "actual_hz": 2071.3764273335,
+      "predicted_hz": 1855.3059562882
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 452611,
+      "actual_hz": 4580.2235291478,
+      "predicted_hz": 4545.2384326737
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 527676,
+      "actual_hz": 1443.0075524003,
+      "predicted_hz": 1756.4669138523
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 585340,
+      "actual_hz": 3586.9572732381,
+      "predicted_hz": 3072.6979025662
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 652385,
+      "actual_hz": 5664.4842967037,
+      "predicted_hz": 5636.3591581823
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 666132,
+      "actual_hz": 4190.9016124834,
+      "predicted_hz": 3754.9212262965
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 669065,
+      "actual_hz": 3032.5074801993,
+      "predicted_hz": 2841.7793500608
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 779907,
+      "actual_hz": 1616.5029611267,
+      "predicted_hz": 1830.1645508104
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 845953,
+      "actual_hz": 2747.4028553227,
+      "predicted_hz": -1806.7905570422
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 0,
+      "recording_id": 877615,
+      "actual_hz": 1152.1580442894,
+      "predicted_hz": 1638.0677081615
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 1080401,
+      "actual_hz": 3497.8650542693,
+      "predicted_hz": 4058.53193948
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 130831,
+      "actual_hz": 4395.4354134458,
+      "predicted_hz": 4435.4786891275
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 132208,
+      "actual_hz": 5255.0697405869,
+      "predicted_hz": 5000.6757788532
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 132209,
+      "actual_hz": 4962.496516655,
+      "predicted_hz": 4693.127683995
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 132328,
+      "actual_hz": 2890.6591527617,
+      "predicted_hz": 2881.3395054359
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 132452,
+      "actual_hz": 5996.7130276526,
+      "predicted_hz": 5511.1006141359
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 132684,
+      "actual_hz": 2725.2476051794,
+      "predicted_hz": 2521.719576816
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 132844,
+      "actual_hz": 4121.7749529697,
+      "predicted_hz": 4338.1927187723
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 132890,
+      "actual_hz": 4144.5173860383,
+      "predicted_hz": 3648.3659752228
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 132946,
+      "actual_hz": 1948.5095804847,
+      "predicted_hz": 2049.9537528609
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 132967,
+      "actual_hz": 2783.3112323333,
+      "predicted_hz": 2550.5490624748
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 132968,
+      "actual_hz": 2921.0506878387,
+      "predicted_hz": 2636.3225270423
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 133346,
+      "actual_hz": 3766.7362456838,
+      "predicted_hz": 3892.153935348
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 133556,
+      "actual_hz": 3461.0362275144,
+      "predicted_hz": 2900.9989181115
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 145955,
+      "actual_hz": 2972.7160906279,
+      "predicted_hz": 2949.5682918356
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 145957,
+      "actual_hz": 3163.3880915109,
+      "predicted_hz": 2885.3858103974
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 150244,
+      "actual_hz": 1952.2675676203,
+      "predicted_hz": 2381.4752348678
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 167459,
+      "actual_hz": 859.9827743988,
+      "predicted_hz": 1324.4089284969
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 17795,
+      "actual_hz": 2330.2318622877,
+      "predicted_hz": 2726.6779665076
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 200277,
+      "actual_hz": 5873.3595521739,
+      "predicted_hz": 5716.9649405614
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 233658,
+      "actual_hz": 2936.5796193118,
+      "predicted_hz": 2818.3363357911
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 277744,
+      "actual_hz": 3344.9634653802,
+      "predicted_hz": 3077.5794291487
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 278460,
+      "actual_hz": 4695.0876697699,
+      "predicted_hz": 5158.0880529622
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 288791,
+      "actual_hz": 3672.3338713335,
+      "predicted_hz": 3748.8463685326
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 318524,
+      "actual_hz": 4220.4076731008,
+      "predicted_hz": 4117.8021447181
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 321717,
+      "actual_hz": 3883.3588836514,
+      "predicted_hz": 3573.7201061063
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 321736,
+      "actual_hz": 3534.3353169738,
+      "predicted_hz": 3685.346676958
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 34952,
+      "actual_hz": 3219.8163254455,
+      "predicted_hz": 3451.2172767416
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 363448,
+      "actual_hz": 1554.7357949758,
+      "predicted_hz": 1920.0919178783
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 377125,
+      "actual_hz": 2071.3764273335,
+      "predicted_hz": 1974.1888602751
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 452611,
+      "actual_hz": 4580.2235291478,
+      "predicted_hz": 4468.0796039631
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 527676,
+      "actual_hz": 1443.0075524003,
+      "predicted_hz": 1949.762398127
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 585340,
+      "actual_hz": 3586.9572732381,
+      "predicted_hz": 3291.1188168477
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 652385,
+      "actual_hz": 5664.4842967037,
+      "predicted_hz": 5519.1140153201
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 666132,
+      "actual_hz": 4190.9016124834,
+      "predicted_hz": 3652.7488492709
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 669065,
+      "actual_hz": 3032.5074801993,
+      "predicted_hz": 2879.3432514029
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 779907,
+      "actual_hz": 1616.5029611267,
+      "predicted_hz": 2113.470450904
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 845953,
+      "actual_hz": 2747.4028553227,
+      "predicted_hz": 2172.6813436929
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 0,
+      "recording_id": 877615,
+      "actual_hz": 1152.1580442894,
+      "predicted_hz": 1660.9714418505
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 1080401,
+      "actual_hz": 3497.8650542693,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 130831,
+      "actual_hz": 4395.4354134458,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 132208,
+      "actual_hz": 5255.0697405869,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 132209,
+      "actual_hz": 4962.496516655,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 132328,
+      "actual_hz": 2890.6591527617,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 132452,
+      "actual_hz": 5996.7130276526,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 132684,
+      "actual_hz": 2725.2476051794,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 132844,
+      "actual_hz": 4121.7749529697,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 132890,
+      "actual_hz": 4144.5173860383,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 132946,
+      "actual_hz": 1948.5095804847,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 132967,
+      "actual_hz": 2783.3112323333,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 132968,
+      "actual_hz": 2921.0506878387,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 133346,
+      "actual_hz": 3766.7362456838,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 133556,
+      "actual_hz": 3461.0362275144,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 145955,
+      "actual_hz": 2972.7160906279,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 145957,
+      "actual_hz": 3163.3880915109,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 150244,
+      "actual_hz": 1952.2675676203,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 167459,
+      "actual_hz": 859.9827743988,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 17795,
+      "actual_hz": 2330.2318622877,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 200277,
+      "actual_hz": 5873.3595521739,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 233658,
+      "actual_hz": 2936.5796193118,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 277744,
+      "actual_hz": 3344.9634653802,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 278460,
+      "actual_hz": 4695.0876697699,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 288791,
+      "actual_hz": 3672.3338713335,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 318524,
+      "actual_hz": 4220.4076731008,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 321717,
+      "actual_hz": 3883.3588836514,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 321736,
+      "actual_hz": 3534.3353169738,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 34952,
+      "actual_hz": 3219.8163254455,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 363448,
+      "actual_hz": 1554.7357949758,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 377125,
+      "actual_hz": 2071.3764273335,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 452611,
+      "actual_hz": 4580.2235291478,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 527676,
+      "actual_hz": 1443.0075524003,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 585340,
+      "actual_hz": 3586.9572732381,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 652385,
+      "actual_hz": 5664.4842967037,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 666132,
+      "actual_hz": 4190.9016124834,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 669065,
+      "actual_hz": 3032.5074801993,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 779907,
+      "actual_hz": 1616.5029611267,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 845953,
+      "actual_hz": 2747.4028553227,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Training mean",
+      "fold": 0,
+      "recording_id": 877615,
+      "actual_hz": 1152.1580442894,
+      "predicted_hz": 2951.1589822415
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 1106496,
+      "actual_hz": 4442.9325597602,
+      "predicted_hz": 5414.4654141248
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 1152009,
+      "actual_hz": 3305.8173242103,
+      "predicted_hz": 3538.1778998446
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 120845,
+      "actual_hz": 5117.1931748703,
+      "predicted_hz": 5240.2018415032
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 121403,
+      "actual_hz": 1702.8121783248,
+      "predicted_hz": 1550.9446904814
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 141468,
+      "actual_hz": 3893.5509488702,
+      "predicted_hz": 3570.1697672451
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 154976,
+      "actual_hz": 3644.0119023822,
+      "predicted_hz": 3335.5812966952
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 154983,
+      "actual_hz": 4255.1855108268,
+      "predicted_hz": 4304.6976502378
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 163344,
+      "actual_hz": 1896.9074568419,
+      "predicted_hz": 1950.2310014234
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 163349,
+      "actual_hz": 1190.9074224694,
+      "predicted_hz": 1829.7978825116
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 218535,
+      "actual_hz": 2379.7176286971,
+      "predicted_hz": 2563.9173837842
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 230019,
+      "actual_hz": 2081.3070926846,
+      "predicted_hz": 2404.3449305344
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 232953,
+      "actual_hz": 2704.965963055,
+      "predicted_hz": 2508.3891127234
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 282613,
+      "actual_hz": 2460.8517052947,
+      "predicted_hz": 2468.0662594265
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 299108,
+      "actual_hz": 3088.4204625739,
+      "predicted_hz": 3280.8908911634
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 317033,
+      "actual_hz": 1709.4402627506,
+      "predicted_hz": 1916.5474148944
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 321958,
+      "actual_hz": 1321.4590892881,
+      "predicted_hz": 1913.2168215816
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 324293,
+      "actual_hz": 3204.826405109,
+      "predicted_hz": 3569.9311652324
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 416763,
+      "actual_hz": 3761.7785021223,
+      "predicted_hz": 3419.2176657953
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 445707,
+      "actual_hz": 1625.8823846174,
+      "predicted_hz": 2052.2718969843
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 450846,
+      "actual_hz": 1981.1503767441,
+      "predicted_hz": 2137.0999083001
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 465656,
+      "actual_hz": 1560.6348790399,
+      "predicted_hz": 1761.2739672701
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 534824,
+      "actual_hz": 3689.776681767,
+      "predicted_hz": 2927.4591243566
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 541633,
+      "actual_hz": 3484.6337071382,
+      "predicted_hz": 3514.2135988719
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 583809,
+      "actual_hz": 3165.2978780536,
+      "predicted_hz": 3255.8463127721
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 619062,
+      "actual_hz": 2394.8998471929,
+      "predicted_hz": 2369.475946731
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 623628,
+      "actual_hz": 3504.8310065151,
+      "predicted_hz": 3205.816648314
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 623629,
+      "actual_hz": 1941.7792731955,
+      "predicted_hz": 2482.8571165708
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 624546,
+      "actual_hz": 3535.88993583,
+      "predicted_hz": 3616.4910855814
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 660470,
+      "actual_hz": 3443.8263077846,
+      "predicted_hz": 3062.8052114804
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 700909,
+      "actual_hz": 1832.0483105377,
+      "predicted_hz": 2037.0061359888
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 705767,
+      "actual_hz": 1417.0248801675,
+      "predicted_hz": 1664.7127444658
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 710475,
+      "actual_hz": 4184.92414963,
+      "predicted_hz": 4126.6917622555
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 720644,
+      "actual_hz": 2174.7889878096,
+      "predicted_hz": 2149.7862737424
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 731959,
+      "actual_hz": 3367.0493729005,
+      "predicted_hz": 3610.5954598859
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 75505,
+      "actual_hz": 3796.1126989494,
+      "predicted_hz": 2361.7189380302
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 1,
+      "recording_id": 941132,
+      "actual_hz": 3025.8925001507,
+      "predicted_hz": 3269.1284030515
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 1106496,
+      "actual_hz": 4442.9325597602,
+      "predicted_hz": 5412.958939355
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 1152009,
+      "actual_hz": 3305.8173242103,
+      "predicted_hz": 3583.7824904027
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 120845,
+      "actual_hz": 5117.1931748703,
+      "predicted_hz": 5266.6452740232
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 121403,
+      "actual_hz": 1702.8121783248,
+      "predicted_hz": 1433.118923835
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 141468,
+      "actual_hz": 3893.5509488702,
+      "predicted_hz": 3588.6490144692
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 154976,
+      "actual_hz": 3644.0119023822,
+      "predicted_hz": 3397.276251068
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 154983,
+      "actual_hz": 4255.1855108268,
+      "predicted_hz": 4367.0683413148
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 163344,
+      "actual_hz": 1896.9074568419,
+      "predicted_hz": 1871.6607121923
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 163349,
+      "actual_hz": 1190.9074224694,
+      "predicted_hz": 1678.0081261774
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 218535,
+      "actual_hz": 2379.7176286971,
+      "predicted_hz": 2554.7146407709
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 230019,
+      "actual_hz": 2081.3070926846,
+      "predicted_hz": 2472.1081261681
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 232953,
+      "actual_hz": 2704.965963055,
+      "predicted_hz": 2573.2553907689
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 282613,
+      "actual_hz": 2460.8517052947,
+      "predicted_hz": 2489.8186568914
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 299108,
+      "actual_hz": 3088.4204625739,
+      "predicted_hz": 3215.6148143058
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 317033,
+      "actual_hz": 1709.4402627506,
+      "predicted_hz": 1910.3883557337
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 321958,
+      "actual_hz": 1321.4590892881,
+      "predicted_hz": 1907.7615916791
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 324293,
+      "actual_hz": 3204.826405109,
+      "predicted_hz": 3647.517853323
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 416763,
+      "actual_hz": 3761.7785021223,
+      "predicted_hz": 3370.7172826544
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 445707,
+      "actual_hz": 1625.8823846174,
+      "predicted_hz": 1905.1980622927
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 450846,
+      "actual_hz": 1981.1503767441,
+      "predicted_hz": 2094.9162236901
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 465656,
+      "actual_hz": 1560.6348790399,
+      "predicted_hz": 1727.2198151122
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 534824,
+      "actual_hz": 3689.776681767,
+      "predicted_hz": 2995.2551919789
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 541633,
+      "actual_hz": 3484.6337071382,
+      "predicted_hz": 3589.3921990043
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 583809,
+      "actual_hz": 3165.2978780536,
+      "predicted_hz": 3305.0181765003
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 619062,
+      "actual_hz": 2394.8998471929,
+      "predicted_hz": 2408.7570843693
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 623628,
+      "actual_hz": 3504.8310065151,
+      "predicted_hz": 3196.3388421667
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 623629,
+      "actual_hz": 1941.7792731955,
+      "predicted_hz": 2500.6129833677
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 624546,
+      "actual_hz": 3535.88993583,
+      "predicted_hz": 3680.882818175
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 660470,
+      "actual_hz": 3443.8263077846,
+      "predicted_hz": 3180.2257746468
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 700909,
+      "actual_hz": 1832.0483105377,
+      "predicted_hz": 2043.4911000031
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 705767,
+      "actual_hz": 1417.0248801675,
+      "predicted_hz": 1488.9570796047
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 710475,
+      "actual_hz": 4184.92414963,
+      "predicted_hz": 4170.4953442721
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 720644,
+      "actual_hz": 2174.7889878096,
+      "predicted_hz": 2186.2573958154
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 731959,
+      "actual_hz": 3367.0493729005,
+      "predicted_hz": 3714.7220426451
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 75505,
+      "actual_hz": 3796.1126989494,
+      "predicted_hz": 2394.9715167246
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 1,
+      "recording_id": 941132,
+      "actual_hz": 3025.8925001507,
+      "predicted_hz": 3342.2747542184
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 1106496,
+      "actual_hz": 4442.9325597602,
+      "predicted_hz": 5414.4484709556
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 1152009,
+      "actual_hz": 3305.8173242103,
+      "predicted_hz": 3538.179481268
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 120845,
+      "actual_hz": 5117.1931748703,
+      "predicted_hz": 5240.1838805194
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 121403,
+      "actual_hz": 1702.8121783248,
+      "predicted_hz": 1550.952283657
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 141468,
+      "actual_hz": 3893.5509488702,
+      "predicted_hz": 3570.1626073164
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 154976,
+      "actual_hz": 3644.0119023822,
+      "predicted_hz": 3335.5775896029
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 154983,
+      "actual_hz": 4255.1855108268,
+      "predicted_hz": 4304.6885780375
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 163344,
+      "actual_hz": 1896.9074568419,
+      "predicted_hz": 1950.2381735863
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 163349,
+      "actual_hz": 1190.9074224694,
+      "predicted_hz": 1829.8062584732
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 218535,
+      "actual_hz": 2379.7176286971,
+      "predicted_hz": 2563.9212091369
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 230019,
+      "actual_hz": 2081.3070926846,
+      "predicted_hz": 2404.3500813674
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 232953,
+      "actual_hz": 2704.965963055,
+      "predicted_hz": 2508.3950618457
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 282613,
+      "actual_hz": 2460.8517052947,
+      "predicted_hz": 2468.0693133796
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 299108,
+      "actual_hz": 3088.4204625739,
+      "predicted_hz": 3280.8867582484
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 317033,
+      "actual_hz": 1709.4402627506,
+      "predicted_hz": 1916.5553485486
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 321958,
+      "actual_hz": 1321.4590892881,
+      "predicted_hz": 1913.2238847851
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 324293,
+      "actual_hz": 3204.826405109,
+      "predicted_hz": 3569.9298303571
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 416763,
+      "actual_hz": 3761.7785021223,
+      "predicted_hz": 3419.2153647955
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 445707,
+      "actual_hz": 1625.8823846174,
+      "predicted_hz": 2052.2779987748
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 450846,
+      "actual_hz": 1981.1503767441,
+      "predicted_hz": 2137.1060296149
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 465656,
+      "actual_hz": 1560.6348790399,
+      "predicted_hz": 1761.2811420873
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 534824,
+      "actual_hz": 3689.776681767,
+      "predicted_hz": 2927.4592217588
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 541633,
+      "actual_hz": 3484.6337071382,
+      "predicted_hz": 3514.2145356728
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 583809,
+      "actual_hz": 3165.2978780536,
+      "predicted_hz": 3255.8445792417
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 619062,
+      "actual_hz": 2394.8998471929,
+      "predicted_hz": 2369.4818858738
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 623628,
+      "actual_hz": 3504.8310065151,
+      "predicted_hz": 3205.8201117565
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 623629,
+      "actual_hz": 1941.7792731955,
+      "predicted_hz": 2482.8631821446
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 624546,
+      "actual_hz": 3535.88993583,
+      "predicted_hz": 3616.4904937309
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 660470,
+      "actual_hz": 3443.8263077846,
+      "predicted_hz": 3062.8082189889
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 700909,
+      "actual_hz": 1832.0483105377,
+      "predicted_hz": 2037.0123481159
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 705767,
+      "actual_hz": 1417.0248801675,
+      "predicted_hz": 1664.7177651644
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 710475,
+      "actual_hz": 4184.92414963,
+      "predicted_hz": 4126.6870141514
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 720644,
+      "actual_hz": 2174.7889878096,
+      "predicted_hz": 2149.7958112454
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 731959,
+      "actual_hz": 3367.0493729005,
+      "predicted_hz": 3610.5915660478
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 75505,
+      "actual_hz": 3796.1126989494,
+      "predicted_hz": 2361.7220798637
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 1,
+      "recording_id": 941132,
+      "actual_hz": 3025.8925001507,
+      "predicted_hz": 3269.1257615726
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 1106496,
+      "actual_hz": 4442.9325597602,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 1152009,
+      "actual_hz": 3305.8173242103,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 120845,
+      "actual_hz": 5117.1931748703,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 121403,
+      "actual_hz": 1702.8121783248,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 141468,
+      "actual_hz": 3893.5509488702,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 154976,
+      "actual_hz": 3644.0119023822,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 154983,
+      "actual_hz": 4255.1855108268,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 163344,
+      "actual_hz": 1896.9074568419,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 163349,
+      "actual_hz": 1190.9074224694,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 218535,
+      "actual_hz": 2379.7176286971,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 230019,
+      "actual_hz": 2081.3070926846,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 232953,
+      "actual_hz": 2704.965963055,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 282613,
+      "actual_hz": 2460.8517052947,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 299108,
+      "actual_hz": 3088.4204625739,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 317033,
+      "actual_hz": 1709.4402627506,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 321958,
+      "actual_hz": 1321.4590892881,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 324293,
+      "actual_hz": 3204.826405109,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 416763,
+      "actual_hz": 3761.7785021223,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 445707,
+      "actual_hz": 1625.8823846174,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 450846,
+      "actual_hz": 1981.1503767441,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 465656,
+      "actual_hz": 1560.6348790399,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 534824,
+      "actual_hz": 3689.776681767,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 541633,
+      "actual_hz": 3484.6337071382,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 583809,
+      "actual_hz": 3165.2978780536,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 619062,
+      "actual_hz": 2394.8998471929,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 623628,
+      "actual_hz": 3504.8310065151,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 623629,
+      "actual_hz": 1941.7792731955,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 624546,
+      "actual_hz": 3535.88993583,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 660470,
+      "actual_hz": 3443.8263077846,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 700909,
+      "actual_hz": 1832.0483105377,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 705767,
+      "actual_hz": 1417.0248801675,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 710475,
+      "actual_hz": 4184.92414963,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 720644,
+      "actual_hz": 2174.7889878096,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 731959,
+      "actual_hz": 3367.0493729005,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 75505,
+      "actual_hz": 3796.1126989494,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Training mean",
+      "fold": 1,
+      "recording_id": 941132,
+      "actual_hz": 3025.8925001507,
+      "predicted_hz": 3086.479953183
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 1089596,
+      "actual_hz": 1839.3763996897,
+      "predicted_hz": 2190.4674743592
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 109164,
+      "actual_hz": 2032.7163061956,
+      "predicted_hz": 1958.4601263933
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 109171,
+      "actual_hz": 2934.2470855082,
+      "predicted_hz": 2855.5825394329
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 123582,
+      "actual_hz": 2284.6111332545,
+      "predicted_hz": 2107.6978483155
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 132942,
+      "actual_hz": 4388.7607257117,
+      "predicted_hz": 4147.3759066207
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 132948,
+      "actual_hz": 3523.3185867994,
+      "predicted_hz": 2542.5191903708
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 154199,
+      "actual_hz": 3820.4419466876,
+      "predicted_hz": 3434.691283554
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 175369,
+      "actual_hz": 3129.9085764993,
+      "predicted_hz": 2948.8930858653
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 195342,
+      "actual_hz": 1675.2199997758,
+      "predicted_hz": 1697.7638324756
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 222338,
+      "actual_hz": 3442.4887879102,
+      "predicted_hz": 3718.8208721256
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 230023,
+      "actual_hz": 3052.2466930119,
+      "predicted_hz": 3068.1158000612
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 231963,
+      "actual_hz": 4955.0251015995,
+      "predicted_hz": 4989.8920285158
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 251890,
+      "actual_hz": 3016.4562034126,
+      "predicted_hz": 3368.4538634812
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 265347,
+      "actual_hz": 3640.4147246239,
+      "predicted_hz": 3385.4411244427
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 323984,
+      "actual_hz": 3711.0231027246,
+      "predicted_hz": 3736.4766328722
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 34088,
+      "actual_hz": 3639.173395464,
+      "predicted_hz": 3490.6297066113
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 384977,
+      "actual_hz": 2704.1281562199,
+      "predicted_hz": 2415.5303056937
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 48224,
+      "actual_hz": 4437.948381533,
+      "predicted_hz": 4549.622899611
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 503346,
+      "actual_hz": 3519.1439435047,
+      "predicted_hz": 3529.3493800107
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 547258,
+      "actual_hz": 3019.3341238541,
+      "predicted_hz": 3048.7692333034
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 551487,
+      "actual_hz": 3072.1279034446,
+      "predicted_hz": 3051.7162516937
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 552939,
+      "actual_hz": 4238.2656565858,
+      "predicted_hz": 3953.480964588
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 565888,
+      "actual_hz": 940.7068465469,
+      "predicted_hz": 1221.1298771996
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 574647,
+      "actual_hz": 2022.2363314232,
+      "predicted_hz": 1647.2496683193
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 611001,
+      "actual_hz": 4075.2461544696,
+      "predicted_hz": 3909.3153390728
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 611977,
+      "actual_hz": 2377.9144432734,
+      "predicted_hz": 2385.321116015
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 611978,
+      "actual_hz": 1856.2468284556,
+      "predicted_hz": 2008.3198807156
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 614743,
+      "actual_hz": 2560.5301166936,
+      "predicted_hz": 2257.8156667708
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 632234,
+      "actual_hz": 3923.6520091495,
+      "predicted_hz": 4264.7217371478
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 691650,
+      "actual_hz": 4558.0518474591,
+      "predicted_hz": 4586.0035650343
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 70990,
+      "actual_hz": 2662.9733926849,
+      "predicted_hz": 2235.2232386407
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 799409,
+      "actual_hz": 2476.3880695576,
+      "predicted_hz": 2593.4081408448
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 900944,
+      "actual_hz": 1657.2036187049,
+      "predicted_hz": 2133.2986867102
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 964245,
+      "actual_hz": 2136.0138553517,
+      "predicted_hz": 1888.5289038222
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 964250,
+      "actual_hz": 2314.5688561161,
+      "predicted_hz": 2314.2890590481
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 2,
+      "recording_id": 964290,
+      "actual_hz": 2097.456107054,
+      "predicted_hz": 1953.617766819
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 1089596,
+      "actual_hz": 1839.3763996897,
+      "predicted_hz": 2456.0782998224
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 109164,
+      "actual_hz": 2032.7163061956,
+      "predicted_hz": 1939.0909718445
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 109171,
+      "actual_hz": 2934.2470855082,
+      "predicted_hz": 2937.7155342263
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 123582,
+      "actual_hz": 2284.6111332545,
+      "predicted_hz": 2401.8953085389
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 132942,
+      "actual_hz": 4388.7607257117,
+      "predicted_hz": 4195.9706953293
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 132948,
+      "actual_hz": 3523.3185867994,
+      "predicted_hz": 2533.7817273417
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 154199,
+      "actual_hz": 3820.4419466876,
+      "predicted_hz": 3556.8538183097
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 175369,
+      "actual_hz": 3129.9085764993,
+      "predicted_hz": 3016.2046555474
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 195342,
+      "actual_hz": 1675.2199997758,
+      "predicted_hz": 1461.3122146007
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 222338,
+      "actual_hz": 3442.4887879102,
+      "predicted_hz": 3866.9589347679
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 230023,
+      "actual_hz": 3052.2466930119,
+      "predicted_hz": 3153.1630633993
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 231963,
+      "actual_hz": 4955.0251015995,
+      "predicted_hz": 5019.6675328272
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 251890,
+      "actual_hz": 3016.4562034126,
+      "predicted_hz": 3579.2139681741
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 265347,
+      "actual_hz": 3640.4147246239,
+      "predicted_hz": 3728.6100492871
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 323984,
+      "actual_hz": 3711.0231027246,
+      "predicted_hz": 3844.2410845028
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 34088,
+      "actual_hz": 3639.173395464,
+      "predicted_hz": 3536.3929667125
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 384977,
+      "actual_hz": 2704.1281562199,
+      "predicted_hz": 2379.0165944704
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 48224,
+      "actual_hz": 4437.948381533,
+      "predicted_hz": 4571.7851821858
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 503346,
+      "actual_hz": 3519.1439435047,
+      "predicted_hz": 3544.0966743873
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 547258,
+      "actual_hz": 3019.3341238541,
+      "predicted_hz": 3075.9478426525
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 551487,
+      "actual_hz": 3072.1279034446,
+      "predicted_hz": 3075.8832530675
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 552939,
+      "actual_hz": 4238.2656565858,
+      "predicted_hz": 4149.3428287777
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 565888,
+      "actual_hz": 940.7068465469,
+      "predicted_hz": 831.6325860003
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 574647,
+      "actual_hz": 2022.2363314232,
+      "predicted_hz": 1465.7928460488
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 611001,
+      "actual_hz": 4075.2461544696,
+      "predicted_hz": 3905.5345199256
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 611977,
+      "actual_hz": 2377.9144432734,
+      "predicted_hz": 2429.3050108618
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 611978,
+      "actual_hz": 1856.2468284556,
+      "predicted_hz": 1959.6973683892
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 614743,
+      "actual_hz": 2560.5301166936,
+      "predicted_hz": 3128.2346226519
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 632234,
+      "actual_hz": 3923.6520091495,
+      "predicted_hz": 4243.3943863702
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 691650,
+      "actual_hz": 4558.0518474591,
+      "predicted_hz": 4758.3327567692
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 70990,
+      "actual_hz": 2662.9733926849,
+      "predicted_hz": 2166.0892624061
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 799409,
+      "actual_hz": 2476.3880695576,
+      "predicted_hz": 2682.611169548
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 900944,
+      "actual_hz": 1657.2036187049,
+      "predicted_hz": 2087.040401813
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 964245,
+      "actual_hz": 2136.0138553517,
+      "predicted_hz": 1813.4354247502
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 964250,
+      "actual_hz": 2314.5688561161,
+      "predicted_hz": 2736.7710877178
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 2,
+      "recording_id": 964290,
+      "actual_hz": 2097.456107054,
+      "predicted_hz": 1846.1292677569
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 1089596,
+      "actual_hz": 1839.3763996897,
+      "predicted_hz": 2190.4671802086
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 109164,
+      "actual_hz": 2032.7163061956,
+      "predicted_hz": 1958.4633864898
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 109171,
+      "actual_hz": 2934.2470855082,
+      "predicted_hz": 2855.5814336811
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 123582,
+      "actual_hz": 2284.6111332545,
+      "predicted_hz": 2107.7154203126
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 132942,
+      "actual_hz": 4388.7607257117,
+      "predicted_hz": 4147.3680411825
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 132948,
+      "actual_hz": 3523.3185867994,
+      "predicted_hz": 2542.5276044696
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 154199,
+      "actual_hz": 3820.4419466876,
+      "predicted_hz": 3434.6866265993
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 175369,
+      "actual_hz": 3129.9085764993,
+      "predicted_hz": 2948.8965354267
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 195342,
+      "actual_hz": 1675.2199997758,
+      "predicted_hz": 1697.7727856539
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 222338,
+      "actual_hz": 3442.4887879102,
+      "predicted_hz": 3718.8086529659
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 230023,
+      "actual_hz": 3052.2466930119,
+      "predicted_hz": 3068.1120565312
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 231963,
+      "actual_hz": 4955.0251015995,
+      "predicted_hz": 4989.8789907839
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 251890,
+      "actual_hz": 3016.4562034126,
+      "predicted_hz": 3368.4440202492
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 265347,
+      "actual_hz": 3640.4147246239,
+      "predicted_hz": 3385.433226921
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 323984,
+      "actual_hz": 3711.0231027246,
+      "predicted_hz": 3736.4691672612
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 34088,
+      "actual_hz": 3639.173395464,
+      "predicted_hz": 3490.6271997122
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 384977,
+      "actual_hz": 2704.1281562199,
+      "predicted_hz": 2415.5399579189
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 48224,
+      "actual_hz": 4437.948381533,
+      "predicted_hz": 4549.609768479
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 503346,
+      "actual_hz": 3519.1439435047,
+      "predicted_hz": 3529.3486508852
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 547258,
+      "actual_hz": 3019.3341238541,
+      "predicted_hz": 3048.7801927991
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 551487,
+      "actual_hz": 3072.1279034446,
+      "predicted_hz": 3051.7192441054
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 552939,
+      "actual_hz": 4238.2656565858,
+      "predicted_hz": 3953.4782328798
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 565888,
+      "actual_hz": 940.7068465469,
+      "predicted_hz": 1221.1419324079
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 574647,
+      "actual_hz": 2022.2363314232,
+      "predicted_hz": 1647.2573757138
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 611001,
+      "actual_hz": 4075.2461544696,
+      "predicted_hz": 3909.3105192006
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 611977,
+      "actual_hz": 2377.9144432734,
+      "predicted_hz": 2385.3232391366
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 611978,
+      "actual_hz": 1856.2468284556,
+      "predicted_hz": 2008.3268469044
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 614743,
+      "actual_hz": 2560.5301166936,
+      "predicted_hz": 2257.8200015912
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 632234,
+      "actual_hz": 3923.6520091495,
+      "predicted_hz": 4264.7140847981
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 691650,
+      "actual_hz": 4558.0518474591,
+      "predicted_hz": 4585.9863831772
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 70990,
+      "actual_hz": 2662.9733926849,
+      "predicted_hz": 2235.2295906766
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 799409,
+      "actual_hz": 2476.3880695576,
+      "predicted_hz": 2593.4260574351
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 900944,
+      "actual_hz": 1657.2036187049,
+      "predicted_hz": 2133.3124330296
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 964245,
+      "actual_hz": 2136.0138553517,
+      "predicted_hz": 1888.5418829476
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 964250,
+      "actual_hz": 2314.5688561161,
+      "predicted_hz": 2314.2903239729
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 2,
+      "recording_id": 964290,
+      "actual_hz": 2097.456107054,
+      "predicted_hz": 1953.6206332516
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 1089596,
+      "actual_hz": 1839.3763996897,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 109164,
+      "actual_hz": 2032.7163061956,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 109171,
+      "actual_hz": 2934.2470855082,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 123582,
+      "actual_hz": 2284.6111332545,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 132942,
+      "actual_hz": 4388.7607257117,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 132948,
+      "actual_hz": 3523.3185867994,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 154199,
+      "actual_hz": 3820.4419466876,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 175369,
+      "actual_hz": 3129.9085764993,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 195342,
+      "actual_hz": 1675.2199997758,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 222338,
+      "actual_hz": 3442.4887879102,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 230023,
+      "actual_hz": 3052.2466930119,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 231963,
+      "actual_hz": 4955.0251015995,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 251890,
+      "actual_hz": 3016.4562034126,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 265347,
+      "actual_hz": 3640.4147246239,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 323984,
+      "actual_hz": 3711.0231027246,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 34088,
+      "actual_hz": 3639.173395464,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 384977,
+      "actual_hz": 2704.1281562199,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 48224,
+      "actual_hz": 4437.948381533,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 503346,
+      "actual_hz": 3519.1439435047,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 547258,
+      "actual_hz": 3019.3341238541,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 551487,
+      "actual_hz": 3072.1279034446,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 552939,
+      "actual_hz": 4238.2656565858,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 565888,
+      "actual_hz": 940.7068465469,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 574647,
+      "actual_hz": 2022.2363314232,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 611001,
+      "actual_hz": 4075.2461544696,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 611977,
+      "actual_hz": 2377.9144432734,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 611978,
+      "actual_hz": 1856.2468284556,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 614743,
+      "actual_hz": 2560.5301166936,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 632234,
+      "actual_hz": 3923.6520091495,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 691650,
+      "actual_hz": 4558.0518474591,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 70990,
+      "actual_hz": 2662.9733926849,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 799409,
+      "actual_hz": 2476.3880695576,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 900944,
+      "actual_hz": 1657.2036187049,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 964245,
+      "actual_hz": 2136.0138553517,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 964250,
+      "actual_hz": 2314.5688561161,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Training mean",
+      "fold": 2,
+      "recording_id": 964290,
+      "actual_hz": 2097.456107054,
+      "predicted_hz": 3049.6756515425
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 114789,
+      "actual_hz": 4562.1964835866,
+      "predicted_hz": 3776.0342408574
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 123297,
+      "actual_hz": 2956.524739517,
+      "predicted_hz": 3276.9065657729
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 134480,
+      "actual_hz": 1859.2110310812,
+      "predicted_hz": 1927.8219852409
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 135420,
+      "actual_hz": 1301.774329377,
+      "predicted_hz": 1445.0490264491
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 135438,
+      "actual_hz": 1857.1703978483,
+      "predicted_hz": 2015.0393676354
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 1382,
+      "actual_hz": 1943.9229215681,
+      "predicted_hz": 1666.1551697794
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 140011,
+      "actual_hz": 4430.3765463024,
+      "predicted_hz": 4195.5795623373
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 163986,
+      "actual_hz": 1284.9334945914,
+      "predicted_hz": 1542.3260567557
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 193254,
+      "actual_hz": 4481.0668888719,
+      "predicted_hz": 4420.2182188505
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 193255,
+      "actual_hz": 4226.6986682011,
+      "predicted_hz": 4149.5521914187
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 210719,
+      "actual_hz": 2985.4908793925,
+      "predicted_hz": 3281.269917771
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 256444,
+      "actual_hz": 2816.5803334739,
+      "predicted_hz": 2868.9912303794
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 265124,
+      "actual_hz": 1619.7973877059,
+      "predicted_hz": 1395.5101910365
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 286971,
+      "actual_hz": 3149.6787643605,
+      "predicted_hz": 3298.0575548935
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 297543,
+      "actual_hz": 5084.3291851029,
+      "predicted_hz": 4714.9074383151
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 297547,
+      "actual_hz": 5393.8503861949,
+      "predicted_hz": 5219.2724508606
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 297550,
+      "actual_hz": 4538.4640606413,
+      "predicted_hz": 4429.5148112645
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 34329,
+      "actual_hz": 3557.0308319598,
+      "predicted_hz": 3640.153572659
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 345878,
+      "actual_hz": 2134.3193816615,
+      "predicted_hz": 2189.1748730228
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 428179,
+      "actual_hz": 3966.2848212566,
+      "predicted_hz": 3663.5161169078
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 452506,
+      "actual_hz": 4103.0952948345,
+      "predicted_hz": 3882.711421915
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 452515,
+      "actual_hz": 3322.2856726619,
+      "predicted_hz": 2960.1663935981
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 452706,
+      "actual_hz": 1985.2682669828,
+      "predicted_hz": 2199.5155132877
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 453026,
+      "actual_hz": 2894.8719311482,
+      "predicted_hz": 2788.9146429866
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 453180,
+      "actual_hz": 2966.5219427902,
+      "predicted_hz": 2604.8759515603
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 458919,
+      "actual_hz": 2167.963775376,
+      "predicted_hz": 2479.2704484727
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 461828,
+      "actual_hz": 2180.9228693384,
+      "predicted_hz": 1887.2041837477
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 511453,
+      "actual_hz": 1076.9011484323,
+      "predicted_hz": 1894.0070455343
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 511471,
+      "actual_hz": 2953.1905355961,
+      "predicted_hz": 2829.8383165451
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 533394,
+      "actual_hz": 2708.2294790011,
+      "predicted_hz": 2017.0395832593
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 562113,
+      "actual_hz": 2616.8841751795,
+      "predicted_hz": 2321.3189522619
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 578134,
+      "actual_hz": 2305.949286584,
+      "predicted_hz": 2273.359403492
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 57994,
+      "actual_hz": 2592.4563620484,
+      "predicted_hz": 2514.6779623205
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 585126,
+      "actual_hz": 4648.3912499969,
+      "predicted_hz": 4918.3676686664
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 705765,
+      "actual_hz": 2169.9659446512,
+      "predicted_hz": 2181.8913749243
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 772323,
+      "actual_hz": 4938.3920415145,
+      "predicted_hz": 4929.9780763789
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 3,
+      "recording_id": 87027,
+      "actual_hz": 3100.7813520371,
+      "predicted_hz": 3048.2867615455
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 114789,
+      "actual_hz": 4562.1964835866,
+      "predicted_hz": 3739.5960994227
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 123297,
+      "actual_hz": 2956.524739517,
+      "predicted_hz": 3287.6742595567
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 134480,
+      "actual_hz": 1859.2110310812,
+      "predicted_hz": 2062.4321186499
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 135420,
+      "actual_hz": 1301.774329377,
+      "predicted_hz": 1167.323752659
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 135438,
+      "actual_hz": 1857.1703978483,
+      "predicted_hz": 2001.4735780678
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 1382,
+      "actual_hz": 1943.9229215681,
+      "predicted_hz": 1655.1885524647
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 140011,
+      "actual_hz": 4430.3765463024,
+      "predicted_hz": 4183.772437607
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 163986,
+      "actual_hz": 1284.9334945914,
+      "predicted_hz": 1642.3264089075
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 193254,
+      "actual_hz": 4481.0668888719,
+      "predicted_hz": 4333.0509695818
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 193255,
+      "actual_hz": 4226.6986682011,
+      "predicted_hz": 4193.2168545032
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 210719,
+      "actual_hz": 2985.4908793925,
+      "predicted_hz": 3537.8970817486
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 256444,
+      "actual_hz": 2816.5803334739,
+      "predicted_hz": 2944.4128905531
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 265124,
+      "actual_hz": 1619.7973877059,
+      "predicted_hz": 1394.2682268956
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 286971,
+      "actual_hz": 3149.6787643605,
+      "predicted_hz": 3321.8245439908
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 297543,
+      "actual_hz": 5084.3291851029,
+      "predicted_hz": 4823.5318788732
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 297547,
+      "actual_hz": 5393.8503861949,
+      "predicted_hz": 5243.9763773396
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 297550,
+      "actual_hz": 4538.4640606413,
+      "predicted_hz": 4542.5318875413
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 34329,
+      "actual_hz": 3557.0308319598,
+      "predicted_hz": 3691.6606790291
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 345878,
+      "actual_hz": 2134.3193816615,
+      "predicted_hz": 2197.1321912747
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 428179,
+      "actual_hz": 3966.2848212566,
+      "predicted_hz": 3727.7855754954
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 452506,
+      "actual_hz": 4103.0952948345,
+      "predicted_hz": 3848.2573316366
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 452515,
+      "actual_hz": 3322.2856726619,
+      "predicted_hz": 3037.5279624941
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 452706,
+      "actual_hz": 1985.2682669828,
+      "predicted_hz": 2298.41863913
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 453026,
+      "actual_hz": 2894.8719311482,
+      "predicted_hz": 2994.2304743448
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 453180,
+      "actual_hz": 2966.5219427902,
+      "predicted_hz": 2664.7224195875
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 458919,
+      "actual_hz": 2167.963775376,
+      "predicted_hz": 2515.0123199471
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 461828,
+      "actual_hz": 2180.9228693384,
+      "predicted_hz": 1454.0429592533
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 511453,
+      "actual_hz": 1076.9011484323,
+      "predicted_hz": 3140.7743541254
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 511471,
+      "actual_hz": 2953.1905355961,
+      "predicted_hz": 2627.9528351524
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 533394,
+      "actual_hz": 2708.2294790011,
+      "predicted_hz": 1650.4086616072
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 562113,
+      "actual_hz": 2616.8841751795,
+      "predicted_hz": 2288.2679437458
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 578134,
+      "actual_hz": 2305.949286584,
+      "predicted_hz": 2372.4674378964
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 57994,
+      "actual_hz": 2592.4563620484,
+      "predicted_hz": 2501.6187051222
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 585126,
+      "actual_hz": 4648.3912499969,
+      "predicted_hz": 4582.5071266758
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 705765,
+      "actual_hz": 2169.9659446512,
+      "predicted_hz": 2146.4769316396
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 772323,
+      "actual_hz": 4938.3920415145,
+      "predicted_hz": 4814.7884127018
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 3,
+      "recording_id": 87027,
+      "actual_hz": 3100.7813520371,
+      "predicted_hz": 3010.0384537697
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 114789,
+      "actual_hz": 4562.1964835866,
+      "predicted_hz": 3776.028805827
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 123297,
+      "actual_hz": 2956.524739517,
+      "predicted_hz": 3276.9019788522
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 134480,
+      "actual_hz": 1859.2110310812,
+      "predicted_hz": 1927.828703879
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 135420,
+      "actual_hz": 1301.774329377,
+      "predicted_hz": 1445.0469754487
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 135438,
+      "actual_hz": 1857.1703978483,
+      "predicted_hz": 2015.042513113
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 1382,
+      "actual_hz": 1943.9229215681,
+      "predicted_hz": 1666.1670023957
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 140011,
+      "actual_hz": 4430.3765463024,
+      "predicted_hz": 4195.5735268247
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 163986,
+      "actual_hz": 1284.9334945914,
+      "predicted_hz": 1542.3352733681
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 193254,
+      "actual_hz": 4481.0668888719,
+      "predicted_hz": 4420.2075405486
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 193255,
+      "actual_hz": 4226.6986682011,
+      "predicted_hz": 4149.5420678472
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 210719,
+      "actual_hz": 2985.4908793925,
+      "predicted_hz": 3281.2724192552
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 256444,
+      "actual_hz": 2816.5803334739,
+      "predicted_hz": 2868.9944873849
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 265124,
+      "actual_hz": 1619.7973877059,
+      "predicted_hz": 1395.5219146559
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 286971,
+      "actual_hz": 3149.6787643605,
+      "predicted_hz": 3298.0597417455
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 297543,
+      "actual_hz": 5084.3291851029,
+      "predicted_hz": 4714.8923962114
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 297547,
+      "actual_hz": 5393.8503861949,
+      "predicted_hz": 5219.2529025667
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 297550,
+      "actual_hz": 4538.4640606413,
+      "predicted_hz": 4429.5027789728
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 34329,
+      "actual_hz": 3557.0308319598,
+      "predicted_hz": 3640.1493148214
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 345878,
+      "actual_hz": 2134.3193816615,
+      "predicted_hz": 2189.1825910182
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 428179,
+      "actual_hz": 3966.2848212566,
+      "predicted_hz": 3663.5122849364
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 452506,
+      "actual_hz": 4103.0952948345,
+      "predicted_hz": 3882.7095958794
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 452515,
+      "actual_hz": 3322.2856726619,
+      "predicted_hz": 2960.1691423326
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 452706,
+      "actual_hz": 1985.2682669828,
+      "predicted_hz": 2199.5202605978
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 453026,
+      "actual_hz": 2894.8719311482,
+      "predicted_hz": 2788.9189445714
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 453180,
+      "actual_hz": 2966.5219427902,
+      "predicted_hz": 2604.8788209032
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 458919,
+      "actual_hz": 2167.963775376,
+      "predicted_hz": 2479.2737242216
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 461828,
+      "actual_hz": 2180.9228693384,
+      "predicted_hz": 1887.2056019541
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 511453,
+      "actual_hz": 1076.9011484323,
+      "predicted_hz": 1893.9924772984
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 511471,
+      "actual_hz": 2953.1905355961,
+      "predicted_hz": 2829.8367350242
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 533394,
+      "actual_hz": 2708.2294790011,
+      "predicted_hz": 2017.040429742
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 562113,
+      "actual_hz": 2616.8841751795,
+      "predicted_hz": 2321.3249508254
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 578134,
+      "actual_hz": 2305.949286584,
+      "predicted_hz": 2273.3656363861
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 57994,
+      "actual_hz": 2592.4563620484,
+      "predicted_hz": 2514.6833513181
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 585126,
+      "actual_hz": 4648.3912499969,
+      "predicted_hz": 4918.3662494246
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 705765,
+      "actual_hz": 2169.9659446512,
+      "predicted_hz": 2181.9014816727
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 772323,
+      "actual_hz": 4938.3920415145,
+      "predicted_hz": 4929.960654658
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 3,
+      "recording_id": 87027,
+      "actual_hz": 3100.7813520371,
+      "predicted_hz": 3048.2868373963
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 114789,
+      "actual_hz": 4562.1964835866,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 123297,
+      "actual_hz": 2956.524739517,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 134480,
+      "actual_hz": 1859.2110310812,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 135420,
+      "actual_hz": 1301.774329377,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 135438,
+      "actual_hz": 1857.1703978483,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 1382,
+      "actual_hz": 1943.9229215681,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 140011,
+      "actual_hz": 4430.3765463024,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 163986,
+      "actual_hz": 1284.9334945914,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 193254,
+      "actual_hz": 4481.0668888719,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 193255,
+      "actual_hz": 4226.6986682011,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 210719,
+      "actual_hz": 2985.4908793925,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 256444,
+      "actual_hz": 2816.5803334739,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 265124,
+      "actual_hz": 1619.7973877059,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 286971,
+      "actual_hz": 3149.6787643605,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 297543,
+      "actual_hz": 5084.3291851029,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 297547,
+      "actual_hz": 5393.8503861949,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 297550,
+      "actual_hz": 4538.4640606413,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 34329,
+      "actual_hz": 3557.0308319598,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 345878,
+      "actual_hz": 2134.3193816615,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 428179,
+      "actual_hz": 3966.2848212566,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 452506,
+      "actual_hz": 4103.0952948345,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 452515,
+      "actual_hz": 3322.2856726619,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 452706,
+      "actual_hz": 1985.2682669828,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 453026,
+      "actual_hz": 2894.8719311482,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 453180,
+      "actual_hz": 2966.5219427902,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 458919,
+      "actual_hz": 2167.963775376,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 461828,
+      "actual_hz": 2180.9228693384,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 511453,
+      "actual_hz": 1076.9011484323,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 511471,
+      "actual_hz": 2953.1905355961,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 533394,
+      "actual_hz": 2708.2294790011,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 562113,
+      "actual_hz": 2616.8841751795,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 578134,
+      "actual_hz": 2305.949286584,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 57994,
+      "actual_hz": 2592.4563620484,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 585126,
+      "actual_hz": 4648.3912499969,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 705765,
+      "actual_hz": 2169.9659446512,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 772323,
+      "actual_hz": 4938.3920415145,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Training mean",
+      "fold": 3,
+      "recording_id": 87027,
+      "actual_hz": 3100.7813520371,
+      "predicted_hz": 3035.4135304651
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 1080405,
+      "actual_hz": 3638.7681006404,
+      "predicted_hz": 3702.3137146755
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 130846,
+      "actual_hz": 2662.8082115058,
+      "predicted_hz": 2794.7302841723
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 144038,
+      "actual_hz": 1750.8475876222,
+      "predicted_hz": 2397.6718968861
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 147270,
+      "actual_hz": 2215.8350287395,
+      "predicted_hz": 2165.7953930806
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 147312,
+      "actual_hz": 3594.4792945637,
+      "predicted_hz": 3460.4952515176
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 196870,
+      "actual_hz": 3992.0066865894,
+      "predicted_hz": 3897.1372297628
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 196879,
+      "actual_hz": 4506.3289725056,
+      "predicted_hz": 4820.3476618244
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 212892,
+      "actual_hz": 2507.4642110231,
+      "predicted_hz": 2028.3161567911
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 218539,
+      "actual_hz": 2073.8921361295,
+      "predicted_hz": 2379.9057469508
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 227104,
+      "actual_hz": 2462.7891129966,
+      "predicted_hz": 2452.9959595458
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 254988,
+      "actual_hz": 2879.7200384638,
+      "predicted_hz": 2266.4326166119
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 297470,
+      "actual_hz": 3788.3964745461,
+      "predicted_hz": 4003.7611338177
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 312735,
+      "actual_hz": 2540.6596043428,
+      "predicted_hz": 2870.1099770845
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 357823,
+      "actual_hz": 1525.7205084989,
+      "predicted_hz": 2105.6339359126
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 361084,
+      "actual_hz": 1947.7783202086,
+      "predicted_hz": 2134.1738380232
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 362097,
+      "actual_hz": 2323.7355560611,
+      "predicted_hz": 2274.4385521878
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 380363,
+      "actual_hz": 2519.4745507419,
+      "predicted_hz": 2207.3951670131
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 392829,
+      "actual_hz": 2095.7791451427,
+      "predicted_hz": 2424.6976115624
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 395208,
+      "actual_hz": 2516.1131916754,
+      "predicted_hz": 2066.8828446197
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 404749,
+      "actual_hz": 1228.4424349251,
+      "predicted_hz": 1388.7375578097
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 408852,
+      "actual_hz": 2797.3563484127,
+      "predicted_hz": 2550.0701410985
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 449497,
+      "actual_hz": 5816.9011683801,
+      "predicted_hz": 6009.1827292689
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 452094,
+      "actual_hz": 2064.7954758902,
+      "predicted_hz": 2122.8679822421
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 452502,
+      "actual_hz": 2090.3109899871,
+      "predicted_hz": 2168.7742900289
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 452826,
+      "actual_hz": 2056.6891766834,
+      "predicted_hz": 2018.0035841062
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 452998,
+      "actual_hz": 1833.8673498971,
+      "predicted_hz": 1809.1896750958
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 453003,
+      "actual_hz": 3209.9609977067,
+      "predicted_hz": 3455.5253327152
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 453004,
+      "actual_hz": 2784.5882223953,
+      "predicted_hz": 2784.6196526287
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 567440,
+      "actual_hz": 2338.1275633426,
+      "predicted_hz": 2444.2797625935
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 608776,
+      "actual_hz": 3460.2177749451,
+      "predicted_hz": 3309.4923358976
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 608781,
+      "actual_hz": 3477.7382760073,
+      "predicted_hz": 3395.9607368393
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 691005,
+      "actual_hz": 6361.9374150395,
+      "predicted_hz": 6509.9631235299
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 750809,
+      "actual_hz": 2037.0506113318,
+      "predicted_hz": 2598.9200994287
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 807038,
+      "actual_hz": 2333.7928906863,
+      "predicted_hz": 2232.4704967349
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 952203,
+      "actual_hz": 5502.4140329361,
+      "predicted_hz": 5366.8589731061
+    },
+    {
+      "model": "Linear OLS",
+      "fold": 4,
+      "recording_id": 974054,
+      "actual_hz": 4075.3979244818,
+      "predicted_hz": 4092.4929419995
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 1080405,
+      "actual_hz": 3638.7681006404,
+      "predicted_hz": 3825.1431568386
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 130846,
+      "actual_hz": 2662.8082115058,
+      "predicted_hz": 2818.0184603499
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 144038,
+      "actual_hz": 1750.8475876222,
+      "predicted_hz": 2418.0289467848
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 147270,
+      "actual_hz": 2215.8350287395,
+      "predicted_hz": 2204.3999320971
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 147312,
+      "actual_hz": 3594.4792945637,
+      "predicted_hz": 3566.9703075418
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 196870,
+      "actual_hz": 3992.0066865894,
+      "predicted_hz": 3901.254885127
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 196879,
+      "actual_hz": 4506.3289725056,
+      "predicted_hz": 4496.1416118043
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 212892,
+      "actual_hz": 2507.4642110231,
+      "predicted_hz": 1822.4371737778
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 218539,
+      "actual_hz": 2073.8921361295,
+      "predicted_hz": 2343.326865656
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 227104,
+      "actual_hz": 2462.7891129966,
+      "predicted_hz": 2446.1243292694
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 254988,
+      "actual_hz": 2879.7200384638,
+      "predicted_hz": 2269.0159297905
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 297470,
+      "actual_hz": 3788.3964745461,
+      "predicted_hz": 3999.0351020485
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 312735,
+      "actual_hz": 2540.6596043428,
+      "predicted_hz": 3040.2339273018
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 357823,
+      "actual_hz": 1525.7205084989,
+      "predicted_hz": 2096.1316066707
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 361084,
+      "actual_hz": 1947.7783202086,
+      "predicted_hz": 2002.4002762321
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 362097,
+      "actual_hz": 2323.7355560611,
+      "predicted_hz": 2236.0650200809
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 380363,
+      "actual_hz": 2519.4745507419,
+      "predicted_hz": 2327.1256057165
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 392829,
+      "actual_hz": 2095.7791451427,
+      "predicted_hz": 2524.3376080631
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 395208,
+      "actual_hz": 2516.1131916754,
+      "predicted_hz": 1870.7013405975
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 404749,
+      "actual_hz": 1228.4424349251,
+      "predicted_hz": 974.055578371
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 408852,
+      "actual_hz": 2797.3563484127,
+      "predicted_hz": 2624.6508624805
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 449497,
+      "actual_hz": 5816.9011683801,
+      "predicted_hz": 5641.7367794504
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 452094,
+      "actual_hz": 2064.7954758902,
+      "predicted_hz": 2239.9962726288
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 452502,
+      "actual_hz": 2090.3109899871,
+      "predicted_hz": 2077.4457289619
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 452826,
+      "actual_hz": 2056.6891766834,
+      "predicted_hz": 1804.8264948765
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 452998,
+      "actual_hz": 1833.8673498971,
+      "predicted_hz": 1531.1991198611
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 453003,
+      "actual_hz": 3209.9609977067,
+      "predicted_hz": 3589.8938638568
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 453004,
+      "actual_hz": 2784.5882223953,
+      "predicted_hz": 2922.6083291319
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 567440,
+      "actual_hz": 2338.1275633426,
+      "predicted_hz": 2459.5660604358
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 608776,
+      "actual_hz": 3460.2177749451,
+      "predicted_hz": 3398.7752970535
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 608781,
+      "actual_hz": 3477.7382760073,
+      "predicted_hz": 3487.0836539601
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 691005,
+      "actual_hz": 6361.9374150395,
+      "predicted_hz": 5864.5413152389
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 750809,
+      "actual_hz": 2037.0506113318,
+      "predicted_hz": 2642.2449077663
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 807038,
+      "actual_hz": 2333.7928906863,
+      "predicted_hz": 2435.6098945252
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 952203,
+      "actual_hz": 5502.4140329361,
+      "predicted_hz": 5241.0030419221
+    },
+    {
+      "model": "Quadratic OLS",
+      "fold": 4,
+      "recording_id": 974054,
+      "actual_hz": 4075.3979244818,
+      "predicted_hz": 4121.7882418206
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 1080405,
+      "actual_hz": 3638.7681006404,
+      "predicted_hz": 3702.3122158309
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 130846,
+      "actual_hz": 2662.8082115058,
+      "predicted_hz": 2794.7325446743
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 144038,
+      "actual_hz": 1750.8475876222,
+      "predicted_hz": 2397.6678689186
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 147270,
+      "actual_hz": 2215.8350287395,
+      "predicted_hz": 2165.8033972674
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 147312,
+      "actual_hz": 3594.4792945637,
+      "predicted_hz": 3460.4922203243
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 196870,
+      "actual_hz": 3992.0066865894,
+      "predicted_hz": 3897.1289082638
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 196879,
+      "actual_hz": 4506.3289725056,
+      "predicted_hz": 4820.3442660205
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 212892,
+      "actual_hz": 2507.4642110231,
+      "predicted_hz": 2028.3183208882
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 218539,
+      "actual_hz": 2073.8921361295,
+      "predicted_hz": 2379.9102391825
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 227104,
+      "actual_hz": 2462.7891129966,
+      "predicted_hz": 2453.001395609
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 254988,
+      "actual_hz": 2879.7200384638,
+      "predicted_hz": 2266.4372791476
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 297470,
+      "actual_hz": 3788.3964745461,
+      "predicted_hz": 4003.7556108834
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 312735,
+      "actual_hz": 2540.6596043428,
+      "predicted_hz": 2870.1092223526
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 357823,
+      "actual_hz": 1525.7205084989,
+      "predicted_hz": 2105.6404828557
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 361084,
+      "actual_hz": 1947.7783202086,
+      "predicted_hz": 2134.1789604012
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 362097,
+      "actual_hz": 2323.7355560611,
+      "predicted_hz": 2274.4418223833
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 380363,
+      "actual_hz": 2519.4745507419,
+      "predicted_hz": 2207.4048333787
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 392829,
+      "actual_hz": 2095.7791451427,
+      "predicted_hz": 2424.6965018226
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 395208,
+      "actual_hz": 2516.1131916754,
+      "predicted_hz": 2066.890068447
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 404749,
+      "actual_hz": 1228.4424349251,
+      "predicted_hz": 1388.746936258
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 408852,
+      "actual_hz": 2797.3563484127,
+      "predicted_hz": 2550.0732854393
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 449497,
+      "actual_hz": 5816.9011683801,
+      "predicted_hz": 6009.1621913771
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 452094,
+      "actual_hz": 2064.7954758902,
+      "predicted_hz": 2122.8773735227
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 452502,
+      "actual_hz": 2090.3109899871,
+      "predicted_hz": 2168.7801098418
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 452826,
+      "actual_hz": 2056.6891766834,
+      "predicted_hz": 2018.0113584079
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 452998,
+      "actual_hz": 1833.8673498971,
+      "predicted_hz": 1809.1982710106
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 453003,
+      "actual_hz": 3209.9609977067,
+      "predicted_hz": 3455.5291388966
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 453004,
+      "actual_hz": 2784.5882223953,
+      "predicted_hz": 2784.6249486768
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 567440,
+      "actual_hz": 2338.1275633426,
+      "predicted_hz": 2444.2829119455
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 608776,
+      "actual_hz": 3460.2177749451,
+      "predicted_hz": 3309.4927134971
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 608781,
+      "actual_hz": 3477.7382760073,
+      "predicted_hz": 3395.9603180345
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 691005,
+      "actual_hz": 6361.9374150395,
+      "predicted_hz": 6509.9401149357
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 750809,
+      "actual_hz": 2037.0506113318,
+      "predicted_hz": 2598.9267677731
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 807038,
+      "actual_hz": 2333.7928906863,
+      "predicted_hz": 2232.4774444501
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 952203,
+      "actual_hz": 5502.4140329361,
+      "predicted_hz": 5366.8392668959
+    },
+    {
+      "model": "Nested Ridge",
+      "fold": 4,
+      "recording_id": 974054,
+      "actual_hz": 4075.3979244818,
+      "predicted_hz": 4092.4853713552
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 1080405,
+      "actual_hz": 3638.7681006404,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 130846,
+      "actual_hz": 2662.8082115058,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 144038,
+      "actual_hz": 1750.8475876222,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 147270,
+      "actual_hz": 2215.8350287395,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 147312,
+      "actual_hz": 3594.4792945637,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 196870,
+      "actual_hz": 3992.0066865894,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 196879,
+      "actual_hz": 4506.3289725056,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 212892,
+      "actual_hz": 2507.4642110231,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 218539,
+      "actual_hz": 2073.8921361295,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 227104,
+      "actual_hz": 2462.7891129966,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 254988,
+      "actual_hz": 2879.7200384638,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 297470,
+      "actual_hz": 3788.3964745461,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 312735,
+      "actual_hz": 2540.6596043428,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 357823,
+      "actual_hz": 1525.7205084989,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 361084,
+      "actual_hz": 1947.7783202086,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 362097,
+      "actual_hz": 2323.7355560611,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 380363,
+      "actual_hz": 2519.4745507419,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 392829,
+      "actual_hz": 2095.7791451427,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 395208,
+      "actual_hz": 2516.1131916754,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 404749,
+      "actual_hz": 1228.4424349251,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 408852,
+      "actual_hz": 2797.3563484127,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 449497,
+      "actual_hz": 5816.9011683801,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 452094,
+      "actual_hz": 2064.7954758902,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 452502,
+      "actual_hz": 2090.3109899871,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 452826,
+      "actual_hz": 2056.6891766834,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 452998,
+      "actual_hz": 1833.8673498971,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 453003,
+      "actual_hz": 3209.9609977067,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 453004,
+      "actual_hz": 2784.5882223953,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 567440,
+      "actual_hz": 2338.1275633426,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 608776,
+      "actual_hz": 3460.2177749451,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 608781,
+      "actual_hz": 3477.7382760073,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 691005,
+      "actual_hz": 6361.9374150395,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 750809,
+      "actual_hz": 2037.0506113318,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 807038,
+      "actual_hz": 2333.7928906863,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 952203,
+      "actual_hz": 5502.4140329361,
+      "predicted_hz": 3068.0768679337
+    },
+    {
+      "model": "Training mean",
+      "fold": 4,
+      "recording_id": 974054,
+      "actual_hz": 4075.3979244818,
+      "predicted_hz": 3068.0768679337
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+session,model,parameters,mean_inner_mae
+2017-02-25,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.8676242503203918
+2017-02-25,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.3937001265484736
+2017-02-25,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3233482640025354
+2017-02-25,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3370649406833817
+2017-02-25,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.9070960936230436
+2017-02-25,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.9895107198198828
+2017-02-25,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.4201445080679527
+2017-02-25,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3361414677761492
+2017-02-25,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3300404865544706
+2017-02-25,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.7986666885295151
+2017-02-25,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.8770317820765644
+2017-02-25,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.4018891661316248
+2017-02-25,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3213494666378527
+2017-02-25,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3258898082978752
+2017-02-25,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.8331305078881459
+2017-02-25,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.0843407290052107
+2017-02-25,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.3306488367488452
+2017-02-25,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.2822132684997969
+2017-02-25,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3001400402893826
+2017-02-25,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.0592423485331037
+2017-02-25,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.2284741944893094
+2017-02-25,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.2748294638199635
+2017-02-25,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.2583263046748538
+2017-02-25,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.2707716888092337
+2017-02-25,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.2125859883880237
+2017-03-25,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.8390102648571007
+2017-03-25,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.9864747554211934
+2017-03-25,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3206689823029727
+2017-03-25,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3158811271368174
+2017-03-25,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.8318561157722834
+2017-03-25,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.9799416274199779
+2017-03-25,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",4.215234750114903
+2017-03-25,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3562046031836161
+2017-03-25,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3079850158294095
+2017-03-25,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.7584879793487835
+2017-03-25,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.8495506263769621
+2017-03-25,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",3.854178859145474
+2017-03-25,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.328552404927181
+2017-03-25,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3044894396828999
+2017-03-25,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.7490808895526335
+2017-03-25,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.0873046195589782
+2017-03-25,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",2.2083028315330036
+2017-03-25,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.2782164888647938
+2017-03-25,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.2813499587708213
+2017-03-25,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.0321988764008658
+2017-03-25,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.258523184606333
+2017-03-25,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.3433808685369277
+2017-03-25,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.2494100638011354
+2017-03-25,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.2651431940251803
+2017-03-25,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.2169575855975814
+2017-04-08,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.8796580378239791
+2017-04-08,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.6215455350601087
+2017-04-08,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3088073826210735
+2017-04-08,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.350126540045575
+2017-04-08,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.8671695572278608
+2017-04-08,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.924575172311424
+2017-04-08,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.8463123887463608
+2017-04-08,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3444800451228682
+2017-04-08,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3474051778243528
+2017-04-08,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.7877043533026592
+2017-04-08,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.8515561093533495
+2017-04-08,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.8024900965870814
+2017-04-08,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3219274846181912
+2017-04-08,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3422460343535298
+2017-04-08,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.8063743149160004
+2017-04-08,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.0712769335241428
+2017-04-08,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.5401243188834837
+2017-04-08,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.2866429963376966
+2017-04-08,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3139760777104554
+2017-04-08,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.0558518141416322
+2017-04-08,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.253041552491488
+2017-04-08,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.3093406918454735
+2017-04-08,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.2726716003097578
+2017-04-08,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.2833423700820081
+2017-04-08,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.2307380253957276
+2017-05-20,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.9829027860334124
+2017-05-20,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.3797682460940857
+2017-05-20,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.27655385113967
+2017-05-20,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3166188439206954
+2017-05-20,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.9604986826935665
+2017-05-20,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.8987721919010232
+2017-05-20,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.406328812560231
+2017-05-20,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3372993732876297
+2017-05-20,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3254538903315132
+2017-05-20,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.8544366192679688
+2017-05-20,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.942693900334238
+2017-05-20,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.3885727172704858
+2017-05-20,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3106079493356528
+2017-05-20,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3159316718602663
+2017-05-20,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.9015016168972495
+2017-05-20,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.0847482309632357
+2017-05-20,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.3177437968869945
+2017-05-20,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.2420717292974792
+2017-05-20,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.2710521091891032
+2017-05-20,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.0667309465591088
+2017-05-20,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.2022951275232503
+2017-05-20,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.2630140122133353
+2017-05-20,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.236977040222837
+2017-05-20,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.2534810868760495
+2017-05-20,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.198258045243999
+2017-06-17,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.5907457885598125
+2017-06-17,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",0.6031767463271406
+2017-06-17,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",0.5700220177158525
+2017-06-17,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",0.5877908431070443
+2017-06-17,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.5731811760309691
+2017-06-17,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.6109508139502888
+2017-06-17,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",0.6560513084993697
+2017-06-17,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",0.5687975778474651
+2017-06-17,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",0.5843513512709144
+2017-06-17,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.5920968937160799
+2017-06-17,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.5983071729561484
+2017-06-17,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",0.632260864162211
+2017-06-17,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",0.5689841271623178
+2017-06-17,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",0.5820911575008247
+2017-06-17,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.5856472763524078
+2017-06-17,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.5721556440907223
+2017-06-17,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",0.5741381368435363
+2017-06-17,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",0.5678351735721957
+2017-06-17,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",0.5729084728750474
+2017-06-17,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.5648363618609581
+2017-06-17,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.5674803893428206
+2017-06-17,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",0.566780494636097
+2017-06-17,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",0.5664726785333569
+2017-06-17,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",0.5671591104933694
+2017-06-17,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.5658762070048772
+2017-07-01,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.9734177900613533
+2017-07-01,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.4069367699738986
+2017-07-01,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3571763234211964
+2017-07-01,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.4011174911975208
+2017-07-01,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.9822873995083805
+2017-07-01,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.813791736378986
+2017-07-01,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.4185636562790058
+2017-07-01,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3192361861892592
+2017-07-01,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.394200714528223
+2017-07-01,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.9460774501575666
+2017-07-01,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.952479260928944
+2017-07-01,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.4009486686066026
+2017-07-01,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3131638460433894
+2017-07-01,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3852018179213792
+2017-07-01,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.9773199234150737
+2017-07-01,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.1343405118099763
+2017-07-01,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.326969729529215
+2017-07-01,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.2815852381470354
+2017-07-01,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3304990369936343
+2017-07-01,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.0970999376111317
+2017-07-01,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.241891024343856
+2017-07-01,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.2635331463902078
+2017-07-01,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.249693773297937
+2017-07-01,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.264451178367776
+2017-07-01,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.223639119874722
+2017-08-26,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.6905747163478891
+2017-08-26,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.3839776112973878
+2017-08-26,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3194959711324052
+2017-08-26,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3212426212721435
+2017-08-26,Nested linear,"{'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.6799387586866162
+2017-08-26,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.9856230231533438
+2017-08-26,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.408461751102515
+2017-08-26,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.335629771388234
+2017-08-26,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3190656400967857
+2017-08-26,Nested Poisson,"{'model__alpha': 0.01, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",2.195691917763874
+2017-08-26,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.3835536245160622
+2017-08-26,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.3906578510834542
+2017-08-26,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.3196898882211772
+2017-08-26,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.3150193685403104
+2017-08-26,Nested Poisson,"{'model__alpha': 0.1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.5774356182765399
+2017-08-26,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",0.9230634737001736
+2017-08-26,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.3225547603600394
+2017-08-26,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.2811668106802
+2017-08-26,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.2930584778855971
+2017-08-26,Nested Poisson,"{'model__alpha': 1, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",0.8787504710913839
+2017-08-26,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['aci', 'adi', 'ndsi', 'bioacoustic_index'])])}",1.2051638275782928
+2017-08-26,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['aci'])])}",1.2715533562677799
+2017-08-26,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['adi'])])}",1.257351492323188
+2017-08-26,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough', ['ndsi'])])}",1.268155153367758
+2017-08-26,Nested Poisson,"{'model__alpha': 10, 'select': ColumnTransformer(transformers=[('indices', 'passthrough',
+                                 ['bioacoustic_index'])])}",1.194108197059726

@@ -1,0 +1,53 @@
+{
+  "n_intervals": 420,
+  "n_sessions": 7,
+  "target_range": [
+    0,
+    7
+  ],
+  "zero_named_intervals": 243,
+  "unknown_intervals": 25,
+  "metrics": [
+    {
+      "model": "Linear",
+      "n": 420,
+      "negative_predictions": 53,
+      "rmse": 1.1860194696830517,
+      "mae": 0.792135717827062,
+      "r2": 0.3086251142748153
+    },
+    {
+      "model": "Poisson alpha=1",
+      "n": 420,
+      "negative_predictions": 0,
+      "rmse": 1.4053705015723588,
+      "mae": 0.9772787538612147,
+      "r2": 0.029240543455288703
+    },
+    {
+      "model": "Training mean",
+      "n": 420,
+      "negative_predictions": 0,
+      "rmse": 1.6048338302064036,
+      "mae": 1.1377910052910054,
+      "r2": -0.2658729053046627
+    }
+  ],
+  "session_mean_richness": {
+    "2017-02-25": 0.18333333333333332,
+    "2017-03-25": 0.7166666666666667,
+    "2017-04-08": 0.31666666666666665,
+    "2017-05-20": 0.05,
+    "2017-06-17": 3.8,
+    "2017-07-01": 0.9166666666666666,
+    "2017-08-26": 0.21666666666666667
+  },
+  "limits": [
+    "420 minutes are clustered in seven sessions, not 420 independent sites",
+    "No geographically independent validation: all recordings from Sapsucker Woods",
+    "Month/time/session effects are entangled with one selected file per month",
+    "Zero named annotations do not prove absence; unknown calls are not counted as named species",
+    "Hand-built features avoid BirdNET model-training-overlap issues for this pilot",
+    "OLS permits negative counts; Poisson enforces positive means but does not establish equidispersion"
+  ]
+}

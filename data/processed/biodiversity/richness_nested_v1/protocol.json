@@ -1,0 +1,44 @@
+{
+  "utc": "2026-11-22T01:05:14.507445+00:00",
+  "status": "Exploratory nested follow-up after fixed pilot results; no fresh external test",
+  "outer": "Leave one whole session out; seven outer folds",
+  "inner": "Leave one of remaining six sessions out; choose minimum mean validation MAE",
+  "families": [
+    [
+      "aci",
+      "adi",
+      "ndsi",
+      "bioacoustic_index"
+    ],
+    [
+      "aci"
+    ],
+    [
+      "adi"
+    ],
+    [
+      "ndsi"
+    ],
+    [
+      "bioacoustic_index"
+    ]
+  ],
+  "poisson_alpha": [
+    0.01,
+    0.1,
+    1,
+    10
+  ],
+  "baselines": [
+    "Training mean",
+    "Constant zero"
+  ],
+  "rules": [
+    "No outer validation row fits scaling, imputation or selection",
+    "No clipping of linear predictions",
+    "All models and sessions reported",
+    "No claim that seven sessions represent independent habitats"
+  ],
+  "source_sha256": "ae73cf8093ab0ebc3290a844bbc1de890825f909afaec1e66b975e31bfe6c696",
+  "code_sha256": "3b0d555a1c2d1c6d9d8d29fbb496306d68cb7d797db8af913f8fef4d3272dd82"
+}

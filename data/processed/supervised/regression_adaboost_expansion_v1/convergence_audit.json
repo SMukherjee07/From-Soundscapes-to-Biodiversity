@@ -1,0 +1,34 @@
+{
+  "purpose": "Higher-iteration inner-fold numerical check; no outer-score selection",
+  "max_iter": 30000,
+  "contexts": [
+    {
+      "scheme": "Species + locations",
+      "fold": 1,
+      "original_selected_inner_accuracy": 0.712244472256988,
+      "best_rechecked_elastic_accuracy": 0.712244472256988,
+      "higher_than_original_winner": false,
+      "best_rechecked_parameters": {
+        "l1_ratio": 0.5,
+        "C": 0.1,
+        "class_weight": "None",
+        "mean_accuracy": 0.712244472256988
+      }
+    },
+    {
+      "scheme": "Species + locations",
+      "fold": 2,
+      "original_selected_inner_accuracy": 0.7158119658119658,
+      "best_rechecked_elastic_accuracy": 0.7158119658119658,
+      "higher_than_original_winner": false,
+      "best_rechecked_parameters": {
+        "l1_ratio": 0.5,
+        "C": 0.01,
+        "class_weight": "None",
+        "mean_accuracy": 0.7158119658119658
+      }
+    }
+  ],
+  "remaining_warnings": 0,
+  "code_sha256": "ad772e3d18b1b7377bd564ede311ecb64158ec4e4348f3afff954cfb311fd9c6"
+}

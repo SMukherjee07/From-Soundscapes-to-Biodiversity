@@ -1,0 +1,369 @@
+scheme,fold,recording_id
+Locations,0,1080401
+Locations,0,130831
+Locations,0,132208
+Locations,0,132209
+Locations,0,132328
+Locations,0,132452
+Locations,0,132684
+Locations,0,132844
+Locations,0,132890
+Locations,0,132946
+Locations,0,132967
+Locations,0,132968
+Locations,0,133346
+Locations,0,133556
+Locations,0,145955
+Locations,0,145957
+Locations,0,150244
+Locations,0,167459
+Locations,0,17795
+Locations,0,200277
+Locations,0,233658
+Locations,0,277744
+Locations,0,278460
+Locations,0,288791
+Locations,0,318524
+Locations,0,321717
+Locations,0,321736
+Locations,0,34952
+Locations,0,363448
+Locations,0,377125
+Locations,0,452611
+Locations,0,527676
+Locations,0,585340
+Locations,0,652385
+Locations,0,666132
+Locations,0,669065
+Locations,0,779907
+Locations,0,845953
+Locations,0,877615
+Locations,1,1106496
+Locations,1,1152009
+Locations,1,120845
+Locations,1,121403
+Locations,1,141468
+Locations,1,154976
+Locations,1,154983
+Locations,1,163344
+Locations,1,163349
+Locations,1,218535
+Locations,1,230019
+Locations,1,232953
+Locations,1,282613
+Locations,1,299108
+Locations,1,317033
+Locations,1,321958
+Locations,1,324293
+Locations,1,416763
+Locations,1,445707
+Locations,1,450846
+Locations,1,465656
+Locations,1,534824
+Locations,1,541633
+Locations,1,583809
+Locations,1,619062
+Locations,1,623628
+Locations,1,623629
+Locations,1,624546
+Locations,1,660470
+Locations,1,700909
+Locations,1,705767
+Locations,1,710475
+Locations,1,720644
+Locations,1,731959
+Locations,1,75505
+Locations,1,941132
+Locations,2,1089596
+Locations,2,109164
+Locations,2,109171
+Locations,2,123582
+Locations,2,132942
+Locations,2,132948
+Locations,2,154199
+Locations,2,175369
+Locations,2,195342
+Locations,2,222338
+Locations,2,230023
+Locations,2,231963
+Locations,2,251890
+Locations,2,265347
+Locations,2,323984
+Locations,2,34088
+Locations,2,384977
+Locations,2,48224
+Locations,2,503346
+Locations,2,547258
+Locations,2,551487
+Locations,2,552939
+Locations,2,565888
+Locations,2,574647
+Locations,2,611001
+Locations,2,611977
+Locations,2,611978
+Locations,2,614743
+Locations,2,632234
+Locations,2,691650
+Locations,2,70990
+Locations,2,799409
+Locations,2,900944
+Locations,2,964245
+Locations,2,964250
+Locations,2,964290
+Locations,3,114789
+Locations,3,123297
+Locations,3,134480
+Locations,3,135420
+Locations,3,135438
+Locations,3,1382
+Locations,3,140011
+Locations,3,163986
+Locations,3,193254
+Locations,3,193255
+Locations,3,210719
+Locations,3,256444
+Locations,3,265124
+Locations,3,286971
+Locations,3,297543
+Locations,3,297547
+Locations,3,297550
+Locations,3,34329
+Locations,3,345878
+Locations,3,428179
+Locations,3,452506
+Locations,3,452515
+Locations,3,452706
+Locations,3,453026
+Locations,3,453180
+Locations,3,458919
+Locations,3,461828
+Locations,3,511453
+Locations,3,511471
+Locations,3,533394
+Locations,3,562113
+Locations,3,578134
+Locations,3,57994
+Locations,3,585126
+Locations,3,705765
+Locations,3,772323
+Locations,3,87027
+Locations,4,1080405
+Locations,4,130846
+Locations,4,144038
+Locations,4,147270
+Locations,4,147312
+Locations,4,196870
+Locations,4,196879
+Locations,4,212892
+Locations,4,218539
+Locations,4,227104
+Locations,4,254988
+Locations,4,297470
+Locations,4,312735
+Locations,4,357823
+Locations,4,361084
+Locations,4,362097
+Locations,4,380363
+Locations,4,392829
+Locations,4,395208
+Locations,4,404749
+Locations,4,408852
+Locations,4,449497
+Locations,4,452094
+Locations,4,452502
+Locations,4,452826
+Locations,4,452998
+Locations,4,453003
+Locations,4,453004
+Locations,4,567440
+Locations,4,608776
+Locations,4,608781
+Locations,4,691005
+Locations,4,750809
+Locations,4,807038
+Locations,4,952203
+Locations,4,974054
+Species + locations,0,1080401
+Species + locations,0,123297
+Species + locations,0,132208
+Species + locations,0,132209
+Species + locations,0,132328
+Species + locations,0,132452
+Species + locations,0,132684
+Species + locations,0,132844
+Species + locations,0,132890
+Species + locations,0,132967
+Species + locations,0,132968
+Species + locations,0,133346
+Species + locations,0,133556
+Species + locations,0,145955
+Species + locations,0,145957
+Species + locations,0,193254
+Species + locations,0,193255
+Species + locations,0,297543
+Species + locations,0,297547
+Species + locations,0,297550
+Species + locations,0,321717
+Species + locations,0,321736
+Species + locations,0,34952
+Species + locations,0,357823
+Species + locations,0,377125
+Species + locations,0,48224
+Species + locations,0,541633
+Species + locations,0,547258
+Species + locations,0,552939
+Species + locations,0,57994
+Species + locations,0,585126
+Species + locations,0,619062
+Species + locations,0,652385
+Species + locations,0,669065
+Species + locations,0,691005
+Species + locations,0,691650
+Species + locations,0,705765
+Species + locations,0,731959
+Species + locations,0,772323
+Species + locations,0,845953
+Species + locations,0,877615
+Species + locations,0,900944
+Species + locations,0,952203
+Species + locations,1,114789
+Species + locations,1,121403
+Species + locations,1,141468
+Species + locations,1,163986
+Species + locations,1,17795
+Species + locations,1,210719
+Species + locations,1,277744
+Species + locations,1,286971
+Species + locations,1,297470
+Species + locations,1,299108
+Species + locations,1,312735
+Species + locations,1,323984
+Species + locations,1,324293
+Species + locations,1,34088
+Species + locations,1,345878
+Species + locations,1,362097
+Species + locations,1,384977
+Species + locations,1,408852
+Species + locations,1,452706
+Species + locations,1,452826
+Species + locations,1,453026
+Species + locations,1,461828
+Species + locations,1,465656
+Species + locations,1,533394
+Species + locations,1,534824
+Species + locations,1,583809
+Species + locations,1,611001
+Species + locations,1,611977
+Species + locations,1,611978
+Species + locations,1,623628
+Species + locations,1,623629
+Species + locations,1,624546
+Species + locations,1,632234
+Species + locations,1,666132
+Species + locations,1,700909
+Species + locations,1,710475
+Species + locations,1,779907
+Species + locations,1,941132
+Species + locations,2,130846
+Species + locations,2,134480
+Species + locations,2,135420
+Species + locations,2,135438
+Species + locations,2,163344
+Species + locations,2,163349
+Species + locations,2,175369
+Species + locations,2,218535
+Species + locations,2,218539
+Species + locations,2,227104
+Species + locations,2,230019
+Species + locations,2,251890
+Species + locations,2,256444
+Species + locations,2,265124
+Species + locations,2,265347
+Species + locations,2,318524
+Species + locations,2,34329
+Species + locations,2,392829
+Species + locations,2,416763
+Species + locations,2,428179
+Species + locations,2,450846
+Species + locations,2,452502
+Species + locations,2,452998
+Species + locations,2,453003
+Species + locations,2,453004
+Species + locations,2,567440
+Species + locations,2,574647
+Species + locations,2,608776
+Species + locations,2,608781
+Species + locations,2,660470
+Species + locations,2,70990
+Species + locations,2,750809
+Species + locations,2,87027
+Species + locations,2,964245
+Species + locations,2,964250
+Species + locations,2,964290
+Species + locations,3,1089596
+Species + locations,3,109164
+Species + locations,3,109171
+Species + locations,3,1106496
+Species + locations,3,120845
+Species + locations,3,123582
+Species + locations,3,1382
+Species + locations,3,140011
+Species + locations,3,147270
+Species + locations,3,150244
+Species + locations,3,154199
+Species + locations,3,154976
+Species + locations,3,154983
+Species + locations,3,195342
+Species + locations,3,212892
+Species + locations,3,233658
+Species + locations,3,254988
+Species + locations,3,317033
+Species + locations,3,321958
+Species + locations,3,363448
+Species + locations,3,404749
+Species + locations,3,445707
+Species + locations,3,452094
+Species + locations,3,452611
+Species + locations,3,458919
+Species + locations,3,503346
+Species + locations,3,511453
+Species + locations,3,511471
+Species + locations,3,527676
+Species + locations,3,551487
+Species + locations,3,562113
+Species + locations,3,578134
+Species + locations,3,720644
+Species + locations,3,974054
+Species + locations,4,1080405
+Species + locations,4,1152009
+Species + locations,4,130831
+Species + locations,4,132942
+Species + locations,4,132946
+Species + locations,4,132948
+Species + locations,4,144038
+Species + locations,4,147312
+Species + locations,4,167459
+Species + locations,4,196870
+Species + locations,4,196879
+Species + locations,4,200277
+Species + locations,4,222338
+Species + locations,4,230023
+Species + locations,4,231963
+Species + locations,4,232953
+Species + locations,4,278460
+Species + locations,4,282613
+Species + locations,4,288791
+Species + locations,4,361084
+Species + locations,4,380363
+Species + locations,4,395208
+Species + locations,4,449497
+Species + locations,4,452506
+Species + locations,4,452515
+Species + locations,4,453180
+Species + locations,4,565888
+Species + locations,4,585340
+Species + locations,4,614743
+Species + locations,4,705767
+Species + locations,4,75505
+Species + locations,4,799409
+Species + locations,4,807038

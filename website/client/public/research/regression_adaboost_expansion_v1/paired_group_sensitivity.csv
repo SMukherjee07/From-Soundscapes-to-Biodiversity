@@ -1,0 +1,6 @@
+task,scheme,comparison,difference_pp,lower_pp,upper_pp
+Binary,Locations,Expanded logistic minus Fixed logistic C=0.1,-5.434782608695652,-11.588129368135787,0.0
+Binary,Locations,Expanded AdaBoost minus Fixed AdaBoost 25,1.6304347826086956,-4.348886532343584,7.076249880279662
+Binary,Species + locations,Expanded logistic minus Fixed logistic C=0.1,-1.0869565217391304,-7.547884505431675,3.832357159933048
+Binary,Species + locations,Expanded AdaBoost minus Fixed AdaBoost 25,-4.891304347826087,-11.476403378042722,1.3617418798505252
+Three states,Locations,Expanded AdaBoost minus Fixed AdaBoost 25,-4.3478260869565215,-11.539634146341463,3.4482758620689653

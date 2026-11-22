@@ -1,0 +1,49 @@
+task,scheme,model,model_state,n,correct,accuracy
+Binary,Locations,Binary NB,AZ,66,51,0.7727272727272727
+Binary,Locations,Binary NB,CA,65,47,0.7230769230769231
+Binary,Locations,Binary NB,TX,53,22,0.41509433962264153
+Binary,Locations,Expanded AdaBoost,AZ,66,57,0.8636363636363636
+Binary,Locations,Expanded AdaBoost,CA,65,56,0.8615384615384616
+Binary,Locations,Expanded AdaBoost,TX,53,9,0.16981132075471697
+Binary,Locations,Expanded logistic,AZ,66,59,0.8939393939393939
+Binary,Locations,Expanded logistic,CA,65,58,0.8923076923076924
+Binary,Locations,Expanded logistic,TX,53,9,0.16981132075471697
+Binary,Locations,Fixed AdaBoost 25,AZ,66,50,0.7575757575757576
+Binary,Locations,Fixed AdaBoost 25,CA,65,56,0.8615384615384616
+Binary,Locations,Fixed AdaBoost 25,TX,53,13,0.24528301886792453
+Binary,Locations,Fixed logistic C=0.1,AZ,66,61,0.9242424242424242
+Binary,Locations,Fixed logistic C=0.1,CA,65,58,0.8923076923076924
+Binary,Locations,Fixed logistic C=0.1,TX,53,17,0.32075471698113206
+Binary,Locations,Training prior,AZ,66,66,1.0
+Binary,Locations,Training prior,CA,65,65,1.0
+Binary,Locations,Training prior,TX,53,0,0.0
+Binary,Species + locations,Binary NB,AZ,66,49,0.7424242424242424
+Binary,Species + locations,Binary NB,CA,65,44,0.676923076923077
+Binary,Species + locations,Binary NB,TX,53,22,0.41509433962264153
+Binary,Species + locations,Expanded AdaBoost,AZ,66,50,0.7575757575757576
+Binary,Species + locations,Expanded AdaBoost,CA,65,57,0.8769230769230769
+Binary,Species + locations,Expanded AdaBoost,TX,53,7,0.1320754716981132
+Binary,Species + locations,Expanded logistic,AZ,66,61,0.9242424242424242
+Binary,Species + locations,Expanded logistic,CA,65,59,0.9076923076923077
+Binary,Species + locations,Expanded logistic,TX,53,5,0.09433962264150944
+Binary,Species + locations,Fixed AdaBoost 25,AZ,66,52,0.7878787878787878
+Binary,Species + locations,Fixed AdaBoost 25,CA,65,53,0.8153846153846154
+Binary,Species + locations,Fixed AdaBoost 25,TX,53,18,0.33962264150943394
+Binary,Species + locations,Fixed logistic C=0.1,AZ,66,58,0.8787878787878788
+Binary,Species + locations,Fixed logistic C=0.1,CA,65,54,0.8307692307692308
+Binary,Species + locations,Fixed logistic C=0.1,TX,53,15,0.2830188679245283
+Binary,Species + locations,Training prior,AZ,66,66,1.0
+Binary,Species + locations,Training prior,CA,65,65,1.0
+Binary,Species + locations,Training prior,TX,53,0,0.0
+Three states,Locations,Expanded AdaBoost,AZ,66,36,0.5454545454545454
+Three states,Locations,Expanded AdaBoost,CA,65,36,0.5538461538461539
+Three states,Locations,Expanded AdaBoost,TX,53,14,0.2641509433962264
+Three states,Locations,Fixed AdaBoost 25,AZ,66,42,0.6363636363636364
+Three states,Locations,Fixed AdaBoost 25,CA,65,34,0.5230769230769231
+Three states,Locations,Fixed AdaBoost 25,TX,53,18,0.33962264150943394
+Three states,Locations,Fixed selected tree,AZ,66,32,0.48484848484848486
+Three states,Locations,Fixed selected tree,CA,65,34,0.5230769230769231
+Three states,Locations,Fixed selected tree,TX,53,22,0.41509433962264153
+Three states,Locations,Training prior,AZ,66,50,0.7575757575757576
+Three states,Locations,Training prior,CA,65,13,0.2
+Three states,Locations,Training prior,TX,53,0,0.0

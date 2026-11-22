@@ -1,0 +1,1819 @@
+scenario,seed,fold,recording_id,group
+Location grouped,5612,0,1080401,LOC_0066
+Location grouped,5612,0,130831,LOC_0001
+Location grouped,5612,0,132208,LOC_0066
+Location grouped,5612,0,132209,LOC_0066
+Location grouped,5612,0,132328,LOC_0066
+Location grouped,5612,0,132452,LOC_0066
+Location grouped,5612,0,132684,LOC_0066
+Location grouped,5612,0,132844,LOC_0066
+Location grouped,5612,0,132890,LOC_0066
+Location grouped,5612,0,132946,LOC_0128
+Location grouped,5612,0,132967,LOC_0066
+Location grouped,5612,0,132968,LOC_0066
+Location grouped,5612,0,133346,LOC_0066
+Location grouped,5612,0,133556,LOC_0066
+Location grouped,5612,0,145955,LOC_0066
+Location grouped,5612,0,145957,LOC_0066
+Location grouped,5612,0,150244,LOC_0155
+Location grouped,5612,0,167459,LOC_0152
+Location grouped,5612,0,17795,LOC_0119
+Location grouped,5612,0,200277,LOC_0044
+Location grouped,5612,0,233658,LOC_0032
+Location grouped,5612,0,277744,LOC_0010
+Location grouped,5612,0,278460,LOC_0017
+Location grouped,5612,0,288791,LOC_0050
+Location grouped,5612,0,318524,LOC_0011
+Location grouped,5612,0,321717,LOC_0066
+Location grouped,5612,0,321736,LOC_0066
+Location grouped,5612,0,34952,LOC_0036
+Location grouped,5612,0,363448,LOC_0142
+Location grouped,5612,0,377125,LOC_0141
+Location grouped,5612,0,452611,LOC_0035
+Location grouped,5612,0,527676,LOC_0140
+Location grouped,5612,0,585340,LOC_0095
+Location grouped,5612,0,652385,LOC_0150
+Location grouped,5612,0,666132,LOC_0148
+Location grouped,5612,0,669065,LOC_0150
+Location grouped,5612,0,779907,LOC_0165
+Location grouped,5612,0,845953,LOC_0060
+Location grouped,5612,0,877615,LOC_0124
+Location grouped,5612,1,1106496,LOC_0038
+Location grouped,5612,1,1152009,LOC_0161
+Location grouped,5612,1,120845,LOC_0097
+Location grouped,5612,1,121403,LOC_0135
+Location grouped,5612,1,141468,LOC_0040
+Location grouped,5612,1,154976,LOC_0014
+Location grouped,5612,1,154983,LOC_0014
+Location grouped,5612,1,163344,LOC_0092
+Location grouped,5612,1,163349,LOC_0092
+Location grouped,5612,1,218535,LOC_0054
+Location grouped,5612,1,230019,LOC_0029
+Location grouped,5612,1,232953,LOC_0094
+Location grouped,5612,1,282613,LOC_0091
+Location grouped,5612,1,299108,LOC_0016
+Location grouped,5612,1,317033,LOC_0149
+Location grouped,5612,1,321958,LOC_0065
+Location grouped,5612,1,324293,LOC_0051
+Location grouped,5612,1,416763,LOC_0031
+Location grouped,5612,1,445707,LOC_0163
+Location grouped,5612,1,450846,LOC_0154
+Location grouped,5612,1,465656,LOC_0138
+Location grouped,5612,1,534824,LOC_0043
+Location grouped,5612,1,541633,LOC_0085
+Location grouped,5612,1,583809,LOC_0051
+Location grouped,5612,1,619062,LOC_0159
+Location grouped,5612,1,623628,LOC_0051
+Location grouped,5612,1,623629,LOC_0051
+Location grouped,5612,1,624546,LOC_0051
+Location grouped,5612,1,660470,LOC_0156
+Location grouped,5612,1,700909,LOC_0051
+Location grouped,5612,1,705767,LOC_0003
+Location grouped,5612,1,710475,LOC_0051
+Location grouped,5612,1,720644,LOC_0163
+Location grouped,5612,1,731959,LOC_0122
+Location grouped,5612,1,75505,LOC_0078
+Location grouped,5612,1,941132,LOC_0051
+Location grouped,5612,2,1089596,LOC_0157
+Location grouped,5612,2,109164,LOC_0025
+Location grouped,5612,2,109171,LOC_0022
+Location grouped,5612,2,123582,LOC_0045
+Location grouped,5612,2,132942,LOC_0069
+Location grouped,5612,2,132948,LOC_0069
+Location grouped,5612,2,154199,LOC_0061
+Location grouped,5612,2,175369,LOC_0133
+Location grouped,5612,2,195342,LOC_0125
+Location grouped,5612,2,222338,LOC_0037
+Location grouped,5612,2,230023,LOC_0037
+Location grouped,5612,2,231963,LOC_0037
+Location grouped,5612,2,251890,LOC_0052
+Location grouped,5612,2,265347,LOC_0123
+Location grouped,5612,2,323984,LOC_0105
+Location grouped,5612,2,34088,LOC_0067
+Location grouped,5612,2,384977,LOC_0167
+Location grouped,5612,2,48224,LOC_0115
+Location grouped,5612,2,503346,LOC_0146
+Location grouped,5612,2,547258,LOC_0120
+Location grouped,5612,2,551487,LOC_0112
+Location grouped,5612,2,552939,LOC_0098
+Location grouped,5612,2,565888,LOC_0021
+Location grouped,5612,2,574647,LOC_0127
+Location grouped,5612,2,611001,LOC_0058
+Location grouped,5612,2,611977,LOC_0057
+Location grouped,5612,2,611978,LOC_0057
+Location grouped,5612,2,614743,LOC_0110
+Location grouped,5612,2,632234,LOC_0058
+Location grouped,5612,2,691650,LOC_0143
+Location grouped,5612,2,70990,LOC_0039
+Location grouped,5612,2,799409,LOC_0137
+Location grouped,5612,2,900944,LOC_0002
+Location grouped,5612,2,964245,LOC_0139
+Location grouped,5612,2,964250,LOC_0139
+Location grouped,5612,2,964290,LOC_0139
+Location grouped,5612,3,114789,LOC_0077
+Location grouped,5612,3,123297,LOC_0049
+Location grouped,5612,3,134480,LOC_0129
+Location grouped,5612,3,135420,LOC_0145
+Location grouped,5612,3,135438,LOC_0145
+Location grouped,5612,3,1382,LOC_0020
+Location grouped,5612,3,140011,LOC_0096
+Location grouped,5612,3,163986,LOC_0080
+Location grouped,5612,3,193254,LOC_0062
+Location grouped,5612,3,193255,LOC_0062
+Location grouped,5612,3,210719,LOC_0047
+Location grouped,5612,3,256444,LOC_0170
+Location grouped,5612,3,265124,LOC_0170
+Location grouped,5612,3,286971,LOC_0082
+Location grouped,5612,3,297543,LOC_0027
+Location grouped,5612,3,297547,LOC_0027
+Location grouped,5612,3,297550,LOC_0027
+Location grouped,5612,3,34329,LOC_0070
+Location grouped,5612,3,345878,LOC_0103
+Location grouped,5612,3,428179,LOC_0053
+Location grouped,5612,3,452506,LOC_0108
+Location grouped,5612,3,452515,LOC_0108
+Location grouped,5612,3,452706,LOC_0005
+Location grouped,5612,3,453026,LOC_0004
+Location grouped,5612,3,453180,LOC_0107
+Location grouped,5612,3,458919,LOC_0101
+Location grouped,5612,3,461828,LOC_0126
+Location grouped,5612,3,511453,LOC_0109
+Location grouped,5612,3,511471,LOC_0109
+Location grouped,5612,3,533394,LOC_0130
+Location grouped,5612,3,562113,LOC_0111
+Location grouped,5612,3,578134,LOC_0166
+Location grouped,5612,3,57994,LOC_0100
+Location grouped,5612,3,585126,LOC_0151
+Location grouped,5612,3,705765,LOC_0018
+Location grouped,5612,3,772323,LOC_0062
+Location grouped,5612,3,87027,LOC_0055
+Location grouped,5612,4,1080405,LOC_0056
+Location grouped,5612,4,130846,LOC_0013
+Location grouped,5612,4,144038,LOC_0168
+Location grouped,5612,4,147270,LOC_0042
+Location grouped,5612,4,147312,LOC_0046
+Location grouped,5612,4,196870,LOC_0073
+Location grouped,5612,4,196879,LOC_0073
+Location grouped,5612,4,212892,LOC_0118
+Location grouped,5612,4,218539,LOC_0075
+Location grouped,5612,4,227104,LOC_0075
+Location grouped,5612,4,254988,LOC_0071
+Location grouped,5612,4,297470,LOC_0136
+Location grouped,5612,4,312735,LOC_0019
+Location grouped,5612,4,357823,LOC_0099
+Location grouped,5612,4,361084,LOC_0168
+Location grouped,5612,4,362097,LOC_0090
+Location grouped,5612,4,380363,LOC_0158
+Location grouped,5612,4,392829,LOC_0006
+Location grouped,5612,4,395208,LOC_0168
+Location grouped,5612,4,404749,LOC_0030
+Location grouped,5612,4,408852,LOC_0079
+Location grouped,5612,4,449497,LOC_0089
+Location grouped,5612,4,452094,LOC_0104
+Location grouped,5612,4,452502,LOC_0134
+Location grouped,5612,4,452826,LOC_0026
+Location grouped,5612,4,452998,LOC_0015
+Location grouped,5612,4,453003,LOC_0015
+Location grouped,5612,4,453004,LOC_0015
+Location grouped,5612,4,567440,LOC_0132
+Location grouped,5612,4,608776,LOC_0113
+Location grouped,5612,4,608781,LOC_0113
+Location grouped,5612,4,691005,LOC_0084
+Location grouped,5612,4,750809,LOC_0117
+Location grouped,5612,4,807038,LOC_0164
+Location grouped,5612,4,952203,LOC_0116
+Location grouped,5612,4,974054,LOC_0064
+Location grouped,2026,0,1080401,LOC_0066
+Location grouped,2026,0,1106496,LOC_0038
+Location grouped,2026,0,123297,LOC_0049
+Location grouped,2026,0,123582,LOC_0045
+Location grouped,2026,0,132208,LOC_0066
+Location grouped,2026,0,132209,LOC_0066
+Location grouped,2026,0,132328,LOC_0066
+Location grouped,2026,0,132452,LOC_0066
+Location grouped,2026,0,132684,LOC_0066
+Location grouped,2026,0,132844,LOC_0066
+Location grouped,2026,0,132890,LOC_0066
+Location grouped,2026,0,132946,LOC_0128
+Location grouped,2026,0,132967,LOC_0066
+Location grouped,2026,0,132968,LOC_0066
+Location grouped,2026,0,133346,LOC_0066
+Location grouped,2026,0,133556,LOC_0066
+Location grouped,2026,0,135420,LOC_0145
+Location grouped,2026,0,135438,LOC_0145
+Location grouped,2026,0,1382,LOC_0020
+Location grouped,2026,0,145955,LOC_0066
+Location grouped,2026,0,145957,LOC_0066
+Location grouped,2026,0,163986,LOC_0080
+Location grouped,2026,0,167459,LOC_0152
+Location grouped,2026,0,321717,LOC_0066
+Location grouped,2026,0,321736,LOC_0066
+Location grouped,2026,0,380363,LOC_0158
+Location grouped,2026,0,384977,LOC_0167
+Location grouped,2026,0,404749,LOC_0030
+Location grouped,2026,0,428179,LOC_0053
+Location grouped,2026,0,449497,LOC_0089
+Location grouped,2026,0,452094,LOC_0104
+Location grouped,2026,0,452611,LOC_0035
+Location grouped,2026,0,452826,LOC_0026
+Location grouped,2026,0,458919,LOC_0101
+Location grouped,2026,0,533394,LOC_0130
+Location grouped,2026,0,541633,LOC_0085
+Location grouped,2026,0,614743,LOC_0110
+Location grouped,2026,0,691650,LOC_0143
+Location grouped,2026,0,750809,LOC_0117
+Location grouped,2026,1,1080405,LOC_0056
+Location grouped,2026,1,1152009,LOC_0161
+Location grouped,2026,1,120845,LOC_0097
+Location grouped,2026,1,134480,LOC_0129
+Location grouped,2026,1,141468,LOC_0040
+Location grouped,2026,1,150244,LOC_0155
+Location grouped,2026,1,154976,LOC_0014
+Location grouped,2026,1,154983,LOC_0014
+Location grouped,2026,1,163344,LOC_0092
+Location grouped,2026,1,163349,LOC_0092
+Location grouped,2026,1,200277,LOC_0044
+Location grouped,2026,1,212892,LOC_0118
+Location grouped,2026,1,230019,LOC_0029
+Location grouped,2026,1,232953,LOC_0094
+Location grouped,2026,1,277744,LOC_0010
+Location grouped,2026,1,324293,LOC_0051
+Location grouped,2026,1,34329,LOC_0070
+Location grouped,2026,1,363448,LOC_0142
+Location grouped,2026,1,445707,LOC_0163
+Location grouped,2026,1,453026,LOC_0004
+Location grouped,2026,1,465656,LOC_0138
+Location grouped,2026,1,503346,LOC_0146
+Location grouped,2026,1,534824,LOC_0043
+Location grouped,2026,1,57994,LOC_0100
+Location grouped,2026,1,583809,LOC_0051
+Location grouped,2026,1,585126,LOC_0151
+Location grouped,2026,1,623628,LOC_0051
+Location grouped,2026,1,623629,LOC_0051
+Location grouped,2026,1,624546,LOC_0051
+Location grouped,2026,1,700909,LOC_0051
+Location grouped,2026,1,710475,LOC_0051
+Location grouped,2026,1,720644,LOC_0163
+Location grouped,2026,1,731959,LOC_0122
+Location grouped,2026,1,75505,LOC_0078
+Location grouped,2026,1,87027,LOC_0055
+Location grouped,2026,1,900944,LOC_0002
+Location grouped,2026,1,941132,LOC_0051
+Location grouped,2026,2,1089596,LOC_0157
+Location grouped,2026,2,114789,LOC_0077
+Location grouped,2026,2,130831,LOC_0001
+Location grouped,2026,2,140011,LOC_0096
+Location grouped,2026,2,144038,LOC_0168
+Location grouped,2026,2,147312,LOC_0046
+Location grouped,2026,2,195342,LOC_0125
+Location grouped,2026,2,218535,LOC_0054
+Location grouped,2026,2,218539,LOC_0075
+Location grouped,2026,2,227104,LOC_0075
+Location grouped,2026,2,251890,LOC_0052
+Location grouped,2026,2,282613,LOC_0091
+Location grouped,2026,2,312735,LOC_0019
+Location grouped,2026,2,318524,LOC_0011
+Location grouped,2026,2,357823,LOC_0099
+Location grouped,2026,2,361084,LOC_0168
+Location grouped,2026,2,377125,LOC_0141
+Location grouped,2026,2,395208,LOC_0168
+Location grouped,2026,2,408852,LOC_0079
+Location grouped,2026,2,416763,LOC_0031
+Location grouped,2026,2,452706,LOC_0005
+Location grouped,2026,2,452998,LOC_0015
+Location grouped,2026,2,453003,LOC_0015
+Location grouped,2026,2,453004,LOC_0015
+Location grouped,2026,2,547258,LOC_0120
+Location grouped,2026,2,562113,LOC_0111
+Location grouped,2026,2,585340,LOC_0095
+Location grouped,2026,2,611001,LOC_0058
+Location grouped,2026,2,611977,LOC_0057
+Location grouped,2026,2,611978,LOC_0057
+Location grouped,2026,2,619062,LOC_0159
+Location grouped,2026,2,632234,LOC_0058
+Location grouped,2026,2,660470,LOC_0156
+Location grouped,2026,2,70990,LOC_0039
+Location grouped,2026,2,845953,LOC_0060
+Location grouped,2026,2,877615,LOC_0124
+Location grouped,2026,3,130846,LOC_0013
+Location grouped,2026,3,147270,LOC_0042
+Location grouped,2026,3,175369,LOC_0133
+Location grouped,2026,3,17795,LOC_0119
+Location grouped,2026,3,210719,LOC_0047
+Location grouped,2026,3,265347,LOC_0123
+Location grouped,2026,3,278460,LOC_0017
+Location grouped,2026,3,288791,LOC_0050
+Location grouped,2026,3,297470,LOC_0136
+Location grouped,2026,3,297543,LOC_0027
+Location grouped,2026,3,297547,LOC_0027
+Location grouped,2026,3,297550,LOC_0027
+Location grouped,2026,3,323984,LOC_0105
+Location grouped,2026,3,34088,LOC_0067
+Location grouped,2026,3,34952,LOC_0036
+Location grouped,2026,3,362097,LOC_0090
+Location grouped,2026,3,452502,LOC_0134
+Location grouped,2026,3,452506,LOC_0108
+Location grouped,2026,3,452515,LOC_0108
+Location grouped,2026,3,461828,LOC_0126
+Location grouped,2026,3,511453,LOC_0109
+Location grouped,2026,3,511471,LOC_0109
+Location grouped,2026,3,527676,LOC_0140
+Location grouped,2026,3,551487,LOC_0112
+Location grouped,2026,3,565888,LOC_0021
+Location grouped,2026,3,567440,LOC_0132
+Location grouped,2026,3,608776,LOC_0113
+Location grouped,2026,3,608781,LOC_0113
+Location grouped,2026,3,779907,LOC_0165
+Location grouped,2026,3,799409,LOC_0137
+Location grouped,2026,3,807038,LOC_0164
+Location grouped,2026,3,952203,LOC_0116
+Location grouped,2026,3,964245,LOC_0139
+Location grouped,2026,3,964250,LOC_0139
+Location grouped,2026,3,964290,LOC_0139
+Location grouped,2026,3,974054,LOC_0064
+Location grouped,2026,4,109164,LOC_0025
+Location grouped,2026,4,109171,LOC_0022
+Location grouped,2026,4,121403,LOC_0135
+Location grouped,2026,4,132942,LOC_0069
+Location grouped,2026,4,132948,LOC_0069
+Location grouped,2026,4,154199,LOC_0061
+Location grouped,2026,4,193254,LOC_0062
+Location grouped,2026,4,193255,LOC_0062
+Location grouped,2026,4,196870,LOC_0073
+Location grouped,2026,4,196879,LOC_0073
+Location grouped,2026,4,222338,LOC_0037
+Location grouped,2026,4,230023,LOC_0037
+Location grouped,2026,4,231963,LOC_0037
+Location grouped,2026,4,233658,LOC_0032
+Location grouped,2026,4,254988,LOC_0071
+Location grouped,2026,4,256444,LOC_0170
+Location grouped,2026,4,265124,LOC_0170
+Location grouped,2026,4,286971,LOC_0082
+Location grouped,2026,4,299108,LOC_0016
+Location grouped,2026,4,317033,LOC_0149
+Location grouped,2026,4,321958,LOC_0065
+Location grouped,2026,4,345878,LOC_0103
+Location grouped,2026,4,392829,LOC_0006
+Location grouped,2026,4,450846,LOC_0154
+Location grouped,2026,4,453180,LOC_0107
+Location grouped,2026,4,48224,LOC_0115
+Location grouped,2026,4,552939,LOC_0098
+Location grouped,2026,4,574647,LOC_0127
+Location grouped,2026,4,578134,LOC_0166
+Location grouped,2026,4,652385,LOC_0150
+Location grouped,2026,4,666132,LOC_0148
+Location grouped,2026,4,669065,LOC_0150
+Location grouped,2026,4,691005,LOC_0084
+Location grouped,2026,4,705765,LOC_0018
+Location grouped,2026,4,705767,LOC_0003
+Location grouped,2026,4,772323,LOC_0062
+Location grouped,104729,0,1080401,LOC_0066
+Location grouped,104729,0,1089596,LOC_0157
+Location grouped,104729,0,109171,LOC_0022
+Location grouped,104729,0,132208,LOC_0066
+Location grouped,104729,0,132209,LOC_0066
+Location grouped,104729,0,132328,LOC_0066
+Location grouped,104729,0,132452,LOC_0066
+Location grouped,104729,0,132684,LOC_0066
+Location grouped,104729,0,132844,LOC_0066
+Location grouped,104729,0,132890,LOC_0066
+Location grouped,104729,0,132967,LOC_0066
+Location grouped,104729,0,132968,LOC_0066
+Location grouped,104729,0,133346,LOC_0066
+Location grouped,104729,0,133556,LOC_0066
+Location grouped,104729,0,134480,LOC_0129
+Location grouped,104729,0,135420,LOC_0145
+Location grouped,104729,0,135438,LOC_0145
+Location grouped,104729,0,145955,LOC_0066
+Location grouped,104729,0,145957,LOC_0066
+Location grouped,104729,0,150244,LOC_0155
+Location grouped,104729,0,17795,LOC_0119
+Location grouped,104729,0,200277,LOC_0044
+Location grouped,104729,0,321717,LOC_0066
+Location grouped,104729,0,321736,LOC_0066
+Location grouped,104729,0,392829,LOC_0006
+Location grouped,104729,0,428179,LOC_0053
+Location grouped,104729,0,452611,LOC_0035
+Location grouped,104729,0,453026,LOC_0004
+Location grouped,104729,0,458919,LOC_0101
+Location grouped,104729,0,465656,LOC_0138
+Location grouped,104729,0,503346,LOC_0146
+Location grouped,104729,0,565888,LOC_0021
+Location grouped,104729,0,585340,LOC_0095
+Location grouped,104729,0,614743,LOC_0110
+Location grouped,104729,0,619062,LOC_0159
+Location grouped,104729,0,660470,LOC_0156
+Location grouped,104729,0,750809,LOC_0117
+Location grouped,104729,0,877615,LOC_0124
+Location grouped,104729,0,900944,LOC_0002
+Location grouped,104729,1,1106496,LOC_0038
+Location grouped,104729,1,1152009,LOC_0161
+Location grouped,104729,1,121403,LOC_0135
+Location grouped,104729,1,130831,LOC_0001
+Location grouped,104729,1,141468,LOC_0040
+Location grouped,104729,1,147312,LOC_0046
+Location grouped,104729,1,154976,LOC_0014
+Location grouped,104729,1,154983,LOC_0014
+Location grouped,104729,1,167459,LOC_0152
+Location grouped,104729,1,218535,LOC_0054
+Location grouped,104729,1,251890,LOC_0052
+Location grouped,104729,1,256444,LOC_0170
+Location grouped,104729,1,265124,LOC_0170
+Location grouped,104729,1,277744,LOC_0010
+Location grouped,104729,1,297470,LOC_0136
+Location grouped,104729,1,312735,LOC_0019
+Location grouped,104729,1,318524,LOC_0011
+Location grouped,104729,1,323984,LOC_0105
+Location grouped,104729,1,324293,LOC_0051
+Location grouped,104729,1,362097,LOC_0090
+Location grouped,104729,1,363448,LOC_0142
+Location grouped,104729,1,377125,LOC_0141
+Location grouped,104729,1,408852,LOC_0079
+Location grouped,104729,1,445707,LOC_0163
+Location grouped,104729,1,449497,LOC_0089
+Location grouped,104729,1,452826,LOC_0026
+Location grouped,104729,1,461828,LOC_0126
+Location grouped,104729,1,534824,LOC_0043
+Location grouped,104729,1,583809,LOC_0051
+Location grouped,104729,1,623628,LOC_0051
+Location grouped,104729,1,623629,LOC_0051
+Location grouped,104729,1,624546,LOC_0051
+Location grouped,104729,1,700909,LOC_0051
+Location grouped,104729,1,710475,LOC_0051
+Location grouped,104729,1,720644,LOC_0163
+Location grouped,104729,1,941132,LOC_0051
+Location grouped,104729,2,114789,LOC_0077
+Location grouped,104729,2,123297,LOC_0049
+Location grouped,104729,2,123582,LOC_0045
+Location grouped,104729,2,130846,LOC_0013
+Location grouped,104729,2,140011,LOC_0096
+Location grouped,104729,2,163986,LOC_0080
+Location grouped,104729,2,195342,LOC_0125
+Location grouped,104729,2,196870,LOC_0073
+Location grouped,104729,2,196879,LOC_0073
+Location grouped,104729,2,210719,LOC_0047
+Location grouped,104729,2,212892,LOC_0118
+Location grouped,104729,2,230019,LOC_0029
+Location grouped,104729,2,232953,LOC_0094
+Location grouped,104729,2,297543,LOC_0027
+Location grouped,104729,2,297547,LOC_0027
+Location grouped,104729,2,297550,LOC_0027
+Location grouped,104729,2,34088,LOC_0067
+Location grouped,104729,2,357823,LOC_0099
+Location grouped,104729,2,416763,LOC_0031
+Location grouped,104729,2,452094,LOC_0104
+Location grouped,104729,2,452502,LOC_0134
+Location grouped,104729,2,551487,LOC_0112
+Location grouped,104729,2,552939,LOC_0098
+Location grouped,104729,2,562113,LOC_0111
+Location grouped,104729,2,567440,LOC_0132
+Location grouped,104729,2,574647,LOC_0127
+Location grouped,104729,2,608776,LOC_0113
+Location grouped,104729,2,608781,LOC_0113
+Location grouped,104729,2,611001,LOC_0058
+Location grouped,104729,2,632234,LOC_0058
+Location grouped,104729,2,666132,LOC_0148
+Location grouped,104729,2,75505,LOC_0078
+Location grouped,104729,2,807038,LOC_0164
+Location grouped,104729,2,964245,LOC_0139
+Location grouped,104729,2,964250,LOC_0139
+Location grouped,104729,2,964290,LOC_0139
+Location grouped,104729,3,1080405,LOC_0056
+Location grouped,104729,3,132946,LOC_0128
+Location grouped,104729,3,144038,LOC_0168
+Location grouped,104729,3,218539,LOC_0075
+Location grouped,104729,3,227104,LOC_0075
+Location grouped,104729,3,254988,LOC_0071
+Location grouped,104729,3,265347,LOC_0123
+Location grouped,104729,3,288791,LOC_0050
+Location grouped,104729,3,299108,LOC_0016
+Location grouped,104729,3,345878,LOC_0103
+Location grouped,104729,3,34952,LOC_0036
+Location grouped,104729,3,361084,LOC_0168
+Location grouped,104729,3,380363,LOC_0158
+Location grouped,104729,3,395208,LOC_0168
+Location grouped,104729,3,404749,LOC_0030
+Location grouped,104729,3,452706,LOC_0005
+Location grouped,104729,3,452998,LOC_0015
+Location grouped,104729,3,453003,LOC_0015
+Location grouped,104729,3,453004,LOC_0015
+Location grouped,104729,3,453180,LOC_0107
+Location grouped,104729,3,48224,LOC_0115
+Location grouped,104729,3,511453,LOC_0109
+Location grouped,104729,3,511471,LOC_0109
+Location grouped,104729,3,533394,LOC_0130
+Location grouped,104729,3,547258,LOC_0120
+Location grouped,104729,3,578134,LOC_0166
+Location grouped,104729,3,57994,LOC_0100
+Location grouped,104729,3,585126,LOC_0151
+Location grouped,104729,3,611977,LOC_0057
+Location grouped,104729,3,611978,LOC_0057
+Location grouped,104729,3,691005,LOC_0084
+Location grouped,104729,3,691650,LOC_0143
+Location grouped,104729,3,705765,LOC_0018
+Location grouped,104729,3,799409,LOC_0137
+Location grouped,104729,3,845953,LOC_0060
+Location grouped,104729,3,87027,LOC_0055
+Location grouped,104729,3,974054,LOC_0064
+Location grouped,104729,4,109164,LOC_0025
+Location grouped,104729,4,120845,LOC_0097
+Location grouped,104729,4,132942,LOC_0069
+Location grouped,104729,4,132948,LOC_0069
+Location grouped,104729,4,1382,LOC_0020
+Location grouped,104729,4,147270,LOC_0042
+Location grouped,104729,4,154199,LOC_0061
+Location grouped,104729,4,163344,LOC_0092
+Location grouped,104729,4,163349,LOC_0092
+Location grouped,104729,4,175369,LOC_0133
+Location grouped,104729,4,193254,LOC_0062
+Location grouped,104729,4,193255,LOC_0062
+Location grouped,104729,4,222338,LOC_0037
+Location grouped,104729,4,230023,LOC_0037
+Location grouped,104729,4,231963,LOC_0037
+Location grouped,104729,4,233658,LOC_0032
+Location grouped,104729,4,278460,LOC_0017
+Location grouped,104729,4,282613,LOC_0091
+Location grouped,104729,4,286971,LOC_0082
+Location grouped,104729,4,317033,LOC_0149
+Location grouped,104729,4,321958,LOC_0065
+Location grouped,104729,4,34329,LOC_0070
+Location grouped,104729,4,384977,LOC_0167
+Location grouped,104729,4,450846,LOC_0154
+Location grouped,104729,4,452506,LOC_0108
+Location grouped,104729,4,452515,LOC_0108
+Location grouped,104729,4,527676,LOC_0140
+Location grouped,104729,4,541633,LOC_0085
+Location grouped,104729,4,652385,LOC_0150
+Location grouped,104729,4,669065,LOC_0150
+Location grouped,104729,4,705767,LOC_0003
+Location grouped,104729,4,70990,LOC_0039
+Location grouped,104729,4,731959,LOC_0122
+Location grouped,104729,4,772323,LOC_0062
+Location grouped,104729,4,779907,LOC_0165
+Location grouped,104729,4,952203,LOC_0116
+Species residualized,5612,0,1080401,LOC_0066
+Species residualized,5612,0,130831,LOC_0001
+Species residualized,5612,0,132208,LOC_0066
+Species residualized,5612,0,132209,LOC_0066
+Species residualized,5612,0,132328,LOC_0066
+Species residualized,5612,0,132452,LOC_0066
+Species residualized,5612,0,132684,LOC_0066
+Species residualized,5612,0,132844,LOC_0066
+Species residualized,5612,0,132890,LOC_0066
+Species residualized,5612,0,132946,LOC_0128
+Species residualized,5612,0,132967,LOC_0066
+Species residualized,5612,0,132968,LOC_0066
+Species residualized,5612,0,133346,LOC_0066
+Species residualized,5612,0,133556,LOC_0066
+Species residualized,5612,0,145955,LOC_0066
+Species residualized,5612,0,145957,LOC_0066
+Species residualized,5612,0,150244,LOC_0155
+Species residualized,5612,0,167459,LOC_0152
+Species residualized,5612,0,17795,LOC_0119
+Species residualized,5612,0,200277,LOC_0044
+Species residualized,5612,0,233658,LOC_0032
+Species residualized,5612,0,277744,LOC_0010
+Species residualized,5612,0,278460,LOC_0017
+Species residualized,5612,0,288791,LOC_0050
+Species residualized,5612,0,318524,LOC_0011
+Species residualized,5612,0,321717,LOC_0066
+Species residualized,5612,0,321736,LOC_0066
+Species residualized,5612,0,34952,LOC_0036
+Species residualized,5612,0,363448,LOC_0142
+Species residualized,5612,0,377125,LOC_0141
+Species residualized,5612,0,452611,LOC_0035
+Species residualized,5612,0,527676,LOC_0140
+Species residualized,5612,0,585340,LOC_0095
+Species residualized,5612,0,652385,LOC_0150
+Species residualized,5612,0,666132,LOC_0148
+Species residualized,5612,0,669065,LOC_0150
+Species residualized,5612,0,779907,LOC_0165
+Species residualized,5612,0,845953,LOC_0060
+Species residualized,5612,0,877615,LOC_0124
+Species residualized,5612,1,1106496,LOC_0038
+Species residualized,5612,1,1152009,LOC_0161
+Species residualized,5612,1,120845,LOC_0097
+Species residualized,5612,1,121403,LOC_0135
+Species residualized,5612,1,141468,LOC_0040
+Species residualized,5612,1,154976,LOC_0014
+Species residualized,5612,1,154983,LOC_0014
+Species residualized,5612,1,163344,LOC_0092
+Species residualized,5612,1,163349,LOC_0092
+Species residualized,5612,1,218535,LOC_0054
+Species residualized,5612,1,230019,LOC_0029
+Species residualized,5612,1,232953,LOC_0094
+Species residualized,5612,1,282613,LOC_0091
+Species residualized,5612,1,299108,LOC_0016
+Species residualized,5612,1,317033,LOC_0149
+Species residualized,5612,1,321958,LOC_0065
+Species residualized,5612,1,324293,LOC_0051
+Species residualized,5612,1,416763,LOC_0031
+Species residualized,5612,1,445707,LOC_0163
+Species residualized,5612,1,450846,LOC_0154
+Species residualized,5612,1,465656,LOC_0138
+Species residualized,5612,1,534824,LOC_0043
+Species residualized,5612,1,541633,LOC_0085
+Species residualized,5612,1,583809,LOC_0051
+Species residualized,5612,1,619062,LOC_0159
+Species residualized,5612,1,623628,LOC_0051
+Species residualized,5612,1,623629,LOC_0051
+Species residualized,5612,1,624546,LOC_0051
+Species residualized,5612,1,660470,LOC_0156
+Species residualized,5612,1,700909,LOC_0051
+Species residualized,5612,1,705767,LOC_0003
+Species residualized,5612,1,710475,LOC_0051
+Species residualized,5612,1,720644,LOC_0163
+Species residualized,5612,1,731959,LOC_0122
+Species residualized,5612,1,75505,LOC_0078
+Species residualized,5612,1,941132,LOC_0051
+Species residualized,5612,2,1089596,LOC_0157
+Species residualized,5612,2,109164,LOC_0025
+Species residualized,5612,2,109171,LOC_0022
+Species residualized,5612,2,123582,LOC_0045
+Species residualized,5612,2,132942,LOC_0069
+Species residualized,5612,2,132948,LOC_0069
+Species residualized,5612,2,154199,LOC_0061
+Species residualized,5612,2,175369,LOC_0133
+Species residualized,5612,2,195342,LOC_0125
+Species residualized,5612,2,222338,LOC_0037
+Species residualized,5612,2,230023,LOC_0037
+Species residualized,5612,2,231963,LOC_0037
+Species residualized,5612,2,251890,LOC_0052
+Species residualized,5612,2,265347,LOC_0123
+Species residualized,5612,2,323984,LOC_0105
+Species residualized,5612,2,34088,LOC_0067
+Species residualized,5612,2,384977,LOC_0167
+Species residualized,5612,2,48224,LOC_0115
+Species residualized,5612,2,503346,LOC_0146
+Species residualized,5612,2,547258,LOC_0120
+Species residualized,5612,2,551487,LOC_0112
+Species residualized,5612,2,552939,LOC_0098
+Species residualized,5612,2,565888,LOC_0021
+Species residualized,5612,2,574647,LOC_0127
+Species residualized,5612,2,611001,LOC_0058
+Species residualized,5612,2,611977,LOC_0057
+Species residualized,5612,2,611978,LOC_0057
+Species residualized,5612,2,614743,LOC_0110
+Species residualized,5612,2,632234,LOC_0058
+Species residualized,5612,2,691650,LOC_0143
+Species residualized,5612,2,70990,LOC_0039
+Species residualized,5612,2,799409,LOC_0137
+Species residualized,5612,2,900944,LOC_0002
+Species residualized,5612,2,964245,LOC_0139
+Species residualized,5612,2,964250,LOC_0139
+Species residualized,5612,2,964290,LOC_0139
+Species residualized,5612,3,114789,LOC_0077
+Species residualized,5612,3,123297,LOC_0049
+Species residualized,5612,3,134480,LOC_0129
+Species residualized,5612,3,135420,LOC_0145
+Species residualized,5612,3,135438,LOC_0145
+Species residualized,5612,3,1382,LOC_0020
+Species residualized,5612,3,140011,LOC_0096
+Species residualized,5612,3,163986,LOC_0080
+Species residualized,5612,3,193254,LOC_0062
+Species residualized,5612,3,193255,LOC_0062
+Species residualized,5612,3,210719,LOC_0047
+Species residualized,5612,3,256444,LOC_0170
+Species residualized,5612,3,265124,LOC_0170
+Species residualized,5612,3,286971,LOC_0082
+Species residualized,5612,3,297543,LOC_0027
+Species residualized,5612,3,297547,LOC_0027
+Species residualized,5612,3,297550,LOC_0027
+Species residualized,5612,3,34329,LOC_0070
+Species residualized,5612,3,345878,LOC_0103
+Species residualized,5612,3,428179,LOC_0053
+Species residualized,5612,3,452506,LOC_0108
+Species residualized,5612,3,452515,LOC_0108
+Species residualized,5612,3,452706,LOC_0005
+Species residualized,5612,3,453026,LOC_0004
+Species residualized,5612,3,453180,LOC_0107
+Species residualized,5612,3,458919,LOC_0101
+Species residualized,5612,3,461828,LOC_0126
+Species residualized,5612,3,511453,LOC_0109
+Species residualized,5612,3,511471,LOC_0109
+Species residualized,5612,3,533394,LOC_0130
+Species residualized,5612,3,562113,LOC_0111
+Species residualized,5612,3,578134,LOC_0166
+Species residualized,5612,3,57994,LOC_0100
+Species residualized,5612,3,585126,LOC_0151
+Species residualized,5612,3,705765,LOC_0018
+Species residualized,5612,3,772323,LOC_0062
+Species residualized,5612,3,87027,LOC_0055
+Species residualized,5612,4,1080405,LOC_0056
+Species residualized,5612,4,130846,LOC_0013
+Species residualized,5612,4,144038,LOC_0168
+Species residualized,5612,4,147270,LOC_0042
+Species residualized,5612,4,147312,LOC_0046
+Species residualized,5612,4,196870,LOC_0073
+Species residualized,5612,4,196879,LOC_0073
+Species residualized,5612,4,212892,LOC_0118
+Species residualized,5612,4,218539,LOC_0075
+Species residualized,5612,4,227104,LOC_0075
+Species residualized,5612,4,254988,LOC_0071
+Species residualized,5612,4,297470,LOC_0136
+Species residualized,5612,4,312735,LOC_0019
+Species residualized,5612,4,357823,LOC_0099
+Species residualized,5612,4,361084,LOC_0168
+Species residualized,5612,4,362097,LOC_0090
+Species residualized,5612,4,380363,LOC_0158
+Species residualized,5612,4,392829,LOC_0006
+Species residualized,5612,4,395208,LOC_0168
+Species residualized,5612,4,404749,LOC_0030
+Species residualized,5612,4,408852,LOC_0079
+Species residualized,5612,4,449497,LOC_0089
+Species residualized,5612,4,452094,LOC_0104
+Species residualized,5612,4,452502,LOC_0134
+Species residualized,5612,4,452826,LOC_0026
+Species residualized,5612,4,452998,LOC_0015
+Species residualized,5612,4,453003,LOC_0015
+Species residualized,5612,4,453004,LOC_0015
+Species residualized,5612,4,567440,LOC_0132
+Species residualized,5612,4,608776,LOC_0113
+Species residualized,5612,4,608781,LOC_0113
+Species residualized,5612,4,691005,LOC_0084
+Species residualized,5612,4,750809,LOC_0117
+Species residualized,5612,4,807038,LOC_0164
+Species residualized,5612,4,952203,LOC_0116
+Species residualized,5612,4,974054,LOC_0064
+Species residualized,2026,0,1080401,LOC_0066
+Species residualized,2026,0,1106496,LOC_0038
+Species residualized,2026,0,123297,LOC_0049
+Species residualized,2026,0,123582,LOC_0045
+Species residualized,2026,0,132208,LOC_0066
+Species residualized,2026,0,132209,LOC_0066
+Species residualized,2026,0,132328,LOC_0066
+Species residualized,2026,0,132452,LOC_0066
+Species residualized,2026,0,132684,LOC_0066
+Species residualized,2026,0,132844,LOC_0066
+Species residualized,2026,0,132890,LOC_0066
+Species residualized,2026,0,132946,LOC_0128
+Species residualized,2026,0,132967,LOC_0066
+Species residualized,2026,0,132968,LOC_0066
+Species residualized,2026,0,133346,LOC_0066
+Species residualized,2026,0,133556,LOC_0066
+Species residualized,2026,0,135420,LOC_0145
+Species residualized,2026,0,135438,LOC_0145
+Species residualized,2026,0,1382,LOC_0020
+Species residualized,2026,0,145955,LOC_0066
+Species residualized,2026,0,145957,LOC_0066
+Species residualized,2026,0,163986,LOC_0080
+Species residualized,2026,0,167459,LOC_0152
+Species residualized,2026,0,321717,LOC_0066
+Species residualized,2026,0,321736,LOC_0066
+Species residualized,2026,0,380363,LOC_0158
+Species residualized,2026,0,384977,LOC_0167
+Species residualized,2026,0,404749,LOC_0030
+Species residualized,2026,0,428179,LOC_0053
+Species residualized,2026,0,449497,LOC_0089
+Species residualized,2026,0,452094,LOC_0104
+Species residualized,2026,0,452611,LOC_0035
+Species residualized,2026,0,452826,LOC_0026
+Species residualized,2026,0,458919,LOC_0101
+Species residualized,2026,0,533394,LOC_0130
+Species residualized,2026,0,541633,LOC_0085
+Species residualized,2026,0,614743,LOC_0110
+Species residualized,2026,0,691650,LOC_0143
+Species residualized,2026,0,750809,LOC_0117
+Species residualized,2026,1,1080405,LOC_0056
+Species residualized,2026,1,1152009,LOC_0161
+Species residualized,2026,1,120845,LOC_0097
+Species residualized,2026,1,134480,LOC_0129
+Species residualized,2026,1,141468,LOC_0040
+Species residualized,2026,1,150244,LOC_0155
+Species residualized,2026,1,154976,LOC_0014
+Species residualized,2026,1,154983,LOC_0014
+Species residualized,2026,1,163344,LOC_0092
+Species residualized,2026,1,163349,LOC_0092
+Species residualized,2026,1,200277,LOC_0044
+Species residualized,2026,1,212892,LOC_0118
+Species residualized,2026,1,230019,LOC_0029
+Species residualized,2026,1,232953,LOC_0094
+Species residualized,2026,1,277744,LOC_0010
+Species residualized,2026,1,324293,LOC_0051
+Species residualized,2026,1,34329,LOC_0070
+Species residualized,2026,1,363448,LOC_0142
+Species residualized,2026,1,445707,LOC_0163
+Species residualized,2026,1,453026,LOC_0004
+Species residualized,2026,1,465656,LOC_0138
+Species residualized,2026,1,503346,LOC_0146
+Species residualized,2026,1,534824,LOC_0043
+Species residualized,2026,1,57994,LOC_0100
+Species residualized,2026,1,583809,LOC_0051
+Species residualized,2026,1,585126,LOC_0151
+Species residualized,2026,1,623628,LOC_0051
+Species residualized,2026,1,623629,LOC_0051
+Species residualized,2026,1,624546,LOC_0051
+Species residualized,2026,1,700909,LOC_0051
+Species residualized,2026,1,710475,LOC_0051
+Species residualized,2026,1,720644,LOC_0163
+Species residualized,2026,1,731959,LOC_0122
+Species residualized,2026,1,75505,LOC_0078
+Species residualized,2026,1,87027,LOC_0055
+Species residualized,2026,1,900944,LOC_0002
+Species residualized,2026,1,941132,LOC_0051
+Species residualized,2026,2,1089596,LOC_0157
+Species residualized,2026,2,114789,LOC_0077
+Species residualized,2026,2,130831,LOC_0001
+Species residualized,2026,2,140011,LOC_0096
+Species residualized,2026,2,144038,LOC_0168
+Species residualized,2026,2,147312,LOC_0046
+Species residualized,2026,2,195342,LOC_0125
+Species residualized,2026,2,218535,LOC_0054
+Species residualized,2026,2,218539,LOC_0075
+Species residualized,2026,2,227104,LOC_0075
+Species residualized,2026,2,251890,LOC_0052
+Species residualized,2026,2,282613,LOC_0091
+Species residualized,2026,2,312735,LOC_0019
+Species residualized,2026,2,318524,LOC_0011
+Species residualized,2026,2,357823,LOC_0099
+Species residualized,2026,2,361084,LOC_0168
+Species residualized,2026,2,377125,LOC_0141
+Species residualized,2026,2,395208,LOC_0168
+Species residualized,2026,2,408852,LOC_0079
+Species residualized,2026,2,416763,LOC_0031
+Species residualized,2026,2,452706,LOC_0005
+Species residualized,2026,2,452998,LOC_0015
+Species residualized,2026,2,453003,LOC_0015
+Species residualized,2026,2,453004,LOC_0015
+Species residualized,2026,2,547258,LOC_0120
+Species residualized,2026,2,562113,LOC_0111
+Species residualized,2026,2,585340,LOC_0095
+Species residualized,2026,2,611001,LOC_0058
+Species residualized,2026,2,611977,LOC_0057
+Species residualized,2026,2,611978,LOC_0057
+Species residualized,2026,2,619062,LOC_0159
+Species residualized,2026,2,632234,LOC_0058
+Species residualized,2026,2,660470,LOC_0156
+Species residualized,2026,2,70990,LOC_0039
+Species residualized,2026,2,845953,LOC_0060
+Species residualized,2026,2,877615,LOC_0124
+Species residualized,2026,3,130846,LOC_0013
+Species residualized,2026,3,147270,LOC_0042
+Species residualized,2026,3,175369,LOC_0133
+Species residualized,2026,3,17795,LOC_0119
+Species residualized,2026,3,210719,LOC_0047
+Species residualized,2026,3,265347,LOC_0123
+Species residualized,2026,3,278460,LOC_0017
+Species residualized,2026,3,288791,LOC_0050
+Species residualized,2026,3,297470,LOC_0136
+Species residualized,2026,3,297543,LOC_0027
+Species residualized,2026,3,297547,LOC_0027
+Species residualized,2026,3,297550,LOC_0027
+Species residualized,2026,3,323984,LOC_0105
+Species residualized,2026,3,34088,LOC_0067
+Species residualized,2026,3,34952,LOC_0036
+Species residualized,2026,3,362097,LOC_0090
+Species residualized,2026,3,452502,LOC_0134
+Species residualized,2026,3,452506,LOC_0108
+Species residualized,2026,3,452515,LOC_0108
+Species residualized,2026,3,461828,LOC_0126
+Species residualized,2026,3,511453,LOC_0109
+Species residualized,2026,3,511471,LOC_0109
+Species residualized,2026,3,527676,LOC_0140
+Species residualized,2026,3,551487,LOC_0112
+Species residualized,2026,3,565888,LOC_0021
+Species residualized,2026,3,567440,LOC_0132
+Species residualized,2026,3,608776,LOC_0113
+Species residualized,2026,3,608781,LOC_0113
+Species residualized,2026,3,779907,LOC_0165
+Species residualized,2026,3,799409,LOC_0137
+Species residualized,2026,3,807038,LOC_0164
+Species residualized,2026,3,952203,LOC_0116
+Species residualized,2026,3,964245,LOC_0139
+Species residualized,2026,3,964250,LOC_0139
+Species residualized,2026,3,964290,LOC_0139
+Species residualized,2026,3,974054,LOC_0064
+Species residualized,2026,4,109164,LOC_0025
+Species residualized,2026,4,109171,LOC_0022
+Species residualized,2026,4,121403,LOC_0135
+Species residualized,2026,4,132942,LOC_0069
+Species residualized,2026,4,132948,LOC_0069
+Species residualized,2026,4,154199,LOC_0061
+Species residualized,2026,4,193254,LOC_0062
+Species residualized,2026,4,193255,LOC_0062
+Species residualized,2026,4,196870,LOC_0073
+Species residualized,2026,4,196879,LOC_0073
+Species residualized,2026,4,222338,LOC_0037
+Species residualized,2026,4,230023,LOC_0037
+Species residualized,2026,4,231963,LOC_0037
+Species residualized,2026,4,233658,LOC_0032
+Species residualized,2026,4,254988,LOC_0071
+Species residualized,2026,4,256444,LOC_0170
+Species residualized,2026,4,265124,LOC_0170
+Species residualized,2026,4,286971,LOC_0082
+Species residualized,2026,4,299108,LOC_0016
+Species residualized,2026,4,317033,LOC_0149
+Species residualized,2026,4,321958,LOC_0065
+Species residualized,2026,4,345878,LOC_0103
+Species residualized,2026,4,392829,LOC_0006
+Species residualized,2026,4,450846,LOC_0154
+Species residualized,2026,4,453180,LOC_0107
+Species residualized,2026,4,48224,LOC_0115
+Species residualized,2026,4,552939,LOC_0098
+Species residualized,2026,4,574647,LOC_0127
+Species residualized,2026,4,578134,LOC_0166
+Species residualized,2026,4,652385,LOC_0150
+Species residualized,2026,4,666132,LOC_0148
+Species residualized,2026,4,669065,LOC_0150
+Species residualized,2026,4,691005,LOC_0084
+Species residualized,2026,4,705765,LOC_0018
+Species residualized,2026,4,705767,LOC_0003
+Species residualized,2026,4,772323,LOC_0062
+Species residualized,104729,0,1080401,LOC_0066
+Species residualized,104729,0,1089596,LOC_0157
+Species residualized,104729,0,109171,LOC_0022
+Species residualized,104729,0,132208,LOC_0066
+Species residualized,104729,0,132209,LOC_0066
+Species residualized,104729,0,132328,LOC_0066
+Species residualized,104729,0,132452,LOC_0066
+Species residualized,104729,0,132684,LOC_0066
+Species residualized,104729,0,132844,LOC_0066
+Species residualized,104729,0,132890,LOC_0066
+Species residualized,104729,0,132967,LOC_0066
+Species residualized,104729,0,132968,LOC_0066
+Species residualized,104729,0,133346,LOC_0066
+Species residualized,104729,0,133556,LOC_0066
+Species residualized,104729,0,134480,LOC_0129
+Species residualized,104729,0,135420,LOC_0145
+Species residualized,104729,0,135438,LOC_0145
+Species residualized,104729,0,145955,LOC_0066
+Species residualized,104729,0,145957,LOC_0066
+Species residualized,104729,0,150244,LOC_0155
+Species residualized,104729,0,17795,LOC_0119
+Species residualized,104729,0,200277,LOC_0044
+Species residualized,104729,0,321717,LOC_0066
+Species residualized,104729,0,321736,LOC_0066
+Species residualized,104729,0,392829,LOC_0006
+Species residualized,104729,0,428179,LOC_0053
+Species residualized,104729,0,452611,LOC_0035
+Species residualized,104729,0,453026,LOC_0004
+Species residualized,104729,0,458919,LOC_0101
+Species residualized,104729,0,465656,LOC_0138
+Species residualized,104729,0,503346,LOC_0146
+Species residualized,104729,0,565888,LOC_0021
+Species residualized,104729,0,585340,LOC_0095
+Species residualized,104729,0,614743,LOC_0110
+Species residualized,104729,0,619062,LOC_0159
+Species residualized,104729,0,660470,LOC_0156
+Species residualized,104729,0,750809,LOC_0117
+Species residualized,104729,0,877615,LOC_0124
+Species residualized,104729,0,900944,LOC_0002
+Species residualized,104729,1,1106496,LOC_0038
+Species residualized,104729,1,1152009,LOC_0161
+Species residualized,104729,1,121403,LOC_0135
+Species residualized,104729,1,130831,LOC_0001
+Species residualized,104729,1,141468,LOC_0040
+Species residualized,104729,1,147312,LOC_0046
+Species residualized,104729,1,154976,LOC_0014
+Species residualized,104729,1,154983,LOC_0014
+Species residualized,104729,1,167459,LOC_0152
+Species residualized,104729,1,218535,LOC_0054
+Species residualized,104729,1,251890,LOC_0052
+Species residualized,104729,1,256444,LOC_0170
+Species residualized,104729,1,265124,LOC_0170
+Species residualized,104729,1,277744,LOC_0010
+Species residualized,104729,1,297470,LOC_0136
+Species residualized,104729,1,312735,LOC_0019
+Species residualized,104729,1,318524,LOC_0011
+Species residualized,104729,1,323984,LOC_0105
+Species residualized,104729,1,324293,LOC_0051
+Species residualized,104729,1,362097,LOC_0090
+Species residualized,104729,1,363448,LOC_0142
+Species residualized,104729,1,377125,LOC_0141
+Species residualized,104729,1,408852,LOC_0079
+Species residualized,104729,1,445707,LOC_0163
+Species residualized,104729,1,449497,LOC_0089
+Species residualized,104729,1,452826,LOC_0026
+Species residualized,104729,1,461828,LOC_0126
+Species residualized,104729,1,534824,LOC_0043
+Species residualized,104729,1,583809,LOC_0051
+Species residualized,104729,1,623628,LOC_0051
+Species residualized,104729,1,623629,LOC_0051
+Species residualized,104729,1,624546,LOC_0051
+Species residualized,104729,1,700909,LOC_0051
+Species residualized,104729,1,710475,LOC_0051
+Species residualized,104729,1,720644,LOC_0163
+Species residualized,104729,1,941132,LOC_0051
+Species residualized,104729,2,114789,LOC_0077
+Species residualized,104729,2,123297,LOC_0049
+Species residualized,104729,2,123582,LOC_0045
+Species residualized,104729,2,130846,LOC_0013
+Species residualized,104729,2,140011,LOC_0096
+Species residualized,104729,2,163986,LOC_0080
+Species residualized,104729,2,195342,LOC_0125
+Species residualized,104729,2,196870,LOC_0073
+Species residualized,104729,2,196879,LOC_0073
+Species residualized,104729,2,210719,LOC_0047
+Species residualized,104729,2,212892,LOC_0118
+Species residualized,104729,2,230019,LOC_0029
+Species residualized,104729,2,232953,LOC_0094
+Species residualized,104729,2,297543,LOC_0027
+Species residualized,104729,2,297547,LOC_0027
+Species residualized,104729,2,297550,LOC_0027
+Species residualized,104729,2,34088,LOC_0067
+Species residualized,104729,2,357823,LOC_0099
+Species residualized,104729,2,416763,LOC_0031
+Species residualized,104729,2,452094,LOC_0104
+Species residualized,104729,2,452502,LOC_0134
+Species residualized,104729,2,551487,LOC_0112
+Species residualized,104729,2,552939,LOC_0098
+Species residualized,104729,2,562113,LOC_0111
+Species residualized,104729,2,567440,LOC_0132
+Species residualized,104729,2,574647,LOC_0127
+Species residualized,104729,2,608776,LOC_0113
+Species residualized,104729,2,608781,LOC_0113
+Species residualized,104729,2,611001,LOC_0058
+Species residualized,104729,2,632234,LOC_0058
+Species residualized,104729,2,666132,LOC_0148
+Species residualized,104729,2,75505,LOC_0078
+Species residualized,104729,2,807038,LOC_0164
+Species residualized,104729,2,964245,LOC_0139
+Species residualized,104729,2,964250,LOC_0139
+Species residualized,104729,2,964290,LOC_0139
+Species residualized,104729,3,1080405,LOC_0056
+Species residualized,104729,3,132946,LOC_0128
+Species residualized,104729,3,144038,LOC_0168
+Species residualized,104729,3,218539,LOC_0075
+Species residualized,104729,3,227104,LOC_0075
+Species residualized,104729,3,254988,LOC_0071
+Species residualized,104729,3,265347,LOC_0123
+Species residualized,104729,3,288791,LOC_0050
+Species residualized,104729,3,299108,LOC_0016
+Species residualized,104729,3,345878,LOC_0103
+Species residualized,104729,3,34952,LOC_0036
+Species residualized,104729,3,361084,LOC_0168
+Species residualized,104729,3,380363,LOC_0158
+Species residualized,104729,3,395208,LOC_0168
+Species residualized,104729,3,404749,LOC_0030
+Species residualized,104729,3,452706,LOC_0005
+Species residualized,104729,3,452998,LOC_0015
+Species residualized,104729,3,453003,LOC_0015
+Species residualized,104729,3,453004,LOC_0015
+Species residualized,104729,3,453180,LOC_0107
+Species residualized,104729,3,48224,LOC_0115
+Species residualized,104729,3,511453,LOC_0109
+Species residualized,104729,3,511471,LOC_0109
+Species residualized,104729,3,533394,LOC_0130
+Species residualized,104729,3,547258,LOC_0120
+Species residualized,104729,3,578134,LOC_0166
+Species residualized,104729,3,57994,LOC_0100
+Species residualized,104729,3,585126,LOC_0151
+Species residualized,104729,3,611977,LOC_0057
+Species residualized,104729,3,611978,LOC_0057
+Species residualized,104729,3,691005,LOC_0084
+Species residualized,104729,3,691650,LOC_0143
+Species residualized,104729,3,705765,LOC_0018
+Species residualized,104729,3,799409,LOC_0137
+Species residualized,104729,3,845953,LOC_0060
+Species residualized,104729,3,87027,LOC_0055
+Species residualized,104729,3,974054,LOC_0064
+Species residualized,104729,4,109164,LOC_0025
+Species residualized,104729,4,120845,LOC_0097
+Species residualized,104729,4,132942,LOC_0069
+Species residualized,104729,4,132948,LOC_0069
+Species residualized,104729,4,1382,LOC_0020
+Species residualized,104729,4,147270,LOC_0042
+Species residualized,104729,4,154199,LOC_0061
+Species residualized,104729,4,163344,LOC_0092
+Species residualized,104729,4,163349,LOC_0092
+Species residualized,104729,4,175369,LOC_0133
+Species residualized,104729,4,193254,LOC_0062
+Species residualized,104729,4,193255,LOC_0062
+Species residualized,104729,4,222338,LOC_0037
+Species residualized,104729,4,230023,LOC_0037
+Species residualized,104729,4,231963,LOC_0037
+Species residualized,104729,4,233658,LOC_0032
+Species residualized,104729,4,278460,LOC_0017
+Species residualized,104729,4,282613,LOC_0091
+Species residualized,104729,4,286971,LOC_0082
+Species residualized,104729,4,317033,LOC_0149
+Species residualized,104729,4,321958,LOC_0065
+Species residualized,104729,4,34329,LOC_0070
+Species residualized,104729,4,384977,LOC_0167
+Species residualized,104729,4,450846,LOC_0154
+Species residualized,104729,4,452506,LOC_0108
+Species residualized,104729,4,452515,LOC_0108
+Species residualized,104729,4,527676,LOC_0140
+Species residualized,104729,4,541633,LOC_0085
+Species residualized,104729,4,652385,LOC_0150
+Species residualized,104729,4,669065,LOC_0150
+Species residualized,104729,4,705767,LOC_0003
+Species residualized,104729,4,70990,LOC_0039
+Species residualized,104729,4,731959,LOC_0122
+Species residualized,104729,4,772323,LOC_0062
+Species residualized,104729,4,779907,LOC_0165
+Species residualized,104729,4,952203,LOC_0116
+Unseen species + locations,5612,0,1080401,0
+Unseen species + locations,5612,0,123297,10
+Unseen species + locations,5612,0,132208,0
+Unseen species + locations,5612,0,132209,0
+Unseen species + locations,5612,0,132328,0
+Unseen species + locations,5612,0,132452,0
+Unseen species + locations,5612,0,132684,0
+Unseen species + locations,5612,0,132844,0
+Unseen species + locations,5612,0,132890,0
+Unseen species + locations,5612,0,132967,0
+Unseen species + locations,5612,0,132968,0
+Unseen species + locations,5612,0,133346,0
+Unseen species + locations,5612,0,133556,0
+Unseen species + locations,5612,0,145955,0
+Unseen species + locations,5612,0,145957,0
+Unseen species + locations,5612,0,193254,0
+Unseen species + locations,5612,0,193255,0
+Unseen species + locations,5612,0,297543,0
+Unseen species + locations,5612,0,297547,0
+Unseen species + locations,5612,0,297550,0
+Unseen species + locations,5612,0,321717,0
+Unseen species + locations,5612,0,321736,0
+Unseen species + locations,5612,0,34952,92
+Unseen species + locations,5612,0,357823,0
+Unseen species + locations,5612,0,377125,97
+Unseen species + locations,5612,0,48224,124
+Unseen species + locations,5612,0,541633,131
+Unseen species + locations,5612,0,547258,0
+Unseen species + locations,5612,0,552939,124
+Unseen species + locations,5612,0,57994,140
+Unseen species + locations,5612,0,585126,0
+Unseen species + locations,5612,0,619062,0
+Unseen species + locations,5612,0,652385,0
+Unseen species + locations,5612,0,669065,0
+Unseen species + locations,5612,0,691005,0
+Unseen species + locations,5612,0,691650,0
+Unseen species + locations,5612,0,705765,162
+Unseen species + locations,5612,0,731959,167
+Unseen species + locations,5612,0,772323,0
+Unseen species + locations,5612,0,845953,174
+Unseen species + locations,5612,0,877615,0
+Unseen species + locations,5612,0,900944,177
+Unseen species + locations,5612,0,952203,0
+Unseen species + locations,5612,1,114789,6
+Unseen species + locations,5612,1,121403,122
+Unseen species + locations,5612,1,141468,33
+Unseen species + locations,5612,1,163986,122
+Unseen species + locations,5612,1,17795,122
+Unseen species + locations,5612,1,210719,55
+Unseen species + locations,5612,1,277744,71
+Unseen species + locations,5612,1,286971,33
+Unseen species + locations,5612,1,297470,122
+Unseen species + locations,5612,1,299108,6
+Unseen species + locations,5612,1,312735,81
+Unseen species + locations,5612,1,323984,87
+Unseen species + locations,5612,1,324293,122
+Unseen species + locations,5612,1,34088,89
+Unseen species + locations,5612,1,345878,33
+Unseen species + locations,5612,1,362097,95
+Unseen species + locations,5612,1,384977,99
+Unseen species + locations,5612,1,408852,122
+Unseen species + locations,5612,1,452706,122
+Unseen species + locations,5612,1,452826,115
+Unseen species + locations,5612,1,453026,119
+Unseen species + locations,5612,1,461828,122
+Unseen species + locations,5612,1,465656,122
+Unseen species + locations,5612,1,533394,122
+Unseen species + locations,5612,1,534824,122
+Unseen species + locations,5612,1,583809,122
+Unseen species + locations,5612,1,611001,122
+Unseen species + locations,5612,1,611977,87
+Unseen species + locations,5612,1,611978,87
+Unseen species + locations,5612,1,623628,122
+Unseen species + locations,5612,1,623629,122
+Unseen species + locations,5612,1,624546,122
+Unseen species + locations,5612,1,632234,122
+Unseen species + locations,5612,1,666132,157
+Unseen species + locations,5612,1,700909,122
+Unseen species + locations,5612,1,710475,122
+Unseen species + locations,5612,1,779907,122
+Unseen species + locations,5612,1,941132,122
+Unseen species + locations,5612,2,130846,13
+Unseen species + locations,5612,2,134480,28
+Unseen species + locations,5612,2,135420,29
+Unseen species + locations,5612,2,135438,29
+Unseen species + locations,5612,2,163344,43
+Unseen species + locations,5612,2,163349,43
+Unseen species + locations,5612,2,175369,28
+Unseen species + locations,5612,2,218535,57
+Unseen species + locations,5612,2,218539,57
+Unseen species + locations,5612,2,227104,57
+Unseen species + locations,5612,2,230019,61
+Unseen species + locations,5612,2,251890,66
+Unseen species + locations,5612,2,256444,68
+Unseen species + locations,5612,2,265124,68
+Unseen species + locations,5612,2,265347,70
+Unseen species + locations,5612,2,318524,83
+Unseen species + locations,5612,2,34329,28
+Unseen species + locations,5612,2,392829,100
+Unseen species + locations,5612,2,416763,104
+Unseen species + locations,5612,2,428179,105
+Unseen species + locations,5612,2,450846,108
+Unseen species + locations,5612,2,452502,70
+Unseen species + locations,5612,2,452998,116
+Unseen species + locations,5612,2,453003,116
+Unseen species + locations,5612,2,453004,116
+Unseen species + locations,5612,2,567440,57
+Unseen species + locations,5612,2,574647,138
+Unseen species + locations,5612,2,608776,104
+Unseen species + locations,5612,2,608781,104
+Unseen species + locations,5612,2,660470,104
+Unseen species + locations,5612,2,70990,164
+Unseen species + locations,5612,2,750809,168
+Unseen species + locations,5612,2,87027,68
+Unseen species + locations,5612,2,964245,70
+Unseen species + locations,5612,2,964250,70
+Unseen species + locations,5612,2,964290,70
+Unseen species + locations,5612,3,1089596,2
+Unseen species + locations,5612,3,109164,3
+Unseen species + locations,5612,3,109171,4
+Unseen species + locations,5612,3,1106496,5
+Unseen species + locations,5612,3,120845,8
+Unseen species + locations,5612,3,123582,11
+Unseen species + locations,5612,3,1382,31
+Unseen species + locations,5612,3,140011,32
+Unseen species + locations,5612,3,147270,37
+Unseen species + locations,5612,3,150244,139
+Unseen species + locations,5612,3,154199,40
+Unseen species + locations,5612,3,154976,41
+Unseen species + locations,5612,3,154983,41
+Unseen species + locations,5612,3,195342,51
+Unseen species + locations,5612,3,212892,51
+Unseen species + locations,5612,3,233658,65
+Unseen species + locations,5612,3,254988,40
+Unseen species + locations,5612,3,317033,2
+Unseen species + locations,5612,3,321958,3
+Unseen species + locations,5612,3,363448,37
+Unseen species + locations,5612,3,404749,102
+Unseen species + locations,5612,3,445707,139
+Unseen species + locations,5612,3,452094,37
+Unseen species + locations,5612,3,452611,113
+Unseen species + locations,5612,3,458919,121
+Unseen species + locations,5612,3,503346,125
+Unseen species + locations,5612,3,511453,2
+Unseen species + locations,5612,3,511471,2
+Unseen species + locations,5612,3,527676,2
+Unseen species + locations,5612,3,551487,102
+Unseen species + locations,5612,3,562113,102
+Unseen species + locations,5612,3,578134,139
+Unseen species + locations,5612,3,720644,139
+Unseen species + locations,5612,3,974054,183
+Unseen species + locations,5612,4,1080405,1
+Unseen species + locations,5612,4,1152009,7
+Unseen species + locations,5612,4,130831,12
+Unseen species + locations,5612,4,132942,7
+Unseen species + locations,5612,4,132946,7
+Unseen species + locations,5612,4,132948,7
+Unseen species + locations,5612,4,144038,34
+Unseen species + locations,5612,4,147312,38
+Unseen species + locations,5612,4,167459,46
+Unseen species + locations,5612,4,196870,52
+Unseen species + locations,5612,4,196879,52
+Unseen species + locations,5612,4,200277,54
+Unseen species + locations,5612,4,222338,59
+Unseen species + locations,5612,4,230023,59
+Unseen species + locations,5612,4,231963,59
+Unseen species + locations,5612,4,232953,64
+Unseen species + locations,5612,4,278460,72
+Unseen species + locations,5612,4,282613,73
+Unseen species + locations,5612,4,288791,75
+Unseen species + locations,5612,4,361084,34
+Unseen species + locations,5612,4,380363,46
+Unseen species + locations,5612,4,395208,34
+Unseen species + locations,5612,4,449497,107
+Unseen species + locations,5612,4,452506,107
+Unseen species + locations,5612,4,452515,107
+Unseen species + locations,5612,4,453180,120
+Unseen species + locations,5612,4,565888,46
+Unseen species + locations,5612,4,585340,143
+Unseen species + locations,5612,4,614743,149
+Unseen species + locations,5612,4,705767,163
+Unseen species + locations,5612,4,75505,107
+Unseen species + locations,5612,4,799409,52
+Unseen species + locations,5612,4,807038,143
+Unseen species + locations,2026,0,1080401,0
+Unseen species + locations,2026,0,130831,12
+Unseen species + locations,2026,0,132208,0
+Unseen species + locations,2026,0,132209,0
+Unseen species + locations,2026,0,132328,0
+Unseen species + locations,2026,0,132452,0
+Unseen species + locations,2026,0,132684,0
+Unseen species + locations,2026,0,132844,0
+Unseen species + locations,2026,0,132890,0
+Unseen species + locations,2026,0,132967,0
+Unseen species + locations,2026,0,132968,0
+Unseen species + locations,2026,0,133346,0
+Unseen species + locations,2026,0,133556,0
+Unseen species + locations,2026,0,145955,0
+Unseen species + locations,2026,0,145957,0
+Unseen species + locations,2026,0,193254,0
+Unseen species + locations,2026,0,193255,0
+Unseen species + locations,2026,0,233658,65
+Unseen species + locations,2026,0,297543,0
+Unseen species + locations,2026,0,297547,0
+Unseen species + locations,2026,0,297550,0
+Unseen species + locations,2026,0,321717,0
+Unseen species + locations,2026,0,321736,0
+Unseen species + locations,2026,0,34952,92
+Unseen species + locations,2026,0,357823,0
+Unseen species + locations,2026,0,416763,104
+Unseen species + locations,2026,0,428179,105
+Unseen species + locations,2026,0,452611,113
+Unseen species + locations,2026,0,453026,119
+Unseen species + locations,2026,0,541633,131
+Unseen species + locations,2026,0,547258,0
+Unseen species + locations,2026,0,574647,138
+Unseen species + locations,2026,0,585126,0
+Unseen species + locations,2026,0,608776,104
+Unseen species + locations,2026,0,608781,104
+Unseen species + locations,2026,0,619062,0
+Unseen species + locations,2026,0,652385,0
+Unseen species + locations,2026,0,660470,104
+Unseen species + locations,2026,0,669065,0
+Unseen species + locations,2026,0,691005,0
+Unseen species + locations,2026,0,691650,0
+Unseen species + locations,2026,0,772323,0
+Unseen species + locations,2026,0,877615,0
+Unseen species + locations,2026,0,952203,0
+Unseen species + locations,2026,1,109171,4
+Unseen species + locations,2026,1,121403,122
+Unseen species + locations,2026,1,130846,13
+Unseen species + locations,2026,1,1382,31
+Unseen species + locations,2026,1,147270,37
+Unseen species + locations,2026,1,163986,122
+Unseen species + locations,2026,1,17795,122
+Unseen species + locations,2026,1,200277,54
+Unseen species + locations,2026,1,232953,64
+Unseen species + locations,2026,1,297470,122
+Unseen species + locations,2026,1,318524,83
+Unseen species + locations,2026,1,324293,122
+Unseen species + locations,2026,1,363448,37
+Unseen species + locations,2026,1,408852,122
+Unseen species + locations,2026,1,450846,108
+Unseen species + locations,2026,1,452094,37
+Unseen species + locations,2026,1,452706,122
+Unseen species + locations,2026,1,461828,122
+Unseen species + locations,2026,1,465656,122
+Unseen species + locations,2026,1,503346,125
+Unseen species + locations,2026,1,533394,122
+Unseen species + locations,2026,1,534824,122
+Unseen species + locations,2026,1,57994,140
+Unseen species + locations,2026,1,583809,122
+Unseen species + locations,2026,1,611001,122
+Unseen species + locations,2026,1,623628,122
+Unseen species + locations,2026,1,623629,122
+Unseen species + locations,2026,1,624546,122
+Unseen species + locations,2026,1,632234,122
+Unseen species + locations,2026,1,666132,157
+Unseen species + locations,2026,1,700909,122
+Unseen species + locations,2026,1,710475,122
+Unseen species + locations,2026,1,779907,122
+Unseen species + locations,2026,1,900944,177
+Unseen species + locations,2026,1,941132,122
+Unseen species + locations,2026,2,109164,3
+Unseen species + locations,2026,2,1106496,5
+Unseen species + locations,2026,2,120845,8
+Unseen species + locations,2026,2,140011,32
+Unseen species + locations,2026,2,163344,43
+Unseen species + locations,2026,2,163349,43
+Unseen species + locations,2026,2,167459,46
+Unseen species + locations,2026,2,218535,57
+Unseen species + locations,2026,2,218539,57
+Unseen species + locations,2026,2,227104,57
+Unseen species + locations,2026,2,251890,66
+Unseen species + locations,2026,2,256444,68
+Unseen species + locations,2026,2,265124,68
+Unseen species + locations,2026,2,265347,70
+Unseen species + locations,2026,2,321958,3
+Unseen species + locations,2026,2,380363,46
+Unseen species + locations,2026,2,384977,99
+Unseen species + locations,2026,2,452502,70
+Unseen species + locations,2026,2,452826,115
+Unseen species + locations,2026,2,452998,116
+Unseen species + locations,2026,2,453003,116
+Unseen species + locations,2026,2,453004,116
+Unseen species + locations,2026,2,458919,121
+Unseen species + locations,2026,2,565888,46
+Unseen species + locations,2026,2,567440,57
+Unseen species + locations,2026,2,585340,143
+Unseen species + locations,2026,2,705767,163
+Unseen species + locations,2026,2,70990,164
+Unseen species + locations,2026,2,731959,167
+Unseen species + locations,2026,2,750809,168
+Unseen species + locations,2026,2,807038,143
+Unseen species + locations,2026,2,87027,68
+Unseen species + locations,2026,2,964245,70
+Unseen species + locations,2026,2,964250,70
+Unseen species + locations,2026,2,964290,70
+Unseen species + locations,2026,3,1080405,1
+Unseen species + locations,2026,3,1089596,2
+Unseen species + locations,2026,3,1152009,7
+Unseen species + locations,2026,3,123297,10
+Unseen species + locations,2026,3,132942,7
+Unseen species + locations,2026,3,132946,7
+Unseen species + locations,2026,3,132948,7
+Unseen species + locations,2026,3,141468,33
+Unseen species + locations,2026,3,147312,38
+Unseen species + locations,2026,3,150244,139
+Unseen species + locations,2026,3,154199,40
+Unseen species + locations,2026,3,154976,41
+Unseen species + locations,2026,3,154983,41
+Unseen species + locations,2026,3,210719,55
+Unseen species + locations,2026,3,230019,61
+Unseen species + locations,2026,3,254988,40
+Unseen species + locations,2026,3,277744,71
+Unseen species + locations,2026,3,286971,33
+Unseen species + locations,2026,3,317033,2
+Unseen species + locations,2026,3,345878,33
+Unseen species + locations,2026,3,362097,95
+Unseen species + locations,2026,3,377125,97
+Unseen species + locations,2026,3,392829,100
+Unseen species + locations,2026,3,404749,102
+Unseen species + locations,2026,3,445707,139
+Unseen species + locations,2026,3,511453,2
+Unseen species + locations,2026,3,511471,2
+Unseen species + locations,2026,3,527676,2
+Unseen species + locations,2026,3,551487,102
+Unseen species + locations,2026,3,562113,102
+Unseen species + locations,2026,3,578134,139
+Unseen species + locations,2026,3,720644,139
+Unseen species + locations,2026,3,845953,174
+Unseen species + locations,2026,3,974054,183
+Unseen species + locations,2026,4,114789,6
+Unseen species + locations,2026,4,123582,11
+Unseen species + locations,2026,4,134480,28
+Unseen species + locations,2026,4,135420,29
+Unseen species + locations,2026,4,135438,29
+Unseen species + locations,2026,4,144038,34
+Unseen species + locations,2026,4,175369,28
+Unseen species + locations,2026,4,195342,51
+Unseen species + locations,2026,4,196870,52
+Unseen species + locations,2026,4,196879,52
+Unseen species + locations,2026,4,212892,51
+Unseen species + locations,2026,4,222338,59
+Unseen species + locations,2026,4,230023,59
+Unseen species + locations,2026,4,231963,59
+Unseen species + locations,2026,4,278460,72
+Unseen species + locations,2026,4,282613,73
+Unseen species + locations,2026,4,288791,75
+Unseen species + locations,2026,4,299108,6
+Unseen species + locations,2026,4,312735,81
+Unseen species + locations,2026,4,323984,87
+Unseen species + locations,2026,4,34088,89
+Unseen species + locations,2026,4,34329,28
+Unseen species + locations,2026,4,361084,34
+Unseen species + locations,2026,4,395208,34
+Unseen species + locations,2026,4,449497,107
+Unseen species + locations,2026,4,452506,107
+Unseen species + locations,2026,4,452515,107
+Unseen species + locations,2026,4,453180,120
+Unseen species + locations,2026,4,48224,124
+Unseen species + locations,2026,4,552939,124
+Unseen species + locations,2026,4,611977,87
+Unseen species + locations,2026,4,611978,87
+Unseen species + locations,2026,4,614743,149
+Unseen species + locations,2026,4,705765,162
+Unseen species + locations,2026,4,75505,107
+Unseen species + locations,2026,4,799409,52
+Unseen species + locations,104729,0,1080401,0
+Unseen species + locations,104729,0,130846,13
+Unseen species + locations,104729,0,132208,0
+Unseen species + locations,104729,0,132209,0
+Unseen species + locations,104729,0,132328,0
+Unseen species + locations,104729,0,132452,0
+Unseen species + locations,104729,0,132684,0
+Unseen species + locations,104729,0,132844,0
+Unseen species + locations,104729,0,132890,0
+Unseen species + locations,104729,0,132967,0
+Unseen species + locations,104729,0,132968,0
+Unseen species + locations,104729,0,133346,0
+Unseen species + locations,104729,0,133556,0
+Unseen species + locations,104729,0,145955,0
+Unseen species + locations,104729,0,145957,0
+Unseen species + locations,104729,0,193254,0
+Unseen species + locations,104729,0,193255,0
+Unseen species + locations,104729,0,230019,61
+Unseen species + locations,104729,0,232953,64
+Unseen species + locations,104729,0,277744,71
+Unseen species + locations,104729,0,297543,0
+Unseen species + locations,104729,0,297547,0
+Unseen species + locations,104729,0,297550,0
+Unseen species + locations,104729,0,321717,0
+Unseen species + locations,104729,0,321736,0
+Unseen species + locations,104729,0,357823,0
+Unseen species + locations,104729,0,384977,99
+Unseen species + locations,104729,0,452611,113
+Unseen species + locations,104729,0,541633,131
+Unseen species + locations,104729,0,547258,0
+Unseen species + locations,104729,0,585126,0
+Unseen species + locations,104729,0,619062,0
+Unseen species + locations,104729,0,652385,0
+Unseen species + locations,104729,0,669065,0
+Unseen species + locations,104729,0,691005,0
+Unseen species + locations,104729,0,691650,0
+Unseen species + locations,104729,0,705765,162
+Unseen species + locations,104729,0,731959,167
+Unseen species + locations,104729,0,772323,0
+Unseen species + locations,104729,0,845953,174
+Unseen species + locations,104729,0,877615,0
+Unseen species + locations,104729,0,952203,0
+Unseen species + locations,104729,1,109164,3
+Unseen species + locations,104729,1,121403,122
+Unseen species + locations,104729,1,147270,37
+Unseen species + locations,104729,1,147312,38
+Unseen species + locations,104729,1,163986,122
+Unseen species + locations,104729,1,17795,122
+Unseen species + locations,104729,1,256444,68
+Unseen species + locations,104729,1,265124,68
+Unseen species + locations,104729,1,278460,72
+Unseen species + locations,104729,1,297470,122
+Unseen species + locations,104729,1,321958,3
+Unseen species + locations,104729,1,324293,122
+Unseen species + locations,104729,1,34952,92
+Unseen species + locations,104729,1,363448,37
+Unseen species + locations,104729,1,377125,97
+Unseen species + locations,104729,1,408852,122
+Unseen species + locations,104729,1,452094,37
+Unseen species + locations,104729,1,452706,122
+Unseen species + locations,104729,1,453026,119
+Unseen species + locations,104729,1,461828,122
+Unseen species + locations,104729,1,465656,122
+Unseen species + locations,104729,1,503346,125
+Unseen species + locations,104729,1,533394,122
+Unseen species + locations,104729,1,534824,122
+Unseen species + locations,104729,1,583809,122
+Unseen species + locations,104729,1,611001,122
+Unseen species + locations,104729,1,623628,122
+Unseen species + locations,104729,1,623629,122
+Unseen species + locations,104729,1,624546,122
+Unseen species + locations,104729,1,632234,122
+Unseen species + locations,104729,1,700909,122
+Unseen species + locations,104729,1,705767,163
+Unseen species + locations,104729,1,710475,122
+Unseen species + locations,104729,1,779907,122
+Unseen species + locations,104729,1,87027,68
+Unseen species + locations,104729,1,900944,177
+Unseen species + locations,104729,1,941132,122
+Unseen species + locations,104729,2,1089596,2
+Unseen species + locations,104729,2,114789,6
+Unseen species + locations,104729,2,123582,11
+Unseen species + locations,104729,2,134480,28
+Unseen species + locations,104729,2,135420,29
+Unseen species + locations,104729,2,135438,29
+Unseen species + locations,104729,2,140011,32
+Unseen species + locations,104729,2,167459,46
+Unseen species + locations,104729,2,175369,28
+Unseen species + locations,104729,2,195342,51
+Unseen species + locations,104729,2,212892,51
+Unseen species + locations,104729,2,218535,57
+Unseen species + locations,104729,2,218539,57
+Unseen species + locations,104729,2,227104,57
+Unseen species + locations,104729,2,233658,65
+Unseen species + locations,104729,2,282613,73
+Unseen species + locations,104729,2,299108,6
+Unseen species + locations,104729,2,317033,2
+Unseen species + locations,104729,2,34329,28
+Unseen species + locations,104729,2,380363,46
+Unseen species + locations,104729,2,392829,100
+Unseen species + locations,104729,2,428179,105
+Unseen species + locations,104729,2,450846,108
+Unseen species + locations,104729,2,452826,115
+Unseen species + locations,104729,2,452998,116
+Unseen species + locations,104729,2,453003,116
+Unseen species + locations,104729,2,453004,116
+Unseen species + locations,104729,2,458919,121
+Unseen species + locations,104729,2,511453,2
+Unseen species + locations,104729,2,511471,2
+Unseen species + locations,104729,2,527676,2
+Unseen species + locations,104729,2,565888,46
+Unseen species + locations,104729,2,567440,57
+Unseen species + locations,104729,2,614743,149
+Unseen species + locations,104729,2,974054,183
+Unseen species + locations,104729,3,1080405,1
+Unseen species + locations,104729,3,1106496,5
+Unseen species + locations,104729,3,1152009,7
+Unseen species + locations,104729,3,123297,10
+Unseen species + locations,104729,3,132942,7
+Unseen species + locations,104729,3,132946,7
+Unseen species + locations,104729,3,132948,7
+Unseen species + locations,104729,3,1382,31
+Unseen species + locations,104729,3,141468,33
+Unseen species + locations,104729,3,150244,139
+Unseen species + locations,104729,3,154976,41
+Unseen species + locations,104729,3,154983,41
+Unseen species + locations,104729,3,163344,43
+Unseen species + locations,104729,3,163349,43
+Unseen species + locations,104729,3,251890,66
+Unseen species + locations,104729,3,286971,33
+Unseen species + locations,104729,3,288791,75
+Unseen species + locations,104729,3,34088,89
+Unseen species + locations,104729,3,345878,33
+Unseen species + locations,104729,3,362097,95
+Unseen species + locations,104729,3,404749,102
+Unseen species + locations,104729,3,416763,104
+Unseen species + locations,104729,3,445707,139
+Unseen species + locations,104729,3,449497,107
+Unseen species + locations,104729,3,452506,107
+Unseen species + locations,104729,3,452515,107
+Unseen species + locations,104729,3,551487,102
+Unseen species + locations,104729,3,562113,102
+Unseen species + locations,104729,3,578134,139
+Unseen species + locations,104729,3,57994,140
+Unseen species + locations,104729,3,608776,104
+Unseen species + locations,104729,3,608781,104
+Unseen species + locations,104729,3,660470,104
+Unseen species + locations,104729,3,720644,139
+Unseen species + locations,104729,3,75505,107
+Unseen species + locations,104729,4,109171,4
+Unseen species + locations,104729,4,120845,8
+Unseen species + locations,104729,4,130831,12
+Unseen species + locations,104729,4,144038,34
+Unseen species + locations,104729,4,154199,40
+Unseen species + locations,104729,4,196870,52
+Unseen species + locations,104729,4,196879,52
+Unseen species + locations,104729,4,200277,54
+Unseen species + locations,104729,4,210719,55
+Unseen species + locations,104729,4,222338,59
+Unseen species + locations,104729,4,230023,59
+Unseen species + locations,104729,4,231963,59
+Unseen species + locations,104729,4,254988,40
+Unseen species + locations,104729,4,265347,70
+Unseen species + locations,104729,4,312735,81
+Unseen species + locations,104729,4,318524,83
+Unseen species + locations,104729,4,323984,87
+Unseen species + locations,104729,4,361084,34
+Unseen species + locations,104729,4,395208,34
+Unseen species + locations,104729,4,452502,70
+Unseen species + locations,104729,4,453180,120
+Unseen species + locations,104729,4,48224,124
+Unseen species + locations,104729,4,552939,124
+Unseen species + locations,104729,4,574647,138
+Unseen species + locations,104729,4,585340,143
+Unseen species + locations,104729,4,611977,87
+Unseen species + locations,104729,4,611978,87
+Unseen species + locations,104729,4,666132,157
+Unseen species + locations,104729,4,70990,164
+Unseen species + locations,104729,4,750809,168
+Unseen species + locations,104729,4,799409,52
+Unseen species + locations,104729,4,807038,143
+Unseen species + locations,104729,4,964245,70
+Unseen species + locations,104729,4,964250,70
+Unseen species + locations,104729,4,964290,70
+AZ–CA species matched,5612,0,552939,LOC_0098
+AZ–CA species matched,5612,0,132328,LOC_0066
+AZ–CA species matched,5612,0,1080401,LOC_0066
+AZ–CA species matched,5612,0,449497,LOC_0089
+AZ–CA species matched,5612,0,265124,LOC_0170
+AZ–CA species matched,5612,0,132684,LOC_0066
+AZ–CA species matched,5612,0,619062,LOC_0159
+AZ–CA species matched,5612,0,465656,LOC_0138
+AZ–CA species matched,5612,0,132946,LOC_0128
+AZ–CA species matched,5612,0,1152009,LOC_0161
+AZ–CA species matched,5612,0,132844,LOC_0066
+AZ–CA species matched,5612,0,132890,LOC_0066
+AZ–CA species matched,5612,0,585126,LOC_0151
+AZ–CA species matched,5612,0,133556,LOC_0066
+AZ–CA species matched,5612,0,132208,LOC_0066
+AZ–CA species matched,5612,0,132209,LOC_0066
+AZ–CA species matched,5612,0,952203,LOC_0116
+AZ–CA species matched,5612,0,611978,LOC_0057
+AZ–CA species matched,5612,1,48224,LOC_0115
+AZ–CA species matched,5612,1,452502,LOC_0134
+AZ–CA species matched,5612,1,964290,LOC_0139
+AZ–CA species matched,5612,1,691650,LOC_0143
+AZ–CA species matched,5612,1,357823,LOC_0099
+AZ–CA species matched,5612,1,799409,LOC_0137
+AZ–CA species matched,5612,1,660470,LOC_0156
+AZ–CA species matched,5612,1,87027,LOC_0055
+AZ–CA species matched,5612,1,772323,LOC_0062
+AZ–CA species matched,5612,1,611001,LOC_0058
+AZ–CA species matched,5612,1,324293,LOC_0051
+AZ–CA species matched,5612,1,623628,LOC_0051
+AZ–CA species matched,5612,1,623629,LOC_0051
+AZ–CA species matched,5612,1,297470,LOC_0136
+AZ–CA species matched,5612,1,779907,LOC_0165
+AZ–CA species matched,5612,1,632234,LOC_0058
+AZ–CA species matched,5612,1,533394,LOC_0130
+AZ–CA species matched,5612,1,323984,LOC_0105
+AZ–CA species matched,5612,2,511471,LOC_0109
+AZ–CA species matched,5612,2,527676,LOC_0140
+AZ–CA species matched,5612,2,34329,LOC_0070
+AZ–CA species matched,5612,2,134480,LOC_0129
+AZ–CA species matched,5612,2,511453,LOC_0109
+AZ–CA species matched,5612,2,1089596,LOC_0157
+AZ–CA species matched,5612,2,452506,LOC_0108
+AZ–CA species matched,5612,2,196870,LOC_0073
+AZ–CA species matched,5612,2,608776,LOC_0113
+AZ–CA species matched,5612,2,877615,LOC_0124
+AZ–CA species matched,5612,2,163986,LOC_0080
+AZ–CA species matched,5612,2,408852,LOC_0079
+AZ–CA species matched,5612,2,17795,LOC_0119
+AZ–CA species matched,5612,2,132942,LOC_0069
+AZ–CA species matched,5612,2,132948,LOC_0069
+AZ–CA species matched,5612,2,652385,LOC_0150
+AZ–CA species matched,5612,2,669065,LOC_0150
+AZ–CA species matched,5612,2,691005,LOC_0084
+AZ–CA species matched,2026,0,552939,LOC_0098
+AZ–CA species matched,2026,0,132328,LOC_0066
+AZ–CA species matched,2026,0,1080401,LOC_0066
+AZ–CA species matched,2026,0,799409,LOC_0137
+AZ–CA species matched,2026,0,660470,LOC_0156
+AZ–CA species matched,2026,0,132684,LOC_0066
+AZ–CA species matched,2026,0,163986,LOC_0080
+AZ–CA species matched,2026,0,17795,LOC_0119
+AZ–CA species matched,2026,0,297470,LOC_0136
+AZ–CA species matched,2026,0,779907,LOC_0165
+AZ–CA species matched,2026,0,1152009,LOC_0161
+AZ–CA species matched,2026,0,132844,LOC_0066
+AZ–CA species matched,2026,0,132890,LOC_0066
+AZ–CA species matched,2026,0,133556,LOC_0066
+AZ–CA species matched,2026,0,132208,LOC_0066
+AZ–CA species matched,2026,0,132209,LOC_0066
+AZ–CA species matched,2026,0,952203,LOC_0116
+AZ–CA species matched,2026,0,611978,LOC_0057
+AZ–CA species matched,2026,1,48224,LOC_0115
+AZ–CA species matched,2026,1,452502,LOC_0134
+AZ–CA species matched,2026,1,964290,LOC_0139
+AZ–CA species matched,2026,1,527676,LOC_0140
+AZ–CA species matched,2026,1,1089596,LOC_0157
+AZ–CA species matched,2026,1,357823,LOC_0099
+AZ–CA species matched,2026,1,452506,LOC_0108
+AZ–CA species matched,2026,1,608776,LOC_0113
+AZ–CA species matched,2026,1,324293,LOC_0051
+AZ–CA species matched,2026,1,465656,LOC_0138
+AZ–CA species matched,2026,1,623628,LOC_0051
+AZ–CA species matched,2026,1,623629,LOC_0051
+AZ–CA species matched,2026,1,533394,LOC_0130
+AZ–CA species matched,2026,1,132942,LOC_0069
+AZ–CA species matched,2026,1,132948,LOC_0069
+AZ–CA species matched,2026,1,132946,LOC_0128
+AZ–CA species matched,2026,1,585126,LOC_0151
+AZ–CA species matched,2026,1,323984,LOC_0105
+AZ–CA species matched,2026,2,511471,LOC_0109
+AZ–CA species matched,2026,2,34329,LOC_0070
+AZ–CA species matched,2026,2,134480,LOC_0129
+AZ–CA species matched,2026,2,691650,LOC_0143
+AZ–CA species matched,2026,2,511453,LOC_0109
+AZ–CA species matched,2026,2,449497,LOC_0089
+AZ–CA species matched,2026,2,196870,LOC_0073
+AZ–CA species matched,2026,2,87027,LOC_0055
+AZ–CA species matched,2026,2,265124,LOC_0170
+AZ–CA species matched,2026,2,772323,LOC_0062
+AZ–CA species matched,2026,2,619062,LOC_0159
+AZ–CA species matched,2026,2,877615,LOC_0124
+AZ–CA species matched,2026,2,611001,LOC_0058
+AZ–CA species matched,2026,2,408852,LOC_0079
+AZ–CA species matched,2026,2,632234,LOC_0058
+AZ–CA species matched,2026,2,652385,LOC_0150
+AZ–CA species matched,2026,2,669065,LOC_0150
+AZ–CA species matched,2026,2,691005,LOC_0084
+AZ–CA species matched,104729,0,48224,LOC_0115
+AZ–CA species matched,104729,0,964290,LOC_0139
+AZ–CA species matched,104729,0,132328,LOC_0066
+AZ–CA species matched,104729,0,691650,LOC_0143
+AZ–CA species matched,104729,0,1080401,LOC_0066
+AZ–CA species matched,104729,0,660470,LOC_0156
+AZ–CA species matched,104729,0,132684,LOC_0066
+AZ–CA species matched,104729,0,17795,LOC_0119
+AZ–CA species matched,104729,0,779907,LOC_0165
+AZ–CA species matched,104729,0,132946,LOC_0128
+AZ–CA species matched,104729,0,1152009,LOC_0161
+AZ–CA species matched,104729,0,132844,LOC_0066
+AZ–CA species matched,104729,0,132890,LOC_0066
+AZ–CA species matched,104729,0,133556,LOC_0066
+AZ–CA species matched,104729,0,132208,LOC_0066
+AZ–CA species matched,104729,0,132209,LOC_0066
+AZ–CA species matched,104729,0,691005,LOC_0084
+AZ–CA species matched,104729,0,952203,LOC_0116
+AZ–CA species matched,104729,1,357823,LOC_0099
+AZ–CA species matched,104729,1,449497,LOC_0089
+AZ–CA species matched,104729,1,196870,LOC_0073
+AZ–CA species matched,104729,1,799409,LOC_0137
+AZ–CA species matched,104729,1,608776,LOC_0113
+AZ–CA species matched,104729,1,87027,LOC_0055
+AZ–CA species matched,104729,1,265124,LOC_0170
+AZ–CA species matched,104729,1,619062,LOC_0159
+AZ–CA species matched,104729,1,611001,LOC_0058
+AZ–CA species matched,104729,1,324293,LOC_0051
+AZ–CA species matched,104729,1,163986,LOC_0080
+AZ–CA species matched,104729,1,465656,LOC_0138
+AZ–CA species matched,104729,1,623628,LOC_0051
+AZ–CA species matched,104729,1,623629,LOC_0051
+AZ–CA species matched,104729,1,632234,LOC_0058
+AZ–CA species matched,104729,1,533394,LOC_0130
+AZ–CA species matched,104729,1,611978,LOC_0057
+AZ–CA species matched,104729,1,323984,LOC_0105
+AZ–CA species matched,104729,2,552939,LOC_0098
+AZ–CA species matched,104729,2,452502,LOC_0134
+AZ–CA species matched,104729,2,511471,LOC_0109
+AZ–CA species matched,104729,2,527676,LOC_0140
+AZ–CA species matched,104729,2,34329,LOC_0070
+AZ–CA species matched,104729,2,134480,LOC_0129
+AZ–CA species matched,104729,2,511453,LOC_0109
+AZ–CA species matched,104729,2,1089596,LOC_0157
+AZ–CA species matched,104729,2,452506,LOC_0108
+AZ–CA species matched,104729,2,772323,LOC_0062
+AZ–CA species matched,104729,2,877615,LOC_0124
+AZ–CA species matched,104729,2,408852,LOC_0079
+AZ–CA species matched,104729,2,297470,LOC_0136
+AZ–CA species matched,104729,2,132942,LOC_0069
+AZ–CA species matched,104729,2,132948,LOC_0069
+AZ–CA species matched,104729,2,652385,LOC_0150
+AZ–CA species matched,104729,2,585126,LOC_0151
+AZ–CA species matched,104729,2,669065,LOC_0150
