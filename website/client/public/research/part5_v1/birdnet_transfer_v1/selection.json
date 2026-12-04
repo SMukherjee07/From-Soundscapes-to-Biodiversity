@@ -1,0 +1,11 @@
+{
+  "selection_utc": "2026-12-04T09:38:04.850390+00:00",
+  "model": "BirdNET_Logistic_C",
+  "C": 1.0,
+  "mean_validation_accuracy": 0.8054546099984,
+  "mean_validation_macro_f1": 0.7799679153364432,
+  "training_rows": 2473,
+  "test_evaluated": false,
+  "checkpoint_revision": "55f3e4055b1a13bfa9a2452731d0d34f6a02d6b775a334362665892794165e4c",
+  "classifier_sha256": "7cf6eda8190a0e99acbe716789959af1a2c11e3e89e8f2c7315fbac503c0da7d"
+}

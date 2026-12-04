@@ -1,0 +1,14 @@
+{
+  "model": "GradientBoosting",
+  "parameters": {
+    "depth": 2,
+    "learning_rate": 0.15
+  },
+  "rounds": 105,
+  "validation_accuracy": 0.21061919704880738,
+  "selection_utc": "2026-12-04T04:16:25.579689+00:00",
+  "data_sha256": "fe19c8a2193fffdf3201d9d40be25e7a0f5dc03adb11557bb8fb8c20b1f819b1",
+  "split_sha256": "2d9a6394ec6f81daa13832970a02c526f301ba41abc509354d9f6712c4983a87",
+  "fit_rows": 2473,
+  "early_stopping_rows": 0
+}

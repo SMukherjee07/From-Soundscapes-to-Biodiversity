@@ -1,0 +1,112 @@
+{
+  "started_utc": "2026-12-04T04:18:19.168055+00:00",
+  "selections": {
+    "NaiveBayes": {
+      "model": "NaiveBayes",
+      "parameters": {
+        "alpha": 0.1,
+        "bins": 5
+      },
+      "rounds": 150,
+      "validation_accuracy": 0.14310424729951385,
+      "selection_utc": "2026-12-04T04:14:10.669250+00:00",
+      "data_sha256": "fe19c8a2193fffdf3201d9d40be25e7a0f5dc03adb11557bb8fb8c20b1f819b1",
+      "split_sha256": "2d9a6394ec6f81daa13832970a02c526f301ba41abc509354d9f6712c4983a87",
+      "fit_rows": 2473,
+      "early_stopping_rows": 0
+    },
+    "DecisionTree": {
+      "model": "DecisionTree",
+      "parameters": {
+        "depth": 8,
+        "leaf": 5
+      },
+      "rounds": 150,
+      "validation_accuracy": 0.09180218334177044,
+      "selection_utc": "2026-12-04T04:14:12.728573+00:00",
+      "data_sha256": "fe19c8a2193fffdf3201d9d40be25e7a0f5dc03adb11557bb8fb8c20b1f819b1",
+      "split_sha256": "2d9a6394ec6f81daa13832970a02c526f301ba41abc509354d9f6712c4983a87",
+      "fit_rows": 2473,
+      "early_stopping_rows": 0
+    },
+    "Logistic": {
+      "model": "Logistic",
+      "parameters": {
+        "C": 1.0
+      },
+      "rounds": 150,
+      "validation_accuracy": 0.24751153599829603,
+      "selection_utc": "2026-12-04T04:14:17.385021+00:00",
+      "data_sha256": "fe19c8a2193fffdf3201d9d40be25e7a0f5dc03adb11557bb8fb8c20b1f819b1",
+      "split_sha256": "2d9a6394ec6f81daa13832970a02c526f301ba41abc509354d9f6712c4983a87",
+      "fit_rows": 2473,
+      "early_stopping_rows": 0
+    },
+    "AdaBoost": {
+      "model": "AdaBoost",
+      "parameters": {
+        "depth": 3,
+        "learning_rate": 0.5
+      },
+      "rounds": 136,
+      "validation_accuracy": 0.12172648268396691,
+      "selection_utc": "2026-12-04T04:16:09.128942+00:00",
+      "data_sha256": "fe19c8a2193fffdf3201d9d40be25e7a0f5dc03adb11557bb8fb8c20b1f819b1",
+      "split_sha256": "2d9a6394ec6f81daa13832970a02c526f301ba41abc509354d9f6712c4983a87",
+      "fit_rows": 2473,
+      "early_stopping_rows": 0
+    },
+    "GradientBoosting": {
+      "model": "GradientBoosting",
+      "parameters": {
+        "depth": 2,
+        "learning_rate": 0.15
+      },
+      "rounds": 105,
+      "validation_accuracy": 0.21061919704880738,
+      "selection_utc": "2026-12-04T04:16:25.579689+00:00",
+      "data_sha256": "fe19c8a2193fffdf3201d9d40be25e7a0f5dc03adb11557bb8fb8c20b1f819b1",
+      "split_sha256": "2d9a6394ec6f81daa13832970a02c526f301ba41abc509354d9f6712c4983a87",
+      "fit_rows": 2473,
+      "early_stopping_rows": 0
+    },
+    "XGBoost": {
+      "model": "XGBoost",
+      "parameters": {
+        "depth": 4,
+        "learning_rate": 0.15,
+        "reg_lambda": 10.0
+      },
+      "rounds": 119,
+      "validation_accuracy": 0.19924878026482343,
+      "selection_utc": "2026-12-04T04:16:49.439199+00:00",
+      "data_sha256": "fe19c8a2193fffdf3201d9d40be25e7a0f5dc03adb11557bb8fb8c20b1f819b1",
+      "split_sha256": "2d9a6394ec6f81daa13832970a02c526f301ba41abc509354d9f6712c4983a87",
+      "fit_rows": 1634,
+      "early_stopping_rows": 839
+    },
+    "MLP": {
+      "model": "MLP",
+      "parameters": {
+        "alpha": 0.1,
+        "width": 128
+      },
+      "rounds": 150,
+      "validation_accuracy": 0.24912212621250163,
+      "selection_utc": "2026-12-04T04:16:31.577188+00:00",
+      "data_sha256": "fe19c8a2193fffdf3201d9d40be25e7a0f5dc03adb11557bb8fb8c20b1f819b1",
+      "split_sha256": "2d9a6394ec6f81daa13832970a02c526f301ba41abc509354d9f6712c4983a87",
+      "fit_rows": 2473,
+      "early_stopping_rows": 0
+    }
+  },
+  "model_hashes": {
+    "NaiveBayes": "8652f78ffd764336c67178152ae206a62a9a3278ed89e9480609a78faadf08c8",
+    "DecisionTree": "c0fb8709c5d17dba1351b519375ef951ae57625204c56568941d3564fb18da53",
+    "Logistic": "921a4bed3ea3348de7ce862695b9dcea966764a2f3475f9684404f35a5a8e4c2",
+    "AdaBoost": "5445cece041e869d7eebfb38e5c97e7f4fae503ae62b8e0787647febea44a1ef",
+    "GradientBoosting": "17de9be38a59c4456740ac75d0f248d7f8d2cdefbfebe0fc4af0ffb8a6640c35",
+    "XGBoost": "d881ec140824ee7ce540ce61ea14a4a65ba9655bde27ebd200128888b0aadf5a",
+    "MLP": "5648171d04a7c47f2675a91549c5e75e044de023273ff8bd7042b87144d26fe3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": {
+    "GradientBoosting": true,
+    "Poisson": true,
+    "Ridge": true,
+    "TrainingMean": true,
+    "XGBoost": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-04T04:15:41.097769+00:00",
+  "model": "MLP",
+  "grid": {
+    "width": [
+      64,
+      128
+    ],
+    "alpha": [
+      0.01,
+      0.1
+    ]
+  },
+  "selection": "Mean spatial-fold validation accuracy; ties prefer fewer rounds then candidate order. Macro-F1 reported separately.",
+  "reason": "Feature-based neural-network extension on exactly the same spatial split; no internal random validation split"
+}

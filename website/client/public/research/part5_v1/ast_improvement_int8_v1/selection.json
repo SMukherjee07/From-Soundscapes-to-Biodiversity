@@ -1,0 +1,11 @@
+{
+  "selection_utc": "2026-12-04T17:18:00.901641+00:00",
+  "model": "AST_plus_acoustic_Logistic_C",
+  "C": 1.0,
+  "mean_validation_accuracy": 0.47221804823892755,
+  "mean_validation_macro_f1": 0.4157981792972829,
+  "training_rows": 2473,
+  "test_evaluated": false,
+  "checkpoint_revision": "f826b80d28226b62986cc218e5cec390b1096902",
+  "classifier_sha256": "69854fb7cbf0d89c1ca044d2cccd42c6c1288bbcb634a5f5ffe207e80d2677c6"
+}

@@ -1,0 +1,19 @@
+PART5 RESULTS — December4,2026
+
+Frozen external comparison:350 real recordings,83 represented species,105 prediction labels.
+BirdNET embeddings + logistic:270/350 =77.14%, spatial-bootstrap95% interval72.10–82.27%.
+AST embeddings + acoustic features:165/350 =47.14%.
+Acoustic-summary logistic:67/350 =19.14%.
+BirdNET gain on the SAME external recordings:58.0 percentage points (descriptive interval52.6–64.0).
+
+Original exploratory616-recording species holdout: logistic30.68%, MLP28.57%, gradient boosting26.46%, XGBoost23.54%, naive Bayes20.45%, AdaBoost14.94%, decision tree11.53%.
+Regional accuracy66.53% for gradient boosting is limited by234 Arizona test recordings in ONE spatial cell; Texas recall7.27%.
+
+HJA richness nested12-location holdouts: XGBoost RMSE0.753, gradient boosting0.758, ridge0.848, Poisson0.971, mean1.178 species. Upstream supplied-feature codebook limitation remains.
+
+Code: research/src/supervised/part5_v1
+Public data, predictions, protocols, figures: website/client/public/research/part5_v1
+No raw audio or pretrained weights redistributed. Source audio URLs and license metadata are preserved. BirdNET weights:CC-BY-NC-SA4.0; see official model documentation.
+Original tests remain exploratory; external metadata dates are not independently verified and49 recordists overlap. Do not retune on external scores.
+Training libraries: sklearn1.9.1, XGBoost3.2.0; AST transformers4.57.6, dynamic-int8 encoder; see saved protocol revisions and hashes.
+To reproduce acquisition use expand_regional.py and acquire_external_test.py with their documented CLI arguments and your own Xeno-canto key; keep audio private/local. To rerun model development use the downloadable modelling README and CMD launcher in the public code folder, adjusting root/output paths for your machine. No rerun is necessary to publish these saved results.

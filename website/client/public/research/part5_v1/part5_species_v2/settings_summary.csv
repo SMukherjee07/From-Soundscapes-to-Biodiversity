@@ -1,0 +1,8 @@
+model,parameters,boosting_rounds,neural_epoch_budget,fit_rows,early_stopping_rows,validation_accuracy
+AdaBoost,"{""depth"": 3, ""learning_rate"": 0.5}",136.0,,2473,0,0.12172648268396691
+DecisionTree,"{""depth"": 8, ""leaf"": 5}",,,2473,0,0.09180218334177044
+GradientBoosting,"{""depth"": 2, ""learning_rate"": 0.15}",105.0,,2473,0,0.21061919704880738
+Logistic,"{""C"": 1.0}",,,2473,0,0.24751153599829603
+MLP,"{""alpha"": 0.1, ""width"": 128}",,300.0,2473,0,0.24912212621250163
+NaiveBayes,"{""alpha"": 0.1, ""bins"": 5}",,,2473,0,0.14310424729951385
+XGBoost,"{""depth"": 4, ""learning_rate"": 0.15, ""reg_lambda"": 10.0}",119.0,,1634,839,0.19924878026482343

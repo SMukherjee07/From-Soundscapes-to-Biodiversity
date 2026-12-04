@@ -1,3 +1,4 @@
+import { part5Chapters, part5Comparison, part5Biodiversity, part5QA, part5Conclusions } from "./part5Content";
 type Block =
   | { kind: 'paragraph' | 'heading'; text: string }
   | { kind: 'note'; title: string; text: string }
@@ -5,8 +6,8 @@ type Block =
   | { kind: 'table'; caption: string; head: string[]; rows: string[][] }
   | { kind: 'links'; links: { label: string; href: string }[] }
   | { kind: 'viz'; name: string };
-type Page = { label: string; title: string; lead?: string; blocks: Block[] };
-type ResearchChapter = { stage: string; pages: Page[] };
+export type Page = { label: string; title: string; lead?: string; blocks: Block[] };
+export type ResearchChapter = { stage: string; pages: Page[] };
 export const researchChapters: Record<string, ResearchChapter> = {
   "NaiveBayes": {
     "stage": "Study A · supervised learning · development + final test",
@@ -4589,3 +4590,13 @@ const moreBirdDataPage: Page = {
 for (const chapter of ["Regression", "AdaBoost", "Biodiversity", "Conclusions"]) {
   researchChapters[chapter].pages.push(moreBirdDataPage);
 }
+
+Object.assign(researchChapters, part5Chapters);
+researchChapters.Biodiversity.pages.push(part5Biodiversity);
+researchChapters.Generalization.pages.push(part5Comparison);
+researchChapters.Conclusions.pages.push(part5Conclusions, part5QA);
+
+const historicalFindings = researchChapters.Conclusions.pages[0];
+researchChapters.Conclusions.pages[0] = { ...part5Conclusions, label: "Findings" };
+researchChapters.Conclusions.pages.push({ ...historicalFindings, label: "Historical Findings", title: "Historical synthesis before Part5" });
+researchChapters.Conclusions.pages[2].title = "Historical research answers (before the Part5 extensions)";

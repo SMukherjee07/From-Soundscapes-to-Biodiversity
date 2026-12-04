@@ -1,0 +1,3090 @@
+recording_id,location_group,recordist,partition,validation_fold
+1000179,"31.9,-109.1",David Tattersley,train,2
+1000188,"31.4,-110.3",David Tattersley,train,2
+1000236,"35.2,-75.6",steve,test,-1
+1000260,"31.4,-110.3",David Tattersley,train,2
+100131,"30.2,-97.9",Daniel Lane,test,-1
+100214,"-3.7,-79.7",Manuel Sanchez N.,train,2
+1002896,"39.0,-122.2",Ed Pandolfino,train,1
+1003355,"48.0,0.2",Christian Kerihuel,train,1
+1003757,"32.4,-110.7",Scott Crabtree,test,-1
+1003758,"32.4,-110.7",Scott Crabtree,test,-1
+1004533,"37.6,-94.2",Matt Longabaugh,test,-1
+1005363,"30.3,119.9",Lucas-Chen,train,2
+100588,"35.7,-83.8",Mike Nelson,train,1
+1006527,"38.3,-91.6",Matt Longabaugh,train,0
+1007044,"39.8,-120.4",Ed Pandolfino,train,0
+100901,"40.5,-107.2",Andrew Spencer,train,0
+100903,"40.5,-107.2",Andrew Spencer,train,0
+1009306,"-11.2,-69.0",Jacob Wijpkema,train,0
+1010599,"32.3,-110.8",Scott Crabtree,train,2
+1010600,"32.3,-110.8",Scott Crabtree,train,2
+1012328,"37.8,-119.9",Andy Birch,test,-1
+101287,"44.9,-93.3",Jonathon Jongsma,train,0
+1013384,"47.4,-70.3",Stanislas Wroza,train,1
+1013571,"48.4,-69.4",Stanislas Wroza,train,0
+1014225,"48.2,-69.7",Stanislas Wroza,train,1
+1014310,"17.2,-96.6",Étienne Leroy,train,2
+101442,"40.0,-76.3",Daniel Lane,train,1
+1014797,"46.6,-72.0",Stanislas Wroza,train,1
+101674,"42.8,-88.6",Todd Wilson,train,2
+1017110,"43.1,-89.4",David Liebl,test,-1
+1017507,"58.9,16.8",Esperanza Poveda,train,0
+1020014,"48.3,-69.5",Stanislas Wroza,test,-1
+1020094,"48.4,-70.9",Stanislas Wroza,train,1
+1020248,"47.1,-70.8",Stanislas Wroza,train,1
+1020294,"47.1,-70.8",Stanislas Wroza,train,1
+1020580,"46.3,-72.6",Stanislas Wroza,train,2
+1020677,"48.4,-70.9",Stanislas Wroza,train,1
+1021189,"47.4,-70.3",Stanislas Wroza,train,1
+1021337,"48.2,-69.7",Stanislas Wroza,train,1
+1021672,"48.2,-69.7",Stanislas Wroza,train,1
+1021718,"46.2,-72.7",Stanislas Wroza,test,-1
+1021732,"48.4,-70.9",Stanislas Wroza,train,1
+102234,"14.0,-87.1",John van Dort,train,2
+1022362,"48.2,-69.7",Stanislas Wroza,train,1
+1027104,"39.4,-74.4",Paul Driver,train,0
+1028536,"8.0,-82.0",Gean Carlo Valdés,test,-1
+103042,"39.7,-120.3",Eric DeFonso,test,-1
+103044,"39.7,-120.3",Eric DeFonso,test,-1
+103045,"39.7,-120.3",Eric DeFonso,test,-1
+103107,"39.7,-120.5",Eric DeFonso,train,1
+103108,"39.7,-120.5",Eric DeFonso,train,1
+1031459,"45.0,75.4",Sławomir Karpicki,train,0
+1031778,"45.1,-61.5",Doug Hynes,test,-1
+1034321,"31.3,-109.3",Richard E. Webster,train,2
+1034322,"31.3,-109.3",Richard E. Webster,train,2
+1034325,"31.3,-109.3",Richard E. Webster,train,2
+1034326,"31.3,-109.3",Richard E. Webster,train,2
+1034327,"31.8,-109.1",Richard E. Webster,train,1
+1034349,"31.3,-109.3",Richard E. Webster,train,2
+1034352,"31.3,-109.3",Richard E. Webster,train,2
+1035202,"31.7,-109.5",Richard E. Webster,train,0
+1035205,"32.2,-111.1",Richard E. Webster,train,0
+1035208,"31.5,-109.5",Richard E. Webster,train,1
+103610,"35.9,-84.4",Mike Nelson,train,0
+1039169,"47.3,-98.0",Greg Irving,train,2
+104002,"34.2,-118.2",Lance A. M. Benner,train,0
+104003,"34.4,-117.8",Lance A. M. Benner,test,-1
+1040186,"47.7,-119.6",Greg Irving,test,-1
+104040,"34.3,-118.1",Lance A. M. Benner,train,2
+1045863,"71.3,-156.6",AUDEVARD Aurélien,train,1
+1046020,"40.1,-75.1",Paul Driver,test,-1
+1046260,"45.6,-111.1",Don Profota,train,2
+1046939,"48.1,-123.1",Greg Irving,train,0
+1047353,"51.2,3.3",Vandousselaere Patrick,train,2
+1047420,"32.6,-117.1",Paul Marvin,train,1
+1047421,"32.6,-117.1",Paul Marvin,train,1
+1049134,"63.8,20.4",Lars Edenius,train,1
+1049718,"38.2,-121.5",Ed Pandolfino,train,1
+1050778,"49.9,19.2",Karol Łanocha,test,-1
+1051199,"45.7,-87.1",Valerie Heemstra,train,0
+105129,"43.1,-96.2",Jonathon Jongsma,train,1
+1053137,"58.2,14.0",Magnus Hallgren,train,2
+1054755,"48.1,-4.7",Stanislas Wroza,train,1
+1056044,"37.9,-25.8",Paul Kelly,train,2
+1056428,"37.8,-25.3",Paul Kelly,train,2
+105757,"37.6,-122.5",Eric DeFonso,test,-1
+105759,"37.6,-122.5",Eric DeFonso,test,-1
+1059489,"34.8,32.9",Ulf Elman,train,2
+105952,"47.0,-120.5",Walter Szeliga,test,-1
+1059932,"-34.0,18.4",African Bioacoustics Community,train,1
+1059946,"-33.8,18.7",African Bioacoustics Community,test,-1
+1060811,"61.2,-149.9",Yoann Blanchon,train,2
+1068205,"32.3,-110.9",Scott Crabtree,train,1
+1069598,"48.4,7.4",Denis Dujardin,test,-1
+1070493,"32.3,-110.9",Scott Crabtree,train,1
+1070693,"17.0,-96.7",Manuel Grosselet ,train,2
+1071122,"28.0,-82.3",Noah Khanti Steinberg,train,2
+1071282,"32.3,-110.9",Scott Crabtree,train,1
+1071296,"36.8,-2.3",Cedric Mroczko,train,2
+1072199,"48.2,-123.1",Greg Irving,train,2
+1072799,"32.3,-110.8",Scott Crabtree,train,2
+1073377,"48.0,-122.8",Greg Irving,train,1
+1074335,"32.3,-110.9",Scott Crabtree,train,1
+1074384,"38.5,-121.5",Frank Severson,train,0
+1074392,"38.5,-121.5",Frank Severson,train,0
+1075421,"-42.7,-74.0",Marc Anderson,train,0
+107608,"57.2,-170.3",Ryan P. O&#039;Donnell,train,1
+1077810,"31.8,-110.6",Richard E. Webster,train,0
+1077811,"31.8,-110.6",Richard E. Webster,train,0
+1077812,"31.8,-110.6",Richard E. Webster,train,0
+1077853,"46.4,-63.2",Ray Cooke,train,0
+1078498,"31.9,-109.2",Richard E. Webster,train,0
+1078500,"31.9,-109.2",Richard E. Webster,train,0
+1078806,"40.3,-121.1",Denise Wight,train,0
+1080174,"51.2,3.3",Vandousselaere Patrick,train,2
+1080573,"-22.2,29.0",Marc Anderson,train,1
+1080574,"-22.2,29.0",Marc Anderson,train,1
+1080575,"-22.2,29.0",Marc Anderson,train,1
+1080576,"-22.2,29.0",Marc Anderson,train,1
+1080577,"-22.2,29.0",Marc Anderson,train,1
+1080755,"31.6,-111.1",Scott Olmstead,train,0
+1081885,"-27.5,-55.7",Gramineams,train,0
+1082012,"36.6,-122.0",Manuel Grosselet - Kristine Taylor,train,2
+1083961,"31.7,-110.9",Scott Olmstead,train,1
+1085309,"48.1,-123.0",Greg Irving,train,2
+1085689,"-9.6,-55.9",Sidnei Dantas,train,1
+1085857,"32.3,-110.7",Scott Crabtree,train,2
+1085872,"68.8,20.4",Petter Westberg,train,1
+1086523,"53.0,0.6",David Darrell-Lambert,train,1
+1087849,"29.7,-93.9",Sue Riffe,train,2
+108814,"29.3,-103.3",Paul Marvin,train,2
+1088482,"50.3,4.0",Fabien Ruysschaert,train,1
+1089597,"38.5,-121.1",Ed Pandolfino,train,0
+1089608,"38.3,-121.4",Ed Pandolfino,train,2
+1089659,"14.8,-91.5",GABRIEL LEITE,train,0
+1089877,"34.5,-119.9",Bradley Hacker,train,1
+1090001,"17.2,-89.6",GABRIEL LEITE,train,0
+109127,"29.3,-103.3",Paul Marvin,train,2
+109133,"29.3,-103.3",Paul Marvin,train,2
+109138,"29.3,-103.3",Paul Marvin,train,2
+109142,"29.3,-103.3",Paul Marvin,train,2
+1091462,"9.9,-85.5",Albert Lastukhin,train,0
+109163,"29.3,-103.1",Paul Marvin,train,1
+109166,"29.3,-103.3",Paul Marvin,train,2
+1091662,"26.5,-99.1",Sue Riffe,test,-1
+109167,"29.3,-103.3",Paul Marvin,train,2
+109168,"29.3,-103.3",Paul Marvin,train,2
+109169,"29.3,-103.3",Paul Marvin,train,2
+109170,"29.3,-103.3",Paul Marvin,train,2
+1091762,"26.5,-99.1",Sue Riffe,test,-1
+109318,"36.1,-83.2",Mike Nelson,train,2
+1093313,"32.3,-110.9",Scott Crabtree,train,1
+1094948,"45.8,-87.1",Valerie Heemstra,train,0
+109605,"35.4,-84.1",Mike Nelson,test,-1
+109651,"37.3,-122.1",Jonathon Jongsma,train,2
+109664,"37.3,-122.1",Jonathon Jongsma,train,2
+1096853,"-24.1,-47.9",Dante Buzzetti,train,1
+109774,"47.9,-122.0",Andrew Spencer,train,0
+109825,"37.3,-122.1",Jonathon Jongsma,train,2
+109851,"34.2,-118.7",Lance A. M. Benner,train,2
+109852,"37.3,-122.1",Jonathon Jongsma,train,2
+109878,"27.9,-81.1",Andrew Spencer,train,2
+109911,"37.5,-106.2",Andrew Spencer,train,1
+110081,"48.7,-102.7",Andrew Spencer,train,2
+110258,"37.3,-122.1",Jonathon Jongsma,train,2
+1103025,"38.4,-122.1",Ed Pandolfino,train,1
+1104814,"38.4,-122.1",Ed Pandolfino,train,1
+1104823,"-0.9,-75.3",Daisy  Utitiaj Nunink,test,-1
+1105142,"32.3,-110.9",Scott Olmstead,train,1
+1105153,"32.2,-110.9",Scott Olmstead,train,1
+1105154,"32.2,-110.9",Scott Olmstead,train,1
+1105155,"32.2,-110.9",Scott Olmstead,train,1
+1106113,"33.1,-112.7",Manuel Grosselet,train,1
+1106115,"31.9,-109.2",Manuel Grosselet,train,0
+1106123,"31.4,-111.2",Manuel Grosselet,test,-1
+1106124,"31.4,-111.2",Manuel Grosselet,test,-1
+1106572,"17.0,-96.5",Manuel Grosselet - Ana Rebeca Martinez ,train,0
+110691,"32.0,-112.8",Lauren Harter,train,2
+110813,"37.3,-122.1",Jonathon Jongsma,train,2
+111142,"36.7,-80.9",Mike Nelson,train,2
+111261,"31.4,-111.1",Lauren Harter,test,-1
+112514,"33.2,-82.1",Liam Wolff,train,2
+112581,"47.0,-70.6",Martin St-Michel,train,2
+112629,"29.6,-98.9",Chris Harrison,train,0
+113142,"46.9,-124.1",Tayler Brooks,train,2
+1133328,"50.7,3.5",Alain Malengreau,train,1
+1134116,"45.6,-111.1",Don Profota,train,2
+1134837,"39.0,26.6",Stanislas Wroza,train,2
+113485,"31.5,-110.8",Dan Lane,train,1
+113487,"31.5,-110.8",Dan Lane,train,1
+113488,"31.5,-110.8",Dan Lane,train,1
+113489,"31.5,-110.8",Dan Lane,train,1
+113490,"31.5,-110.8",Dan Lane,train,1
+113491,"31.5,-110.8",Dan Lane,train,1
+1135217,"37.9,-84.4",Mario Reyes Jr,train,2
+1136177,"20.9,-89.6",Manuel Grosselet,train,1
+1136843,"38.4,-122.1",Ed Pandolfino,train,1
+1136847,"39.1,-122.4",Ed Pandolfino,train,2
+1137052,"32.3,-111.0",Scott Crabtree,train,2
+1137409,"31.8,-110.8",Paul Marvin,train,2
+113800,"39.8,-120.4",Eric DeFonso,train,0
+113801,"39.8,-120.4",Eric DeFonso,train,0
+1138687,"31.8,-110.8",Paul Marvin,train,2
+1139162,"5.6,-53.7",Tristan Guillebot de Nerville,train,1
+1139827,"31.7,-110.9",Pat Goltz,train,1
+1140501,"31.7,-110.9",Paul Marvin,train,1
+1140503,"31.7,-110.9",Paul Marvin,train,1
+1142644,"-33.4,-70.9",Cristian Pinto Fernandez,test,-1
+114395,"29.3,-103.1",Paul Marvin,train,1
+1148854,"32.3,-111.1",Pat Goltz,train,1
+1149974,"32.3,-110.9",Scott Crabtree,train,1
+1152841,"38.4,-122.5",Paul Driver,train,1
+1152842,"38.4,-122.5",Paul Driver,train,1
+1152844,"38.4,-122.5",Paul Driver,train,1
+1152856,"38.4,-122.5",Paul Driver,train,1
+1152857,"38.4,-122.5",Paul Driver,train,1
+1152858,"38.4,-122.5",Paul Driver,train,1
+1152859,"38.4,-122.5",Paul Driver,train,1
+1152861,"38.4,-122.5",Paul Driver,train,1
+1152864,"38.4,-122.5",Paul Driver,train,1
+1152870,"38.4,-122.5",Paul Driver,train,1
+1152871,"38.4,-122.5",Paul Driver,train,1
+1152879,"38.4,-122.5",Paul Driver,train,1
+1152888,"38.4,-122.5",Paul Driver,train,1
+1152889,"38.4,-122.5",Paul Driver,train,1
+1152908,"38.4,-122.5",Paul Driver,train,1
+1152909,"38.4,-122.5",Paul Driver,train,1
+1152910,"38.4,-122.5",Paul Driver,train,1
+1152922,"38.4,-122.5",Paul Driver,train,1
+1152926,"38.4,-122.5",Paul Driver,train,1
+1152928,"38.4,-122.5",Paul Driver,train,1
+1152929,"38.4,-122.5",Paul Driver,train,1
+1152932,"38.4,-122.5",Paul Driver,train,1
+1154577,"38.4,-122.5",Paul Driver,train,1
+1154578,"38.4,-122.5",Paul Driver,train,1
+1155408,"-22.0,-51.4",rafarrinho,train,0
+1155436,"48.0,-123.1",Greg Irving,test,-1
+1155960,"-24.0,-46.3",Robson Silva e Silva,test,-1
+1157756,"58.2,14.0",Magnus Hallgren,train,2
+115821,"33.7,-114.5",Lauren Harter,test,-1
+116022,"-33.0,-71.2",Daniel González Amat,train,0
+1162145,"41.7,-75.7",Brian Henderson,train,2
+1173529,"-34.1,18.5",African Bioacoustics Community,test,-1
+1175899,"51.5,0.2",David Darrell-Lambert,train,1
+1177507,"55.0,-1.6",Sam Hambly,test,-1
+1178436,"0.4,-79.7",Juan Freile,train,1
+1178450,"42.6,-95.2",Dana Siefer,train,2
+1179045,"-1.2,36.9",Ding Li Yong,test,-1
+1181048,"46.4,-62.8",Ray Cooke,test,-1
+1182563,"32.3,-110.9",Scott Crabtree,train,1
+1183412,"22.0,-98.9",Richard E. Webster,train,1
+1183414,"22.1,-98.9",Richard E. Webster,test,-1
+1184010,"38.9,-77.7",Jacob Saucier,test,-1
+1184731,"32.3,-110.9",Scott Crabtree,train,1
+1185249,"31.8,-110.6",Richard E. Webster,train,0
+1185251,"31.8,-110.6",Richard E. Webster,train,0
+1185255,"31.3,-109.3",Richard E. Webster,train,2
+1185920,"32.1,-109.1",Richard E. Webster,train,1
+1187450,"32.8,-96.7",Nick Talbot,train,0
+1187479,"32.7,-96.7",Nick Talbot,train,0
+1187575,"32.8,-96.7",Nick Talbot,train,0
+1187576,"32.8,-96.7",Nick Talbot,train,0
+1187801,"31.3,-109.3",Richard E. Webster,train,2
+1187803,"31.3,-109.3",Richard E. Webster,train,2
+1188013,"51.5,-0.1",David Darrell-Lambert,train,2
+1188899,"32.3,-110.9",Scott Crabtree,train,1
+1189387,"48.2,-123.1",Greg Irving,train,2
+1190681,"32.4,-110.7",Scott Olmstead,test,-1
+1192597,"50.1,1.8",Noé Ferrari,train,2
+1193547,"46.3,-62.7",Ray Cooke,train,1
+1194353,"9.8,-84.6",Nick Talbot,train,0
+1194554,"31.3,-109.3",Richard E. Webster,train,2
+1194565,"31.3,-109.3",Richard E. Webster,train,2
+1194566,"31.3,-109.3",Richard E. Webster,train,2
+1195927,"45.5,-0.9",Julien Birard,train,2
+12014,"32.5,-109.7",Don Jones,test,-1
+12015,"31.9,-109.1",Don Jones,train,2
+120842,"34.3,-119.2",Lauren Harter,train,0
+120843,"34.3,-119.2",Lauren Harter,train,0
+121283,"-22.9,-45.6",GABRIEL LEITE,train,0
+121435,"34.3,-114.1",Lauren Harter,test,-1
+121696,"52.3,21.0",Jarek Matusiak,test,-1
+122460,"28.9,-99.4",Chris Harrison,train,2
+122462,"29.6,-97.6",Chris Harrison,test,-1
+122663,"34.0,-118.1",Lance A. M. Benner,train,1
+123309,"30.7,-104.1",Chris Harrison,train,2
+123358,"38.0,-122.1",Denise Wight,train,1
+123368,"30.4,-99.8",Chris Harrison,train,2
+123581,"30.3,-97.9",Ronnie Kramer,train,0
+123703,"31.9,-109.3",Richard E. Webster,train,2
+123705,"31.9,-109.3",Richard E. Webster,train,2
+123768,"31.9,-109.2",Richard E. Webster,train,0
+123769,"31.9,-109.2",Richard E. Webster,train,0
+123782,"31.9,-109.2",Richard E. Webster,train,0
+123784,"31.9,-109.2",Richard E. Webster,train,0
+123787,"31.6,-111.4",Richard E. Webster,train,0
+123790,"31.9,-109.3",Richard E. Webster,train,2
+123796,"31.9,-109.2",Richard E. Webster,train,0
+123797,"31.9,-109.3",Richard E. Webster,train,2
+123798,"31.9,-109.2",Richard E. Webster,train,0
+123982,"-18.1,-63.6",Dan Lane,test,-1
+124070,"29.2,-98.0",Chris Harrison,train,1
+124110,"31.8,-110.6",Richard E. Webster,train,0
+124119,"31.9,-109.2",Richard E. Webster,train,0
+124198,"31.6,-111.4",Richard E. Webster,train,0
+124201,"31.9,-109.2",Richard E. Webster,train,0
+124207,"31.3,-109.3",Richard E. Webster,train,2
+124478,"31.3,-109.3",Richard E. Webster,train,2
+124482,"35.3,-120.9",Thomas G. Graves,train,2
+124484,"35.3,-120.9",Thomas G. Graves,train,2
+124489,"35.6,-121.1",Thomas G. Graves,test,-1
+125251,"35.3,-120.8",Thomas G. Graves,train,0
+125254,"35.5,-120.7",Thomas G. Graves,train,1
+125477,"27.4,-107.8",Thore Noernberg,test,-1
+125541,"14.7,-91.5",Mike Nelson,train,2
+125688,"14.7,-91.6",Mike Nelson,train,2
+126389,"14.7,-91.5",Mike Nelson,train,2
+128867,"49.9,-6.3",Ashley Fisher,test,-1
+129047,"52.5,20.7",Jarek Matusiak,test,-1
+129073,"35.3,-120.5",Thomas G. Graves,train,1
+129075,"35.3,-120.5",Thomas G. Graves,train,1
+129163,"34.6,-112.4",Zach Smith,train,1
+130513,"26.5,-80.1",Mike Nelson,train,0
+130829,"25.9,-97.4",Andrew Spencer,test,-1
+130830,"25.9,-97.4",Andrew Spencer,test,-1
+130832,"25.9,-97.4",Andrew Spencer,test,-1
+131442,"34.2,-118.1",Eric DeFonso,test,-1
+131446,"34.2,-118.1",Eric DeFonso,test,-1
+131474,"34.1,-118.1",Eric DeFonso,train,0
+131481,"34.1,-118.1",Eric DeFonso,train,0
+132024,"34.4,-117.8",Lance A. M. Benner,test,-1
+132052,"14.5,-86.8",Mayron McKewy Mejía,test,-1
+132211,"31.9,-109.2",Richard E. Webster,train,0
+132215,"31.9,-109.2",Richard E. Webster,train,0
+132241,"31.9,-109.2",Richard E. Webster,train,0
+132246,"34.3,-116.7",Richard E. Webster,train,2
+132257,"34.2,-117.0",Richard E. Webster,train,0
+132259,"31.9,-109.2",Richard E. Webster,train,0
+132280,"31.9,-109.2",Richard E. Webster,train,0
+132284,"31.9,-109.2",Richard E. Webster,train,0
+132286,"31.9,-109.2",Richard E. Webster,train,0
+132319,"31.9,-109.2",Richard E. Webster,train,0
+132320,"31.9,-109.2",Richard E. Webster,train,0
+132322,"31.9,-109.2",Richard E. Webster,train,0
+132331,"31.9,-109.2",Richard E. Webster,train,0
+132333,"31.9,-109.2",Richard E. Webster,train,0
+132338,"31.9,-109.2",Richard E. Webster,train,0
+132342,"31.9,-109.2",Richard E. Webster,train,0
+132352,"31.9,-109.2",Richard E. Webster,train,0
+132353,"31.9,-109.2",Richard E. Webster,train,0
+132355,"31.9,-109.2",Richard E. Webster,train,0
+132358,"31.9,-109.2",Richard E. Webster,train,0
+132363,"31.9,-109.2",Richard E. Webster,train,0
+132381,"31.9,-109.2",Richard E. Webster,train,0
+132382,"31.9,-109.2",Richard E. Webster,train,0
+132383,"31.9,-109.2",Richard E. Webster,train,0
+132386,"31.9,-109.2",Richard E. Webster,train,0
+1325,"28.5,-98.3",Robin Carter,train,1
+132647,"31.9,-109.2",Richard E. Webster,train,0
+132649,"31.9,-109.2",Richard E. Webster,train,0
+132651,"31.9,-109.2",Richard E. Webster,train,0
+132668,"31.9,-109.2",Richard E. Webster,train,0
+132669,"31.9,-109.2",Richard E. Webster,train,0
+132670,"31.6,-109.5",Richard E. Webster,train,2
+132671,"31.9,-109.2",Richard E. Webster,train,0
+132674,"31.9,-109.2",Richard E. Webster,train,0
+132675,"31.9,-109.2",Richard E. Webster,train,0
+132676,"31.9,-109.2",Richard E. Webster,train,0
+132687,"31.9,-109.2",Richard E. Webster,train,0
+132689,"31.9,-109.2",Richard E. Webster,train,0
+132692,"31.9,-109.2",Richard E. Webster,train,0
+132693,"31.9,-109.2",Richard E. Webster,train,0
+132695,"31.9,-109.2",Richard E. Webster,train,0
+132825,"34.6,-112.6",Micah Riegner,test,-1
+132830,"31.9,-109.2",Richard E. Webster,train,0
+132831,"31.9,-109.2",Richard E. Webster,train,0
+132833,"31.9,-109.2",Richard E. Webster,train,0
+132835,"31.9,-109.2",Richard E. Webster,train,0
+132836,"31.9,-109.2",Richard E. Webster,train,0
+132837,"31.9,-109.2",Richard E. Webster,train,0
+132838,"31.9,-109.2",Richard E. Webster,train,0
+132846,"31.9,-109.2",Richard E. Webster,train,0
+132848,"31.9,-109.2",Richard E. Webster,train,0
+132850,"31.9,-109.2",Richard E. Webster,train,0
+132854,"31.9,-109.2",Richard E. Webster,train,0
+132857,"31.9,-109.2",Richard E. Webster,train,0
+132859,"31.9,-109.2",Richard E. Webster,train,0
+132894,"31.9,-109.2",Richard E. Webster,train,0
+132902,"31.9,-109.2",Richard E. Webster,train,0
+132906,"31.9,-109.2",Richard E. Webster,train,0
+132910,"31.9,-109.2",Richard E. Webster,train,0
+132911,"31.9,-109.2",Richard E. Webster,train,0
+132918,"32.0,-109.2",Richard E. Webster,test,-1
+132943,"31.9,-109.2",Richard E. Webster,train,0
+132944,"31.9,-109.2",Richard E. Webster,train,0
+132950,"31.9,-109.2",Richard E. Webster,train,0
+132966,"31.9,-109.2",Richard E. Webster,train,0
+132969,"31.9,-109.2",Richard E. Webster,train,0
+133303,"29.2,-103.0",Andrew Spencer,train,0
+133552,"31.9,-109.2",Richard E. Webster,train,0
+133553,"31.9,-109.2",Richard E. Webster,train,0
+133555,"31.9,-109.2",Richard E. Webster,train,0
+133557,"31.9,-109.2",Richard E. Webster,train,0
+133559,"31.9,-109.2",Richard E. Webster,train,0
+133560,"31.9,-109.2",Richard E. Webster,train,0
+133561,"31.9,-109.2",Richard E. Webster,train,0
+133562,"31.9,-109.2",Richard E. Webster,train,0
+133573,"31.9,-109.2",Richard E. Webster,train,0
+133574,"31.9,-109.2",Richard E. Webster,train,0
+133575,"31.9,-109.2",Richard E. Webster,train,0
+133576,"31.9,-109.2",Richard E. Webster,train,0
+133577,"31.9,-109.2",Richard E. Webster,train,0
+133578,"31.9,-109.2",Richard E. Webster,train,0
+133579,"31.9,-109.2",Richard E. Webster,train,0
+133580,"31.9,-109.2",Richard E. Webster,train,0
+133581,"31.9,-109.2",Richard E. Webster,train,0
+133582,"31.9,-109.2",Richard E. Webster,train,0
+133583,"31.9,-109.2",Richard E. Webster,train,0
+133584,"31.9,-109.2",Richard E. Webster,train,0
+133585,"31.9,-109.2",Richard E. Webster,train,0
+133586,"31.9,-109.2",Richard E. Webster,train,0
+133587,"31.9,-109.2",Richard E. Webster,train,0
+134154,"44.8,-93.4",Jonathon Jongsma,train,2
+134482,"34.2,-116.8",Lance A. M. Benner,train,1
+13451,"35.2,-85.9",Chris Parrish,test,-1
+134977,"31.7,-110.9",Andrew Core,train,1
+135064,"41.9,-70.5",Dan Lane,train,2
+135121,"41.1,-74.4",Dan Lane,train,0
+135183,"31.7,-110.9",Laurens Halsey,train,1
+135258,"31.7,-110.9",Scott Olmstead,train,1
+135357,"31.7,-110.9",Scott Olmstead,train,1
+135586,"37.0,-121.9",Joseph Morlan,test,-1
+135727,"33.3,-114.7",Bobby Wilcox,train,0
+135942,"32.2,-111.2",Dan Lane,train,2
+135949,"31.9,-109.1",Dan Lane,train,2
+135964,"31.9,-109.1",Dan Lane,train,2
+135965,"31.9,-109.1",Dan Lane,train,2
+136124,"31.9,-109.1",Dan Lane,train,2
+136125,"31.9,-109.1",Dan Lane,train,2
+136130,"31.9,-109.3",Dan Lane,train,2
+136143,"31.5,-110.8",Dan Lane,train,1
+1372,"32.7,-80.6",Robin Carter,train,1
+137577,"31.7,-110.9",Brad Dawson,train,1
+137620,"32.4,-110.7",Bobby Wilcox,test,-1
+137906,"33.3,-114.7",Bobby Wilcox,train,0
+138718,"36.3,-121.0",Brian Sullivan,train,2
+138934,"34.3,-114.0",Oscar Johnson,train,1
+1393,"26.5,-97.6",Robin Carter,train,0
+139466,"42.2,-71.8",Kim Allen,train,2
+139900,"41.3,-105.6",GABRIEL LEITE,train,1
+140007,"33.0,-114.6",Bobby Wilcox,test,-1
+140494,"32.3,-109.8",Richard Dunn,test,-1
+14115,"31.9,-109.2",Chris Parrish,train,0
+141276,"32.0,-81.1",Russ Wigh,train,1
+141437,"33.4,-116.3",Paul Marvin,test,-1
+141439,"29.8,-99.6",Mike Nelson,train,1
+141441,"29.6,-99.7",Mike Nelson,train,2
+141465,"30.1,-99.5",Mike Nelson,train,1
+141466,"30.1,-99.5",Mike Nelson,train,1
+141471,"30.1,-99.5",Mike Nelson,train,1
+141475,"29.8,-99.6",Mike Nelson,train,1
+141476,"30.1,-99.5",Mike Nelson,train,1
+141558,"29.6,-98.6",Mike Nelson,train,1
+141559,"30.1,-99.5",Mike Nelson,train,1
+141560,"29.6,-99.7",Mike Nelson,train,2
+14196,"34.5,-113.5",Chris Parrish,train,1
+142123,"31.7,-110.9",Laurens Halsey,train,1
+143246,"41.9,-121.5",Andrew Spencer,train,2
+143247,"41.9,-121.5",Andrew Spencer,train,2
+143249,"41.9,-121.5",Andrew Spencer,train,2
+143412,"41.9,-121.5",Andrew Spencer,train,2
+143413,"41.9,-121.5",Andrew Spencer,train,2
+143415,"41.9,-121.5",Andrew Spencer,train,2
+143416,"41.9,-121.5",Andrew Spencer,train,2
+143568,"33.1,-115.5",Paul Marvin,train,0
+143614,"33.1,-115.7",Paul Marvin,train,2
+143616,"33.1,-115.7",Paul Marvin,train,2
+143632,"32.6,-117.1",Paul Marvin,train,1
+143697,"33.1,-115.5",Paul Marvin,train,0
+143698,"33.1,-115.5",Paul Marvin,train,0
+143708,"34.1,-117.9",Lance A. M. Benner,train,1
+143710,"34.1,-117.9",Lance A. M. Benner,train,1
+143732,"33.1,-115.5",Paul Marvin,train,0
+143736,"32.6,-117.1",Paul Marvin,train,1
+143782,"33.2,-115.6",Paul Marvin,train,0
+143787,"33.1,-116.4",Paul Marvin,train,0
+143788,"33.1,-116.4",Paul Marvin,train,0
+14379,"43.0,-108.8",Chris Parrish,train,1
+144101,"34.3,-114.1",Lauren Harter,test,-1
+14418,"31.9,-109.2",Chris Parrish,train,0
+144335,"32.7,-114.5",Bobby Wilcox,train,2
+144579,"34.3,-114.1",Lauren Harter,test,-1
+145956,"31.9,-109.2",Richard E. Webster,train,0
+145958,"31.9,-109.2",Richard E. Webster,train,0
+145959,"31.9,-109.2",Richard E. Webster,train,0
+146103,"39.6,-120.3",Thomas G. Graves,test,-1
+146151,"33.3,-116.4",Paul Marvin,test,-1
+146189,"39.6,-120.3",Thomas G. Graves,test,-1
+146192,"39.6,-120.5",Thomas G. Graves,train,0
+146195,"39.6,-120.5",Thomas G. Graves,train,0
+146555,"-12.3,-69.2",Dan Lane,train,1
+146599,"35.2,-111.7",Dan Lane,train,1
+146603,"35.2,-111.7",Dan Lane,train,1
+146604,"35.2,-111.7",Dan Lane,train,1
+147272,"32.6,-116.9",Paul Marvin,test,-1
+147273,"32.6,-116.9",Paul Marvin,test,-1
+147299,"31.4,-110.3",Paul Marvin,train,2
+147302,"32.6,-116.9",Paul Marvin,test,-1
+147303,"32.6,-116.9",Paul Marvin,test,-1
+147304,"32.6,-116.9",Paul Marvin,test,-1
+147305,"32.6,-116.9",Paul Marvin,test,-1
+147311,"30.6,-103.9",Paul Marvin,train,1
+147313,"30.6,-103.9",Paul Marvin,train,1
+147321,"27.0,-99.4",Paul Marvin,train,2
+147323,"26.1,-98.1",Paul Marvin,train,0
+147324,"26.9,-99.3",Paul Marvin,train,1
+147325,"31.4,-110.3",Paul Marvin,train,2
+147341,"26.1,-98.1",Paul Marvin,train,0
+147360,"33.2,-115.6",Paul Marvin,train,0
+147367,"31.9,-109.3",Paul Marvin,train,2
+147368,"31.5,-110.4",Paul Marvin,test,-1
+147369,"30.6,-103.9",Paul Marvin,train,1
+147370,"30.6,-103.9",Paul Marvin,train,1
+147742,"63.6,-149.2",Davyd Betchkal,train,0
+148850,"31.7,-110.9",Peter Wilton,train,1
+148962,"43.7,-70.3",Antonio Silveira,train,1
+149188,"40.6,-73.9",Daniel Parker,test,-1
+149279,"32.6,-117.0",Paul Marvin,train,2
+149281,"32.6,-117.0",Paul Marvin,train,2
+149283,"31.6,-111.0",Paul Marvin,test,-1
+149284,"32.7,-116.8",Paul Marvin,train,0
+149416,"32.8,-117.2",Paul Marvin,train,1
+149434,"26.1,-98.1",Paul Marvin,train,0
+149437,"31.6,-109.7",Paul Marvin,test,-1
+149441,"32.6,-117.1",Paul Marvin,train,1
+149442,"37.6,-118.7",Paul Marvin,train,0
+149446,"32.6,-117.1",Paul Marvin,train,1
+150063,"56.7,-111.4",Dugan Maynard,test,-1
+150236,"31.8,-110.9",Paul Marvin,test,-1
+150237,"32.8,-117.1",Paul Marvin,train,1
+150239,"32.8,-117.1",Paul Marvin,train,1
+150240,"32.8,-117.1",Paul Marvin,train,1
+150241,"30.6,-103.9",Paul Marvin,train,1
+150245,"38.3,-121.4",Paul Marvin,train,2
+150246,"38.3,-121.4",Paul Marvin,train,2
+150360,"48.2,-115.9",Paul Marvin,train,1
+151103,"31.9,-109.1",Russ Wigh,train,2
+152223,"14.0,-87.2",Mayron McKewy Mejía,train,2
+152601,"56.7,-111.4",Dugan Maynard,test,-1
+153315,"37.0,-122.1",John Garrett,train,2
+153413,"33.0,-116.6",Paul Marvin,train,1
+153415,"33.3,-116.9",Paul Marvin,train,1
+153416,"33.3,-116.9",Paul Marvin,train,1
+153452,"32.7,-116.8",Paul Marvin,train,0
+153454,"32.7,-116.8",Paul Marvin,train,0
+153455,"32.8,-117.1",Paul Marvin,train,1
+153486,"33.3,-116.8",Paul Marvin,train,2
+153487,"32.6,-116.9",Paul Marvin,test,-1
+153492,"32.8,-116.5",Paul Marvin,train,1
+153493,"32.8,-116.5",Paul Marvin,train,1
+153501,"31.9,-109.1",Paul Marvin,train,2
+153630,"32.8,-116.5",Paul Marvin,train,1
+153632,"33.3,-116.9",Paul Marvin,train,1
+153637,"32.8,-116.5",Paul Marvin,train,1
+153672,"32.1,-109.7",Paul Marvin,train,0
+153735,"31.9,-109.3",Paul Marvin,train,2
+153736,"32.9,-116.5",Paul Marvin,test,-1
+154973,"26.6,-98.1",Dan Lane,train,1
+154975,"26.6,-98.1",Dan Lane,train,1
+154981,"26.6,-98.1",Dan Lane,train,1
+154984,"26.6,-98.1",Dan Lane,train,1
+154985,"26.6,-98.1",Dan Lane,train,1
+155021,"26.1,-97.2",Dan Lane,train,1
+155857,"44.4,-73.4",Jennifer Rock,train,2
+156562,"49.2,-119.5",Ian Cruickshank,train,2
+157581,"48.5,-123.4",Ian Cruickshank,train,2
+15799,"10.7,-85.5",David Bradley,train,1
+158055,"34.0,-118.7",Lance A. M. Benner,train,2
+159202,"48.3,-123.5",Ian Cruickshank,train,1
+159925,"48.4,-123.5",Ian Cruickshank,test,-1
+159953,"48.5,-123.4",Ian Cruickshank,train,2
+160463,"51.8,-103.6",Ian Cruickshank,test,-1
+160476,"51.8,-103.6",Ian Cruickshank,test,-1
+160720,"51.8,-103.6",Ian Cruickshank,test,-1
+16084,"40.9,-73.9",Ken Allaire,train,2
+160906,"32.7,-117.1",Paul Marvin,train,0
+160907,"32.7,-117.3",Paul Marvin,train,2
+160908,"33.1,-116.4",Paul Marvin,train,0
+160910,"32.6,-117.1",Paul Marvin,train,1
+160911,"32.6,-117.1",Paul Marvin,train,1
+160913,"32.6,-117.1",Paul Marvin,train,1
+160914,"32.6,-117.1",Paul Marvin,train,1
+160988,"25.9,-97.4",Paul Marvin,test,-1
+160989,"25.9,-97.4",Paul Marvin,test,-1
+160990,"25.9,-97.4",Paul Marvin,test,-1
+160991,"25.9,-97.4",Paul Marvin,test,-1
+160992,"25.9,-97.4",Paul Marvin,test,-1
+160993,"25.9,-97.4",Paul Marvin,test,-1
+160994,"25.9,-97.4",Paul Marvin,test,-1
+16103,"40.6,-104.9",Andrew Spencer,train,2
+161051,"48.5,-115.3",Paul Marvin,test,-1
+161283,"25.9,-97.4",Paul Marvin,test,-1
+161284,"25.9,-97.4",Paul Marvin,test,-1
+161285,"25.9,-97.4",Paul Marvin,test,-1
+161286,"25.9,-97.4",Paul Marvin,test,-1
+161287,"26.1,-98.1",Paul Marvin,train,0
+161288,"26.1,-98.1",Paul Marvin,train,0
+161319,"26.1,-98.1",Paul Marvin,train,0
+161320,"26.1,-98.1",Paul Marvin,train,0
+161321,"31.4,-111.1",Paul Marvin,test,-1
+161322,"32.6,-117.1",Paul Marvin,train,1
+162292,"32.2,-109.8",Micah Riegner,train,0
+162293,"32.2,-109.8",Micah Riegner,train,0
+162294,"32.2,-109.8",Micah Riegner,train,0
+163167,"44.2,-83.5",Paul Marvin,train,2
+163368,"32.9,-116.5",Paul Marvin,test,-1
+163734,"6.2,-75.2",Danny Zapata-Henao,test,-1
+163783,"34.3,-112.1",Micah Riegner,test,-1
+163936,"30.4,-94.2",Jerome Fischer,train,2
+163982,"30.6,-104.3",Paul Marvin,test,-1
+163983,"32.5,-117.1",Paul Marvin,train,2
+163984,"32.5,-117.1",Paul Marvin,train,2
+163985,"32.5,-117.1",Paul Marvin,train,2
+163987,"31.8,-110.9",Paul Marvin,test,-1
+1652,"-22.0,-64.6",Sjoerd Mayer,train,1
+165338,"31.7,-110.9",Paul Marvin,train,1
+165339,"31.7,-110.9",Paul Marvin,train,1
+165566,"40.1,-75.5",Paul Driver,train,1
+167610,"34.8,-118.2",Lance A. M. Benner,test,-1
+167787,"32.4,-111.1",Andrew Core,train,2
+167892,"29.2,-103.0",Dan Lane,train,0
+167893,"30.6,-103.9",Dan Lane,train,1
+167970,"40.1,-75.5",Paul Driver,train,1
+168597,"39.1,-74.7",Paul Driver,train,1
+168598,"39.1,-74.7",Paul Driver,train,1
+168599,"39.1,-74.7",Paul Driver,train,1
+168609,"40.1,-75.5",Paul Driver,train,1
+169402,"19.3,-99.1",Micah Riegner,train,2
+169520,"34.6,-112.6",Micah Riegner,test,-1
+169596,"34.2,-118.1",Lance A. M. Benner,test,-1
+169597,"34.2,-118.1",Lance A. M. Benner,test,-1
+169784,"13.9,-87.2",John van Dort,train,2
+169790,"34.2,-118.3",Lance A. M. Benner,train,1
+170076,"34.3,-118.1",Lance A. M. Benner,train,2
+170077,"34.3,-118.1",Lance A. M. Benner,train,2
+170082,"34.2,-117.8",Lance A. M. Benner,train,0
+170083,"34.2,-117.8",Lance A. M. Benner,train,0
+17058,"41.9,-83.5",Allen T. Chartier,train,0
+17061,"41.9,-83.5",Allen T. Chartier,train,0
+170785,"33.8,-113.3",Lauren Harter,train,1
+17084,"-13.6,-71.7",Israel Aragon,test,-1
+170973,"40.2,-75.0",Paul Driver,train,2
+171214,"34.4,-112.3",Micah Riegner,test,-1
+171604,"33.9,-118.2",Brad Dawson,test,-1
+172403,"39.7,-120.3",Eric DeFonso,test,-1
+172424,"14.9,-87.9",Mayron McKewy Mejía,train,1
+172449,"34.5,-112.5",Micah Riegner,train,2
+172450,"34.5,-112.5",Micah Riegner,train,2
+172680,"52.1,4.5",Herman van der Meer,test,-1
+172888,"32.6,-117.1",Paul Marvin,train,1
+172889,"32.6,-117.1",Paul Marvin,train,1
+172890,"32.6,-117.1",Paul Marvin,train,1
+173162,"31.6,-109.7",Eric DeFonso,test,-1
+173164,"31.6,-109.7",Eric DeFonso,test,-1
+173184,"32.2,-111.0",Eric DeFonso,test,-1
+173188,"32.2,-111.0",Eric DeFonso,test,-1
+173190,"32.2,-111.0",Eric DeFonso,test,-1
+173191,"32.2,-111.0",Eric DeFonso,test,-1
+173199,"33.4,-112.8",Eric DeFonso,train,0
+173203,"33.4,-112.8",Eric DeFonso,train,0
+173312,"28.8,-80.8",Paul Marvin,train,2
+173520,"30.3,-97.9",Arman Moreno,train,0
+174449,"-27.4,-49.6",Douglas Meyer,train,1
+174872,"33.1,-115.7",Ryan P. O&#039;Donnell,train,2
+175368,"34.5,-112.5",Micah Riegner,train,2
+175547,"30.4,-91.2",Dan Lane,train,1
+175909,"34.4,-117.9",Lance A. M. Benner,train,1
+176042,"46.2,-64.5",Stuart Tingley,train,0
+176233,"50.8,-1.3",david m,train,2
+176666,"34.1,-117.9",Lance A. M. Benner,train,1
+176671,"34.1,-117.9",Lance A. M. Benner,train,1
+176998,"34.1,-117.9",Lance A. M. Benner,train,1
+177263,"32.7,-116.8",Paul Marvin,train,0
+177264,"32.7,-116.8",Paul Marvin,train,0
+177265,"32.6,-117.1",Paul Marvin,train,1
+177267,"32.6,-117.1",Paul Marvin,train,1
+177268,"31.9,-109.1",Paul Marvin,train,2
+177270,"31.6,-111.0",Paul Marvin,test,-1
+177271,"31.6,-111.0",Paul Marvin,test,-1
+177272,"32.7,-116.8",Paul Marvin,train,0
+177974,"31.9,-81.1",Russ Wigh,train,0
+17834,"33.6,-117.8",Nathan Pieplow,train,0
+17835,"33.6,-117.9",Nathan Pieplow,train,2
+178524,"36.5,-121.2",Thomas G. Graves,train,0
+178674,"33.1,-109.1",Tim Marquardt,train,1
+178943,"47.1,-123.0",Eric Cannizzaro,train,2
+17924,"32.4,-110.9",Andrew Spencer,train,2
+179499,"33.9,-111.5",Phoenix Birder,test,-1
+179673,"44.7,-93.3",Jonathon Jongsma,test,-1
+17969,"32.7,-111.7",Andrew Spencer,train,1
+179720,"45.1,-72.8",Martin St-Michel,train,1
+180164,"33.8,-111.4",Tim Marquardt,train,1
+18033,"32.4,-110.9",Andrew Spencer,train,2
+18034,"32.4,-110.9",Andrew Spencer,train,2
+180468,"30.4,-91.2",Dan Lane,train,1
+180741,"33.9,-111.4",Tim Marquardt,train,1
+181134,"34.0,-111.5",Tim Marquardt,train,0
+181189,"78.2,15.6",Stein Ø. Nilsen,train,1
+182146,"49.1,-125.8",Ian Cruickshank,train,0
+182171,"33.4,-111.7",Phoenix Birder,train,2
+182331,"30.1,-99.5",Jerome Fischer,train,1
+182580,"33.2,-111.8",Tim Marquardt,train,1
+182836,"33.4,-112.0",Tim Marquardt,train,2
+183138,"48.4,-123.5",Ian Cruickshank,test,-1
+183141,"33.4,-112.0",Tim Marquardt,train,2
+184229,"35.4,-120.7",Thomas G. Graves,test,-1
+184525,"34.0,-118.4",Darren Dowell,test,-1
+184636,"39.9,-74.6",Paul Driver,test,-1
+184902,"40.6,-104.3",Richard E. Webster,train,0
+184950,"15.1,-86.3",Carlos Funes,train,2
+185206,"33.9,-111.5",Phoenix Birder,test,-1
+185244,"33.9,-111.5",Tim Marquardt,test,-1
+18550,"-22.9,-42.3",Ricardo Gagliardi,train,1
+186348,"-9.3,-35.4",Fernando Igor de Godoy,train,2
+187276,"39.1,-123.5",Thomas G. Graves,train,2
+187296,"36.5,-121.2",Thomas G. Graves,train,0
+187299,"36.5,-121.2",Thomas G. Graves,train,0
+187306,"37.5,-122.3",Thomas G. Graves,train,2
+187428,"33.5,-112.3",Tim Marquardt,train,1
+187595,"33.4,-112.3",Phoenix Birder,train,2
+187633,"33.4,-112.3",Phoenix Birder,train,2
+187977,"33.4,-112.3",Phoenix Birder,train,2
+187999,"33.4,-112.3",Phoenix Birder,train,2
+188001,"33.4,-112.3",Phoenix Birder,train,2
+188264,"39.4,-104.9",Andrew Spencer,test,-1
+189381,"60.1,-128.7",Andrew Spencer,test,-1
+189388,"64.9,-147.9",Andrew Spencer,test,-1
+190542,"40.6,-73.8",Krzysztof Deoniziak,train,0
+190791,"-31.9,25.5",Alan Collett,train,0
+190804,"33.5,-112.3",Phoenix Birder,train,1
+190805,"33.5,-112.3",Phoenix Birder,train,1
+191100,"10.8,-85.6",Andrew Spencer,train,1
+191101,"16.7,-96.3",Andrew Spencer,train,1
+191488,"46.2,-72.7",Martin St-Michel,test,-1
+191754,"34.8,-114.5",Bobby Wilcox,train,1
+191949,"15.6,-88.0",Francisco Dubon,test,-1
+191972,"33.0,-118.6",Justyn Stahl,train,1
+192279,"28.7,-80.7",Paul Marvin,test,-1
+193253,"31.7,-110.9",Dan Lane,train,1
+193637,"33.7,-117.8",Kat Avila,train,2
+196286,"-12.1,-77.1",Renzo P. Piana,test,-1
+196488,"31.9,-109.3",Dan Lane,train,2
+196489,"31.9,-109.3",Dan Lane,train,2
+196545,"31.9,-109.1",Dan Lane,train,2
+196548,"31.9,-109.1",Dan Lane,train,2
+196573,"36.8,-119.8",Elias Aristides Elias,train,1
+196689,"31.9,-109.1",Dan Lane,train,2
+196691,"31.9,-109.1",Dan Lane,train,2
+196695,"31.9,-109.1",Dan Lane,train,2
+196706,"31.9,-109.1",Dan Lane,train,2
+196872,"32.2,-110.8",Dan Lane,train,1
+196878,"32.2,-110.8",Dan Lane,train,1
+196897,"31.7,-110.9",Dan Lane,train,1
+196898,"31.7,-110.9",Dan Lane,train,1
+197441,"59.6,17.1",Teet Sirotkin,train,2
+197938,"35.9,-121.0",Thomas G. Graves,train,0
+198499,"32.7,-117.2",Ted Floyd,test,-1
+201284,"35.0,-120.6",Thomas G. Graves,train,1
+201402,"35.0,-120.6",Thomas G. Graves,train,1
+201404,"35.0,-120.6",Thomas G. Graves,train,1
+201412,"35.0,-120.6",Thomas G. Graves,train,1
+201416,"35.0,-120.6",Thomas G. Graves,train,1
+201420,"35.0,-120.6",Thomas G. Graves,train,1
+201427,"35.0,-120.6",Thomas G. Graves,train,1
+202795,"47.1,-123.0",Micah Riegner,train,2
+202796,"47.1,-123.0",Micah Riegner,train,2
+203604,"68.4,-149.4",Andrew Spencer,train,0
+203734,"33.7,-117.3",Andrew Spencer,test,-1
+203984,"48.1,-123.6",Andrew Spencer,train,1
+206184,"51.7,-103.3",Bird Studies Canada - Prairie and Parkland Marsh Monitoring Program (PPMMP),test,-1
+206650,"36.5,-121.1",Eric Cannizzaro,test,-1
+206686,"36.5,-121.1",Eric Cannizzaro,test,-1
+20707,"35.6,-83.7",Chris Parrish,train,0
+208128,"-22.6,28.3",Jeremy Hegge,train,2
+208209,"-22.7,28.3",Jeremy Hegge,train,0
+208627,"14.0,-89.7",Edwin Calderón,test,-1
+208823,"26.6,-98.1",Dan Lane,train,1
+208834,"26.3,-98.2",Dan Lane,train,2
+208835,"26.3,-98.2",Dan Lane,train,2
+208942,"25.9,-97.4",Sander Pieterse,test,-1
+210323,"32.4,-92.8",James W. Beck,train,1
+210858,"34.3,-118.1",Lance A. M. Benner,train,2
+212300,"25.8,-97.4",Eric Hough,train,1
+212761,"-32.2,-64.4",Niels Krabbe,train,0
+212856,"34.3,-118.1",Lance A. M. Benner,train,2
+212858,"34.3,-118.1",Lance A. M. Benner,train,2
+212888,"33.6,-117.6",Anthony Gliozzo,train,0
+212890,"33.6,-117.6",Anthony Gliozzo,train,0
+212929,"34.8,-118.1",Lance A. M. Benner,train,0
+212930,"34.8,-118.1",Lance A. M. Benner,train,0
+213563,"31.2,-97.6",Oscar Ballesteors,train,0
+213572,"31.2,-97.6",Oscar Ballesteors,train,0
+21435,"26.2,-112.0",Richard E Webster,train,1
+214351,"26.1,-97.2",Eric Hough,train,1
+21436,"26.2,-112.0",Richard E Webster,train,1
+214445,"34.2,-117.7",Lance A. M. Benner,train,0
+217021,"14.6,-90.5",Max Noack,train,0
+217037,"31.9,-92.9",Terry Davis,train,2
+21705,"31.9,-109.2",Chris Parrish,train,0
+21706,"31.9,-109.2",Chris Parrish,train,0
+217119,"29.1,-95.3",David Sarkozi,train,2
+217395,"30.3,-91.1",Dan Lane,train,2
+21760,"31.9,-109.2",Chris Parrish,train,0
+217709,"31.9,-109.2",Paul Marvin,train,0
+217710,"31.7,-110.9",Paul Marvin,train,1
+217711,"31.9,-109.2",Paul Marvin,train,0
+217718,"32.7,-116.8",Paul Marvin,train,0
+217727,"32.9,-116.5",Paul Marvin,test,-1
+217729,"32.9,-116.5",Paul Marvin,test,-1
+217732,"32.9,-116.5",Paul Marvin,test,-1
+217736,"32.9,-116.5",Paul Marvin,test,-1
+217739,"29.3,-103.3",Paul Marvin,train,2
+217741,"30.6,-103.9",Paul Marvin,train,1
+217742,"30.6,-103.9",Paul Marvin,train,1
+218283,"32.6,-117.1",Peter Boesman,train,1
+218298,"21.4,-105.2",Peter Boesman,test,-1
+218331,"19.7,-87.8",Peter Boesman,train,2
+21851,"31.9,-109.2",Chris Parrish,train,0
+218705,"37.4,-121.9",Matthias Schoebinger,train,1
+218781,"32.8,-116.5",Paul Marvin,train,1
+218996,"21.9,-98.8",Peter Boesman,train,0
+218997,"21.9,-98.8",Peter Boesman,train,0
+219000,"22.6,-99.3",Peter Boesman,train,1
+21963,"28.1,-97.4",Chris Parrish,test,-1
+21964,"28.1,-97.4",Chris Parrish,test,-1
+219889,"16.0,-93.6",Peter Boesman,train,2
+220052,"17.1,-96.5",Peter Boesman,train,1
+220090,"19.3,-103.8",Peter Boesman,train,1
+220091,"21.4,-104.9",Peter Boesman,train,1
+220837,"35.4,-94.4",Peter Boesman,test,-1
+220840,"16.7,-91.1",Peter Boesman,train,2
+221065,"35.4,-94.4",Peter Boesman,test,-1
+221324,"21.9,-98.8",Peter Boesman,train,0
+221633,"9.3,-78.8",Peter Boesman,train,2
+223351,"-8.0,-39.2",Peter Boesman,train,1
+22390,"-13.6,-71.7",Israel Aragon,test,-1
+225338,"32.3,-110.7",Scott Olmstead,train,2
+226156,"-17.0,-57.0",Peter Boesman,train,1
+230011,"21.4,-104.9",Peter Boesman,train,1
+230430,"10.5,-68.4",Peter Boesman,train,0
+231962,"29.8,-94.7",Peter Boesman,train,0
+232922,"37.4,-122.0",Robert Furrow,train,1
+232952,"33.1,-116.4",Paul Marvin,train,0
+232954,"33.2,-115.6",Paul Marvin,train,0
+232955,"30.6,-103.9",Paul Marvin,train,1
+232956,"30.6,-103.9",Paul Marvin,train,1
+232957,"30.6,-103.9",Paul Marvin,train,1
+232960,"30.2,-103.3",Paul Marvin,train,0
+232961,"30.2,-103.3",Paul Marvin,train,0
+233404,"29.6,-95.6",Danny Zapata-Henao,test,-1
+233580,"34.4,-117.9",Lance A. M. Benner,train,1
+233794,"29.6,-95.6",Danny Zapata-Henao,test,-1
+234534,"29.6,-95.6",Danny Zapata-Henao,test,-1
+234733,"34.4,-117.9",Lance A. M. Benner,train,1
+234734,"34.4,-117.9",Lance A. M. Benner,train,1
+234747,"34.3,-117.9",Lance A. M. Benner,train,0
+234775,"31.2,-97.6",Simon Kiacz,train,0
+235014,"29.6,-95.6",Danny Zapata-Henao,test,-1
+235150,"29.6,-95.6",Danny Zapata-Henao,test,-1
+235781,"29.6,-95.7",Danny Zapata-Henao,test,-1
+235786,"29.9,-98.0",Colton Robbins,train,2
+236573,"34.9,-118.4",Elias Aristides Elias,train,1
+236587,"40.9,-124.1",Elias Aristides Elias,test,-1
+237665,"31.4,-111.2",Andrew Core,test,-1
+237892,"34.9,-83.5",Ken Blankenship,train,1
+238641,"32.4,-110.7",Tim Spahr,test,-1
+238754,"-3.2,-79.3",Niels Krabbe,train,1
+239475,"34.3,-118.0",Lance A. M. Benner,train,0
+239499,"34.3,-118.0",Lance A. M. Benner,train,0
+239617,"30.1,-92.8",Dan Lane,train,2
+239819,"34.7,-114.5",Bobby Wilcox,train,2
+239821,"34.5,-114.3",Bobby Wilcox,train,1
+240038,"4.7,-75.6",Oscar Humberto Marín Gómez,train,1
+240235,"29.7,-93.9",Dan Lane,train,2
+240406,"40.5,-124.1",Elias Aristides Elias,test,-1
+240483,"40.9,-124.1",Elias Aristides Elias,test,-1
+240541,"26.9,-99.3",Jarrod Swackhamer,train,1
+241022,"33.6,-116.5",Ninad Thakoor,train,1
+241684,"31.4,-111.2",Christian Schwarz,test,-1
+243685,"34.2,-117.1",Brad Singer,test,-1
+243690,"31.7,-110.9",Ryan P. O&#039;Donnell,train,1
+244417,"26.5,-98.0",Christopher Eliot,train,2
+246080,"42.0,-71.7",Dylan Pedro,test,-1
+247990,"32.4,-94.1",L G Price,train,1
+249323,"31.4,-111.2",Lauren Harter,test,-1
+250815,"0.5,-79.2",Niels Krabbe,train,1
+252396,"42.5,-76.5",Tim Spahr,train,2
+252846,"31.7,-110.9",Jarrod Swackhamer,train,1
+252868,"31.7,-110.9",Michael Lester,train,1
+253359,"19.2,-99.5",Manuel Grosselet,train,2
+253372,"31.7,-110.9",Michael Lester,train,1
+253851,"34.1,-114.3",Bobby Wilcox,test,-1
+253878,"34.6,-114.4",Bobby Wilcox,train,1
+254052,"31.6,-111.4",David Vander Pluym,train,0
+254536,"17.1,-96.7",Manuel Grosselet,test,-1
+254711,"31.3,-109.3",Richard E. Webster,train,2
+254713,"31.3,-109.3",Richard E. Webster,train,2
+254723,"31.3,-109.3",Richard E. Webster,train,2
+254728,"31.3,-109.3",Richard E. Webster,train,2
+254730,"31.3,-109.3",Richard E. Webster,train,2
+254745,"31.3,-109.3",Richard E. Webster,train,2
+254746,"31.3,-109.3",Richard E. Webster,train,2
+254753,"31.3,-109.3",Richard E. Webster,train,2
+254755,"31.3,-109.3",Richard E. Webster,train,2
+254761,"31.8,-110.6",Richard E. Webster,train,0
+254777,"31.8,-110.6",Richard E. Webster,train,0
+254781,"31.3,-109.3",Richard E. Webster,train,2
+254789,"31.3,-109.3",Richard E. Webster,train,2
+254794,"31.9,-109.2",Richard E. Webster,train,0
+254803,"32.1,-109.1",Richard E. Webster,train,1
+254872,"31.9,-109.2",Richard E. Webster,train,0
+254873,"31.9,-109.2",Richard E. Webster,train,0
+254874,"31.3,-109.3",Richard E. Webster,train,2
+254893,"31.9,-109.2",Richard E. Webster,train,0
+254895,"31.9,-109.2",Richard E. Webster,train,0
+254896,"31.3,-109.3",Richard E. Webster,train,2
+254897,"31.9,-109.2",Richard E. Webster,train,0
+254901,"31.9,-109.2",Richard E. Webster,train,0
+254939,"28.7,-96.1",Nick Komar,train,1
+254981,"31.9,-109.2",Richard E. Webster,train,0
+254993,"31.9,-109.3",Richard E. Webster,train,2
+254997,"31.9,-109.2",Richard E. Webster,train,0
+255028,"31.9,-109.2",Richard E. Webster,train,0
+255041,"31.9,-109.2",Richard E. Webster,train,0
+255043,"32.0,-109.2",Richard E. Webster,test,-1
+255045,"31.8,-110.6",Richard E. Webster,train,0
+255047,"31.9,-109.2",Richard E. Webster,train,0
+255085,"31.9,-109.1",Richard E. Webster,train,2
+255088,"31.9,-109.1",Richard E. Webster,train,2
+255091,"32.0,-109.2",Richard E. Webster,test,-1
+255092,"31.8,-109.1",Richard E. Webster,train,1
+255093,"31.8,-109.1",Richard E. Webster,train,1
+255097,"31.9,-109.1",Richard E. Webster,train,2
+255099,"31.9,-109.1",Richard E. Webster,train,2
+255100,"32.0,-109.2",Richard E. Webster,test,-1
+255105,"31.9,-109.1",Richard E. Webster,train,2
+255109,"31.8,-109.1",Richard E. Webster,train,1
+255111,"31.8,-109.1",Richard E. Webster,train,1
+255134,"31.3,-109.3",Richard E. Webster,train,2
+255137,"31.3,-109.3",Richard E. Webster,train,2
+255152,"31.6,-109.7",Richard E. Webster,test,-1
+255157,"32.1,-109.1",Richard E. Webster,train,1
+255158,"31.3,-109.3",Richard E. Webster,train,2
+255165,"32.0,-109.2",Richard E. Webster,test,-1
+255167,"31.4,-109.4",Richard E. Webster,train,2
+255236,"32.1,-109.1",Richard E. Webster,train,1
+255238,"31.6,-109.7",Richard E. Webster,test,-1
+255241,"32.1,-109.1",Richard E. Webster,train,1
+255247,"32.1,-109.1",Richard E. Webster,train,1
+255249,"32.1,-109.1",Richard E. Webster,train,1
+255261,"31.3,-109.3",Richard E. Webster,train,2
+255286,"31.3,-109.3",Richard E. Webster,train,2
+255288,"32.1,-109.1",Richard E. Webster,train,1
+255306,"34.3,-114.0",Eric Hough,train,1
+255309,"34.3,-114.0",Eric Hough,train,1
+255317,"32.0,-109.2",Richard E. Webster,test,-1
+255321,"32.1,-109.1",Richard E. Webster,train,1
+255370,"29.9,-97.9",Colton Robbins,test,-1
+255699,"33.0,-117.1",Joshua Jaeger,train,0
+256611,"34.3,-114.0",Eric Hough,train,1
+256615,"32.6,-110.3",Eric Hough,train,2
+256663,"15.8,-93.0",Frank Lambert,train,1
+256674,"15.8,-93.0",Frank Lambert,train,1
+257286,"-2.2,-80.9",John V. Moore,train,1
+261426,"33.1,-117.1",Joshua Jaeger,train,1
+26188,"51.3,-0.5",Stuart Fisher,train,0
+264029,"40.9,-124.1",Elias Aristides Elias,test,-1
+264030,"40.9,-124.1",Elias Aristides Elias,test,-1
+264031,"40.9,-124.1",Elias Aristides Elias,test,-1
+264978,"40.9,-124.1",theroamingfro,test,-1
+265366,"34.2,-109.3",Eric Hough,train,0
+265419,"-33.0,-68.9",Arq. Juan Yazlli,train,2
+266478,"5.5,118.3",Marc Anderson,train,2
+266675,"-12.2,-77.0",Dan Lane,train,0
+266898,"33.7,-114.5",Eric Hough,test,-1
+266899,"33.7,-114.5",Eric Hough,test,-1
+266900,"33.7,-114.5",Eric Hough,test,-1
+267045,"33.6,-117.7",Elisa Yang ,train,2
+267558,"32.8,-117.0",Joshua Jaeger,train,0
+268218,"31.3,-109.3",Richard E. Webster,train,2
+268226,"31.9,-109.2",Richard E. Webster,train,0
+268227,"32.1,-109.1",Richard E. Webster,train,1
+268235,"32.1,-109.1",Richard E. Webster,train,1
+268529,"16.9,-93.5",Frank Lambert,train,2
+269466,"62.4,-143.4",Davyd Betchkal,train,0
+270170,"31.3,-109.3",Richard E. Webster,train,2
+27580,"34.7,-120.0",Andrew Spencer,test,-1
+276336,"-2.4,-80.5",Jonas Nilsson,train,0
+276858,"12.9,-87.5",Orlando Jarquín G.,test,-1
+276945,"71.3,-156.6",Frank Lambert,train,1
+277105,"26.8,-97.7",Paul Marvin,train,0
+277117,"26.8,-97.7",Paul Marvin,train,0
+27740,"29.3,-103.3",Daniel Lane,train,2
+277743,"26.1,-98.0",Paul Marvin,train,1
+277745,"26.1,-98.0",Paul Marvin,train,1
+277897,"32.6,-110.3",Eric Hough,train,2
+277904,"32.6,-110.3",Eric Hough,train,2
+277905,"32.6,-110.3",Eric Hough,train,2
+277945,"33.7,-114.5",Eric Hough,test,-1
+277978,"8.8,39.0",Andrew Spencer,train,0
+278594,"26.1,-98.1",Paul Marvin,train,0
+279148,"31.4,-110.3",Nick Komar,train,2
+279570,"31.4,-110.3",Nick Komar,train,2
+280235,"-24.7,28.7",Peter Boesman,train,0
+280869,"51.3,3.6",Peter Boesman,train,1
+280904,"53.4,6.2",Peter Boesman,test,-1
+281906,"32.4,-111.1",Pat Goltz,train,2
+282099,"31.9,-109.2",Paul Marvin,train,0
+282101,"31.9,-109.2",Paul Marvin,train,0
+282213,"31.4,-111.2",David Vander Pluym,test,-1
+282214,"31.4,-111.2",David Vander Pluym,test,-1
+282320,"34.3,-119.3",David Vander Pluym,train,0
+282797,"33.7,-114.5",Eric Hough,test,-1
+282868,"34.9,-110.2",Eric Hough,train,1
+282870,"34.9,-110.2",Eric Hough,train,1
+282871,"34.9,-110.2",Eric Hough,train,1
+283193,"31.9,-113.0",Jarrod Swackhamer,train,0
+283222,"33.2,-115.6",Eric Hough,train,0
+283284,"33.4,-114.7",Eric Hough,train,0
+283287,"33.4,-114.7",Eric Hough,train,0
+283391,"34.3,-110.6",Eric Hough,train,0
+283395,"33.7,-114.5",Eric Hough,test,-1
+283528,"34.3,-114.0",Eric Hough,train,1
+283542,"33.2,-115.6",Paul Marvin,train,0
+283566,"34.1,-114.3",Eric Hough,test,-1
+283624,"61.2,-151.0",Garrett MacDonald,train,2
+283738,"32.8,-117.2",Paul Marvin,train,1
+284759,"50.4,8.9",brickegickel,train,0
+285278,"26.1,-98.1",Paul Marvin,train,0
+285314,"26.2,-98.4",Paul Marvin,train,2
+285329,"26.2,-98.4",Paul Marvin,train,2
+285330,"26.1,-98.1",Paul Marvin,train,0
+285331,"27.0,-99.4",Paul Marvin,train,2
+285347,"26.6,-99.1",Paul Marvin,train,2
+285355,"26.6,-99.1",Paul Marvin,train,2
+286418,"27.0,-99.4",Paul Marvin,train,2
+286607,"33.1,-115.6",Paul Marvin,train,2
+286680,"33.1,-115.6",Paul Marvin,train,2
+287289,"42.8,-70.8",Nick Komar,train,1
+28735,"15.4,-61.3",Jesse Fagan,train,1
+287510,"31.4,-110.2",Jarrod Swackhamer,train,1
+287772,"35.0,-111.8",David Vander Pluym,train,2
+287788,"35.0,-110.6",Eric Hough,train,1
+287904,"32.0,-112.8",Eric Hough,train,2
+288450,"34.8,-114.5",David Vander Pluym,train,1
+288676,"37.4,-6.0",José Carlos Sires,train,2
+28871,"23.1,-99.1",Daniel Lane,train,0
+288792,"35.5,-120.6",Thomas G. Graves,train,0
+288906,"31.9,-109.3",Eric Hough,train,2
+288911,"31.8,-109.3",Eric Hough,train,1
+288914,"34.8,-114.6",Eric Hough,train,1
+289049,"34.3,-114.2",Lauren Harter,train,0
+289195,"34.2,-118.1",Lance A. M. Benner,test,-1
+289205,"34.2,-118.1",Lance A. M. Benner,test,-1
+289226,"35.3,-120.8",Thomas G. Graves,train,0
+289227,"35.3,-120.8",Thomas G. Graves,train,0
+289242,"32.0,-112.8",Eric Hough,train,2
+289243,"32.0,-112.8",Eric Hough,train,2
+292115,"34.3,-110.0",Eric Hough,train,0
+292117,"34.3,-110.0",Eric Hough,train,0
+292274,"32.7,-117.2",Eric Hough,test,-1
+292305,"28.4,-109.0",Eric Hough,test,-1
+292588,"31.9,-109.1",Ken Blankenship,train,2
+292690,"34.2,-118.1",Lance A. M. Benner,test,-1
+292691,"34.2,-118.1",Lance A. M. Benner,test,-1
+293097,"39.3,-74.7",Mark Tower,train,0
+293298,"31.1,-99.4",Hal Mitchell,train,1
+29357,"34.0,-119.7",Andrew Spencer,train,0
+29368,"33.3,-115.8",Andrew Spencer,train,2
+29369,"32.9,-114.5",Andrew Spencer,test,-1
+29372,"33.3,-115.8",Andrew Spencer,train,2
+293945,"36.3,-119.4",Jim Holmes,train,1
+293946,"36.3,-119.4",Jim Holmes,train,1
+294183,"32.8,-114.5",David Vander Pluym,train,0
+294965,"47.7,-122.3",Bruce Lagerquist,test,-1
+295362,"48.3,-69.4",Martin St-Michel,test,-1
+295509,"48.3,-69.4",Martin St-Michel,test,-1
+295513,"48.3,-69.4",Martin St-Michel,test,-1
+296310,"36.5,-84.7",Antonio Xeira,train,2
+296612,"33.1,-115.7",Joshua Jaeger,train,2
+29662,"23.1,-99.1",Daniel Lane,train,0
+296694,"-11.0,-76.2",Ross Gallardy,train,0
+296762,"48.7,-95.5",Paul Marvin,train,2
+296918,"33.4,-111.7",Eric Hough,train,2
+296926,"34.2,-117.8",Lance A. M. Benner,train,0
+296933,"30.5,-99.8",Eric Hough,train,0
+296952,"36.3,-119.4",Christopher Adler,train,1
+297287,"33.3,-111.2",Nick Komar,test,-1
+297296,"33.3,-111.2",Nick Komar,test,-1
+297440,"36.0,-118.4",Ross Gallardy,train,0
+297453,"34.6,-120.1",Ross Gallardy,test,-1
+297454,"34.6,-120.1",Ross Gallardy,test,-1
+297459,"34.6,-120.1",Ross Gallardy,test,-1
+297460,"34.6,-120.1",Ross Gallardy,test,-1
+297468,"35.0,-120.6",Ross Gallardy,train,1
+297489,"33.4,-112.8",Ross Gallardy,train,0
+297544,"29.4,-103.5",Ross Gallardy,test,-1
+297545,"29.4,-103.5",Ross Gallardy,test,-1
+297546,"29.4,-103.5",Ross Gallardy,test,-1
+297548,"29.4,-103.5",Ross Gallardy,test,-1
+297549,"29.4,-103.5",Ross Gallardy,test,-1
+297973,"34.8,-118.1",Lance A. M. Benner,train,0
+298203,"31.9,-109.2",Paul Marvin,train,0
+298379,"31.9,-109.2",Paul Marvin,train,0
+298401,"33.8,-116.5",Jim Holmes,train,0
+298561,"31.4,-110.3",Paul Marvin,train,2
+299206,"56.7,-111.4",Julie,test,-1
+299237,"27.0,-99.4",Paul Marvin,train,2
+299238,"27.0,-99.4",Paul Marvin,train,2
+299259,"33.3,-116.4",Paul Marvin,test,-1
+299260,"33.3,-116.4",Paul Marvin,test,-1
+299602,"31.7,-110.9",Paul Marvin,train,1
+302316,"28.3,-97.3",Dan Lane,train,2
+302323,"33.0,-116.3",Paul Marvin,train,2
+302324,"33.7,-118.0",Paul Marvin,train,0
+302326,"33.7,-118.0",Paul Marvin,train,0
+302327,"33.7,-118.0",Paul Marvin,train,0
+302329,"33.7,-118.0",Paul Marvin,train,0
+302349,"33.7,-118.0",Paul Marvin,train,0
+302351,"33.7,-118.0",Paul Marvin,train,0
+302354,"33.7,-118.0",Paul Marvin,train,0
+302358,"33.7,-118.0",Paul Marvin,train,0
+302362,"33.7,-118.0",Paul Marvin,train,0
+302365,"33.7,-118.0",Paul Marvin,train,0
+302378,"33.7,-118.0",Paul Marvin,train,0
+302398,"33.7,-118.0",Paul Marvin,train,0
+302649,"33.7,-118.0",Paul Marvin,train,0
+302650,"33.7,-118.0",Paul Marvin,train,0
+302651,"33.7,-118.0",Paul Marvin,train,0
+302760,"33.7,-118.0",Paul Marvin,train,0
+302765,"44.4,11.5",Alex Borrini,train,2
+302833,"31.4,-110.3",Ken Blankenship,train,2
+302834,"31.4,-110.3",Ken Blankenship,train,2
+302838,"32.6,-117.1",Paul Marvin,train,1
+302875,"33.7,-118.0",Paul Marvin,train,0
+302876,"33.7,-118.0",Paul Marvin,train,0
+302877,"33.7,-118.0",Paul Marvin,train,0
+302955,"52.8,-119.2",James Bradley,train,0
+303013,"34.2,-118.1",Lance A. M. Benner,test,-1
+304174,"20.8,-86.9",Tom Auer,train,0
+304192,"34.2,-118.1",Lance A. M. Benner,test,-1
+304194,"34.2,-118.1",Lance A. M. Benner,test,-1
+304533,"33.7,-117.6",Anthony Gliozzo,train,1
+304572,"15.3,73.9",Mandar Bhagat,train,2
+304798,"34.3,-118.1",Lance A. M. Benner,train,2
+304867,"33.6,-117.6",chiccadee,train,0
+305678,"27.0,-99.4",Paul Marvin,train,2
+306127,"33.1,-117.1",Nick Komar,train,1
+306130,"33.1,-117.1",Nick Komar,train,1
+306133,"33.4,-117.2",Nick Komar,train,2
+306539,"26.5,-97.6",Bryan Calk,train,0
+306864,"38.0,-122.1",Steve Lombardi,train,1
+307856,"35.3,-120.7",Thomas G. Graves,train,1
+308018,"33.2,-115.6",Paul Marvin,train,0
+308223,"42.4,-76.4",Tom Auer,train,1
+310942,"29.6,-94.5",Ken Blankenship,train,0
+310943,"29.6,-94.5",Ken Blankenship,train,0
+311054,"35.2,-119.8",Thomas G. Graves,train,0
+311055,"35.2,-119.8",Thomas G. Graves,train,0
+311616,"19.5,-99.0",Manuel Grosselet,train,1
+312331,"4.6,-74.1",GABRIEL LEITE,train,1
+312435,"41.9,-88.2",Matt Wistrand,train,2
+312710,"41.6,-87.9",Matt Wistrand,train,2
+312739,"26.2,-98.4",John Kaye,train,2
+312755,"35.4,-120.7",Thomas G. Graves,test,-1
+312798,"14.4,-89.4",Guillermo Funes,train,0
+312801,"14.4,-89.4",Guillermo Funes,train,0
+313091,"34.4,-117.9",Lance A. M. Benner,train,1
+313093,"34.2,-117.7",Lance A. M. Benner,train,0
+313116,"34.2,-117.7",Lance A. M. Benner,train,0
+313323,"42.0,-79.4",Jim Berry,test,-1
+31348,"43.1,-82.6",Allen T. Chartier,test,-1
+313537,"36.4,-120.6",Alex Rinkert,test,-1
+313790,"36.0,-84.2",Bates Estabrooks,train,2
+313807,"34.2,-118.1",Lance A. M. Benner,test,-1
+314140,"31.7,-110.9",Nick Komar,train,1
+314488,"31.7,-110.4",Ken Blankenship,test,-1
+314489,"31.5,-110.7",Ken Blankenship,test,-1
+31490,"16.9,-93.1",Daniel Lane,train,1
+315107,"34.3,-118.0",Lance A. M. Benner,train,0
+315696,"33.5,-111.2",Ryan P. O&#039;Donnell,train,1
+316019,"31.4,-111.2",Ken Blankenship,test,-1
+316021,"31.4,-111.2",Ken Blankenship,test,-1
+316116,"34.1,-91.1",Hal Mitchell,train,0
+316276,"26.1,-80.4",Sue Riffe,train,1
+316341,"34.4,-89.5",J.R. Rigby,train,0
+316346,"31.9,-109.3",Steve Hampton,train,2
+316535,"30.0,-93.1",Jim Holmes,train,1
+317058,"31.9,-109.2",Russ Wigh,train,0
+317088,"31.9,-109.2",Russ Wigh,train,0
+317167,"30.0,-93.1",Dan Lane,train,1
+317215,"34.2,-118.1",Lance A. M. Benner,test,-1
+317328,"34.3,-117.9",Lance A. M. Benner,train,0
+317959,"31.9,-109.3",Jim Holmes,train,2
+317966,"31.9,-109.3",Jim Holmes,train,2
+317997,"31.7,-110.9",Bobby Wilcox,train,1
+317998,"31.7,-110.9",Bobby Wilcox,train,1
+318018,"37.3,-120.8",Thomas G. Graves,test,-1
+318144,"32.7,-114.6",Bobby Wilcox,test,-1
+318813,"32.8,-117.2",Joshua Jaeger,train,1
+318822,"33.0,-117.0",Joshua Jaeger,train,0
+31890,"33.5,-111.7",Scott Olmstead,test,-1
+319009,"49.9,-6.3",Ashley Fisher,test,-1
+319139,"38.5,-121.5",Jim Holmes,train,0
+319417,"31.4,-110.7",Scott Olmstead,train,1
+319418,"31.4,-110.7",Scott Olmstead,train,1
+320102,"36.0,-118.1",Vincent Weber,train,1
+320177,"39.2,-75.5",Jerald R,test,-1
+320632,"26.2,-98.4",Paul Marvin,train,2
+320646,"26.2,-98.4",Paul Marvin,train,2
+320648,"26.2,-98.4",Paul Marvin,train,2
+320650,"26.2,-98.4",Paul Marvin,train,2
+320651,"26.2,-98.4",Paul Marvin,train,2
+320664,"26.2,-98.4",Paul Marvin,train,2
+320665,"26.2,-98.4",Paul Marvin,train,2
+320746,"40.4,-105.1",Nick Komar,train,2
+321715,"32.0,-109.2",Richard E. Webster,test,-1
+321728,"31.9,-109.2",Richard E. Webster,train,0
+321730,"32.7,-109.9",Richard E. Webster,train,2
+321731,"32.7,-109.8",Richard E. Webster,test,-1
+321850,"31.3,-109.3",Richard E. Webster,train,2
+321957,"31.9,-109.1",Richard E. Webster,train,2
+322234,"31.9,-109.2",Richard E. Webster,train,0
+322235,"31.9,-109.2",Richard E. Webster,train,0
+322238,"31.9,-109.2",Richard E. Webster,train,0
+322245,"31.9,-109.2",Richard E. Webster,train,0
+322247,"31.9,-109.2",Richard E. Webster,train,0
+322248,"31.9,-109.2",Richard E. Webster,train,0
+322250,"31.9,-109.2",Richard E. Webster,train,0
+322253,"31.9,-109.2",Richard E. Webster,train,0
+322462,"31.7,-110.8",Jim Holmes,train,1
+322463,"31.7,-110.8",Jim Holmes,train,1
+322470,"39.7,-76.1",Brian Henderson,train,0
+322680,"64.5,-165.2",Peter Boesman,train,1
+322730,"14.0,-87.2",Alfonso Auerbach,train,2
+323011,"63.7,-149.0",Peter Boesman,train,1
+323430,"31.6,-111.0",Paul Marvin,test,-1
+323432,"31.6,-111.0",Paul Marvin,test,-1
+323434,"31.6,-111.0",Paul Marvin,test,-1
+323435,"31.6,-111.0",Paul Marvin,test,-1
+323527,"32.6,-109.8",Scott Olmstead,test,-1
+323983,"33.2,-115.6",Paul Marvin,train,0
+324095,"33.2,-115.6",Paul Marvin,train,0
+324278,"31.9,-109.2",Richard E. Webster,train,0
+324290,"31.9,-109.2",Richard E. Webster,train,0
+324297,"31.9,-109.2",Richard E. Webster,train,0
+324494,"31.9,-109.2",Richard E. Webster,train,0
+324736,"33.1,-115.5",Paul Marvin,train,0
+324774,"32.6,-116.9",Paul Marvin,test,-1
+324786,"32.6,-116.9",Paul Marvin,test,-1
+324787,"32.6,-116.9",Paul Marvin,test,-1
+324789,"32.1,-95.9",Dell Little,train,2
+324813,"39.6,-76.2",Brian Henderson,train,0
+325373,"38.6,-121.3",Jim Holmes,train,0
+325493,"18.7,-99.4",Manuel Grosselet,test,-1
+325528,"44.1,-89.7",Ross Gallardy,train,1
+325572,"26.1,-98.0",Brian Henderson,train,1
+325748,"42.5,-87.8",Matt Wistrand,train,1
+326250,"33.5,-111.9",Nick Komar,test,-1
+326275,"31.7,-110.9",Nick Komar,train,1
+326324,"41.1,-123.5",Ken Burton,train,1
+326441,"31.7,-110.9",Nick Komar,train,1
+327130,"31.4,-110.3",Ken Blankenship,train,2
+327654,"33.0,-117.0",Joshua Jaeger,train,0
+328180,"38.6,-121.8",Steve Hampton,train,0
+329439,"34.3,-118.1",Lance A. M. Benner,train,2
+329440,"34.3,-118.1",Lance A. M. Benner,train,2
+329452,"34.3,-118.1",Lance A. M. Benner,train,2
+329453,"34.3,-118.1",Lance A. M. Benner,train,2
+329454,"34.3,-118.1",Lance A. M. Benner,train,2
+329459,"34.3,-118.1",Lance A. M. Benner,train,2
+329460,"34.3,-118.1",Lance A. M. Benner,train,2
+329461,"34.3,-118.1",Lance A. M. Benner,train,2
+330111,"33.0,-117.0",Joshua Jaeger,train,0
+330369,"-9.8,-65.2",Caio Brito,train,1
+331423,"45.0,-74.5",Martin St-Michel,train,2
+331656,"37.9,-122.0",Denise Wight,train,1
+331741,"33.6,-117.7",Anthony Gliozzo,train,2
+331742,"33.6,-117.7",Anthony Gliozzo,train,2
+331743,"33.6,-117.7",Anthony Gliozzo,train,2
+332336,"40.9,-124.1",Rob Fowler,test,-1
+332645,"36.5,-121.2",Aidan Place,train,0
+333419,"31.9,-106.6",Wyatt Egelhoff,train,0
+333894,"55.4,-123.2",James Bradley,train,1
+334632,"29.6,-100.5",Scott Gravette,train,0
+334747,"16.3,-93.9",Richard E. Webster,train,1
+334776,"29.6,-100.5",Scott Gravette,train,0
+335126,"48.7,-112.4",Thomas Magarian,train,0
+335127,"40.8,-77.5",Joe Gyekis,train,2
+336511,"53.5,-1.0",VlkStinu,test,-1
+340495,"26.1,-98.0",Michael Lester,train,1
+340608,"64.1,24.5",Tero Linjama,train,2
+34085,"31.9,-104.9",Andrew Spencer,train,2
+34086,"31.9,-104.9",Andrew Spencer,train,2
+34087,"31.9,-104.9",Andrew Spencer,train,2
+34240,"29.2,-103.4",Andrew Spencer,train,1
+34251,"29.3,-103.3",Andrew Spencer,train,2
+343545,"48.6,-112.3",Thomas Magarian,train,1
+343585,"35.4,-120.7",Jay Carroll,test,-1
+343957,"-25.9,-52.9",Luis Gustavo Rios,train,2
+34418,"31.4,-111.2",Andrew Spencer,test,-1
+34437,"31.4,-111.2",Andrew Spencer,test,-1
+34454,"31.6,-111.3",Andrew Spencer,test,-1
+34582,"31.6,-111.3",Andrew Spencer,test,-1
+34583,"31.6,-111.3",Andrew Spencer,test,-1
+34584,"31.6,-111.3",Andrew Spencer,test,-1
+345877,"32.6,-116.2",Paul Marvin,train,2
+345879,"33.2,-115.6",Paul Marvin,train,0
+345950,"31.9,-109.1",Richard Dunn,train,2
+346159,"31.9,-109.2",Antonio Xeira,train,0
+346160,"31.9,-109.2",Antonio Xeira,train,0
+346215,"37.6,-120.0",Antonio Xeira,train,2
+34624,"31.4,-111.2",Andrew Spencer,test,-1
+346293,"32.0,-109.4",Antonio Xeira,train,1
+34631,"31.9,-109.1",Andrew Spencer,train,2
+34632,"31.9,-109.1",Andrew Spencer,train,2
+34633,"31.4,-110.3",Andrew Spencer,train,2
+34634,"31.4,-110.3",Andrew Spencer,train,2
+34635,"31.4,-110.3",Andrew Spencer,train,2
+34646,"31.9,-109.2",Andrew Spencer,train,0
+34653,"31.9,-109.2",Andrew Spencer,train,0
+34654,"31.9,-109.2",Andrew Spencer,train,0
+347903,"38.6,-121.4",Jim Holmes,train,2
+347905,"38.6,-121.4",Jim Holmes,train,2
+34825,"31.6,-111.3",Andrew Spencer,test,-1
+34826,"31.6,-111.3",Andrew Spencer,test,-1
+348660,"30.4,-115.9",Richard E. Webster,test,-1
+348985,"32.6,-117.1",Paul Marvin,train,1
+349605,"31.5,-110.8",Paul Marvin,train,1
+350292,"32.8,-117.2",Paul Marvin,train,1
+350438,"33.1,-117.3",Paul Marvin,test,-1
+350734,"33.1,-117.3",Christopher Adler,test,-1
+350735,"33.1,-117.3",Christopher Adler,test,-1
+350764,"32.2,-111.0",Janine McCabe,test,-1
+350768,"-24.1,-65.5",Luis Fernandez Campos,test,-1
+350994,"32.2,-111.0",Janine McCabe,test,-1
+351206,"34.2,-117.7",Lance A. M. Benner,train,0
+351207,"34.2,-117.7",Lance A. M. Benner,train,0
+351208,"34.2,-117.7",Lance A. M. Benner,train,0
+351209,"34.2,-117.7",Lance A. M. Benner,train,0
+351210,"34.2,-117.7",Lance A. M. Benner,train,0
+351291,"35.1,-120.6",Antonio Xeira,train,1
+351321,"26.6,-98.1",Dan Lane,train,1
+351546,"32.0,-109.4",Antonio Xeira,train,1
+351643,"40.0,-105.1",Ted Floyd,train,2
+351819,"32.2,-109.8",Antonio Xeira,train,0
+352645,"32.6,-117.1",Joshua Jaeger,train,1
+353082,"13.9,-89.1",Julio Eduardo Aguilera-Ortega,train,0
+353100,"33.7,-117.9",Trish,train,0
+35317,"31.7,-110.9",Andrew Spencer,train,1
+35320,"31.7,-110.9",Andrew Spencer,train,1
+35376,"31.4,-111.2",Andrew Spencer,test,-1
+35378,"31.5,-110.7",Andrew Spencer,test,-1
+35417,"31.9,-109.1",Andrew Spencer,train,2
+354696,"38.7,-119.8",David Vander Pluym,train,0
+354697,"38.7,-119.8",David Vander Pluym,train,0
+354698,"38.7,-119.8",David Vander Pluym,train,0
+354707,"64.5,-164.8",Frank Lambert,train,1
+354743,"64.8,-166.0",Frank Lambert,train,2
+356206,"61.2,-149.9",Frank Lambert,train,2
+357022,"38.3,-122.4",Jim Holmes,train,0
+357023,"38.3,-122.4",Jim Holmes,train,0
+357033,"38.2,-122.3",Jim Holmes,train,2
+357035,"38.2,-122.3",Jim Holmes,train,2
+357037,"38.2,-122.3",Jim Holmes,train,2
+357088,"30.8,-91.6",Dan Lane,train,0
+357171,"37.2,26.8",Tassos Sakoulis,train,1
+357526,"37.2,-120.6",Thomas G. Graves,train,2
+357533,"37.2,-120.6",Thomas G. Graves,train,2
+357534,"37.2,-120.6",Thomas G. Graves,train,2
+357650,"37.2,-120.6",Thomas G. Graves,train,2
+357655,"37.2,-120.6",Thomas G. Graves,train,2
+357657,"37.2,-120.6",Thomas G. Graves,train,2
+357658,"37.2,-120.6",Thomas G. Graves,train,2
+357659,"37.2,-120.6",Thomas G. Graves,train,2
+357661,"37.2,-120.6",Thomas G. Graves,train,2
+357662,"37.2,-120.6",Thomas G. Graves,train,2
+357666,"37.2,-120.6",Thomas G. Graves,train,2
+357669,"37.2,-120.6",Thomas G. Graves,train,2
+357940,"33.0,-115.6",Thomas G. Graves,train,1
+357953,"33.2,-115.6",Thomas G. Graves,train,0
+357955,"33.2,-115.6",Thomas G. Graves,train,0
+357964,"33.2,-115.6",Thomas G. Graves,train,0
+357976,"33.2,-115.6",Thomas G. Graves,train,0
+357979,"33.2,-115.6",Thomas G. Graves,train,0
+357981,"33.2,-115.6",Thomas G. Graves,train,0
+357983,"33.2,-115.6",Thomas G. Graves,train,0
+358350,"32.0,-109.4",Antonio Xeira,train,1
+358551,"39.8,3.1",Jerome Fischer,train,1
+358681,"32.9,-116.9",Paul Marvin,train,2
+358682,"32.8,-117.2",Paul Marvin,train,1
+358846,"38.2,-122.0",Jim Holmes,train,1
+358847,"38.2,-122.0",Jim Holmes,train,1
+358849,"38.2,-121.9",Jim Holmes,train,1
+358989,"26.5,-99.1",David Sarkozi,test,-1
+359349,"35.0,-120.6",Thomas G. Graves,train,1
+359350,"33.2,-115.6",Thomas G. Graves,train,0
+359467,"33.8,-117.7",Anthony Gliozzo,train,1
+360233,"38.5,-121.5",Jim Holmes,train,0
+360352,"38.5,-122.0",Jim Holmes,train,0
+360576,"31.5,-110.4",Ken Blankenship,test,-1
+360610,"26.2,-97.3",Paul Marvin,train,1
+360620,"26.2,-97.3",Paul Marvin,train,1
+360802,"31.9,-109.1",Antonio Xeira,train,2
+360953,"26.1,-98.1",Paul Marvin,train,0
+360954,"26.1,-98.1",Paul Marvin,train,0
+360998,"31.9,-109.1",Antonio Xeira,train,2
+361496,"26.1,-98.1",Paul Marvin,train,0
+361865,"38.3,-104.7",Frank Lambert,test,-1
+362105,"33.0,-115.6",Paul Marvin,train,1
+362209,"36.7,-121.2",Paul Marvin,train,2
+362240,"26.2,-98.4",Paul Marvin,train,2
+362244,"26.2,-98.4",Paul Marvin,train,2
+362267,"26.2,-97.3",Paul Marvin,train,1
+362401,"32.6,-117.1",Paul Marvin,train,1
+362438,"40.7,-124.2",Paul Marvin,train,0
+362614,"36.8,-113.5",Michael Lester,train,0
+362625,"27.7,-81.4",Patrick Blake,train,2
+363447,"35.5,-120.7",Thomas G. Graves,train,1
+363563,"31.9,-110.0",Scott Olmstead,train,2
+363564,"31.9,-110.0",Scott Olmstead,train,2
+363565,"31.9,-110.0",Scott Olmstead,train,2
+364284,"31.5,-110.4",Ken Blankenship,test,-1
+365158,"31.5,-110.3",Ken Blankenship,train,0
+366370,"30.3,-97.9",Joseph M. Hood,train,0
+367257,"39.4,-122.2",Jim Holmes,train,0
+367258,"39.4,-122.2",Jim Holmes,train,0
+367259,"38.5,-121.1",Jim Holmes,train,0
+367437,"14.6,-88.7",Oliver Komar,train,2
+367668,"30.6,-103.9",Thomas Beverly,train,1
+367713,"13.2,-86.1",Nick Komar,train,2
+367890,"34.0,-116.2",Steve Hampton,train,0
+368412,"26.6,-98.1",Dan Lane,train,1
+368413,"26.6,-98.1",Dan Lane,train,1
+368414,"26.6,-98.1",Dan Lane,train,1
+368421,"26.6,-98.1",Dan Lane,train,1
+368437,"26.6,-98.1",Dan Lane,train,1
+368439,"26.6,-98.1",Dan Lane,train,1
+368443,"26.6,-98.1",Dan Lane,train,1
+368447,"26.6,-98.1",Dan Lane,train,1
+368458,"26.6,-98.1",Dan Lane,train,1
+368467,"26.6,-98.1",Dan Lane,train,1
+368470,"26.6,-98.1",Dan Lane,train,1
+368476,"26.6,-98.1",Dan Lane,train,1
+368477,"26.6,-98.1",Dan Lane,train,1
+368478,"26.6,-98.1",Dan Lane,train,1
+368480,"26.6,-98.1",Dan Lane,train,1
+368502,"26.6,-98.1",Dan Lane,train,1
+368504,"26.6,-98.1",Dan Lane,train,1
+368506,"26.6,-98.1",Dan Lane,train,1
+368507,"26.6,-98.1",Dan Lane,train,1
+369706,"-42.6,-74.1",Bobby Wilcox,train,2
+370834,"31.9,-109.2",Russ Wigh,train,0
+371822,"25.8,-98.7",Manuel Grosselet,train,1
+372609,"31.4,-111.2",theroamingfro,test,-1
+372841,"34.3,-118.1",Lance A. M. Benner,train,2
+372842,"34.3,-118.1",Lance A. M. Benner,train,2
+372843,"34.3,-118.1",Lance A. M. Benner,train,2
+372867,"31.9,-109.2",Vicki Dern,train,0
+373653,"41.7,-87.9",Kirk LaGory,train,2
+373788,"35.3,-120.8",Thomas G. Graves,train,0
+373924,"31.9,-109.3",Scott Olmstead,train,2
+373926,"31.9,-109.3",Scott Olmstead,train,2
+374514,"34.2,-118.2",Lance A. M. Benner,train,0
+374849,"35.0,-76.3",Skip Russell,train,1
+375708,"33.9,-117.3",Jonathan Fosdick,train,1
+375736,"40.2,-75.4",Brian Henderson,train,0
+376035,"32.0,-109.4",Antonio Xeira,train,1
+376069,"40.6,-74.2",William Whitehead,train,2
+376286,"35.3,-120.4",Thomas G. Graves,train,2
+377109,"35.3,-120.4",Thomas G. Graves,train,2
+377564,"32.3,-111.1",Pat Goltz,train,1
+380362,"38.5,-121.6",Steve Hampton,train,0
+382328,"29.7,-95.4",Kent Livezey,train,0
+382332,"29.7,-95.4",Kent Livezey,train,0
+382647,"34.2,-116.8",Lance A. M. Benner,train,1
+382648,"34.2,-116.8",Lance A. M. Benner,train,1
+382649,"34.2,-116.8",Lance A. M. Benner,train,1
+382650,"34.2,-116.8",Lance A. M. Benner,train,1
+382731,"30.7,-104.1",Thomas Beverly,train,2
+383119,"32.0,-109.4",Aidan Place,train,1
+383163,"32.3,-111.1",Pat Goltz,train,1
+383460,"33.9,-112.7",Eric Hough,train,1
+384011,"31.7,-110.1",fernando mondaca fernandez,train,2
+384686,"46.2,-72.7",Martin St-Michel,test,-1
+384885,"31.5,-110.9",Antonio Xeira,train,0
+384903,"31.5,-110.9",Antonio Xeira,train,0
+384948,"33.1,-117.3",Paul Marvin,test,-1
+384949,"33.1,-117.3",Paul Marvin,test,-1
+384950,"33.1,-117.3",Paul Marvin,test,-1
+384955,"33.7,-117.9",Paul Marvin,train,0
+384979,"40.6,-124.2",Paul Marvin,train,2
+384980,"40.6,-124.2",Paul Marvin,train,2
+385016,"26.1,-98.1",Paul Marvin,train,0
+385331,"34.2,-117.7",Lance A. M. Benner,train,0
+385694,"33.2,-115.6",Paul Marvin,train,0
+385695,"33.2,-115.6",Paul Marvin,train,0
+386043,"33.6,-117.6",Kat Avila,train,0
+387926,"32.6,-117.1",Paul Marvin,train,1
+387927,"32.6,-117.1",Paul Marvin,train,1
+388125,"34.2,-118.1",Lance A. M. Benner,test,-1
+388267,"48.4,-113.3",Thomas Magarian,train,0
+388268,"48.4,-113.3",Thomas Magarian,train,0
+388404,"-9.7,-65.1",Felipe Arantes,train,2
+388654,"14.0,-87.0",Oliver Komar,test,-1
+389995,"46.0,-121.6",Andy Martin,test,-1
+390286,"32.7,-116.8",Paul Marvin,train,0
+391022,"14.0,-87.2",Alfonso Auerbach,train,2
+391567,"16.7,-92.6",Nick Komar,train,1
+391780,"16.9,-93.5",Nick Komar,train,2
+392770,"40.4,-75.5",Brian Henderson,train,2
+392967,"31.9,-109.1",Antonio Xeira,train,2
+392969,"31.9,-109.1",Antonio Xeira,train,2
+393469,"32.9,-114.5",Lauren Harter,test,-1
+393474,"27.0,-108.9",Lauren Harter,test,-1
+394927,"34.2,-118.1",Lance A. M. Benner,test,-1
+394928,"34.2,-118.1",Lance A. M. Benner,test,-1
+394929,"34.2,-118.1",Lance A. M. Benner,test,-1
+394930,"34.2,-118.1",Lance A. M. Benner,test,-1
+395016,"40.4,-105.2",Nick Komar,train,1
+395198,"32.6,-116.9",Paul Marvin,test,-1
+395202,"40.9,-124.1",Paul Marvin,test,-1
+395476,"33.7,-117.9",Kat Avila,train,0
+395878,"31.3,-109.3",Richard E. Webster,train,2
+396290,"34.3,-113.6",Janine McCabe,train,1
+396298,"33.2,-110.5",Janine McCabe,train,0
+396301,"33.5,-111.9",Janine McCabe,test,-1
+396598,"15.6,-88.0",Francisco Dubon,test,-1
+396646,"70.9,148.0",Sunny,train,0
+3974,"23.6,-105.8",Nathan Pieplow,train,2
+398299,"32.3,-111.0",Janine McCabe,train,2
+398300,"32.3,-111.0",Janine McCabe,train,2
+398304,"32.2,-111.0",Janine McCabe,test,-1
+398515,"32.3,-111.0",Janine McCabe,train,2
+398618,"-0.3,36.1",Rory Nefdt,train,2
+398727,"32.2,-111.0",Janine McCabe,test,-1
+398728,"32.3,-111.0",Janine McCabe,train,2
+399443,"35.9,-119.4",Dr. Dominique Roche,train,1
+401313,"26.1,-98.0",Brian Henderson,train,1
+402061,"51.0,4.6",Peter Boesman,train,1
+402143,"34.2,-118.1",Lance A. M. Benner,test,-1
+403005,"40.5,-105.1",Nick Komar,train,0
+403007,"40.5,-105.1",Nick Komar,train,0
+403279,"31.5,-110.8",Brian Henderson,train,1
+403685,"28.2,-80.8",Paul Marvin,train,0
+404300,"14.3,-87.8",Oliver Komar,train,0
+404504,"47.7,-122.2",Bruce Lagerquist,train,2
+404720,"29.3,-100.4",Jacob R. Saucier,train,0
+404737,"29.5,-100.2",Jacob R. Saucier,test,-1
+404863,"36.0,53.5",Patrik Åberg,train,2
+405394,"34.3,-118.0",Lance A. M. Benner,train,0
+405570,"10.3,-84.0",Peter Boesman,train,1
+405613,"47.9,-120.5",Bruce Lagerquist,train,2
+405687,"19.8,-100.7",Marilyn Castillo,test,-1
+405716,"34.2,-118.1",Lance A. M. Benner,test,-1
+405718,"34.2,-118.1",Lance A. M. Benner,test,-1
+405721,"34.2,-118.1",Lance A. M. Benner,test,-1
+405744,"32.9,-114.5",Chrissy Kondrat-Smith,test,-1
+406173,"64.5,-165.4",Patrik Åberg,train,1
+406371,"71.3,-156.8",Patrik Åberg,train,2
+406522,"37.5,-122.4",Thomas G. Graves,train,0
+406526,"37.5,-122.4",Thomas G. Graves,train,0
+406873,"32.8,-114.4",Eric Hough,test,-1
+406874,"32.8,-114.4",Eric Hough,test,-1
+407347,"-1.7,-80.8",Bobby Wilcox,train,2
+407369,"34.2,-118.1",Lance A. M. Benner,test,-1
+407880,"34.2,-118.1",Lance A. M. Benner,test,-1
+407881,"34.2,-118.1",Lance A. M. Benner,test,-1
+408087,"33.7,-117.8",Frank Lambert,train,2
+408089,"33.7,-117.8",Frank Lambert,train,2
+408143,"34.3,-117.9",Frank Lambert,train,0
+408188,"38.0,-119.1",Frank Lambert,train,1
+408265,"48.7,-1.8",Bernard BOUSQUET,train,0
+408273,"38.0,-119.1",Frank Lambert,train,1
+408284,"38.0,-119.1",Frank Lambert,train,1
+408288,"34.8,-119.1",Frank Lambert,train,2
+408289,"34.8,-119.1",Frank Lambert,train,2
+408301,"34.8,-119.1",Frank Lambert,train,2
+408454,"32.9,-115.6",Frank Lambert,train,1
+408455,"34.2,-118.0",Frank Lambert,test,-1
+408456,"34.2,-118.0",Frank Lambert,test,-1
+408476,"34.2,-118.0",Frank Lambert,test,-1
+408480,"37.0,-121.8",Frank Lambert,train,1
+408489,"37.0,-121.8",Frank Lambert,train,1
+408491,"37.0,-121.8",Frank Lambert,train,1
+408542,"35.1,-119.4",Frank Lambert,train,2
+408551,"33.6,-116.2",Frank Lambert,train,1
+408569,"33.6,-117.9",Frank Lambert,train,2
+408570,"33.6,-117.9",Frank Lambert,train,2
+408624,"37.0,-121.1",Frank Lambert,train,2
+408807,"34.4,-117.7",Frank Lambert,test,-1
+408808,"34.4,-117.7",Frank Lambert,test,-1
+408845,"32.3,-111.0",Frank Lambert,train,2
+408847,"32.3,-111.0",Frank Lambert,train,2
+408849,"32.3,-111.0",Frank Lambert,train,2
+408966,"34.2,-118.1",Lance A. M. Benner,test,-1
+408968,"34.2,-118.1",Lance A. M. Benner,test,-1
+408969,"34.2,-118.1",Lance A. M. Benner,test,-1
+410215,"34.5,-117.8",Lance A. M. Benner,train,0
+410216,"34.5,-117.8",Lance A. M. Benner,train,0
+410218,"34.5,-117.8",Lance A. M. Benner,train,0
+410604,"43.2,-80.6",Kellie,train,2
+410659,"31.9,-109.2",Russ Wigh,train,0
+410660,"31.9,-109.2",Russ Wigh,train,0
+410837,"42.7,-71.6",Christopher McPherson,test,-1
+412101,"44.9,101.5",Frank Lambert,test,-1
+41240,"32.7,-109.8",Scott Olmstead,test,-1
+412617,"35.4,-120.7",Thomas G. Graves,test,-1
+412620,"35.4,-120.7",Thomas G. Graves,test,-1
+412986,"42.8,-112.4",Austin Young,train,0
+413024,"34.5,-119.7",Thomas G. Graves,test,-1
+413031,"34.5,-119.7",Thomas G. Graves,test,-1
+413170,"31.5,-110.9",Thomas Magarian,train,0
+413209,"28.0,-80.6",Paul Marvin,train,0
+413574,"27.6,-81.1",Bruce Lagerquist,train,0
+413726,"42.9,-71.6",Molly Jacobson,train,0
+413783,"31.0,-103.7",Paul Marvin,train,0
+414309,"-27.3,-48.6",Guilherme de Melo Becher,train,2
+415508,"31.9,-109.2",Russ Wigh,train,0
+416216,"58.7,23.6",Livon,train,2
+416296,"29.6,-94.5",David Sarkozi,train,0
+416445,"29.5,-94.5",David Sarkozi,train,2
+416539,"29.6,-94.6",David Sarkozi,train,2
+416560,"33.2,-115.6",Janine McCabe,train,0
+416767,"29.6,-94.6",David Sarkozi,train,2
+418306,"30.8,-94.2",David Sarkozi,train,0
+41852,"31.8,-109.7",Scott Olmstead,train,1
+418570,"37.3,-115.1",Bobby Wilcox,test,-1
+420496,"38.5,-114.7",Bobby Wilcox,train,0
+420983,"31.8,-82.9",Ken Blankenship,test,-1
+422420,"38.3,-119.4",Bobby Wilcox,train,2
+422610,"-17.4,-39.4",Fernando Igor de Godoy,train,0
+42415,"-20.1,-44.2",Helberth Peixoto,train,1
+424351,"-22.9,-43.1",Ricardo José Mitidieri,train,2
+424822,"-33.5,26.8",Lynette Rudman,test,-1
+425957,"-3.4,-80.1",Leonardo Ordóñez-Delgado,test,-1
+427308,"-4.3,-38.9",Caio Brito,train,2
+427340,"-7.0,-35.7",Caio Brito,test,-1
+428331,"34.3,-117.9",Lance A. M. Benner,train,0
+428332,"34.3,-117.9",Lance A. M. Benner,train,0
+428400,"40.9,-91.1",Bobby Wilcox,train,1
+428796,"14.0,-86.6",Alfonso Auerbach,train,1
+429351,"52.1,5.4",Aat Schaftenaar,test,-1
+429767,"12.9,80.2",Sreekumar Chirukandoth,train,2
+43058,"7.1,-69.5",Joe Klaiber,train,2
+43135,"7.1,-69.5",Joe Klaiber,train,2
+432428,"27.0,-99.4",Paul Marvin,train,2
+432965,"4.5,-74.6",Victor Vanegas,train,0
+433216,"50.5,-125.4",Niels Krabbe,train,0
+434354,"35.4,-120.9",Thomas G. Graves,test,-1
+434630,"38.0,-121.3",Debi,train,1
+435087,"52.4,11.2",Patrick Franke,train,1
+435473,"31.9,-109.0",Julia Wittmann,train,0
+435625,"34.3,-118.0",Lance A. M. Benner,train,0
+435734,"31.4,-110.3",Julia Wittmann,train,2
+435738,"31.5,-110.3",Julia Wittmann,train,0
+435990,"-22.7,-47.6",Fernando Igor de Godoy,test,-1
+436787,"32.3,-110.9",Scott Crabtree,train,1
+436835,"13.9,-87.2",Alfonso Auerbach,train,2
+43686,"47.7,-122.2",Tayler Brooks,train,2
+436990,"49.0,-117.1",Bruce Lagerquist,train,2
+437751,"54.7,18.7",Jarek Matusiak,train,2
+4383,"-20.2,-63.2",Aidan Maccormick,train,0
+439019,"47.9,-2.3",Gaëtan Mineau,train,2
+440251,"46.7,-123.0",Rachel Hudson,train,0
+440736,"34.2,-118.1",Lance A. M. Benner,test,-1
+442216,"38.8,-120.4",Ed Pandolfino,train,1
+442358,"34.8,-115.6",Ed Pandolfino,train,0
+442359,"34.8,-115.6",Ed Pandolfino,train,0
+443263,"39.0,-122.2",Ed Pandolfino,train,1
+443265,"38.4,-121.0",Ed Pandolfino,train,2
+443416,"-14.6,-49.0",JAYRSON ARAUJO DE OLIVEIRA,train,0
+443809,"33.1,-97.0",Edward Caillouet,test,-1
+443812,"33.1,-97.0",Edward Caillouet,test,-1
+443827,"41.5,-120.5",Ed Pandolfino,train,2
+444206,"38.3,-121.4",Ed Pandolfino,train,2
+444671,"32.0,-111.6",Janine McCabe,train,2
+445706,"39.2,-122.0",Ed Pandolfino,train,1
+445708,"39.2,-122.0",Ed Pandolfino,train,1
+445931,"28.4,-109.0",Richard E. Webster,test,-1
+446192,"20.4,-87.4",Manuel Grosselet,train,1
+446526,"34.2,-118.1",Lance A. M. Benner,test,-1
+446783,"38.6,-77.2",Bobby Wilcox,train,1
+446964,"39.2,-84.1",Michael &amp; Katie LaTour,train,2
+447033,"38.1,-122.2",Jules Evens,train,2
+447429,"48.7,1.8",Stanislas Wroza,test,-1
+447803,"27.8,-82.8",David Darrell-Lambert,train,0
+448754,"32.6,-116.9",Paul Marvin,test,-1
+448800,"32.8,-117.0",Paul Marvin,train,0
+448809,"32.6,-117.0",Paul Marvin,train,2
+448826,"32.9,-116.5",Paul Marvin,test,-1
+448935,"32.6,-117.1",Paul Marvin,train,1
+448937,"32.6,-117.1",Paul Marvin,train,1
+448938,"32.6,-117.1",Paul Marvin,train,1
+448941,"32.6,-117.1",Paul Marvin,train,1
+449310,"27.0,-108.9",Richard E. Webster,test,-1
+449551,"32.6,-117.1",Paul Marvin,train,1
+449552,"32.6,-117.1",Paul Marvin,train,1
+449556,"32.6,-117.1",Paul Marvin,train,1
+449557,"32.6,-117.1",Paul Marvin,train,1
+449559,"32.6,-117.1",Paul Marvin,train,1
+449560,"32.6,-117.1",Paul Marvin,train,1
+449561,"32.6,-117.1",Paul Marvin,train,1
+449563,"32.6,-117.1",Paul Marvin,train,1
+449578,"32.6,-117.1",Paul Marvin,train,1
+449579,"32.6,-117.1",Paul Marvin,train,1
+449580,"32.6,-117.1",Paul Marvin,train,1
+449911,"-40.8,-72.3",Peter Boesman,train,2
+450762,"32.6,-117.1",Paul Marvin,train,1
+450848,"38.6,-121.3",Ed Pandolfino,train,0
+450849,"38.5,-121.0",Ed Pandolfino,train,2
+450987,"32.6,-117.1",Paul Marvin,train,1
+451005,"32.6,-117.1",Paul Marvin,train,1
+451023,"32.6,-117.1",Paul Marvin,train,1
+451032,"32.9,-116.5",Paul Marvin,test,-1
+451181,"32.9,-116.5",Paul Marvin,test,-1
+451183,"32.9,-116.5",Paul Marvin,test,-1
+451207,"32.9,-116.5",Paul Marvin,test,-1
+451239,"32.7,-117.2",Paul Marvin,test,-1
+451240,"32.7,-117.2",Paul Marvin,test,-1
+451242,"32.7,-117.2",Paul Marvin,test,-1
+451253,"32.6,-117.1",Paul Marvin,train,1
+451356,"31.4,-111.1",Paul Marvin,test,-1
+451359,"31.4,-111.1",Paul Marvin,test,-1
+451363,"31.4,-111.1",Paul Marvin,test,-1
+451864,"28.2,-80.8",Paul Marvin,train,0
+452041,"28.4,-80.6",Paul Marvin,train,0
+452054,"28.7,-81.6",Paul Marvin,train,1
+452093,"33.2,-115.6",Paul Marvin,train,0
+452100,"33.2,-115.6",Paul Marvin,train,0
+452101,"33.2,-115.6",Paul Marvin,train,0
+452103,"33.2,-115.6",Paul Marvin,train,0
+452105,"33.2,-115.6",Paul Marvin,train,0
+452106,"33.2,-115.6",Paul Marvin,train,0
+452107,"33.2,-115.6",Paul Marvin,train,0
+452116,"32.6,-116.9",Paul Marvin,test,-1
+452164,"31.4,-111.1",Paul Marvin,test,-1
+452166,"31.4,-111.1",Paul Marvin,test,-1
+452168,"31.4,-111.1",Paul Marvin,test,-1
+452169,"31.4,-111.1",Paul Marvin,test,-1
+452170,"31.4,-111.1",Paul Marvin,test,-1
+452172,"31.4,-111.1",Paul Marvin,test,-1
+452173,"31.4,-111.1",Paul Marvin,test,-1
+452175,"31.4,-111.1",Paul Marvin,test,-1
+452176,"31.4,-111.1",Paul Marvin,test,-1
+452182,"31.4,-111.1",Paul Marvin,test,-1
+452183,"31.4,-111.1",Paul Marvin,test,-1
+452191,"31.4,-111.1",Paul Marvin,test,-1
+452192,"31.4,-111.1",Paul Marvin,test,-1
+452341,"31.4,-111.2",Paul Marvin,test,-1
+452356,"31.4,-111.2",Paul Marvin,test,-1
+452388,"34.3,-114.1",Paul Marvin,test,-1
+452389,"34.3,-114.1",Paul Marvin,test,-1
+452390,"34.3,-114.1",Paul Marvin,test,-1
+452393,"49.0,-122.8",Bruce Lagerquist,train,2
+452394,"49.0,-122.8",Bruce Lagerquist,train,2
+452395,"49.0,-122.8",Bruce Lagerquist,train,2
+452498,"33.2,-111.8",Paul Marvin,train,1
+452505,"33.4,-111.7",Paul Marvin,train,2
+452511,"33.4,-111.7",Paul Marvin,train,2
+452545,"33.3,-111.8",Paul Marvin,test,-1
+452546,"33.3,-111.8",Paul Marvin,test,-1
+452547,"33.3,-111.8",Paul Marvin,test,-1
+452548,"33.3,-111.8",Paul Marvin,test,-1
+452575,"33.1,-115.7",Paul Marvin,train,2
+452576,"33.1,-115.7",Paul Marvin,train,2
+452579,"33.1,-115.7",Paul Marvin,train,2
+452582,"33.1,-115.7",Paul Marvin,train,2
+452613,"29.7,-96.3",Paul Marvin,train,1
+452623,"31.0,-103.7",Paul Marvin,train,0
+452625,"31.0,-103.7",Paul Marvin,train,0
+452701,"26.1,-97.2",Paul Marvin,train,1
+452702,"26.1,-97.2",Paul Marvin,train,1
+452704,"26.1,-98.1",Paul Marvin,train,0
+452705,"26.1,-98.1",Paul Marvin,train,0
+452718,"26.1,-98.1",Paul Marvin,train,0
+452740,"26.1,-98.1",Paul Marvin,train,0
+452741,"26.1,-98.1",Paul Marvin,train,0
+452749,"26.1,-98.1",Paul Marvin,train,0
+452784,"26.1,-98.0",Paul Marvin,train,1
+452787,"26.1,-98.0",Paul Marvin,train,1
+452794,"26.1,-98.0",Paul Marvin,train,1
+452829,"26.1,-97.2",Paul Marvin,train,1
+452961,"26.1,-97.2",Paul Marvin,train,1
+452964,"26.1,-97.2",Paul Marvin,train,1
+452967,"26.1,-97.2",Paul Marvin,train,1
+453025,"26.0,-97.4",Paul Marvin,train,2
+453027,"26.0,-97.4",Paul Marvin,train,2
+453033,"28.9,-95.3",Paul Marvin,train,1
+453080,"32.6,-116.9",Paul Marvin,test,-1
+453103,"32.6,-116.9",Paul Marvin,test,-1
+453105,"32.6,-116.9",Paul Marvin,test,-1
+453109,"32.6,-116.9",Paul Marvin,test,-1
+453114,"32.6,-116.9",Paul Marvin,test,-1
+453174,"33.5,-112.1",Paul Marvin,train,1
+453181,"33.4,-114.7",Paul Marvin,train,0
+453182,"33.4,-114.7",Paul Marvin,train,0
+453201,"26.1,-98.1",Paul Marvin,train,0
+453202,"26.1,-98.1",Paul Marvin,train,0
+453231,"26.1,-98.1",Paul Marvin,train,0
+453234,"26.1,-98.1",Paul Marvin,train,0
+453235,"26.1,-98.1",Paul Marvin,train,0
+453244,"26.1,-98.1",Paul Marvin,train,0
+453256,"26.1,-98.1",Paul Marvin,train,0
+453257,"26.1,-98.1",Paul Marvin,train,0
+453334,"32.6,-117.1",Paul Marvin,train,1
+453756,"32.9,-116.9",Paul Marvin,train,2
+453757,"32.9,-116.9",Paul Marvin,train,2
+453824,"10.3,-84.8",Will Sweet,train,2
+453879,"32.7,-109.1",Paul Marvin,train,1
+453880,"32.7,-109.1",Paul Marvin,train,1
+453881,"32.7,-109.1",Paul Marvin,train,1
+453886,"32.2,-109.8",Paul Marvin,train,0
+453888,"32.2,-109.8",Paul Marvin,train,0
+453893,"31.5,-110.1",Paul Marvin,train,0
+453899,"31.9,-105.2",Paul Marvin,train,2
+45481,"4.7,-74.4",Bernabe Lopez-Lanus,train,0
+455122,"37.3,-97.2",Ves,train,2
+455607,"34.8,-115.6",Ed Pandolfino,train,0
+455629,"40.7,0.7",Jordi Calvet,train,2
+456568,"31.5,-110.8",Paul Marvin,train,1
+456751,"31.5,-110.8",Paul Marvin,train,1
+457444,"31.5,-110.8",Paul Marvin,train,1
+45888,"-15.7,-70.2",Andrew Spencer,train,1
+459296,"34.2,-118.1",Lance A. M. Benner,test,-1
+459344,"33.2,-115.6",Paul Marvin,train,0
+459348,"33.2,-115.6",Paul Marvin,train,0
+459349,"33.2,-115.6",Paul Marvin,train,0
+459781,"-35.5,-71.1",Cristian Pinto,train,2
+459927,"39.3,-105.4",Ves,train,2
+461240,"33.9,-112.7",Eric Hough,train,1
+461298,"34.2,-112.9",Eric Hough,test,-1
+461311,"33.9,-112.7",Eric Hough,train,1
+461313,"33.9,-112.7",Eric Hough,train,1
+461320,"33.9,-112.7",Eric Hough,train,1
+461321,"33.9,-112.7",Eric Hough,train,1
+461560,"34.2,-118.1",Lance A. M. Benner,test,-1
+461825,"34.2,-118.1",Lance A. M. Benner,test,-1
+461826,"34.2,-118.1",Lance A. M. Benner,test,-1
+462256,"32.2,-110.9",Scott Olmstead,train,1
+462420,"39.7,-86.0",Richard Folkening,train,1
+463254,"31.4,-110.3",Paul Marvin,train,2
+463255,"33.9,-111.4",Paul Marvin,train,1
+463261,"31.3,-109.3",Richard E. Webster,train,2
+463613,"37.8,-122.1",Denise Wight,train,0
+463895,"49.4,8.7",Jorge Leitão,test,-1
+464084,"41.5,-71.4",Nicholas Comparato,train,2
+464255,"40.2,-105.2",Sue Riffe,test,-1
+465010,"38.7,-121.3",Ed Pandolfino,train,0
+466117,"32.5,35.4",Manuel Grosselet,train,1
+46725,"-24.4,30.9",Derek Solomon,train,2
+467315,"44.5,-84.8",Dan Lane,train,1
+467750,"46.8,-119.5",Bruce Lagerquist,train,1
+467901,"14.0,-87.2",Alfonso Auerbach,train,2
+468388,"45.8,-88.9",Paul Marvin,test,-1
+469503,"33.7,-111.8",Barry Edmonston,train,1
+469879,"34.2,-116.5",Rolf A. de By,test,-1
+469880,"34.2,-116.5",Rolf A. de By,test,-1
+469881,"34.0,-116.6",Rolf A. de By,train,0
+469899,"33.6,-116.7",Rolf A. de By,test,-1
+470298,"32.4,-110.7",Pat Goltz,test,-1
+470511,"35.1,-119.8",Thomas G. Graves,train,1
+470512,"35.1,-119.8",Thomas G. Graves,train,1
+470513,"35.1,-119.8",Thomas G. Graves,train,1
+470514,"35.1,-119.8",Thomas G. Graves,train,1
+470554,"35.1,-119.8",Thomas G. Graves,train,1
+47269,"-3.9,-80.9",Niels Krabbe,train,0
+473379,"34.3,-114.1",Lauren Harter,test,-1
+473811,"36.0,-106.1",Jerry Friedman,train,0
+474106,"31.8,-110.8",Frank Lambert,train,2
+474107,"31.8,-110.8",Frank Lambert,train,2
+474110,"31.8,-110.8",Frank Lambert,train,2
+474111,"31.7,-110.9",Frank Lambert,train,1
+474113,"31.7,-110.9",Frank Lambert,train,1
+474114,"31.7,-110.9",Frank Lambert,train,1
+474121,"31.9,-111.0",Frank Lambert,train,2
+474128,"31.9,-111.0",Frank Lambert,train,2
+474129,"31.9,-111.0",Frank Lambert,train,2
+474131,"31.9,-111.0",Frank Lambert,train,2
+474133,"31.9,-111.0",Frank Lambert,train,2
+474580,"50.3,1.6",Stanislas Wroza,train,1
+475877,"34.3,-114.0",Eric Hough,train,1
+475967,"33.9,-112.7",Eric Hough,train,1
+476568,"42.0,-82.5",David Darrell-Lambert,train,1
+479499,"42.3,-76.3",Meena Haribal,test,-1
+480031,"35.3,-120.9",Thomas G. Graves,train,2
+480192,"38.6,48.4",Albert Lastukhin,train,0
+480389,"31.9,-109.2",Russ Wigh,train,0
+480680,"49.3,-123.1",Barry Edmonston,train,1
+480744,"34.0,-118.4",Don Sterba,test,-1
+481086,"36.5,-121.2",Meena Haribal,train,0
+481114,"36.5,-121.2",Meena Haribal,train,0
+481129,"36.5,-121.2",Meena Haribal,train,0
+481133,"36.5,-121.2",Meena Haribal,train,0
+481135,"36.5,-121.2",Meena Haribal,train,0
+481137,"36.5,-121.2",Meena Haribal,train,0
+481139,"36.5,-121.2",Meena Haribal,train,0
+481140,"36.5,-121.2",Meena Haribal,train,0
+481208,"36.5,-121.2",Meena Haribal,train,0
+48149,"33.5,-111.7",Scott Olmstead,test,-1
+48158,"33.5,-111.7",Scott Olmstead,test,-1
+481934,"32.6,-117.1",Paul Marvin,train,1
+481937,"32.6,-117.1",Paul Marvin,train,1
+481938,"32.5,-117.1",Paul Marvin,train,2
+482270,"41.6,-114.9",Ed Pandolfino,train,0
+482519,"32.6,-117.0",Paul Marvin,train,2
+482526,"32.6,-117.1",Paul Marvin,train,1
+482527,"32.6,-117.1",Paul Marvin,train,1
+482869,"32.8,-117.0",Paul Marvin,train,0
+482875,"32.5,-117.1",Paul Marvin,train,2
+483212,"32.5,-117.1",Paul Marvin,train,2
+483616,"31.5,-110.4",Diana Doyle,test,-1
+483714,"38.8,-120.3",Ed Pandolfino,train,1
+483902,"46.7,-121.1",Bruce Lagerquist,train,1
+484400,"46.4,-62.5",Ray Cooke,train,0
+484638,"-16.1,-48.7",JAYRSON ARAUJO DE OLIVEIRA,test,-1
+485513,"32.6,-116.9",Paul Marvin,test,-1
+486230,"42.6,-119.8",Bruce Lagerquist,train,2
+486429,"15.0,-87.8",Matt Wistrand,train,0
+486562,"32.6,-117.1",Paul Marvin,train,1
+487256,"44.7,-68.9",Lance A. M. Benner,train,2
+487936,"33.2,-111.8",Phoenix Birder,train,1
+487938,"33.2,-111.8",Phoenix Birder,train,1
+487939,"33.2,-111.8",Phoenix Birder,train,1
+487941,"33.2,-111.8",Phoenix Birder,train,1
+488165,"32.6,-117.1",Paul Marvin,train,1
+488167,"32.6,-117.1",Paul Marvin,train,1
+488168,"32.6,-117.1",Paul Marvin,train,1
+488169,"32.6,-117.1",Paul Marvin,train,1
+48839,"41.8,-70.0",Ian Davies,train,1
+488647,"34.3,-118.0",Donnie Darko,train,0
+488674,"33.3,-110.8",Phoenix Birder,train,2
+488742,"31.7,-111.4",Bobby Wilcox,test,-1
+489357,"30.1,-97.8",Cin-Ty Lee,train,0
+489370,"34.0,-109.5",Phoenix Birder,train,2
+489427,"49.6,-125.0",Mario Cottone,train,2
+489753,"33.5,-112.1",Phoenix Birder,train,1
+489754,"33.5,-112.1",Phoenix Birder,train,1
+490570,"31.8,-110.8",Phoenix Birder,train,2
+490580,"31.8,-110.8",Phoenix Birder,train,2
+490596,"31.8,-110.8",Phoenix Birder,train,2
+490601,"31.8,-110.8",Phoenix Birder,train,2
+490604,"31.5,-110.8",Phoenix Birder,train,1
+490763,"34.3,-114.1",Lauren Harter,test,-1
+490768,"32.2,-109.8",Paul Marvin,train,0
+490776,"32.2,-109.8",Paul Marvin,train,0
+490782,"32.2,-109.8",Paul Marvin,train,0
+490974,"32.2,-109.8",Paul Marvin,train,0
+491733,"49.4,8.7",Jorge Leitão,test,-1
+491894,"31.9,-109.3",Paul Marvin,train,2
+491897,"31.9,-109.3",Paul Marvin,train,2
+492136,"31.4,-110.3",Diana Doyle,train,2
+492228,"31.9,-109.3",Paul Marvin,train,2
+492246,"31.9,-109.3",Paul Marvin,train,2
+492291,"4.9,-74.0",Fernando Castro,train,0
+492598,"33.2,-115.6",Paul Marvin,train,0
+492600,"33.2,-115.6",Paul Marvin,train,0
+492607,"33.2,-115.6",Paul Marvin,train,0
+492609,"33.2,-115.6",Paul Marvin,train,0
+492786,"33.8,-111.0",Phoenix Birder,train,2
+493107,"31.9,-109.3",Phoenix Birder,train,2
+493268,"32.5,-117.1",Paul Marvin,train,2
+493321,"32.2,-109.8",Phoenix Birder,train,0
+493342,"31.8,-110.8",Paul Marvin,train,2
+493343,"31.8,-110.8",Paul Marvin,train,2
+493344,"31.8,-110.8",Paul Marvin,train,2
+493438,"31.9,-109.2",Phoenix Birder,train,0
+493594,"31.9,-109.2",Phoenix Birder,train,0
+493639,"32.6,-117.1",Paul Marvin,train,1
+493683,"33.1,-115.7",Paul Marvin,train,2
+494256,"34.4,-111.3",Phoenix Birder,train,0
+494259,"34.4,-111.3",Phoenix Birder,train,0
+495247,"31.9,-109.0",Phoenix Birder,train,0
+495764,"35.4,-120.9",Thomas G. Graves,test,-1
+496347,"35.3,-120.8",Thomas G. Graves,train,0
+496351,"35.4,-120.9",Thomas G. Graves,test,-1
+496364,"35.3,-120.8",Thomas G. Graves,train,0
+498636,"37.8,-122.1",Denise Wight,train,0
+498644,"31.0,-92.0",Jacob Saucier,test,-1
+499566,"38.4,-77.3",Jacob Saucier,train,2
+500069,"34.2,-113.7",Lauren Harter,train,0
+500506,"34.6,-120.1",Wim van Dam,test,-1
+500835,"23.4,-106.3",Richard E. Webster,train,2
+501290,"31.4,-110.3",Paul Marvin,train,2
+501473,"32.2,-109.8",Paul Marvin,train,0
+502320,"15.7,-88.6",Max Noack,train,1
+50255,"-35.6,-59.8",Miguel Angel Roda,train,1
+502712,"31.7,-110.9",James Bradley,train,1
+502738,"15.9,-91.8",Max Noack,test,-1
+503264,"32.6,-117.1",Paul Marvin,train,1
+503265,"32.6,-117.1",Paul Marvin,train,1
+504409,"32.6,-117.1",Paul Marvin,train,1
+505242,"31.4,-110.3",Diana Doyle,train,2
+505370,"38.0,-121.7",Denise Wight,train,2
+505402,"40.9,-102.7",Sue Riffe,train,0
+505845,"31.9,-109.2",Melissa Hafting,train,0
+505911,"26.1,-98.1",Russ Wigh,train,0
+505913,"26.1,-98.1",Russ Wigh,train,0
+506870,"31.8,-110.8",Jennie MacFarland - Tucson Audubon Society,train,2
+507692,"26.2,-97.7",Ted Floyd,train,2
+507693,"26.2,-97.4",Ted Floyd,train,2
+508156,"37.8,-122.1",Denise Wight,train,0
+508331,"37.2,-7.5",Nelson Conceição,train,2
+509699,"49.2,-123.2",Sunny Tseng,train,0
+510613,"50.5,3.7",Alain Malengreau,train,0
+511151,"31.7,-110.9",Bobby Wilcox,train,1
+511258,"32.5,-110.1",Bobby Wilcox,train,0
+511269,"31.6,-111.5",Bobby Wilcox,train,2
+51129,"-22.2,-63.9",Bernabe Lopez-Lanus,train,2
+511319,"33.5,-111.7",Phoenix Birder,test,-1
+511510,"33.4,-111.7",Phoenix Birder,train,2
+512318,"27.0,-108.9",Richard E. Webster,test,-1
+512319,"27.0,-108.9",Richard E. Webster,test,-1
+512320,"27.0,-108.9",Richard E. Webster,test,-1
+512321,"27.0,-108.9",Richard E. Webster,test,-1
+512483,"52.2,5.1",Frank Roos,train,0
+513305,"43.5,79.0",Fernando del Valle,test,-1
+513595,"44.2,132.4",Albert Lastukhin,train,2
+513711,"36.0,-118.6",Fernando del Valle,train,0
+513780,"36.5,-121.2",Fernando del Valle,train,0
+513796,"38.0,-121.6",Denise Wight,train,0
+514061,"31.8,-109.1",Janine McCabe,train,1
+514075,"31.8,-110.6",Janine McCabe,train,0
+514102,"34.3,-113.6",Janine McCabe,train,1
+514107,"34.3,-113.6",Janine McCabe,train,1
+51570,"32.8,-97.5",Curtis Anderson,train,0
+515993,"27.1,56.8",Cedric Mroczko,train,1
+516153,"-24.0,29.5",Frank Lambert,test,-1
+517528,"37.9,-122.3",Denise Wight,test,-1
+519013,"34.2,-118.1",Lance A. M. Benner,test,-1
+519783,"25.6,-109.1",Manuel Grosselet,train,2
+519786,"25.6,-109.1",Manuel Grosselet,train,2
+522389,"31.4,-110.2",Jarrod Swackhamer,train,1
+523307,"31.4,-110.2",Jarrod Swackhamer,train,1
+523517,"33.3,-111.8",Phoenix Birder,test,-1
+524517,"50.1,8.7",W. Agster,train,1
+524849,"45.6,-73.3",Long Benjamin,train,1
+526221,"44.7,-1.3",Stanislas Wroza,train,2
+527667,"35.3,-120.5",Thomas G. Graves,train,1
+527675,"35.3,-120.5",Thomas G. Graves,train,1
+527688,"35.3,-120.5",Thomas G. Graves,train,1
+527696,"35.3,-120.5",Thomas G. Graves,train,1
+527698,"35.3,-120.5",Thomas G. Graves,train,1
+527929,"33.7,-117.8",Kat Avila,train,2
+52850,"-42.2,-71.6",Carlos Ferrari,train,1
+528712,"32.8,-117.0",Christopher Adler,train,0
+529030,"27.6,-80.8",Bruce Lagerquist,train,1
+530562,"45.7,-122.8",Thomas Magarian,train,0
+530588,"4.7,-74.1",Erick Nicolás Patiño Acosta,train,0
+530982,"35.3,-120.8",Thomas G. Graves,train,0
+531415,"40.6,-74.2",William Whitehead,train,2
+531511,"49.3,-123.1",Sunny Tseng,train,1
+531816,"37.9,-122.0",Denise Wight,train,1
+532749,"35.5,-120.7",Thomas G. Graves,train,1
+533392,"34.3,-118.1",Lance A. M. Benner,train,2
+533395,"34.3,-118.1",Lance A. M. Benner,train,2
+533434,"34.2,-117.8",Lance A. M. Benner,train,0
+533435,"34.2,-117.8",Lance A. M. Benner,train,0
+53395,"35.9,-84.1",Mike Nelson,train,0
+534189,"32.7,-116.9",Paul Marvin,train,2
+534192,"32.9,-116.8",Paul Marvin,train,2
+534194,"32.6,-116.8",Paul Marvin,train,2
+534744,"48.7,2.1",Stanislas Wroza,train,0
+535144,"67.1,-154.3","Betchkal, Davyd",train,2
+535147,"67.2,-154.5","Betchkal, Davyd",train,0
+536004,"32.8,-114.5",Bobby Wilcox,train,0
+537145,"26.1,-98.1",Ken Blankenship,train,0
+537633,"26.3,-97.4",Stephanie Bilodeau,test,-1
+537711,"38.3,-122.7",Jim Holmes,test,-1
+538166,"32.6,-117.1",Paul Marvin,train,1
+538169,"32.6,-117.1",Paul Marvin,train,1
+538171,"32.6,-117.1",Paul Marvin,train,1
+538546,"32.7,-116.9",Paul Marvin,train,2
+538557,"31.5,-110.4",Ken Blankenship,test,-1
+538558,"31.5,-110.4",Ken Blankenship,test,-1
+538668,"-41.6,-72.6",Dante Buzzetti,train,2
+538868,"-41.1,-72.4",Blair Jollands,train,2
+539272,"31.8,-111.3",Ken Blankenship,test,-1
+539274,"31.8,-111.3",Ken Blankenship,test,-1
+539284,"32.7,-116.9",Paul Marvin,train,2
+539324,"50.1,19.0",Ireneusz Oleksik,test,-1
+539628,"51.4,4.4",Bram Vogels,train,1
+539908,"33.7,-114.5",Bobby Wilcox,test,-1
+540088,"4.4,-74.7",Jerome Fischer,train,1
+540636,"33.7,-117.6",Kat Avila,train,1
+540879,"9.0,-79.5",Kent Livezey,train,1
+540936,"52.2,0.1",Simon Gillings,train,0
+541190,"32.7,-116.9",Paul Marvin,train,2
+541236,"31.8,-110.8",Scott Crabtree,train,2
+542115,"31.4,-110.1",Ken Blankenship,train,1
+542117,"31.4,-110.1",Ken Blankenship,train,1
+542122,"32.5,-117.1",Paul Marvin,train,2
+542170,"8.7,-83.7",Steve Hampton,train,1
+542175,"33.7,-114.5",Bobby Wilcox,test,-1
+542492,"44.4,-78.4",Christopher Moser-Purdy,train,0
+542621,"34.1,-117.8",Lance A. M. Benner,test,-1
+54306,"35.9,-83.7",Mike Nelson,train,1
+544031,"32.6,-117.1",Paul Marvin,train,1
+544032,"32.6,-117.1",Paul Marvin,train,1
+544360,"25.7,-109.0",Isain Contreras Rodríguez,train,0
+546064,"-15.4,-39.6",Ciro Albano,train,0
+546785,"33.1,-116.9",Paul Marvin,test,-1
+54768,"35.6,-84.1",Mike Nelson,train,2
+547809,"34.2,75.9",Andrew Spencer,train,1
+548174,"33.4,-114.7",Bobby Wilcox,train,0
+548218,"33.4,-114.7",Bobby Wilcox,train,0
+548237,"33.4,-114.7",Bobby Wilcox,train,0
+548579,"33.4,-114.1",Bobby Wilcox,train,2
+548581,"37.9,-121.9",Denise Wight,train,2
+548857,"33.3,-114.7",Bobby Wilcox,train,0
+550081,"37.9,-121.9",Denise Wight,train,2
+550327,"32.5,-117.1",Paul Marvin,train,2
+550330,"32.5,-117.1",Paul Marvin,train,2
+550538,"42.1,-71.4",John Baur,train,1
+550627,"35.4,-120.8",Thomas G. Graves,test,-1
+550901,"32.7,-116.9",Paul Marvin,train,2
+550905,"32.9,-116.5",Paul Marvin,test,-1
+551280,"34.0,-112.7",Michael Hurben,train,1
+551481,"38.3,-98.6",Sue Riffe,train,2
+551593,"32.7,-116.9",Paul Marvin,train,2
+551779,"31.7,-110.9",Michael Hurben,train,1
+552242,"32.7,-116.9",Paul Marvin,train,2
+552546,"38.1,-122.2",MaryAnne Flett,train,2
+552937,"32.9,-116.5",Paul Marvin,test,-1
+552946,"32.9,-116.5",Paul Marvin,test,-1
+554109,"51.4,23.1",Jarek Matusiak,train,2
+554529,"32.7,-116.9",Paul Marvin,train,2
+554572,"35.1,-119.8",Thomas G. Graves,train,1
+554576,"35.1,-119.8",Thomas G. Graves,train,1
+555057,"49.2,-123.1",Melissa Hafting,test,-1
+557373,"33.4,-114.7",Bobby Wilcox,train,0
+557422,"32.7,-116.7",Paul Marvin,train,2
+557981,"41.1,1.1",Sidney M,train,2
+558045,"32.6,-117.1",Paul Marvin,train,1
+558046,"32.6,-117.1",Paul Marvin,train,1
+558050,"32.6,-117.1",Paul Marvin,train,1
+558333,"32.6,-117.1",Paul Marvin,train,1
+558334,"32.6,-117.1",Paul Marvin,train,1
+558999,"38.8,-119.7",Ron Overholtz,train,0
+559016,"31.8,-110.4",Phoenix Birder,train,2
+559669,"31.9,-109.3",Russ Wigh,train,2
+559777,"33.3,-114.7",Bobby Wilcox,train,0
+559824,"32.7,-116.9",Paul Marvin,train,2
+559827,"32.7,-116.8",Paul Marvin,train,0
+560046,"33.3,-114.7",Bobby Wilcox,train,0
+560178,"4.4,-74.7",Jerome Fischer,train,1
+560326,"44.1,-123.1",Richard Hoyer,train,1
+560504,"31.9,-109.1",Russ Wigh,train,2
+560602,"31.9,-109.2",Russ Wigh,train,0
+560856,"31.4,-111.2",Phoenix Birder,test,-1
+561342,"33.6,-114.5",Bobby Wilcox,train,0
+561367,"35.3,-120.9",Thomas G. Graves,train,2
+561471,"35.3,-120.9",Thomas G. Graves,train,2
+562105,"31.6,-111.3",Scott Crabtree,test,-1
+562107,"33.4,-114.7",Bobby Wilcox,train,0
+56218,"31.8,-110.6",Scott Olmstead,train,0
+562197,"31.6,-111.3",Phoenix Birder,test,-1
+562198,"31.6,-111.3",Phoenix Birder,test,-1
+562629,"32.2,-111.0",Scott Crabtree,test,-1
+562631,"32.6,-117.1",Paul Marvin,train,1
+562725,"35.3,-120.7",Thomas G. Graves,train,1
+562732,"35.5,-121.0",Thomas G. Graves,train,2
+563003,"-32.3,24.3",Lynette Rudman,train,2
+563016,"31.9,-109.0",Daniel Hinckley,train,0
+563021,"31.4,-110.3",Daniel Hinckley,train,2
+563026,"31.4,-110.3",Daniel Hinckley,train,2
+563033,"31.5,-110.1",Daniel Hinckley,train,0
+563173,"32.6,-117.1",Paul Marvin,train,1
+563174,"32.6,-117.1",Paul Marvin,train,1
+563218,"31.7,-110.9",Scott Olmstead,train,1
+563219,"31.7,-110.9",Scott Olmstead,train,1
+564261,"25.6,-109.1",Isain Contreras Rodríguez,train,2
+564804,"44.2,-68.6",Aidan Place,train,1
+565018,"35.5,-120.6",Thomas G. Graves,train,0
+565021,"35.5,-120.6",Thomas G. Graves,train,0
+565023,"35.5,-120.6",Thomas G. Graves,train,0
+565024,"35.5,-120.6",Thomas G. Graves,train,0
+565033,"35.5,-120.6",Thomas G. Graves,train,0
+565034,"35.5,-120.6",Thomas G. Graves,train,0
+565135,"32.0,-81.0",Russ Wigh,train,2
+565193,"33.2,-115.6",Paul Marvin,train,0
+565499,"40.5,-74.0",William Whitehead,train,2
+566497,"37.0,-122.0",Phoebe Barnes,train,0
+566532,"32.6,-117.1",Paul Marvin,train,1
+566565,"35.3,-120.7",Phoebe Barnes,train,1
+566727,"52.1,-8.5",Mr Mark Shorten,train,0
+567213,"35.2,-120.7",Thomas G. Graves,train,0
+567378,"37.9,-122.0",Steve Lombardi,train,1
+568445,"17.2,-96.8",Manuel Grosselet,train,1
+56943,"32.4,-94.6",L G Price,train,2
+569818,"31.9,-81.1",Russ Wigh,train,0
+569946,"31.9,-81.1",Russ Wigh,train,0
+569956,"44.8,-93.4",Michael Hurben,train,2
+569975,"32.6,-116.8",Paul Marvin,train,2
+569995,"32.6,-116.8",Paul Marvin,train,2
+570308,"36.0,-87.1",Brian Hendrix,train,1
+570377,"39.6,-122.8",Ed Pandolfino,train,0
+570545,"25.7,-109.0",Manuel Grosselet,train,0
+570703,"32.6,-117.1",Paul Marvin,train,1
+570704,"32.6,-117.1",Paul Marvin,train,1
+570928,"32.5,-117.1",Paul Marvin,train,2
+571018,"32.9,-116.5",Paul Marvin,test,-1
+571022,"32.9,-116.5",Paul Marvin,test,-1
+571026,"32.9,-116.5",Paul Marvin,test,-1
+571028,"25.6,-109.1",Isain Contreras Rodríguez,train,2
+571036,"32.9,-116.5",Paul Marvin,test,-1
+571038,"25.6,-109.0",Manuel Grosselet,train,0
+571383,"31.9,-109.2",Russ Wigh,train,0
+571385,"31.9,-109.2",Russ Wigh,train,0
+572056,"25.7,-109.0",Manuel Grosselet,train,0
+572266,"40.4,-120.3",Ron Overholtz,train,0
+572711,"36.0,-87.1",Brian Hendrix,train,1
+574092,"29.3,-100.4",Phoenix Birder,train,0
+574232,"32.7,-116.9",Paul Marvin,train,2
+574235,"32.7,-116.9",Paul Marvin,train,2
+574237,"32.7,-116.9",Paul Marvin,train,2
+574259,"32.7,-116.9",Paul Marvin,train,2
+574260,"32.7,-116.9",Paul Marvin,train,2
+574262,"32.7,-116.9",Paul Marvin,train,2
+574268,"32.7,-116.9",Paul Marvin,train,2
+574269,"32.7,-116.9",Paul Marvin,train,2
+574270,"32.7,-116.9",Paul Marvin,train,2
+574274,"32.7,-116.9",Paul Marvin,train,2
+575060,"37.0,-122.0",Phoebe Barnes,train,0
+575074,"31.6,-111.0",Timothy Marquardt,test,-1
+575078,"42.5,-71.4",Eric B,train,2
+575302,"30.7,-104.1",Nick Komar,train,2
+575509,"32.1,-109.5",Sue Riffe,train,0
+575511,"32.1,-109.5",Sue Riffe,train,0
+575634,"32.6,-116.9",Paul Marvin,test,-1
+576250,"19.3,-99.0",Isain Contreras Rodríguez,train,2
+57657,"42.0,-70.7",Ian Davies,test,-1
+576997,"32.3,-110.9",Scott Crabtree,train,1
+577099,"52.9,1.2",Simon Elliott,test,-1
+577333,"35.3,-111.6",Timothy Marquardt,train,1
+5775,"25.9,-97.4",Robin Carter,test,-1
+578102,"39.9,-121.1",Ed Pandolfino,train,1
+578103,"39.9,-122.2",Ed Pandolfino,train,1
+578132,"39.1,-122.4",Ed Pandolfino,train,2
+578133,"38.5,-121.1",Ed Pandolfino,train,0
+578135,"39.0,-122.2",Ed Pandolfino,train,1
+578137,"39.2,-121.6",Ed Pandolfino,test,-1
+578138,"39.7,-120.3",Ed Pandolfino,test,-1
+578252,"41.9,-119.5",Bobby Wilcox,train,0
+578547,"37.0,-122.0",Phoebe Barnes,train,0
+579251,"37.5,-122.3",J. R.,train,2
+579260,"33.1,-109.4",Richard E. Webster,train,1
+579261,"33.4,-109.5",Richard E. Webster,train,0
+579265,"33.4,-109.5",Richard E. Webster,train,0
+579564,"19.2,-99.2",Isain Contreras Rodríguez,test,-1
+580149,"32.3,-110.9",Scott Crabtree,train,1
+580520,"31.9,-109.2",Richard E. Webster,train,0
+580531,"41.8,-122.1",Ron Overholtz,train,1
+580532,"41.8,-122.1",Ron Overholtz,train,1
+580820,"32.5,-117.1",Paul Marvin,train,2
+581162,"32.6,-116.9",Paul Marvin,test,-1
+581223,"32.6,-116.9",Paul Marvin,test,-1
+581225,"32.6,-116.9",Paul Marvin,test,-1
+581226,"32.6,-116.9",Paul Marvin,test,-1
+581342,"40.6,-74.3",William Whitehead,train,1
+581524,"44.8,-93.4",Michael Hurben,train,2
+581829,"32.6,-116.9",Paul Marvin,test,-1
+582142,"33.2,-115.6",Paul Marvin,train,0
+582143,"33.2,-115.6",Paul Marvin,train,0
+582146,"33.2,-115.6",Paul Marvin,train,0
+583103,"40.8,-74.1",Christopher Takacs,train,1
+5834,"16.1,-91.7",Nathan Pieplow,train,2
+583544,"33.1,-115.7",Richard E. Webster,train,2
+583550,"31.6,-109.7",Richard E. Webster,test,-1
+583556,"31.6,-109.7",Richard E. Webster,test,-1
+583567,"31.8,-110.6",Richard E. Webster,train,0
+583571,"31.9,-109.2",Richard E. Webster,train,0
+583582,"32.1,-109.1",Richard E. Webster,train,1
+584570,"19.0,-99.1",Isain Contreras Rodríguez,train,1
+58471,"34.0,-116.1",Matthias Feuersenger,train,0
+584994,"32.6,-116.9",Paul Marvin,test,-1
+585150,"32.6,-116.9",Paul Marvin,test,-1
+585154,"32.6,-116.9",Paul Marvin,test,-1
+585342,"32.9,-116.4",Paul Marvin,train,1
+585520,"35.0,-120.6",Thomas G. Graves,train,1
+585529,"35.0,-120.6",Thomas G. Graves,train,1
+585530,"35.0,-120.6",Thomas G. Graves,train,1
+585537,"31.4,-110.3",Scott Olmstead,train,2
+585845,"32.6,-116.9",Paul Marvin,test,-1
+587447,"34.2,-118.1",Lance A. M. Benner,test,-1
+587593,"-1.6,-78.7",Edison Ocaña,train,1
+587716,"37.8,-122.1",Denise Wight,train,0
+58811,"40.3,-121.4",Luke Owens,train,1
+588758,"55.4,12.8",Johan Lorentzon,train,0
+588823,"37.9,-122.2",Denise Wight,train,1
+589255,"19.2,-99.0",Isain Contreras Rodríguez,train,0
+589978,"-31.9,-58.2", Guillermo Treboux,train,0
+590242,"37.8,-122.1",Denise Wight,train,0
+59028,"40.6,-121.0",Luke Owens,test,-1
+590302,"45.0,10.7",Alessandro Pavesi,train,1
+591760,"55.1,-2.0",Simon Elliott,train,0
+591806,"32.7,-114.6",Jarrod Swackhamer,test,-1
+591807,"32.7,-114.6",Jarrod Swackhamer,test,-1
+591811,"32.9,-114.5",Jarrod Swackhamer,test,-1
+592783,"32.3,-111.0",Scott Olmstead,train,2
+592789,"37.2,-120.6",Ron Overholtz,train,2
+592811,"32.3,-110.9",Scott Olmstead,train,1
+592982,"18.9,-99.2",Isain Contreras Rodríguez,test,-1
+593001,"19.3,-99.1",Isain Contreras Rodríguez,train,2
+593310,"37.9,-122.2",Denise Wight,train,1
+593527,"33.4,-109.5",Richard E. Webster,train,0
+593779,"34.2,-118.1",Lance A. M. Benner,test,-1
+594663,"34.2,-117.8",Lance A. M. Benner,train,0
+59502,"41.6,-70.0",Ian Davies,test,-1
+59533,"31.7,-110.6",Scott Olmstead,train,2
+595937,"37.0,-122.1",Phoebe Barnes,train,2
+597711,"49.0,-119.5",Simon Elliott,train,2
+598121,"33.1,-115.7",Richard E. Webster,train,2
+599292,"35.5,-121.0",Thomas G. Graves,train,2
+59931,"-33.3,-70.3",Alvaro Jaramillo,train,1
+599320,"35.5,-121.0",Thomas G. Graves,train,2
+599327,"42.7,-71.6",Christopher McPherson,test,-1
+599359,"35.3,-120.7",Thomas G. Graves,train,1
+599360,"35.3,-120.7",Thomas G. Graves,train,1
+599367,"35.3,-120.7",Thomas G. Graves,train,1
+599549,"35.3,-120.8",Thomas G. Graves,train,0
+599551,"35.3,-120.8",Thomas G. Graves,train,0
+599554,"35.3,-120.8",Thomas G. Graves,train,0
+599556,"35.3,-120.9",Thomas G. Graves,train,2
+599573,"35.3,-120.9",Thomas G. Graves,train,2
+599717,"55.1,-2.0",Simon Elliott,train,0
+600218,"51.9,-8.5",Mr Mark Shorten,train,1
+601065,"47.9,-2.7",Morvan Corentin,train,2
+601506,"42.9,-70.8",Christopher McPherson,train,2
+601542,"52.0,5.0",Albert Noorlander,train,2
+601761,"31.3,-109.3",Richard E. Webster,train,2
+601842,"53.1,-1.6",Paul Howden-Leach,train,0
+603659,"38.9,-121.2",Ed Pandolfino,test,-1
+603725,"49.3,-123.2",Peter Ward and Ken Hall,train,1
+603727,"49.3,-119.6",Peter Ward and Ken Hall,train,0
+604854,"37.4,-118.4",Ron Overholtz,train,0
+604895,"34.2,-118.1",Lance A. M. Benner,test,-1
+604899,"34.2,-117.8",Lance A. M. Benner,train,0
+604902,"34.2,-118.1",Lance A. M. Benner,test,-1
+604903,"34.2,-118.1",Lance A. M. Benner,test,-1
+604987,"34.2,-118.1",Lance A. M. Benner,test,-1
+605192,"51.3,4.2",Peter Boesman,train,2
+605401,"4.9,-74.0",Fernando Castro,train,0
+606523,"31.8,-110.6",Richard E. Webster,train,0
+606525,"31.5,-109.4",Richard E. Webster,train,0
+606526,"31.5,-109.4",Richard E. Webster,train,0
+606527,"32.1,-109.1",Richard E. Webster,train,1
+606528,"32.1,-109.1",Richard E. Webster,train,1
+606529,"32.1,-109.1",Richard E. Webster,train,1
+606764,"31.8,-110.6",Richard E. Webster,train,0
+606771,"31.9,-109.2",Richard E. Webster,train,0
+606787,"49.3,-121.8",Peter Ward and Ken Hall,test,-1
+606788,"49.2,-123.2",Peter Ward and Ken Hall,train,0
+607620,"38.6,-121.4",Ed Pandolfino,train,2
+608528,"-32.9,-71.5",Milena Maira,train,2
+608791,"31.6,-109.7",Richard E. Webster,test,-1
+608794,"31.6,-109.7",Richard E. Webster,test,-1
+608809,"31.6,-109.7",Richard E. Webster,test,-1
+608817,"31.6,-109.7",Richard E. Webster,test,-1
+609885,"31.6,-109.7",Richard E. Webster,test,-1
+609886,"31.6,-109.7",Richard E. Webster,test,-1
+610421,"31.9,-109.2",Richard E. Webster,train,0
+610422,"31.9,-109.2",Richard E. Webster,train,0
+610424,"31.9,-109.2",Richard E. Webster,train,0
+611252,"40.5,-74.0",William Whitehead,train,2
+611348,"34.1,-118.1",Grant Kirchhoff,train,0
+612344,"-33.5,-70.5",Ignacio Escobar,test,-1
+613307,"46.3,-1.1",Jack Berteau,train,0
+613899,"49.3,-119.6",Peter Ward and Ken Hall,train,0
+614093,"31.8,-110.6",Richard E. Webster,train,0
+61452,"14.5,-90.7",Jon King,train,1
+614736,"32.4,-100.1",Brad Banner,train,1
+614737,"32.4,-100.1",Brad Banner,train,1
+614738,"32.5,-99.9",Brad Banner,train,2
+614744,"33.4,-99.8",Brad Banner,test,-1
+615990,"46.4,0.8",Stanislas Wroza,test,-1
+616383,"32.2,-109.8",Scott Olmstead,train,0
+616814,"52.0,4.9",Albert Noorlander,train,0
+61800,"39.8,-121.8",Luke Owens,train,2
+619470,"29.6,-82.3",J Frank Goodwin,train,2
+619855,"31.3,-109.3",Richard E. Webster,train,2
+619859,"31.3,-109.3",Richard E. Webster,train,2
+620077,"31.6,-109.7",Richard E. Webster,test,-1
+620081,"31.6,-109.7",Richard E. Webster,test,-1
+620083,"31.6,-109.7",Richard E. Webster,test,-1
+620088,"31.6,-109.7",Richard E. Webster,test,-1
+620541,"32.8,-117.2",Paul Marvin,train,1
+620641,"-30.9,-62.7",Meena Haribal,train,1
+620777,"32.7,-117.2",Paul Marvin,test,-1
+621042,"37.1,-122.3",Phoebe Barnes,train,2
+621187,"32.2,-111.0",Scott Crabtree,test,-1
+621201,"32.6,-116.9",Paul Marvin,test,-1
+621372,"31.9,-109.2",Richard E. Webster,train,0
+621384,"31.3,-109.3",Richard E. Webster,train,2
+621436,"40.6,-105.0",Nick Komar,test,-1
+622675,"51.4,-0.1",Arjun Dutta,train,2
+622760,"32.9,-116.5",Paul Marvin,test,-1
+6240,"19.3,-99.2",Manuel Grosselet,test,-1
+624445,"32.0,-86.2",Bill Grantham,test,-1
+624774,"34.2,-118.1",Lance A. M. Benner,test,-1
+625511,"34.4,-118.4",Jonas Katona,train,2
+625753,"32.6,-109.8",Richard E. Webster,test,-1
+625756,"31.3,-109.3",Richard E. Webster,train,2
+625759,"31.3,-109.3",Richard E. Webster,train,2
+626044,"32.3,-109.2",Richard E. Webster,test,-1
+62670,"-23.4,-51.2",Renan Campos de Oliveira,train,2
+626707,"40.7,-74.5",William Whitehead,train,1
+626719,"40.7,-74.5",William Whitehead,train,1
+626759,"31.9,-109.2",Richard E. Webster,train,0
+627120,"34.2,-118.1",Lance A. M. Benner,test,-1
+627301,"34.5,-114.3",Bobby Wilcox,train,1
+627827,"34.3,-119.3",Ron Overholtz,train,0
+628232,"31.3,-109.3",Richard E. Webster,train,2
+628459,"40.5,-74.0",William Whitehead,train,2
+628804,"31.3,-109.3",Richard E. Webster,train,2
+628808,"31.3,-109.3",Richard E. Webster,train,2
+628810,"31.3,-109.3",Richard E. Webster,train,2
+629014,"34.6,-114.4",Bobby Wilcox,train,1
+629176,"35.3,-120.9",Thomas G. Graves,train,2
+629277,"32.6,-116.9",Paul Marvin,test,-1
+629278,"32.6,-116.9",Paul Marvin,test,-1
+630289,"30.6,-87.8",Lawrence F Gardella,train,1
+630321,"32.3,-110.9",Scott Crabtree,train,1
+630426,"37.4,-118.4",Ron Overholtz,train,0
+630772,"32.6,-117.1",Paul Marvin,train,1
+630773,"32.6,-117.1",Paul Marvin,train,1
+631411,"60.2,25.0",Juha Saari,train,2
+631733,"52.4,4.9",guus van duin,train,2
+632233,"31.9,-109.3",Richard E. Webster,train,2
+632235,"31.6,-109.5",Richard E. Webster,train,2
+632779,"59.7,17.4",Alan Dalton,train,1
+636285,"31.9,-112.8",Richard E. Webster,test,-1
+636541,"43.7,-79.4",Thomas Ryder Payne,train,2
+636592,"32.9,-116.4",Paul Marvin,train,1
+636982,"32.7,-116.9",Paul Marvin,train,2
+638595,"48.7,-3.0",LE ROY Renaud,train,1
+638965,"38.9,-121.3",Ed Pandolfino,train,2
+639288,"34.3,-114.1",Bobby Wilcox,test,-1
+639403,"32.7,-114.6",Bobby Wilcox,test,-1
+640711,"48.7,-119.7",Bruce Lagerquist,train,0
+641007,"32.8,-117.2",Gary Nunn,train,1
+641950,"33.1,-115.5",Paul Marvin,train,0
+642101,"32.6,-116.9",Paul Marvin,test,-1
+642102,"32.6,-116.9",Paul Marvin,test,-1
+642638,"32.7,-114.6",Bobby Wilcox,test,-1
+642916,"37.0,-122.0",Phoebe Barnes,train,0
+64451,"33.8,-116.3",Nathan Pieplow,test,-1
+64512,"-34.4,-59.0",Bernabe Lopez-Lanus,train,0
+645508,"32.9,-114.5",Bobby Wilcox,test,-1
+645797,"32.7,-117.2",R Jay,test,-1
+646101,"32.7,-116.7",Paul Marvin,train,2
+646113,"39.1,-84.8",David A. Brinkman,train,1
+647218,"25.6,-100.3",Leonardo Guzman Hernandez,train,2
+648369,"32.9,-114.5",Bobby Wilcox,test,-1
+648848,"33.5,-117.6",Ron Overholtz,train,2
+648859,"34.2,-116.8",Ron Overholtz,train,1
+649061,"31.8,-110.6",Scott Olmstead,train,0
+649062,"31.8,-110.6",Scott Olmstead,train,0
+649098,"32.8,-116.5",Paul Marvin,train,1
+650943,"60.7,27.1",Eetu Paljakka,train,2
+651046,"58.6,-4.7",Peter Stronach,train,2
+651661,"31.9,-109.2",Bobby Wilcox,train,0
+651662,"31.9,-109.2",Bobby Wilcox,train,0
+651663,"31.9,-109.2",Bobby Wilcox,train,0
+653024,"39.4,-120.7",Ron Overholtz,train,0
+654960,"49.2,-116.6",CHRIS DRYSDALE,train,0
+656292,"33.1,-116.9",Paul Marvin,test,-1
+656420,"48.9,-119.1",Bruce Lagerquist,train,2
+656765,"25.7,-100.2",Leonardo Guzman Hernandez,test,-1
+65748,"17.1,-96.7",Daniel Lane,test,-1
+659054,"31.5,-110.8",Sue Riffe,train,1
+661343,"46.9,-97.0",Keith Corliss,train,0
+66136,"30.5,-91.2",Daniel Lane,train,2
+661625,"37.4,-122.0",Mike Ambrose,train,1
+661688,"33.7,-112.0",Keith Corliss,train,0
+662031,"32.8,-112.2",Richard E. Webster,train,0
+66350,"32.3,-111.0",Scott Olmstead,train,2
+663950,"31.3,-109.3",Richard E. Webster,train,2
+663956,"31.3,-109.3",Richard E. Webster,train,2
+663957,"31.3,-109.3",Richard E. Webster,train,2
+663961,"32.2,-109.5",Richard E. Webster,test,-1
+664109,"64.9,-163.7",Scott Olmstead,test,-1
+665163,"32.6,-116.9",Paul Marvin,test,-1
+665164,"32.6,-116.9",Paul Marvin,test,-1
+665165,"32.6,-116.9",Paul Marvin,test,-1
+666008,"33.0,-116.9",Paul Marvin,train,2
+666143,"35.4,-120.7",Ron Overholtz,test,-1
+667303,"-39.3,-72.2",Diego Alejandro Villagran Sandoval,test,-1
+667363,"64.5,-165.4",Nick Komar,train,1
+667667,"38.4,-75.1",Bobby Wilcox,test,-1
+668123,"37.8,-122.5",Linzy L.,train,2
+668716,"34.1,-117.7",Thomas Miko,train,0
+668827,"36.5,-121.1",Brian Henderson,test,-1
+66971,"32.3,-111.0",Scott Olmstead,train,2
+66972,"32.3,-111.0",Scott Olmstead,train,2
+67048,"17.1,-96.5",Daniel Lane,train,1
+673753,"-26.9,26.3",Tony Archer,train,0
+675887,"57.0,-6.3",Sean Morris,train,1
+676770,"38.0,-121.9",Denise Wight,train,1
+677588,"50.7,3.2",Christophe Gruwier,train,1
+678014,"-18.6,-64.9",Niels Krabbe,train,1
+678281,"32.2,-110.9",Scott Olmstead,train,1
+678282,"32.2,-110.9",Scott Olmstead,train,1
+678312,"32.2,-110.9",Scott Olmstead,train,1
+678317,"19.3,-98.9",Alán Palacios,train,2
+678377,"18.7,-100.3",Alán Palacios,train,0
+678629,"51.8,16.7",Grzegorz Lorek,test,-1
+679291,"68.4,-149.3",Seth Beaudreault (Toolik Field Station),train,0
+679336,"32.6,-117.1",Paul Marvin,train,1
+6797,"10.1,-85.0",Robin Carter,test,-1
+680975,"48.1,-122.8",Steve Hampton,train,0
+683145,"-16.6,-49.3",JAYRSON ARAUJO DE OLIVEIRA,train,1
+684354,"32.6,-100.1",Brad Banner,train,1
+684689,"32.5,-99.9",Brad Banner,train,2
+685072,"15.5,-87.9",Mario Reyes Jr,train,1
+685077,"41.8,-87.6",Joe Freund,test,-1
+685859,"8.6,-80.1",Kent Livezey,train,0
+686477,"51.5,-9.8",Irish Wildlife Sounds,test,-1
+687230,"5.1,-75.9",Fabio Agudelo Zapata,train,2
+689063,"37.9,-122.0",Denise Wight,train,1
+689437,"35.3,-120.7",Thomas G. Graves,train,1
+690435,"32.6,-117.1",Paul Marvin,train,1
+690436,"32.6,-117.1",Paul Marvin,train,1
+690685,"4.5,-75.2",Andres Felipe Espinosa,train,2
+691002,"32.6,-117.1",Paul Marvin,train,1
+691003,"32.6,-117.1",Paul Marvin,train,1
+691004,"32.6,-117.1",Paul Marvin,train,1
+691194,"32.6,-117.1",Paul Marvin,train,1
+691195,"32.6,-117.1",Paul Marvin,train,1
+691196,"32.6,-117.1",Paul Marvin,train,1
+691197,"32.6,-117.1",Paul Marvin,train,1
+691338,"32.5,-117.1",Paul Marvin,train,2
+691769,"32.6,-117.1",Paul Marvin,train,1
+691862,"37.5,-117.9",Jerry S Cole,train,0
+691900,"37.5,-117.9",Jerry S Cole,train,0
+691907,"19.3,-99.7",Manuel Grosselet,train,2
+691958,"33.6,-112.0",Greg Irving,test,-1
+692307,"44.1,-91.5",wisconagus,train,0
+692554,"51.7,-2.4",Andrew Harrop,test,-1
+692760,"-14.4,-68.5",Jacob Wijpkema,train,0
+693147,"52.4,-6.4",Irish Wildlife Sounds,train,0
+6949,"-1.5,-80.8",Nick Athanas,train,2
+694948,"-1.0,-80.7",Christopher Rodriguez-Moreira,train,2
+695079,"1.5,-75.5",Mauricio Cuellar Ramirez (@Birding.travel),test,-1
+695385,"52.2,-2.2",Bram Piot,test,-1
+695725,"48.3,4.5",Stanislas Wroza,train,2
+696509,"50.5,16.9",Romuald Mikusek,train,2
+697495,"32.5,-117.1",Paul Marvin,train,2
+697619,"35.3,-120.8",Thomas G. Graves,train,0
+698001,"32.6,-117.1",Paul Marvin,train,1
+698462,"46.9,-2.1","Olivier SWIFT, Hélène CARTAUD",test,-1
+698483,"19.3,-99.0",Manuel Grosselet,train,2
+698520,"35.3,-120.8",Thomas G. Graves,train,0
+698523,"35.3,-120.8",Thomas G. Graves,train,0
+698969,"33.1,-116.4",Paul Marvin,train,0
+699796,"-16.6,-49.3",JAYRSON ARAUJO DE OLIVEIRA,train,1
+70035,"14.4,-89.4",John van Dort,train,0
+700662,"31.9,-109.3",Richard E. Webster,train,2
+700668,"31.5,-109.1",Richard E. Webster,train,0
+700670,"31.3,-109.3",Richard E. Webster,train,2
+70078,"32.3,-111.0",Richard C. Hoyer,train,2
+70079,"32.3,-111.0",Richard C. Hoyer,train,2
+700906,"31.9,-109.3",Richard E. Webster,train,2
+700908,"31.3,-109.3",Richard E. Webster,train,2
+700912,"31.3,-109.1",Richard E. Webster,train,2
+700917,"31.9,-109.2",Richard E. Webster,train,0
+700932,"33.5,-109.3",Richard E. Webster,test,-1
+702173,"41.2,1.7",Sergi,train,1
+702692,"53.9,-3.0",Chris Batty,train,2
+702831,"31.6,-111.0",Sue Riffe,test,-1
+702927,"44.1,-78.5",Jeff Stewart,train,2
+703725,"36.6,-88.4",Antonio Xeira,test,-1
+703910,"37.4,-122.1",Joseph Morlan,train,1
+703968,"33.1,-116.4",Paul Marvin,train,0
+70508,"44.2,-68.3",Paul Driver,train,2
+70559,"48.2,-101.3",Paul Driver,train,0
+705907,"48.7,-1.6",Sonothèque ADVL,train,0
+706107,"26.1,-98.1",Sue Riffe,train,0
+706884,"51.9,-8.5",Irish Wildlife Sounds,train,1
+70877,"-3.4,29.3",Bram Piot,train,2
+709016,"59.8,17.6",Jocce Ekstrom,train,2
+709945,"42.9,-79.3",Joseph Fell,train,2
+710287,"32.8,-114.5",Richard E. Webster,train,0
+710288,"32.8,-114.5",Richard E. Webster,train,0
+710289,"32.8,-114.5",Richard E. Webster,train,0
+71034,"32.3,-111.0",Richard C. Hoyer,train,2
+71035,"32.3,-111.0",Richard C. Hoyer,train,2
+710724,"31.6,-109.5",Richard E. Webster,train,2
+710726,"31.6,-109.5",Richard E. Webster,train,2
+710730,"31.9,-109.2",Richard E. Webster,train,0
+711449,"-33.2,-70.8",Cristian Pinto Fernandez,train,0
+712726,"32.8,-117.1",Christopher Adler,train,1
+714446,"36.6,-120.8",Paul Marvin,train,2
+714450,"36.6,-120.8",Paul Marvin,train,2
+714983,"-16.7,-49.3",Nunes D´Acosta,train,1
+715754,"40.8,-74.1",William Whitehead,train,1
+715988,"32.8,-116.5",Paul Marvin,train,1
+716046,"35.3,-120.8",Thomas G. Graves,train,0
+716047,"35.3,-120.8",Thomas G. Graves,train,0
+716048,"35.3,-120.8",Thomas G. Graves,train,0
+716165,"33.8,-78.9",Barry Day,test,-1
+717091,"40.9,-91.1",Bobby Wilcox,train,1
+717539,"35.5,-118.2",Sasha Robinson,train,0
+717542,"35.5,-118.2",Sasha Robinson,train,0
+718668,"64.0,20.8",Lars Edenius,test,-1
+719932,"36.2,-120.8",Paul Marvin,train,0
+719942,"36.0,-120.6",Paul Marvin,train,0
+720281,"35.8,-119.6",Paul Marvin,train,2
+722812,"34.6,-111.7",Bobby Wilcox,train,2
+722813,"34.6,-111.7",Bobby Wilcox,train,2
+723364,"31.9,-109.2",Mark A. Ports,train,0
+724843,"38.3,-121.4",Ed Pandolfino,train,2
+725277,"-27.3,-48.6",JAYRSON ARAUJO DE OLIVEIRA,train,2
+725514,"35.3,-120.8",Thomas G. Graves,train,0
+725961,"35.3,-120.8",Thomas G. Graves,train,0
+726774,"36.7,54.5",Cedric Mroczko,train,0
+727253,"37.0,-122.0",Phoebe Barnes,train,0
+728279,"39.2,-84.8",David A. Brinkman,test,-1
+728665,"41.6,-71.8",Jorge de Leon Cardozo &amp; Susan Hochgraf,test,-1
+728827,"34.6,-111.7",Bobby Wilcox,train,2
+728853,"34.4,-111.3",Bobby Wilcox,train,0
+728854,"34.4,-111.3",Bobby Wilcox,train,0
+728900,"37.5,-117.9",Ron Overholtz,train,0
+729029,"30.1,-91.9",Robert Dobbs,train,1
+72962,"40.0,-74.5",Paul Driver,test,-1
+729928,"31.4,-110.3",Scott Olmstead,train,2
+730977,"41.8,-72.3",Jorge de Leon Cardozo ,train,1
+731206,"37.0,59.4",Cedric Mroczko,train,1
+731420,"17.0,-96.7",Manuel Grosselet,train,2
+731833,"38.4,-122.5",William Whitehead,train,1
+731835,"38.4,-122.5",William Whitehead,train,1
+731836,"38.4,-122.5",William Whitehead,train,1
+731837,"38.4,-122.5",William Whitehead,train,1
+731838,"38.4,-122.5",William Whitehead,train,1
+731842,"38.4,-122.5",William Whitehead,train,1
+731846,"38.4,-122.5",William Whitehead,train,1
+731957,"34.0,-98.9",Gregory Askew,test,-1
+731958,"34.0,-98.9",Gregory Askew,test,-1
+731971,"35.6,-121.1",Thomas G. Graves,test,-1
+733541,"-23.0,-43.0",Ricardo José Mitidieri,train,0
+733544,"53.3,5.6",Gosse Hoekstra,train,0
+734181,"42.8,-70.8",Daniel Parker,train,1
+735866,"29.6,-94.5",Timothy Marquardt,train,0
+737238,"33.8,-118.1",Nancy Salem,train,0
+737243,"55.4,-127.8",Larry Joseph,train,1
+738283,"37.4,-88.9",Timothy Marquardt,train,2
+738494,"37.6,-118.7",Ron Overholtz,train,0
+738741,"69.0,-148.8",Seth Beaudreault,train,1
+738885,"40.9,-91.1",Bobby Wilcox,train,1
+739127,"37.5,-106.1",Sue Riffe,train,1
+742129,"40.6,-74.3",William Whitehead,train,1
+743183,"35.6,-120.7",Thomas G. Graves,train,2
+743811,"35.6,-120.7",Thomas G. Graves,train,2
+743812,"35.6,-120.7",Thomas G. Graves,train,2
+743817,"35.6,-120.7",Thomas G. Graves,train,2
+743818,"35.6,-120.7",Thomas G. Graves,train,2
+744265,"38.5,-120.3",Paul Marvin,train,2
+747042,"38.8,-121.0",Timothy T Baucom,train,0
+747530,"40.8,-124.1",Gail Popham,train,1
+748559,"41.9,-8.8",Jorge Leitão,train,2
+749758,"10.4,-85.3",Johan Chaves,train,2
+752710,"45.6,-111.0",Stephen Hunts,test,-1
+752810,"45.8,-122.8",Thomas Magarian,test,-1
+753916,"42.2,-121.8",Thomas Magarian,train,2
+754225,"23.3,-99.0",Tereso Hernández,train,0
+754256,"42.1,-121.4",Thomas Magarian,train,1
+754267,"45.6,-73.7",Sylvain Archambault,train,0
+754799,"37.2,-120.8",Paul Marvin,test,-1
+75480,"20.7,-156.2",Todd Mark,test,-1
+75502,"32.3,-111.0",Richard C. Hoyer,train,2
+75504,"32.3,-111.0",Richard C. Hoyer,train,2
+75508,"32.3,-111.0",Richard C. Hoyer,train,2
+75509,"32.3,-111.0",Richard C. Hoyer,train,2
+75511,"32.3,-111.0",Richard C. Hoyer,train,2
+756221,"68.3,-149.4",Seth Beaudreault,train,1
+75643,"42.7,-72.5",Ezekiel S. Jakub,test,-1
+756669,"32.2,-111.0",Janine McCabe,test,-1
+756847,"30.7,-96.2",Robert Benson,train,2
+757512,"32.6,-117.1",Paul Marvin,train,1
+757954,"41.9,-112.3",Sue Riffe,train,0
+758015,"46.1,-72.0",Denis Provencher,train,1
+759171,"38.3,-121.4",Ed Pandolfino,train,2
+759296,"31.9,-109.2",Richard E. Webster,train,0
+759433,"31.6,-109.7",Richard E. Webster,test,-1
+759446,"31.3,-109.3",Richard E. Webster,train,2
+759460,"31.6,-109.7",Richard E. Webster,test,-1
+760684,"43.8,-72.4",Kevin Tolan,train,1
+761513,"53.4,5.4",Joost van Bruggen,test,-1
+764150,"32.3,-110.9",Scott Crabtree,train,1
+764433,"47.3,-120.7",Bruce Lagerquist,test,-1
+76452,"48.5,-123.0",Andrew Spencer,train,0
+76453,"48.5,-123.0",Andrew Spencer,train,0
+76454,"48.5,-123.0",Andrew Spencer,train,0
+764685,"40.5,-74.0",William Whitehead,train,2
+764686,"40.5,-74.0",William Whitehead,train,2
+76598,"14.6,-90.5",Doug Knapp,train,0
+76645,"42.9,-88.3",Todd Wilson,test,-1
+767172,"31.3,-109.3",Richard E. Webster,train,2
+767177,"31.8,-109.1",Richard E. Webster,train,1
+767702,"31.3,-109.3",Richard E. Webster,train,2
+767703,"31.5,-109.4",Richard E. Webster,train,0
+767712,"31.9,-109.2",Richard E. Webster,train,0
+769288,"32.1,-109.1",Richard E. Webster,train,1
+7701,"25.9,-97.4",Robin Carter,test,-1
+770497,"31.3,-109.3",Richard E. Webster,train,2
+77147,"29.8,-93.9",Daniel Lane,train,0
+772068,"31.6,-109.5",Richard E. Webster,train,2
+772069,"31.6,-109.5",Richard E. Webster,train,2
+772071,"31.3,-109.3",Richard E. Webster,train,2
+772072,"31.9,-109.2",Richard E. Webster,train,0
+772373,"40.1,-75.1",Paul Driver,test,-1
+773021,"17.2,-94.8",Sue Riffe,train,1
+7731,"26.1,-98.1",Robin Carter,train,0
+773238,"39.9,116.1",Oriental Stork,train,2
+773353,"31.9,-109.3",Richard E. Webster,train,2
+773355,"31.9,-109.2",Richard E. Webster,train,0
+773357,"31.9,-109.2",Richard E. Webster,train,0
+773358,"31.9,-109.2",Richard E. Webster,train,0
+773359,"31.9,-109.2",Richard E. Webster,train,0
+773360,"31.9,-109.2",Richard E. Webster,train,0
+773365,"31.6,-109.5",Richard E. Webster,train,2
+773366,"31.6,-109.5",Richard E. Webster,train,2
+773367,"31.6,-109.5",Richard E. Webster,train,2
+7735,"25.9,-97.4",Robin Carter,test,-1
+773711,"31.3,-109.3",Richard E. Webster,train,2
+775097,"31.3,-109.3",Richard E. Webster,train,2
+77649,"34.3,-112.1",James Morgan,test,-1
+776752,"31.9,-109.2",Richard E. Webster,train,0
+777066,"34.0,-116.2",Paul Driver,train,0
+777604,"52.2,-6.4",Paul Kelly,train,1
+777980,"35.1,32.3",Marcin Sołowiej,test,-1
+778504,"38.2,-122.0",Ed Pandolfino,train,1
+779123,"19.3,-99.3",Manuel Grosselet,train,1
+779381,"49.1,-122.0",Justin Flint,train,2
+779658,"31.3,-109.3",Richard E. Webster,train,2
+779898,"39.0,-122.2",Ed Pandolfino,train,1
+779899,"39.0,-122.2",Ed Pandolfino,train,1
+779900,"39.0,-122.2",Ed Pandolfino,train,1
+782499,"31.4,-110.3",Paul Marvin,train,2
+782617,"31.4,-110.3",Paul Marvin,train,2
+783136,"52.2,-6.4",Paul Kelly,train,1
+785334,"43.7,-7.9",Ricardo Hevia,train,1
+785499,"50.6,3.4",Bernard Collet,train,1
+785819,"34.7,-118.2",Andy Birch,train,0
+786082,"38.8,-75.2",Paul Driver,train,1
+786993,"38.5,-121.1",Ed Pandolfino,train,0
+78870,"44.9,-93.2",Jonathon Jongsma,train,1
+791248,"41.2,1.7",Sergi Carreras,train,1
+7939,"26.2,-97.7",Pat Wade,train,2
+794271,"32.3,-110.9",Scott Crabtree,train,1
+795583,"31.9,-106.0",Naomi,train,0
+796220,"35.9,-79.1",steve,train,2
+797899,"60.2,25.1",Hannu Varkki,train,0
+799699,"33.4,-114.1",Bobby Wilcox,train,2
+800851,"38.4,-122.1",Ed Pandolfino,train,1
+802603,"32.7,-116.9",Paul Marvin,train,2
+802833,"38.4,-122.1",Ed Pandolfino,train,1
+802846,"38.4,-122.1",Ed Pandolfino,train,1
+802958,"31.7,-110.9",Scott Crabtree,train,1
+802959,"32.3,-110.9",Scott Crabtree,train,1
+803248,"32.7,-116.9",Paul Marvin,train,2
+803541,"32.9,-116.5",Tom Ford-Hutchinson,test,-1
+803542,"32.9,-116.5",Tom Ford-Hutchinson,test,-1
+803543,"32.9,-116.5",Tom Ford-Hutchinson,test,-1
+80361,"34.6,-112.4",James Morgan,train,1
+804643,"38.7,-83.5",David A. Brinkman,test,-1
+805415,"31.4,-110.3",Alex Lin-Moore,train,2
+805416,"31.4,-110.3",Alex Lin-Moore,train,2
+805426,"33.5,-111.9",Alex Lin-Moore,test,-1
+805427,"32.7,-114.6",Bobby Wilcox,test,-1
+805459,"37.9,-122.2",Alex Lin-Moore,train,1
+805466,"37.7,-122.1",Alex Lin-Moore,train,2
+805787,"32.7,-116.9",Paul Marvin,train,2
+806092,"38.6,-121.4",Ed Pandolfino,train,2
+806093,"32.8,-114.5",Bobby Wilcox,train,0
+80617,"34.8,-112.0",Scott Olmstead,train,0
+806199,"32.7,-114.6",Bobby Wilcox,test,-1
+806200,"32.7,-114.6",Bobby Wilcox,test,-1
+806209,"33.5,-117.6",Bobby Wilcox,train,2
+806235,"33.5,-117.6",Bobby Wilcox,train,2
+806274,"32.8,-114.5",Bobby Wilcox,train,0
+806606,"32.7,-114.6",Bobby Wilcox,test,-1
+806608,"32.7,-114.6",Bobby Wilcox,test,-1
+806609,"32.7,-114.6",Bobby Wilcox,test,-1
+806610,"32.7,-114.6",Bobby Wilcox,test,-1
+808052,"32.3,-110.9",Scott Crabtree,train,1
+808233,"32.7,-116.5",Paul Marvin,train,0
+808672,"34.3,-117.2",Tom Ford-Hutchinson,train,0
+808833,"38.5,-121.1",Ed Pandolfino,train,0
+809007,"32.7,-116.9",Paul Marvin,train,2
+810121,"33.3,-117.0",Paul Marvin,test,-1
+81277,"30.0,-92.9",Daniel Lane,train,1
+813055,"39.6,-120.1",Bobby Wilcox,train,2
+813231,"43.8,75.5",Peter Boesman,train,0
+81362,"35.7,-85.1",Mike Nelson,train,0
+814181,"-0.9,-46.7",GABRIEL LEITE,train,0
+814539,"32.7,-116.5",Paul Marvin,train,0
+815026,"32.3,-110.9",Scott Crabtree,train,1
+815098,"36.7,-96.2",Richard E. Webster,train,0
+815463,"48.7,-1.4",Sonothèque ADVL,test,-1
+816061,"44.4,-83.5",Richard E. Webster,train,2
+816235,"37.3,-91.5",Richard E. Webster,train,1
+816922,"-29.1,26.2",Dawie de Swardt,train,2
+816951,"26.5,-82.1",Simon Elliott,train,1
+817115,"35.5,-120.7",Thomas G. Graves,train,1
+817116,"35.5,-120.7",Thomas G. Graves,train,1
+817117,"35.5,-120.7",Thomas G. Graves,train,1
+817300,"41.8,12.5",Dimitri,train,1
+817509,"17.0,-96.6",Manuel Grosselet,train,1
+818920,"68.7,21.6",Stein Ø. Nilsen,train,0
+819386,"29.7,-94.4",Sue Riffe,train,1
+819717,"-39.9,-73.2",Nicolas Vilches,train,1
+821442,"-30.9,-62.7",Guillermo Treboux,train,1
+823382,"58.0,15.6",Andreas Pettersson,train,2
+824908,"53.7,-1.8",David Tattersley,test,-1
+826946,"59.6,-151.5",Yoann Blanchon,train,2
+826980,"60.4,-151.3",Yoann Blanchon,train,2
+827867,"46.1,5.9",Théo Hervé,test,-1
+828080,"9.4,-84.1",Johan Chaves,train,2
+829772,"50.5,3.7",Alain Malengreau,train,0
+832207,"53.5,8.6",Franck Hollander,train,2
+833985,"45.3,104.0",Martin Billard,train,2
+834114,"-22.2,29.0",Marc Anderson,train,1
+834115,"-22.2,29.0",Marc Anderson,train,1
+834116,"-22.2,29.0",Marc Anderson,train,1
+834703,"-24.6,31.6",Marc Anderson,train,2
+834742,"49.1,-0.4",Martin Billard,test,-1
+835042,"32.3,-110.9",Scott Crabtree,train,1
+83742,"44.0,-78.3",David Geale,train,2
+837466,"48.0,-110.2",Bruce Lagerquist,train,2
+838113,"52.1,5.4",Frank Pierik,test,-1
+838299,"68.8,-148.8",Seth Beaudreault (Toolik Field Station),train,0
+838592,"31.2,121.9",Ray Tsu 诸仁,train,2
+841391,"38.2,-122.3",Matthew L. Brady,train,2
+841554,"38.2,-98.6",Sue Riffe,train,2
+841877,"48.6,-4.4",Sven Normant,train,2
+842205,"48.8,3.1",Julien Bottinelli,train,0
+844368,"53.4,-2.1",Andrew Harrop,train,0
+844978,"44.8,-93.4",Michael Hurben,train,2
+846101,"32.0,-109.4",Ken Hall,train,1
+854648,"31.7,-110.9",Michael Hurben,train,1
+854650,"44.8,-93.4",Michael Hurben,train,2
+854731,"29.6,-94.5",Michael Hurben,train,0
+854732,"29.6,-94.5",Michael Hurben,train,0
+854848,"29.9,-95.2",Michael Hurben,train,2
+855103,"-31.4,-65.5",Michael Hurben,train,0
+855495,"28.0,-97.5",Michael Hurben,train,1
+856605,"46.1,5.0",Piqué Simon,train,1
+857617,"32.3,-110.9",Scott Crabtree,train,1
+858040,"50.8,4.3",Wim Jacobs,train,1
+858484,"32.4,-111.1",Scott Crabtree,train,2
+858779,"31.6,-109.7",Scott Crabtree,test,-1
+859281,"34.9,-120.4",Dany Sloan,train,1
+860679,"32.3,-110.8",Scott Crabtree,train,2
+860759,"43.9,-90.0",Sue Riffe,train,0
+860948,"32.3,-110.9",Scott Crabtree,train,1
+861095,"40.1,-105.2",Sue Riffe,test,-1
+862945,"54.1,-7.5",Paul Kelly,train,1
+863507,"33.7,-118.0",Nancy Salem,train,0
+864668,"40.9,-124.1",Matthew L. Brady,test,-1
+866001,"37.8,-122.1",Denise Wight,train,0
+866010,"34.3,-119.2",Dany Sloan,train,0
+87002,"31.5,-110.8",Daniel Lane,train,1
+870885,"-39.8,-73.3",Gabriel Morales,train,1
+87164,"39.8,-75.3",Paul Driver,train,1
+872106,"32.3,-110.9",Scott Olmstead,train,1
+877014,"47.7,-112.0",Skyler Bol,train,0
+877038,"34.9,-111.8",Skyler Bol,train,0
+877057,"31.7,-110.9",Skyler Bol,train,1
+878276,"34.1,-117.9",Andy Birch,train,1
+878669,"-33.5,-71.6",Manuel Pinochet Rojas,train,1
+878742,"47.4,0.3",Sophie REVERDIAU,test,-1
+878745,"-10.3,-36.3",Dante Buzzetti,train,1
+879629,"-38.8,-71.3",Cristian Pinto Fernandez,train,0
+879903,"37.6,-121.4",Ed Pandolfino,train,0
+879990,"15.2,-92.1",Peter Boesman,train,2
+880713,"41.5,0.5",Jordi Calvet,train,1
+881234,"30.6,120.9",小菜鸟,train,0
+883810,"48.2,9.8",Johannes Dag Mayer,train,1
+884055,"40.3,-121.1",Denise Wight,train,0
+884929,"29.8,-99.4",Mark McClelland,train,2
+890888,"19.8,-70.8",Albert Lastukhin,train,2
+891565,"34.2,-118.3",Andy Birch,train,1
+892501,"39.3,-76.6",Megan Johnson,train,0
+893360,"42.4,-72.7",Bobby Wilcox,train,0
+895812,"-34.6,-58.4",Dante Buzzetti,train,0
+896052,"32.7,-116.9",Paul Marvin,train,2
+897154,"25.7,-100.3",Rodolfo Salinas-Villarreal,train,0
+898000,"27.0,-82.4",Daniel Parker,train,2
+898669,"39.0,-122.2",Ed Pandolfino,train,1
+898670,"39.0,-122.2",Ed Pandolfino,train,1
+898671,"39.0,-122.2",Ed Pandolfino,train,1
+898672,"39.0,-122.2",Ed Pandolfino,train,1
+898678,"39.0,-122.2",Ed Pandolfino,train,1
+899884,"32.7,-116.9",Paul Marvin,train,2
+900921,"25.9,-97.4",David Tattersley,test,-1
+900923,"25.9,-97.4",David Tattersley,test,-1
+900941,"25.9,-97.4",David Tattersley,test,-1
+900946,"25.9,-97.4",David Tattersley,test,-1
+900947,"25.9,-97.4",David Tattersley,test,-1
+900949,"25.9,-97.5",David Tattersley,test,-1
+900968,"25.9,-97.5",David Tattersley,test,-1
+901133,"26.5,-98.8",David Tattersley,test,-1
+90140,"40.1,-75.1",Paul Driver,test,-1
+902477,"37.5,-121.2",Ed Pandolfino,test,-1
+902724,"5.1,-75.5",Andrés Mauricio López,test,-1
+904453,"39.0,-75.4",Dany Sloan,train,2
+905039,"35.4,25.0",FREDERIC Lionel,train,0
+906383,"32.3,-110.9",Scott Crabtree,train,1
+906442,"39.1,-120.7",Ed Pandolfino,test,-1
+906968,"52.6,-1.7",Mark Smiles,train,1
+907177,"32.3,-110.9",Scott Crabtree,train,1
+909751,"49.1,-122.0",Justin Flint,train,2
+910313,"46.3,-87.4",Valerie Heemstra,train,0
+910510,"51.8,5.8",Chèvremont Fabian,train,2
+910780,"32.3,-110.9",Scott Crabtree,train,1
+911623,"45.6,-73.9",Marc Boisvert,train,2
+912240,"33.9,-118.4",Thomas Miko,train,1
+912849,"33.7,-118.0",Thomas Miko,train,0
+914380,"43.7,-79.4",Thomas Ryder Payne,train,2
+914983,"53.5,-6.1",Paul Kelly,test,-1
+915541,"35.2,-112.2",Matt Wistrand,train,0
+916955,"46.1,-74.6",Denis Provencher,test,-1
+918736,"32.6,-80.1",Daniel Parker,test,-1
+919162,"25.7,-100.3",Leonardo Guzman Hernandez,train,0
+919172,"25.7,-100.3",Leonardo Guzman Hernandez,train,0
+919598,"32.2,-109.8",Janine McCabe,train,0
+919599,"32.2,-109.8",Janine McCabe,train,0
+919600,"32.2,-109.8",Janine McCabe,train,0
+919601,"32.2,-109.8",Janine McCabe,train,0
+919602,"32.2,-109.8",Janine McCabe,train,0
+920209,"32.4,-110.7",Scott Crabtree,test,-1
+920210,"32.4,-110.7",Scott Crabtree,test,-1
+920839,"31.7,-110.9",Scott Crabtree,train,1
+92085,"45.8,-122.8",Andrew Spencer,test,-1
+923850,"32.8,-116.8",Paul Marvin,train,2
+925658,"56.1,10.2",Tommy Kaae,train,1
+93596,"30.4,-91.2",Daniel Lane,train,1
+936979,"31.9,-109.2",Richard E. Webster,train,0
+936981,"31.9,-109.2",Richard E. Webster,train,0
+936982,"31.9,-109.2",Richard E. Webster,train,0
+936984,"31.9,-109.2",Richard E. Webster,train,0
+936988,"31.3,-109.3",Richard E. Webster,train,2
+936989,"31.3,-109.3",Richard E. Webster,train,2
+936990,"31.3,-109.3",Richard E. Webster,train,2
+936992,"31.3,-109.3",Richard E. Webster,train,2
+936995,"31.3,-109.3",Richard E. Webster,train,2
+936997,"31.3,-109.3",Richard E. Webster,train,2
+937000,"31.3,-109.3",Richard E. Webster,train,2
+937001,"31.8,-109.1",Richard E. Webster,train,1
+937250,"59.5,17.4",Ulf Elman,train,1
+938581,"47.2,-60.2",Doug Hynes,train,2
+938838,"31.6,-109.7",Richard E. Webster,test,-1
+938841,"32.1,-109.1",Richard E. Webster,train,1
+938842,"32.1,-109.1",Richard E. Webster,train,1
+938845,"31.6,-109.7",Richard E. Webster,test,-1
+939384,"32.7,-116.5",Paul Marvin,train,0
+940088,"31.3,-109.3",Richard E. Webster,train,2
+940095,"31.9,-109.2",Richard E. Webster,train,0
+940096,"32.9,-110.4",Richard E. Webster,train,1
+940097,"32.3,-109.2",Richard E. Webster,test,-1
+940254,"68.4,-149.3",Seth Beaudreault (Toolik Field Station),train,0
+940488,"31.9,-109.2",Richard E. Webster,train,0
+940490,"31.9,-109.2",Richard E. Webster,train,0
+940495,"31.9,-109.2",Richard E. Webster,train,0
+940500,"31.9,-109.2",Richard E. Webster,train,0
+940507,"31.9,-109.2",Richard E. Webster,train,0
+940508,"31.9,-109.2",Richard E. Webster,train,0
+940509,"31.9,-109.2",Richard E. Webster,train,0
+940510,"31.9,-109.2",Richard E. Webster,train,0
+940679,"6.0,-74.9",Carlos Delgado JUMABITA,test,-1
+940707,"31.6,-109.5",Richard E. Webster,train,2
+940714,"31.6,-109.5",Richard E. Webster,train,2
+940721,"32.0,-109.2",Richard E. Webster,test,-1
+940723,"32.3,-109.2",Richard E. Webster,test,-1
+940725,"32.2,-111.1",Richard E. Webster,train,0
+941133,"31.3,-109.3",Richard E. Webster,train,2
+941135,"31.3,-109.3",Richard E. Webster,train,2
+941312,"28.6,-80.7",Sue Riffe,train,2
+941639,"32.3,-110.9",Scott Crabtree,train,1
+941648,"31.9,-109.2",Richard E. Webster,train,0
+942110,"38.2,-121.5",Ed Pandolfino,train,1
+942738,"36.1,-109.5",Tero Linjama,train,1
+942780,"32.2,-110.6",Tero Linjama,test,-1
+943821,"52.2,-6.4",Paul Kelly,train,1
+944326,"32.7,-116.5",Paul Marvin,train,0
+944418,"32.3,-110.9",Scott Crabtree,train,1
+94591,"33.7,-116.4",James Morgan,train,0
+946030,"3.5,-76.4",Cristian Rodas,train,2
+946214,"3.5,-76.4",Cristian Rodas,train,2
+946222,"3.5,-76.4",Cristian Rodas,train,2
+94641,"52.3,21.0",Jarek Matusiak,test,-1
+946881,"34.1,-118.2",Andy Birch,train,0
+947670,"6.1,-75.4",Carlos Delgado JUMABITA,test,-1
+949894,"31.6,-109.7",Scott Crabtree,test,-1
+950250,"34.2,-119.3",Matthew L. Brady,train,0
+950251,"34.1,-118.8",Matthew L. Brady,test,-1
+951708,"42.0,-70.6",Matt Blaze,train,1
+951789,"38.6,-78.4",Thomas Magarian,train,1
+952187,"33.6,-117.7",Cin-Ty Lee,train,2
+952188,"33.6,-117.7",Cin-Ty Lee,train,2
+952189,"33.6,-117.7",Cin-Ty Lee,train,2
+952190,"33.6,-117.7",Cin-Ty Lee,train,2
+952191,"33.6,-117.7",Cin-Ty Lee,train,2
+952192,"33.6,-117.7",Cin-Ty Lee,train,2
+952194,"33.6,-117.7",Cin-Ty Lee,train,2
+952195,"33.6,-117.7",Cin-Ty Lee,train,2
+952196,"33.6,-117.7",Cin-Ty Lee,train,2
+952197,"33.6,-117.7",Cin-Ty Lee,train,2
+952198,"33.6,-117.7",Cin-Ty Lee,train,2
+952199,"33.6,-117.7",Cin-Ty Lee,train,2
+952200,"33.6,-117.7",Cin-Ty Lee,train,2
+952202,"33.6,-117.7",Cin-Ty Lee,train,2
+952204,"33.6,-117.7",Cin-Ty Lee,train,2
+952206,"33.6,-117.7",Cin-Ty Lee,train,2
+95298,"-32.8,-58.6",Bernabe Lopez-Lanus,train,2
+955343,"38.5,-121.5",Frank Severson,train,0
+956272,"16.1,-97.2",Étienne Leroy,train,0
+956542,"16.2,-96.5",Joren van Schie,train,0
+956613,"46.3,-62.9",Ray Cooke,test,-1
+95806,"21.6,71.3",vir joshi,train,0
+958103,"43.8,-79.2",Arjun Dutta,train,0
+959182,"31.7,-110.9",Scott Crabtree,train,1
+961797,"48.5,16.9",Vladimír Nemček,test,-1
+961969,"38.0,-122.8",A Richardson,test,-1
+962067,"49.2,-0.2",Le Louaver Manuel,train,1
+962709,"18.3,-66.7",Hans Matheve,train,2
+962911,"17.9,-67.2",Hans Matheve,train,2
+963470,"18.5,-70.0",Hans Matheve,train,2
+963753,"52.6,-2.1",Agris Celmins,train,0
+964024,"41.5,25.6",David Darrell-Lambert,train,0
+964247,"35.3,-120.8",Thomas G. Graves,train,0
+964276,"35.3,-120.8",Thomas G. Graves,train,0
+965192,"-28.3,-52.2",Ademir Fick,test,-1
+965269,"31.5,-111.4",A Richardson,train,2
+96873,"30.3,-91.1",Daniel Lane,train,2
+971589,"48.3,-0.4",Robin et Julien SOURIOU,train,1
+971759,"32.9,-110.4",Richard E. Webster,train,1
+971765,"31.3,-109.3",Richard E. Webster,train,2
+971771,"31.3,-109.3",Richard E. Webster,train,2
+971773,"31.3,-109.3",Richard E. Webster,train,2
+971775,"31.3,-109.3",Richard E. Webster,train,2
+974048,"31.6,-109.5",Richard E. Webster,train,2
+978450,"21.4,-99.1",Oveth Fuentes,train,1
+979801,"52.7,-0.7",Mark Plummer,train,2
+980054,"17.3,-100.2",Matthew L. Brady,train,2
+980154,"35.4,-118.9",Matthew L. Brady,train,1
+981532,"20.3,-105.4",Bill Pyle,train,1
+981827,"48.8,3.1",Julien Bottinelli,train,0
+982940,"26.1,-98.0",Peter Mundale,train,1
+985323,"-21.4,47.3",Albert Lastukhin,test,-1
+985689,"38.4,-122.1",Ed Pandolfino,train,1
+985694,"38.4,-122.1",Ed Pandolfino,train,1
+986891,"45.6,-122.3",Dave Miller,train,1
+987601,"32.3,-110.9",Scott Crabtree,train,1
+989200,"52.2,1.6",David Darrell-Lambert,train,0
+990866,"34.1,-118.3",Andy Birch,train,0
+991005,"31.7,-110.9",Bud Lensing,train,1
+991586,"38.4,-122.1",Ed Pandolfino,train,1
+991668,"-39.5,-62.4",Bernabe Lopez-Lanus,train,2
+991714,"48.2,9.8",Johannes Dag Mayer,train,1
+991789,"35.0,34.1",Paul Kelly,train,2
+992380,"-0.8,-78.6",Christiana Fattorelli,train,1
+993769,"51.4,-0.2",David Darrell-Lambert,train,0
+994358,"51.6,-0.1",David Darrell-Lambert,train,2
+994606,"32.3,-110.9",Scott Crabtree,train,1
+994649,"35.3,25.7",David Pennington,train,1
+995445,"31.5,-110.1",Bill Pyle,train,0
+995455,"31.9,-109.1",Bill Pyle,train,2
+99550,"37.5,-122.1",Jonathon Jongsma,train,0
+995543,"-4.3,-79.2",Jerome Fischer,train,0
+996364,"51.7,-0.0",David Darrell-Lambert,train,1
+996803,"52.2,1.6",David Darrell-Lambert,train,0
+99811,"42.9,-88.5",Todd Wilson,train,2
+999241,"38.2,-120.8",Ed Pandolfino,train,0
+999267,"63.7,20.2",Lars Edenius,train,0
+999596,"31.4,-110.3",David Tattersley,train,2
+999602,"31.4,-110.3",David Tattersley,train,2
+999645,"31.4,-110.3",David Tattersley,train,2

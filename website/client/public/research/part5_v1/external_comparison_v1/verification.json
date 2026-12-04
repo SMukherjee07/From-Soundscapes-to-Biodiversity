@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "rows": 350,
+  "unique_ids": true,
+  "supported_species": 83,
+  "prediction_classes": 105,
+  "metrics_recomputed_from_saved_predictions": true,
+  "no_new_predictions_in_report": true
+}

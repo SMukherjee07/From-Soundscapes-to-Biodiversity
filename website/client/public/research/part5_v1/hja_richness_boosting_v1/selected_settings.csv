@@ -1,0 +1,49 @@
+fold,site,model,parameters,inner_rmse
+0,1,Ridge,{'alpha': 1000.0},0.8778368870896633
+0,1,Poisson,{'alpha': 1.0},1.1560330025824155
+0,1,GradientBoosting,"{'depth': 2, 'learning_rate': 0.05}",0.7678334129772951
+0,1,XGBoost,"{'depth': 2, 'learning_rate': 0.1}",0.7638232979106737
+1,10,Ridge,{'alpha': 1000.0},0.9348813898204781
+1,10,Poisson,{'alpha': 10.0},1.0181218216485557
+1,10,GradientBoosting,"{'depth': 2, 'learning_rate': 0.05}",0.76640180280828
+1,10,XGBoost,"{'depth': 2, 'learning_rate': 0.05}",0.7573404245331152
+2,11,Ridge,{'alpha': 1000.0},0.8575956909861785
+2,11,Poisson,{'alpha': 1.0},0.9755823053114072
+2,11,GradientBoosting,"{'depth': 2, 'learning_rate': 0.05}",0.756153894378743
+2,11,XGBoost,"{'depth': 2, 'learning_rate': 0.05}",0.7480478485269108
+3,13,Ridge,{'alpha': 1000.0},0.8827263768682672
+3,13,Poisson,{'alpha': 10.0},1.0562675638338306
+3,13,GradientBoosting,"{'depth': 3, 'learning_rate': 0.05}",0.7386323303582333
+3,13,XGBoost,"{'depth': 3, 'learning_rate': 0.1}",0.7429039051406022
+4,15,Ridge,{'alpha': 1000.0},0.853852906882784
+4,15,Poisson,{'alpha': 10.0},0.9615244726320206
+4,15,GradientBoosting,"{'depth': 3, 'learning_rate': 0.05}",0.737048135652149
+4,15,XGBoost,"{'depth': 2, 'learning_rate': 0.05}",0.7346919819464057
+5,16,Ridge,{'alpha': 1000.0},0.8793173761106908
+5,16,Poisson,{'alpha': 10.0},0.9608768314488774
+5,16,GradientBoosting,"{'depth': 2, 'learning_rate': 0.05}",0.8315782445454221
+5,16,XGBoost,"{'depth': 2, 'learning_rate': 0.05}",0.8106144415809562
+6,17,Ridge,{'alpha': 1000.0},0.8402931857980901
+6,17,Poisson,{'alpha': 10.0},0.8980566655948462
+6,17,GradientBoosting,"{'depth': 2, 'learning_rate': 0.05}",0.7789584415181878
+6,17,XGBoost,"{'depth': 2, 'learning_rate': 0.05}",0.7747477002332273
+7,2,Ridge,{'alpha': 1000.0},0.8694185788406096
+7,2,Poisson,{'alpha': 10.0},1.0203981069831891
+7,2,GradientBoosting,"{'depth': 2, 'learning_rate': 0.05}",0.7859042399255332
+7,2,XGBoost,"{'depth': 2, 'learning_rate': 0.05}",0.7849798193463303
+8,4,Ridge,{'alpha': 1000.0},0.8495928401120881
+8,4,Poisson,{'alpha': 1.0},0.9831806258431037
+8,4,GradientBoosting,"{'depth': 2, 'learning_rate': 0.05}",0.7558421332882652
+8,4,XGBoost,"{'depth': 2, 'learning_rate': 0.05}",0.7478283484473446
+9,5,Ridge,{'alpha': 1000.0},0.8704392631579092
+9,5,Poisson,{'alpha': 10.0},0.9573707646752136
+9,5,GradientBoosting,"{'depth': 2, 'learning_rate': 0.05}",0.7301539927420886
+9,5,XGBoost,"{'depth': 2, 'learning_rate': 0.05}",0.7325434186101081
+10,7,Ridge,{'alpha': 1000.0},0.8809313788771141
+10,7,Poisson,{'alpha': 10.0},0.9661071940508638
+10,7,GradientBoosting,"{'depth': 2, 'learning_rate': 0.05}",0.8097611213694049
+10,7,XGBoost,"{'depth': 2, 'learning_rate': 0.05}",0.7873314614736605
+11,8,Ridge,{'alpha': 1000.0},0.851719661193141
+11,8,Poisson,{'alpha': 10.0},0.9819349073971749
+11,8,GradientBoosting,"{'depth': 2, 'learning_rate': 0.05}",0.7335194985470149
+11,8,XGBoost,"{'depth': 2, 'learning_rate': 0.1}",0.7371356131284298

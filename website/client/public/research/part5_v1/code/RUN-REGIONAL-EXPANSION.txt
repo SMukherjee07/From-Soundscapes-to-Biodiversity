@@ -1,0 +1,44 @@
+REAL BIRD RECORDINGS: FIRST PART 5 ACQUISITION
+
+Code: expand_regional.py
+Output: regional_expansion_v2/
+Original repository is read-only input. Old data, models and website are unchanged.
+
+Run from this outputs directory with the existing project Python environment:
+
+& 'C:\Users\Samanwita\Downloads\from-soundscapes-to-biodiversity\venv\Scripts\python.exe' .\expand_regional.py --root 'C:\Users\Samanwita\Downloads\from-soundscapes-to-biodiversity' --out .\regional_expansion_v2
+
+The frozen first selection contains 1,051 recordings: CA 500, AZ 500, TX 51.
+This is a budgeted first batch, not an estimate of all currently available audio.
+Metadata came from existing Xeno-canto caches. No synthetic data are used.
+
+Add --download-only for acquisition without extraction.
+Add --extract-only to process already downloaded files without network requests.
+Add --limit 25 for a real-data execution check; the selection remains fixed.
+Rerunning reuses hashed audio and per-recording feature caches, and retries failed downloads.
+
+Selection uses the original 108-species roster and existing quality/duration rules,
+prioritizing new 0.1-degree cells, underrepresented species and diverse recordists.
+State locality text plus a bounding box is the existing state filter; it is not
+polygon verification. Species identity, metadata and geography are not acoustic
+predictors. Selection never reads model predictions or test performance.
+
+Feature definitions and audio quality checks are reused from the existing project.
+The extraction requires >=20 kHz original sample rate, >=2 s decoded audio and
+at least 40 finite acoustic features. Download success alone does not imply usability.
+The 50 original acoustic features are averaged over full 10-second windows.
+New exact audio duplicates against existing expanded cohorts are excluded.
+
+Main outputs:
+download_selection.csv: frozen chosen recordings with attribution and license
+status/: per-recording resumable download outcome and SHA256
+feature_cache/: per-recording extraction outcome
+expanded_features.csv: existing regional data plus successful unique additions
+expanded_species_105_features.csv: global base plus additions, original 105-species roster fixed
+species_state_support.csv: recording, location and recordist support
+completion.json: final counts; partial_run=true indicates only an execution check
+
+No new model performance is claimed by acquisition. Before fitting, freeze spatial
+evaluation groups and training-only tuning rules. The older cohort is exploratory.
+Do not count focal-recording species as local biodiversity or combine this regional
+task with the globally supplemented 105-species leaderboard.

@@ -159,8 +159,8 @@ const analysisCopy: Record<string, { eyebrow: string; title: string; text: strin
     metric: "analysis chapter",
   },
   AdaBoost: { eyebrow: "PART 4 · BOOSTING", title: "Small rules, uncertain gains.", text: "Twenty-five sequential stumps test whether a regional signal survives beyond development.", metric: "21 / 52 legacy-test recordings" },
-  GradientBoosting: { eyebrow: "ENSEMBLE · BOOSTING", title: "GradientBoosting", text: "", metric: "analysis chapter" },
-  XGBoost: { eyebrow: "ENSEMBLE · BOOSTING", title: "XGBoost", text: "", metric: "analysis chapter" },
+  GradientBoosting: { eyebrow: "PART 5 · BOOSTING", title: "Learning from small corrections.", text: "Fixed species labels, spatial validation and an explicit comparison with AdaBoost.", metric: "26.5% · exploratory species holdout" },
+  XGBoost: { eyebrow: "PART 5 · REGULARIZATION", title: "Complexity needs a stopping point.", text: "Validation early stopping, frozen-model comparisons and the separate biodiversity result.", metric: "105 prediction labels" },
   Conclusions: {
     eyebrow: "THE TAKEAWAY",
     title: "What can sound tell us about biodiversity?",
@@ -427,7 +427,7 @@ export default function Home() {
                 <ClusteringTab />
               ) : activeTab === "PCA" ? (
                 <PCATab />
-              ) : ["NaiveBayes", "DecTrees", "Generalization", "Biodiversity", "Regression", "AdaBoost", "Conclusions", "Sources"].includes(activeTab) ? (
+              ) : ["NaiveBayes", "DecTrees", "Generalization", "Biodiversity", "Regression", "AdaBoost", "GradientBoosting", "XGBoost", "Conclusions", "Sources"].includes(activeTab) ? (
                 <ResearchChapters chapter={activeTab} />
               ) : ["GradientBoosting", "XGBoost"].includes(activeTab) ? (
                 <div

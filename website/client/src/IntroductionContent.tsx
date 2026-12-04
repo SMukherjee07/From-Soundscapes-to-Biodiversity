@@ -1,3 +1,4 @@
+import { part5QA } from "@/components/journal/part5Content";
 import { JournalPages } from "@/components/journal/JournalPages";
 import { useState } from "react";
 import {
@@ -409,7 +410,7 @@ export function IntroductionContent() {
   };
 
   return (
-    <JournalPages book="introduction" labels={["Opening notes","Six field notes","Sound as data","Research questions"]}>
+    <JournalPages book="introduction" labels={["Opening notes","Field notes","Sound as data","Research questions", "Q&A"]}>
       {/* =========================================================
           HERO
           ========================================================= */}
@@ -656,6 +657,7 @@ export function IntroductionContent() {
           INTERPRETATION
         </p>
       </section>
+      <section className="research-page"><h2>Q&amp;A</h2><p>Answers updated with the expanded collection and separate external test.</p>{part5QA.blocks.map((block,i) => block.kind === "heading" ? <h3 key={i}>{block.text}</h3> : block.kind === "paragraph" ? <p key={i}>{block.text}</p> : null)}</section>
     </JournalPages>
   );
 }

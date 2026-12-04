@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": [
+    "training and test spatial groups disjoint",
+    "inner spatial groups disjoint",
+    "every model uses identical test recording IDs",
+    "accuracy, macro-F1 and macro-recall recomputed from saved predictions",
+    "all confusion matrices reconcile",
+    "all selections predate test evaluation",
+    "model hashes unchanged since test evaluation"
+  ],
+  "n_train": 2473,
+  "n_test": 616,
+  "test_cells": 250,
+  "largest_test_cell": 43,
+  "training_warning_records": 12,
+  "limitations": [
+    "Exploratory evaluation: existing cohort has been examined previously",
+    "Spatial cells are not independent ecological populations; recordist overlap remains",
+    "Focal-bird identification is not species richness",
+    "Regional state composition is imbalanced; use macro recall and per-state recall"
+  ]
+}

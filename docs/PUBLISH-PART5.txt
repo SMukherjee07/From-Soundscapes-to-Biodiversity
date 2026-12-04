@@ -1,0 +1,70 @@
+PART 5 — REVIEW, PUSH AND PUBLISH (Windows Command Prompt / VS Code)
+
+The changes are already in your local repository. No download or model rerun is
+needed. Nothing has been committed, pushed or deployed by this work.
+
+1. Preview locally
+
+cd /d C:\Users\Samanwita\Downloads\from-soundscapes-to-biodiversity\website
+npm run dev -- --host 127.0.0.1 --port 3000
+
+Open http://127.0.0.1:3000/?chapter=XGBoost#research
+Also review GradientBoosting, Introduction > Q&A, and Conclusions > Findings.
+Press Ctrl+C to stop the preview. Read/revise the narrative in your own voice
+before course submission, as required by the assignment's authorship rules.
+
+2. Stage only the prepared Part 5 files, review, then push
+
+cd /d C:\Users\Samanwita\Downloads\from-soundscapes-to-biodiversity
+git status --short
+git branch --show-current
+git add --pathspec-from-file=docs/part5-publish-paths.txt
+git diff --cached --stat
+git diff --cached --name-only
+git commit -m "Complete Part 5 with external bird identification and richness results"
+git push origin main
+
+The verified local branch was main. If you switch branches, use the intended
+branch instead. The path list excludes pre-existing unrelated untracked files,
+audio, environments, weights and credentials. Review staged files before commit.
+If push is rejected, do not force-push; resolve the reported remote change first.
+
+3. Vercel
+
+Open your EXISTING Vercel project, not a new project. Confirm its connected Git
+repository is SMukherjee07/From-Soundscapes-to-Biodiversity and its production
+branch is main. A push to the connected production branch normally starts the
+production deployment automatically. Check Deployments for your new commit SHA.
+
+For this repository layout, the build settings are:
+  Root Directory: website
+  Framework Preset: Vite
+  Build Command: npm run build
+  Output Directory: dist/public
+  Install Command: npm ci (uses the committed package-lock.json)
+
+Keep existing working settings if they already resolve to these paths. This is
+a static research website; no research API keys or Python environment belong
+in the Vercel build. The generated Express server is not needed for static pages.
+
+If no deployment starts, check the Git connection and production branch, then
+deploy the new commit through the existing project's Deployments interface.
+When status is Ready, open the production URL and check:
+  /?chapter=GradientBoosting#research
+  /?chapter=XGBoost&leaf=xgboost-5#research
+  /?chapter=Introduction&leaf=introduction-5#research
+  /?chapter=Conclusions#research
+  /research/part5_v1/external_comparison_v1/final_comparison.csv
+
+Verify the page reports 77.1% BirdNET external accuracy, not the80.5% development
+validation score. Hard-refresh if your browser still displays old content.
+
+Official reference:
+https://vercel.com/docs/git
+https://vercel.com/docs/frameworks/frontend/vite
+
+Important result scope:
+350 external recordings,83 represented species,105 possible prediction labels.
+BirdNET77.1%; AST47.1%; acoustic-summary logistic19.1% on the SAME recordings.
+HJA richness is separate: RMSE0.753 species vs1.178 training-mean baseline.
+No85–90% accuracy claim is supported. No further tuning used the external test.

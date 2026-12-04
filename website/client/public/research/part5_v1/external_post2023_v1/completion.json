@@ -1,0 +1,12 @@
+{
+  "selected": 357,
+  "downloaded": 353,
+  "usable": 350,
+  "species_represented": 83,
+  "prediction_classes": 105,
+  "spatial_cells": 291,
+  "shared_cells_with_development": 0,
+  "shared_recordists": 49,
+  "data_sha256": "6d6a7155f308d5b0c336e03ea5eeb6d9dd69228a29b6fc56607e0043fa4ff514",
+  "model_predictions_made": false
+}

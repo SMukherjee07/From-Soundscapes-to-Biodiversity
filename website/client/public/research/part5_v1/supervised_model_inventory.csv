@@ -1,0 +1,44 @@
+model,task_and_evaluation,metric,value
+BirdNET,Focal species · external350,Accuracy,77.1%
+AST,Focal species · external350,Accuracy,47.1%
+GradientBoosting,Focal species · external350,Accuracy,19.1%
+Logistic,Focal species · external350,Accuracy,19.1%
+MLP,Focal species · external350,Accuracy,18.3%
+XGBoost,Focal species · external350,Accuracy,15.1%
+NaiveBayes,Focal species · external350,Accuracy,10.9%
+AdaBoost,Focal species · external350,Accuracy,7.1%
+DecisionTree,Focal species · external350,Accuracy,4.0%
+TrainingMajority,Focal species · external350,Accuracy,1.4%
+GradientBoosting,Three states · exploratory487,Accuracy,66.5%
+AdaBoost,Three states · exploratory487,Accuracy,65.5%
+XGBoost,Three states · exploratory487,Accuracy,63.7%
+NaiveBayes,Three states · exploratory487,Accuracy,61.6%
+Logistic,Three states · exploratory487,Accuracy,61.2%
+MLP,Three states · exploratory487,Accuracy,57.5%
+DecisionTree,Three states · exploratory487,Accuracy,50.3%
+TrainingMajority,Three states · exploratory487,Accuracy,48.0%
+XGBoost,HJA richness ·12-location holdouts,RMSE (species),0.753
+GradientBoosting,HJA richness ·12-location holdouts,RMSE (species),0.758
+Ridge,HJA richness ·12-location holdouts,RMSE (species),0.848
+Poisson,HJA richness ·12-location holdouts,RMSE (species),0.971
+TrainingMean,HJA richness ·12-location holdouts,RMSE (species),1.178
+Prior baseline,Three states · historical52,Accuracy,25.0%
+Multinomial NB,Three states · historical52,Accuracy,51.9%
+Bernoulli NB,Three states · historical52,Accuracy,50.0%
+Gaussian NB,Three states · historical52,Accuracy,42.3%
+Gini_depth3,Three states · historical52,Accuracy,32.7%
+Entropy_depth5,Three states · historical52,Accuracy,44.2%
+Gini_pruning_0.02,Three states · historical52,Accuracy,38.5%
+Linear OLS,Spectral centroid · development184 OOF,RMSE (Hz),320.7
+Nested Ridge,Spectral centroid · development184 OOF,RMSE (Hz),324.8
+Quadratic OLS,Spectral centroid · development184 OOF,RMSE (Hz),507.1
+Training mean,Spectral centroid · development184 OOF,RMSE (Hz),1140.8
+AdaBoost,HJA presence · historical grouped645,Accuracy,87.0%
+Logistic,HJA presence · historical grouped645,Accuracy,83.4%
+Provided segmentation flag,HJA presence · historical grouped645,Accuracy,85.3%
+Training majority,HJA presence · historical grouped645,Accuracy,54.4%
+Logistic,Historical52 ·TX vs rest,Accuracy,63.5%
+Binary NB,Historical52 ·TX vs rest,Accuracy,75.0%
+Binary prior,Historical52 ·TX vs rest,Accuracy,63.5%
+AdaBoost,Historical52 ·3 states,Accuracy,40.4%
+Historical selected tree,Historical52 ·TX vs rest,Accuracy,32.7%

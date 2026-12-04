@@ -1,0 +1,15 @@
+{
+  "model": "XGBoost",
+  "parameters": {
+    "depth": 4,
+    "learning_rate": 0.15,
+    "reg_lambda": 10.0
+  },
+  "rounds": 119,
+  "validation_accuracy": 0.19924878026482343,
+  "selection_utc": "2026-12-04T04:16:49.439199+00:00",
+  "data_sha256": "fe19c8a2193fffdf3201d9d40be25e7a0f5dc03adb11557bb8fb8c20b1f819b1",
+  "split_sha256": "2d9a6394ec6f81daa13832970a02c526f301ba41abc509354d9f6712c4983a87",
+  "fit_rows": 1634,
+  "early_stopping_rows": 839
+}

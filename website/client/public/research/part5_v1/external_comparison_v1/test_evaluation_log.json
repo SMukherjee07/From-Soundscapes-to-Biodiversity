@@ -1,0 +1,15 @@
+{
+  "started_utc": "2026-12-04T17:30:01.462703+00:00",
+  "model_hashes": {
+    "AdaBoost": "5445cece041e869d7eebfb38e5c97e7f4fae503ae62b8e0787647febea44a1ef",
+    "DecisionTree": "c0fb8709c5d17dba1351b519375ef951ae57625204c56568941d3564fb18da53",
+    "GradientBoosting": "17de9be38a59c4456740ac75d0f248d7f8d2cdefbfebe0fc4af0ffb8a6640c35",
+    "Logistic": "921a4bed3ea3348de7ce862695b9dcea966764a2f3475f9684404f35a5a8e4c2",
+    "MLP": "5648171d04a7c47f2675a91549c5e75e044de023273ff8bd7042b87144d26fe3",
+    "NaiveBayes": "8652f78ffd764336c67178152ae206a62a9a3278ed89e9480609a78faadf08c8",
+    "XGBoost": "d881ec140824ee7ce540ce61ea14a4a65ba9655bde27ebd200128888b0aadf5a",
+    "AST": "69854fb7cbf0d89c1ca044d2cccd42c6c1288bbcb634a5f5ffe207e80d2677c6",
+    "BirdNET": "7cf6eda8190a0e99acbe716789959af1a2c11e3e89e8f2c7315fbac503c0da7d"
+  },
+  "data_sha256": "6d6a7155f308d5b0c336e03ea5eeb6d9dd69228a29b6fc56607e0043fa4ff514"
+}
