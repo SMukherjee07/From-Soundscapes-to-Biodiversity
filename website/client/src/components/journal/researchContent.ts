@@ -1,3 +1,5 @@
+import { birdnetRefinementPage } from "./birdnetRefinementContent";
+import { regionalImprovementPage } from "./regionalImprovementContent";
 import { part5Chapters, part5Comparison, part5Biodiversity, part5QA, part5Conclusions } from "./part5Content";
 type Block =
   | { kind: 'paragraph' | 'heading'; text: string }
@@ -4600,3 +4602,11 @@ const historicalFindings = researchChapters.Conclusions.pages[0];
 researchChapters.Conclusions.pages[0] = { ...part5Conclusions, label: "Findings" };
 researchChapters.Conclusions.pages.push({ ...historicalFindings, label: "Historical Findings", title: "Historical synthesis before Part5" });
 researchChapters.Conclusions.pages[2].title = "Historical research answers (before the Part5 extensions)";
+
+for (const chapter of ["GradientBoosting", "XGBoost", "Generalization", "Conclusions"]) {
+  researchChapters[chapter].pages.push(regionalImprovementPage);
+}
+
+for (const chapter of ["XGBoost", "Generalization", "Conclusions"]) {
+  researchChapters[chapter].pages.push(birdnetRefinementPage);
+}

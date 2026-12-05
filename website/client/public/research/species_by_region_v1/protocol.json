@@ -1,0 +1,12 @@
+{
+  "task": "105-label focal-species identification, descriptive regional breakdown of original saved616-row predictions",
+  "no_new_model_fits": true,
+  "no_new_test_predictions": true,
+  "scope": "Acquired CA/AZ/TX cohorts plus global supplement. Do not infer intrinsic state difficulty: species composition and support differ.",
+  "limitations": [
+    "Previously examined exploratory holdout",
+    "Small per-region species samples and unequal locations",
+    "No BirdNET or AST results here: these models were evaluated on a separate global external collection",
+    "Global supplement is an acquisition category, not one geographical region"
+  ]
+}

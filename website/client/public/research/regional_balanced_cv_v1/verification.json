@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "development_rows": 1817,
+  "all_methods_same_rows": true,
+  "original_test_excluded": true,
+  "outer_groups_disjoint": true,
+  "minimum_state_cells_per_outer_fold": 14,
+  "nested_selection": true,
+  "elapsed_seconds": 378.79346346855164
+}

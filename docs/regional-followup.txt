@@ -1,0 +1,19 @@
+REGIONAL FOLLOW-UP — DEVELOPMENT EVIDENCE
+
+Original Part5 commit5c6b71b is published; Vercel reported success.
+New work:1817 development recordings; old487-row and external350-row tests excluded.
+Nested5 outer/3 inner spatial folds; each state has at least14 cells per outer fold.
+Balanced gradient boosting equal-state/cell accuracy43.6% vs ordinary42.9%; paired interval includes zero.
+Texas recall improves10.3% to25.0%, with Arizona falling58.9% to49.1%.
+Balanced XGBoost Texas recall29.5% vs8.9%; Arizona45.7% vs59.3%.
+No clear overall improvement is established; geographic sampling remains the next priority.
+
+Separate saved species predictions: logistic AZ39.1%, CA39.1%, TX15.1%; unequal species support.
+See website XGBoost > Regional Follow-up. These new changes are local until pushed.
+
+Publish in CMD after review:
+cd /d C:\Users\Samanwita\Downloads\from-soundscapes-to-biodiversity
+git add --pathspec-from-file=docs/regional-publish-paths.txt
+git diff --cached --stat
+git commit -m "Add nested regional validation and per-state species results"
+git push origin main

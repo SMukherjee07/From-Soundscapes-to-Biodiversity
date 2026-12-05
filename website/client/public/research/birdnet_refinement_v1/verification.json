@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "candidates": 36,
+  "fold_results": 108,
+  "development_recordings": 2473,
+  "test_recordings_used": 0,
+  "all_metrics_recomputed": true,
+  "baseline_reproduced": true,
+  "encoder_baseline_min_cosine": 0.9999997615814209,
+  "window_counts": {
+    "1": 20,
+    "3": 770,
+    "5": 295,
+    "7": 225,
+    "9": 1163
+  },
+  "no_new_test_accuracy": true
+}

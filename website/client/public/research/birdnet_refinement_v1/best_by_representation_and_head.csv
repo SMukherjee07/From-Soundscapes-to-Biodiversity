@@ -1,0 +1,9 @@
+candidate,representation,family,mean_validation_accuracy,mean_macro_f1,folds
+max_dense_logistic_C1,max_dense,logistic,0.8435067489662705,0.8213818841656942,3
+max_dense_neural_h1_e80,max_dense,neural,0.8358510962663193,0.8109678494699762,3
+mean_max_dense_logistic_C0.1,mean_max_dense,logistic,0.8358403979013698,0.8145901385632798,3
+mean_max_dense_neural_h1_e40,mean_max_dense,neural,0.8332747354707695,0.808633133171222,3
+mean_dense_logistic_C1,mean_dense,logistic,0.8201210957654412,0.7958393516755207,3
+mean_dense_neural_h1_e80,mean_dense,neural,0.8167394398627886,0.7871457853907784,3
+mean3_logistic_C1,mean3,logistic,0.8054546099984,0.7799679153364432,3
+mean3_neural_h0_e80,mean3,neural,0.7980678752901325,0.7686909621178705,3

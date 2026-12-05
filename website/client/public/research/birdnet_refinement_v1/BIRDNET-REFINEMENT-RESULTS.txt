@@ -1,0 +1,25 @@
+BIRDNET REFINEMENT — DEVELOPMENT RESULTS ONLY
+
+Original spatial validation accuracy: 80.55%
+Selected new spatial validation accuracy: 84.35%
+Difference: +3.81 percentage points
+Selected candidate: max_dense_logistic_C1
+Selected family: logistic
+Selected representation: max_dense
+Training recordings:2473; prediction roster:105 species.
+
+The fixed search covered36 candidate configurations on3 spatial development folds.
+Both existing test sets were excluded. The earlier77.1% external accuracy remains
+the result of the ORIGINAL model, not this newly selected model.
+
+These are selection-conditioned development scores on recordings whose overlap
+with BirdNET pretraining is unresolved. A higher score here is not evidence of
+equivalent performance on new recordings. A new reserved evaluation collection
+is needed to assess whether the improvement transfers.
+
+The BirdNET encoder stayed frozen. Neural training, where used, updates only
+the downstream classifier. All audio windows belonging to a recording remain
+within its original spatial fold; no crop is treated as an independent example.
+
+The selected classifier was refitted on all2473 development recordings and saved
+in birdnet_refinement_v1/models. Existing models and test results are preserved.

@@ -1,0 +1,133 @@
+{
+  "created_utc": "2026-12-04T17:46:19.368066+00:00",
+  "data_sha256": "239a66fc1d61dade52145918a806f194fdf8221fe25695a240a3f172969633fc",
+  "original_split_sha256": "f50550702b83e7eac654c4b6364fb7b58cc12a1485e4da43ebc3c6d09c780e69",
+  "seed": 5613,
+  "development_rows": 1817,
+  "excluded_original_test_rows": 487,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "fold_rule": "Seeded assignment of distinct spatial cells stratified by their majority state (alphabetical tie break); border cells remain intact; approximately equal cell counts per state per fold, not equal recording counts",
+  "features": [
+    "aci_mean",
+    "adi_mean",
+    "bioacoustic_index_mean",
+    "spectral_entropy_eas_mean",
+    "spectral_entropy_ecu_mean",
+    "spectral_entropy_ecv_mean",
+    "spectral_entropy_eps_mean",
+    "spectral_entropy_eps_kurt_mean",
+    "spectral_entropy_eps_skew_mean",
+    "temporal_entropy_mean",
+    "rms_mean_mean",
+    "rms_std_mean",
+    "zcr_mean_mean",
+    "zcr_std_mean",
+    "spectral_centroid_mean_mean",
+    "spectral_centroid_std_mean",
+    "spectral_bandwidth_mean_mean",
+    "spectral_bandwidth_std_mean",
+    "spectral_rolloff_mean_mean",
+    "spectral_rolloff_std_mean",
+    "ndsi_mean",
+    "ndsi_ratio_ba_mean",
+    "anthropophony_mean",
+    "biophony_mean",
+    "mfcc_01_mean",
+    "mfcc_01_within_std_mean",
+    "mfcc_02_mean",
+    "mfcc_02_within_std_mean",
+    "mfcc_03_mean",
+    "mfcc_03_within_std_mean",
+    "mfcc_04_mean",
+    "mfcc_04_within_std_mean",
+    "mfcc_05_mean",
+    "mfcc_05_within_std_mean",
+    "mfcc_06_mean",
+    "mfcc_06_within_std_mean",
+    "mfcc_07_mean",
+    "mfcc_07_within_std_mean",
+    "mfcc_08_mean",
+    "mfcc_08_within_std_mean",
+    "mfcc_09_mean",
+    "mfcc_09_within_std_mean",
+    "mfcc_10_mean",
+    "mfcc_10_within_std_mean",
+    "mfcc_11_mean",
+    "mfcc_11_within_std_mean",
+    "mfcc_12_mean",
+    "mfcc_12_within_std_mean",
+    "mfcc_13_mean",
+    "mfcc_13_within_std_mean"
+  ],
+  "classes": [
+    "AZ",
+    "CA",
+    "TX"
+  ],
+  "grids": {
+    "Logistic": [
+      {
+        "C": 0.1
+      },
+      {
+        "C": 1.0
+      },
+      {
+        "C": 10.0
+      }
+    ],
+    "GradientBoosting": [
+      {
+        "max_depth": 2,
+        "learning_rate": 0.05
+      },
+      {
+        "max_depth": 2,
+        "learning_rate": 0.15
+      },
+      {
+        "max_depth": 4,
+        "learning_rate": 0.05
+      },
+      {
+        "max_depth": 4,
+        "learning_rate": 0.15
+      }
+    ],
+    "XGBoost": [
+      {
+        "max_depth": 2,
+        "learning_rate": 0.05
+      },
+      {
+        "max_depth": 2,
+        "learning_rate": 0.15
+      },
+      {
+        "max_depth": 4,
+        "learning_rate": 0.05
+      },
+      {
+        "max_depth": 4,
+        "learning_rate": 0.15
+      }
+    ]
+  },
+  "boosting_stages": 100,
+  "xgboost_lambda": 10,
+  "variants": [
+    "ordinary",
+    "state_cell_balanced"
+  ],
+  "weighting": "Each state has equal total training weight; each cell within a state has equal total weight; recordings within a cell share that weight",
+  "selection": "Mean inner-fold state-and-cell-balanced accuracy; first candidate breaks ties; all transformations fitted on inner training only",
+  "primary_metric": "Average within-cell accuracy, averaged over cells within each state, then averaged over three states",
+  "limits": [
+    "Exploratory development study after inspecting prior results; not fresh confirmatory evidence",
+    "Old487-row holdout and external350-row species test excluded from all new fitting and scoring",
+    "Recordist overlap and neighboring-cell dependence remain",
+    "State discrimination is not biodiversity or species identification",
+    "Weighting does not create new locations or improve representative sampling"
+  ]
+}

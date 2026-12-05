@@ -1,0 +1,31 @@
+fold,variant,model,parameters,inner_validation_score
+0,ordinary,Logistic,{'C': 0.1},0.40731333614614634
+0,ordinary,GradientBoosting,"{'max_depth': 2, 'learning_rate': 0.05}",0.42846218519089546
+0,ordinary,XGBoost,"{'max_depth': 2, 'learning_rate': 0.15}",0.4221717895129166
+0,state_cell_balanced,Logistic,{'C': 0.1},0.40753457438236146
+0,state_cell_balanced,GradientBoosting,"{'max_depth': 4, 'learning_rate': 0.05}",0.44724821493208394
+0,state_cell_balanced,XGBoost,"{'max_depth': 2, 'learning_rate': 0.05}",0.43648341023473575
+1,ordinary,Logistic,{'C': 1.0},0.39680151020923127
+1,ordinary,GradientBoosting,"{'max_depth': 2, 'learning_rate': 0.15}",0.4139363309288639
+1,ordinary,XGBoost,"{'max_depth': 4, 'learning_rate': 0.15}",0.4256172157174911
+1,state_cell_balanced,Logistic,{'C': 1.0},0.39485728770883166
+1,state_cell_balanced,GradientBoosting,"{'max_depth': 2, 'learning_rate': 0.05}",0.4282664914795076
+1,state_cell_balanced,XGBoost,"{'max_depth': 2, 'learning_rate': 0.15}",0.4416439600951969
+2,ordinary,Logistic,{'C': 1.0},0.39623802222525845
+2,ordinary,GradientBoosting,"{'max_depth': 2, 'learning_rate': 0.15}",0.4116779589555737
+2,ordinary,XGBoost,"{'max_depth': 4, 'learning_rate': 0.15}",0.42681567264687975
+2,state_cell_balanced,Logistic,{'C': 10.0},0.3946862252046303
+2,state_cell_balanced,GradientBoosting,"{'max_depth': 2, 'learning_rate': 0.15}",0.44979902036974
+2,state_cell_balanced,XGBoost,"{'max_depth': 2, 'learning_rate': 0.15}",0.43851134246736995
+3,ordinary,Logistic,{'C': 10.0},0.427785685446459
+3,ordinary,GradientBoosting,"{'max_depth': 4, 'learning_rate': 0.15}",0.4154222565254868
+3,ordinary,XGBoost,"{'max_depth': 4, 'learning_rate': 0.15}",0.41436996084108085
+3,state_cell_balanced,Logistic,{'C': 0.1},0.4234032117336892
+3,state_cell_balanced,GradientBoosting,"{'max_depth': 2, 'learning_rate': 0.05}",0.4390027400090613
+3,state_cell_balanced,XGBoost,"{'max_depth': 2, 'learning_rate': 0.05}",0.4571523924929064
+4,ordinary,Logistic,{'C': 10.0},0.4172523571710965
+4,ordinary,GradientBoosting,"{'max_depth': 4, 'learning_rate': 0.15}",0.41819471979596234
+4,ordinary,XGBoost,"{'max_depth': 4, 'learning_rate': 0.15}",0.42246702033788663
+4,state_cell_balanced,Logistic,{'C': 0.1},0.38701756593097997
+4,state_cell_balanced,GradientBoosting,"{'max_depth': 2, 'learning_rate': 0.15}",0.4362717229508921
+4,state_cell_balanced,XGBoost,"{'max_depth': 4, 'learning_rate': 0.15}",0.43043287611804354

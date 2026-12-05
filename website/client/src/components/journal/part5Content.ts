@@ -1819,7 +1819,7 @@ const content = {
       },
       {
         "kind": "paragraph",
-        "text": "The new external test provides the strongest additional species-identification evidence here: 77.1% accuracy for a fixed 105-label predictor on 350 recordings representing 83 species. It uses new spatial cells and later recording dates, but it is quality-filtered and does not test every species. Recordist overlap and unverified recording dates remain. We have not established equally reliable performance in every region or in overlapping soundscapes."
+        "text": "The new external test provides the strongest additional species-identification evidence here: 77.1% accuracy for a fixed 105-label predictor on 350 recordings representing 83 species. It uses new spatial cells and later recording dates, but it is quality-filtered and does not test every species. Recordist overlap and unverified recording dates remain. We have not established equally reliable performance in every region or in overlapping soundscapes. A later development-only experiment improved the mean spatial validation score from 80.55% to 84.35% by pooling more audio windows. That result has not been checked on a new independent test and does not replace the 77.1% external result."
       },
       {
         "kind": "heading",
@@ -1868,6 +1868,10 @@ const content = {
       {
         "kind": "paragraph",
         "text": "The next field collection should address the gaps revealed here. It should include more distinct Texas locations and repeated examples of sparsely represented species. It should reserve new contributors and locations before any further model development. It should include difficult, overlapping soundscapes as well as clear focal calls. The current external collection should now remain a recorded test result, not become a target for repeated tuning. New recordings would be needed to judge further improvements fairly. Matching the recordings to independent biological observations would strengthen the link to conservation questions. Repeating the work across seasons would show how stable that link is. Until those steps are completed, the strongest conclusion is specific: sound supports useful bird identification and promising annotated richness estimates under the tested conditions. It does not yet provide a universal measure of biodiversity."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A later experiment asked whether listening to more of each recording would help. It did improve the development comparison. The best score rose from about 80.5 to 84.4 percent on the recordings used to develop the approach. A more complicated decision system did not produce the best result. The improvement instead came from changing how the sound was summarized across short portions of each recording. That is a useful direction for further work. It is not yet a new result on independently reserved recordings. The separate external result remains 77.1 percent. Keeping that distinction visible prevents an encouraging development score from becoming an unsupported promise. The next test should determine whether this improvement also holds for new recordings."
       }
     ]
   }

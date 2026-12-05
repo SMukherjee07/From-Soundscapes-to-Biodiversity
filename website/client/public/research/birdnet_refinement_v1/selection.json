@@ -1,0 +1,16 @@
+{
+  "selected_utc": "2026-12-05T00:18:52.434477+00:00",
+  "candidate": "max_dense_logistic_C1",
+  "representation": "max_dense",
+  "family": "logistic",
+  "setting": {
+    "C": 1.0
+  },
+  "mean_validation_accuracy": 0.8435067489662705,
+  "original_mean_validation_accuracy": 0.8054546099984,
+  "validation_gain": 0.03805213896787052,
+  "training_rows": 2473,
+  "classifier_sha256": "5950e0e21b016a4ff7e2a443546216091fe35c66f11403bab1908ef5be8754a1",
+  "test_evaluated": false,
+  "claim": "Development model selection only; no new held-out improvement established"
+}

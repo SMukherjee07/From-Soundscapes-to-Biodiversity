@@ -7,3 +7,16 @@ research/src/supervised/part5_v1
 docs/PUBLISH-PART5.txt
 docs/part5-publish-paths.txt
 docs/part5-results.txt
+website/client/src/components/journal/regionalImprovementContent.ts
+website/client/public/research/regional_balanced_cv_v1
+website/client/public/research/species_by_region_v1
+research/src/supervised/part5_v1/regional_balanced_cv.py
+research/src/supervised/part5_v1/species_results_by_region.py
+docs/regional-followup.txt
+docs/regional-publish-paths.txt
+website/client/src/components/journal/birdnetRefinementContent.ts
+website/client/public/research/birdnet_refinement_v1
+research/src/supervised/part5_v1/birdnet_refinement.py
+research/src/supervised/part5_v1/report_birdnet_refinement.py
+docs/birdnet-refinement.txt
+docs/improvements-publish-paths.txt
