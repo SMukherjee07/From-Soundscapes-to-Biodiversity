@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "new_fits": 24,
+  "total_candidate_fold_scores": 33,
+  "development_rows": 2473,
+  "test_evaluated": false,
+  "elapsed_seconds": 2472.9734456539154
+}

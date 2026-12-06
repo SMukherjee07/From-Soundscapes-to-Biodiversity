@@ -1,3 +1,4 @@
+import { birdnetClassifierPage } from "./birdnetClassifierContent";
 import { birdnetRefinementPage } from "./birdnetRefinementContent";
 import { regionalImprovementPage } from "./regionalImprovementContent";
 import { part5Chapters, part5Comparison, part5Biodiversity, part5QA, part5Conclusions } from "./part5Content";
@@ -4609,4 +4610,8 @@ for (const chapter of ["GradientBoosting", "XGBoost", "Generalization", "Conclus
 
 for (const chapter of ["XGBoost", "Generalization", "Conclusions"]) {
   researchChapters[chapter].pages.push(birdnetRefinementPage);
+}
+
+for (const chapter of ["AdaBoost", "GradientBoosting", "XGBoost", "Generalization", "Conclusions"]) {
+  researchChapters[chapter].pages.push(birdnetClassifierPage);
 }

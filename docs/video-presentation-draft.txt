@@ -1,0 +1,150 @@
+FROM SOUNDSCAPES TO BIODIVERSITY — UPDATED PRESENTATION DRAFT
+Prepared December 6, 2026. Target: approximately 10 minutes, depending on speaking speed and navigation.
+AI-assisted draft for revision and rehearsal. The course requires your own presentation of the analysis, results and conclusions. This draft is not evidence of independent authorship. Screen directions are not spoken.
+
+0:00–0:35 | Topic
+SHOW: Introduction.
+
+My project, From Soundscapes to Biodiversity, asks what bird recordings can tell us about identity, geography and biodiversity.
+
+It follows three questions: can we identify the labelled focal bird, can recordings reveal regional patterns, and can audio help estimate the number of annotated species in a soundscape?
+
+These are related questions, but they require different targets. Identifying one bird among 105 species is different from predicting a state or estimating a species count. I keep their results separate throughout the project.
+
+0:35–1:20 | Data and evaluation
+SHOW: Gradient Boosting > Data Preparation.
+
+The expanded species dataset contains 3,089 recordings covering 105 species. The regional collection contains 2,304 recordings from Arizona, California and Texas, with substantially fewer recordings from Texas.
+
+The original classifiers use 50 acoustic features. Later experiments use richer representations extracted by pretrained audio models.
+
+For the main species experiment, 2,473 recordings form the development set and 616 form the test set. Recordings from the same spatial cell stay together, reducing geographic leakage.
+
+Settings are chosen using spatial validation within development data. The original cohort had already been examined, so its test remains exploratory. Spatial separation also does not eliminate every dependency, including overlap between recordists.
+
+1:20–1:50 | PCA
+SHOW: PCA > Results.
+
+PCA asks whether many acoustic measurements can be summarized using fewer dimensions. In the earlier 275-recording analysis, nine components retained approximately 67.8 percent of the variation.
+
+That helps describe the structure of the data, but variation is not necessarily species information. It can also reflect background sounds or recording conditions. PCA therefore provides a useful summary without establishing that species are clearly separated.
+
+1:50–2:15 | Clustering
+SHOW: Clustering > Results.
+
+Clustering groups recordings without using their species labels. The project explored k-means and hierarchical clustering.
+
+The strongest tested k-means silhouette score in the earlier dataset was approximately 0.133, with two clusters. That indicates weak separation. These groups describe acoustic similarity; they should not automatically be interpreted as distinct species or ecological communities.
+
+2:15–2:50 | Naive Bayes and decision trees
+SHOW: Gradient Boosting > All Models; identify the original species-test table.
+
+Naive Bayes and decision trees provide initial supervised comparisons. Naive Bayes combines evidence from individual features using an independence assumption. A decision tree learns a sequence of feature-based decisions.
+
+On the original 616-recording species test, Naive Bayes achieved approximately 20.5 percent accuracy and the decision tree achieved 11.5 percent. The majority-class baseline was about 3.6 percent.
+
+Both learned useful information, but their errors show how difficult the 105-species task is with these features.
+
+2:50–3:25 | Regression
+SHOW: Regression > Results, then the original species comparison.
+
+The regression section includes two different tasks. Linear regression predicts a continuous acoustic measurement. The earlier spectral-centroid experiment reported a test R-squared of approximately 0.934. This is not species-identification accuracy.
+
+Logistic regression predicts species labels. It achieved approximately 30.7 percent accuracy on the main species test, outperforming the other classifiers using the original features.
+
+That result establishes an important baseline: more model complexity does not automatically produce better predictions.
+
+3:25–3:50 | AdaBoost
+SHOW: AdaBoost.
+
+AdaBoost combines weak learners and gives more attention to examples that earlier learners classified incorrectly.
+
+It achieved approximately 14.9 percent accuracy on the original species test, improving on the single decision tree but remaining below logistic regression.
+
+This led to two questions: would another boosting approach help, and were the acoustic summaries themselves limiting performance?
+
+3:50–4:35 | Gradient boosting
+SHOW: Gradient Boosting > Overview, then Results and validation curves.
+
+Gradient boosting builds a running sum of trees. Each new tree adds a correction in the direction that reduces the loss, called the negative gradient. For squared-error regression, that correction corresponds to ordinary residuals. Classification uses its own loss-derived correction.
+
+The learning rate controls the size of each correction. More trees can help initially, but can eventually fit details that fail to generalize.
+
+Learning rate and depth were tuned using spatial validation, with validation error tracked as trees were added. Gradient boosting reached approximately 26.5 percent on the original species test, above AdaBoost but below logistic regression.
+
+4:35–5:20 | XGBoost
+SHOW: XGBoost > Overview and Results; point to early stopping, confusion matrix and feature importance.
+
+XGBoost balances prediction error against model complexity through a regularized objective. Early stopping provides another control by ending training when validation performance stops improving.
+
+Depth, learning rate and regularization were tuned, and early stopping used validation data rather than the test set. The resulting model achieved approximately 23.5 percent on the original species test.
+
+The confusion matrix shows which species were confused. Feature importance shows which measurements the fitted model used, but does not establish biological causes.
+
+These results motivated changing how the audio was represented, rather than only changing classifiers.
+
+5:20–6:15 | Neural networks and pretrained audio
+SHOW: XGBoost > All Models; use the separate external-test table.
+
+A neural network using the original features reached approximately 28.6 percent on the original test. It still did not beat logistic regression.
+
+The next experiments used frozen pretrained audio models: AST, an audio transformer, and BirdNET, a bird-sound model. Their representations were used to train species classifiers.
+
+A separate external test contains 350 recordings dated after BirdNET 2.4's documented release. It represents 83 species, while predictions still choose among all 105 labels.
+
+On that same external collection, the original logistic model reached 19.1 percent, AST reached 47.1 percent and BirdNET reached 77.1 percent.
+
+The recording dates reduce concerns about pretraining overlap, but do not prove complete independence. This is transfer learning, not a claim that BirdNET was trained from scratch for this project.
+
+6:15–6:45 | More listening windows
+SHOW: XGBoost > Audio Refinement.
+
+The refinement experiment compared more listening windows and different ways of combining their embeddings. The BirdNET encoder stayed frozen.
+
+The best approach used maximum pooling and logistic regression. Mean spatial cross-validation accuracy increased from 80.55 to 84.35 percent.
+
+This is development evidence, not a new external-test result. The external headline remains 77.1 percent. A fresh reserved collection would be needed to establish whether the refinement improves generalization.
+
+6:45–7:35 | Same embeddings, different classifiers
+SHOW: XGBoost > Classifier Comparison.
+
+The latest experiment holds the representation fixed and compares classifiers on the same 2,473 development recordings and the same three spatial folds.
+
+Logistic regression remains strongest at 84.35 percent. The MLP reaches 82.30 percent, XGBoost 60.37 percent, gradient boosting 59.20 percent and AdaBoost 16.29 percent.
+
+This small search included eight new configurations and three cached logistic configurations. The selected MLP reached its iteration limit without convergence. The representation had already been selected using these development folds, so these scores are not independent confirmation.
+
+The finding is specific: better embeddings do not make every classifier equally effective. In this search, a linear classifier remains a strong match for the frozen audio representation.
+
+7:35–8:15 | Regional analysis
+SHOW: XGBoost > Regional Follow-up.
+
+The regional analysis shows why pooled accuracy needs scrutiny. In the initial regional test, all Arizona recordings came from one spatial cell, limiting geographic conclusions.
+
+The follow-up used development-only spatial cross-validation and a metric that gives states and spatial cells more balanced influence.
+
+Training weights improved Texas recall but reduced performance elsewhere. For gradient boosting, Texas recall increased from approximately 10.3 to 25 percent. Uncertainty intervals did not establish a clear overall benefit from weighting.
+
+This is a tradeoff, rather than evidence that weighting solves regional imbalance.
+
+8:15–9:10 | Biodiversity
+SHOW: Biodiversity > Part 5 richness results.
+
+Identifying a focal bird does not tell us how many species occur in a mixed soundscape. The separate HJA experiment addresses annotated species counts.
+
+It uses 645 clips from 12 locations, with annotations covering 19 species labels. Evaluation holds out an entire location at a time, while tuning uses the remaining locations.
+
+XGBoost achieved a root mean squared error of approximately 0.753 species, compared with 1.178 for the mean baseline. Gradient boosting performed similarly, at approximately 0.758.
+
+These results suggest that the supplied audio features contain useful information about annotated counts. They do not establish a complete biodiversity census. The annotation vocabulary is limited, and upstream feature construction was not repeated independently within every validation fold.
+
+9:10–10:00 | Conclusions and reproducibility
+SHOW: Conclusions > Findings, Introduction > Q&A, then code and data links.
+
+The project produces three distinct outputs: species-identification predictions, evidence about uneven regional performance, and estimates of annotated species counts.
+
+The external comparison supports the value of richer audio representations. The latest development comparison also shows that classifier choice still matters: logistic regression remains stronger than the tested neural and boosting alternatives.
+
+The regional results caution against treating pooled accuracy as uniformly reliable performance. The count experiment offers a promising biodiversity connection, with clear limits.
+
+The website provides the methods, results, code, data references and answers to the research questions. The next priority is independent evaluation of the refined model and more geographically diverse recordings. The objective is useful, reproducible evidence about what sound can reveal—not a high score detached from its evaluation conditions.

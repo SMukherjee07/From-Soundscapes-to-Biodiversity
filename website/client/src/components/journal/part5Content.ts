@@ -1872,6 +1872,10 @@ const content = {
       {
         "kind": "paragraph",
         "text": "A later experiment asked whether listening to more of each recording would help. It did improve the development comparison. The best score rose from about 80.5 to 84.4 percent on the recordings used to develop the approach. A more complicated decision system did not produce the best result. The improvement instead came from changing how the sound was summarized across short portions of each recording. That is a useful direction for further work. It is not yet a new result on independently reserved recordings. The separate external result remains 77.1 percent. Keeping that distinction visible prevents an encouraging development score from becoming an unsupported promise. The next test should determine whether this improvement also holds for new recordings."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A follow-up kept the sound representation fixed and compared five ways of making the final decision. The simplest of these remained strongest in development validation at 84.35 percent, followed by the neural network at 82.30 percent. The three tree-based approaches scored between 16.29 and 60.37 percent. Better sound information did not make every decision method equally effective. These results came from a small search on development recordings already used in earlier experiments. They do not replace the separate 77.1 percent external-test result."
       }
     ]
   }

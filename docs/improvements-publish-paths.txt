@@ -15,3 +15,8 @@ docs/improvements-publish-paths.txt
 docs/part5-publish-paths.txt
 website/client/src/pages/Home.tsx
 website/client/src/components/journal/part5Content.ts
+website/client/src/components/journal/birdnetClassifierContent.ts
+website/client/public/research/birdnet_classifier_comparison_v1
+research/src/supervised/part5_v1/birdnet_classifier_comparison.py
+docs/birdnet-classifier-comparison.txt
+docs/video-presentation-draft.txt

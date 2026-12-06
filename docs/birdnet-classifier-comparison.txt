@@ -1,0 +1,12 @@
+SAME CLASSIFIERS, BIRDNET EMBEDDINGS, DEVELOPMENT SPATIAL CV
+
+           family             candidate  mean_accuracy  macro_f1  folds
+Logistic (cached) max_dense_logistic_C1       0.843507  0.821382      3
+              MLP                 MLP_1       0.822966  0.800614      3
+          XGBoost             XGBoost_1       0.603662  0.547140      3
+ GradientBoosting    GradientBoosting_1       0.592022  0.526516      3
+         AdaBoost            AdaBoost_1       0.162936  0.094007      3
+
+8 new configurations x 3 spatial folds; 3 cached logistic configurations.
+Previously selected representation; not independent confirmation. No test sets evaluated.
+External headline remains 77.1%.

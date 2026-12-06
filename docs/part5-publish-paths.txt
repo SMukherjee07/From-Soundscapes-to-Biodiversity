@@ -20,3 +20,8 @@ research/src/supervised/part5_v1/birdnet_refinement.py
 research/src/supervised/part5_v1/report_birdnet_refinement.py
 docs/birdnet-refinement.txt
 docs/improvements-publish-paths.txt
+website/client/src/components/journal/birdnetClassifierContent.ts
+website/client/public/research/birdnet_classifier_comparison_v1
+research/src/supervised/part5_v1/birdnet_classifier_comparison.py
+docs/birdnet-classifier-comparison.txt
+docs/video-presentation-draft.txt

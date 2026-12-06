@@ -1,0 +1,23 @@
+{
+  "representation": "max_dense",
+  "development_rows": 2473,
+  "classes": 105,
+  "folds": "Original three saved spatial development folds",
+  "selection": "Mean fold accuracy; candidate name breaks ties",
+  "new_candidates": 8,
+  "logistic_candidates_reused": 3,
+  "total_compared_candidates": 11,
+  "settings": {
+    "AdaBoost": "depth 3, learning rate .3, 50 or 100 stages",
+    "GradientBoosting": "depth 3, learning rate .1, 50 or 100 stages; early_stopping=False",
+    "XGBoost": "depth 3, learning rate .1, lambda 10, 50 or 100 stages",
+    "MLP": "StandardScaler, 128 hidden units, alpha .01 or .1, 150 maximum epochs; early_stopping=False"
+  },
+  "limitations": [
+    "Representation previously selected on these same development folds; scores are selection-conditioned",
+    "Previous refinement searched 36 candidates, in addition to earlier experiments",
+    "BirdNET pretraining overlap remains unresolved",
+    "No new test-set evidence; external 77.1% remains unchanged"
+  ],
+  "test_evaluated": false
+}
